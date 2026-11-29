@@ -1,0 +1,74 @@
+{
+ "video_id": "T_sAnmT-j50",
+ "url": "https://www.youtube.com/watch?v=T_sAnmT-j50",
+ "title": "China Just Built What ASML Feared Most",
+ "channel_name": "Tomorrow Engineered",
+ "channel_id": "UCmIz71YHSuJwV3VhdH62SvQ",
+ "channel_url": "https://www.youtube.com/channel/UCmIz71YHSuJwV3VhdH62SvQ",
+ "channel_subscribers_at_collection": 16800,
+ "view_count": 223877,
+ "like_count": 4165,
+ "comment_count": 559,
+ "upload_date": "20260806",
+ "duration_s": 1431,
+ "description": "China may have found a completely different path around ASML\u2019s EUV lithography monopoly.\n\nIn this video, we break down how ASML became the only company on Earth capable of building the machines used to print the world\u2019s most advanced chips, and why its power depends on one incredibly difficult part: the EUV light source.\n\nYou\u2019ll learn how ASML\u2019s current system uses molten tin droplets, high-power lasers, plasma hotter than the surface of the sun, ultra-precise mirrors, and extreme ultraviolet light at 13.5 nanometers to manufacture cutting-edge semiconductors.\n\nWe also explain the Tsinghua University-led steady-state microbunching breakthrough, how electron storage rings could generate EUV light without tin droplets, why this approach could avoid ASML\u2019s dirtiest and most expensive bottleneck, and why researchers in China, Germany, and the United States are now chasing particle-accelerator-based chipmaking.\n\nThis is not a claim that China has already cloned ASML or built a full EUV chip factory. It is a story about a new physics pathway that could threaten the monopoly behind advanced lithography, reshape export controls, and change the future of semiconductor manufacturing.\n\n#ASML #EUVLithography #ChinaTechnology #Semiconductors #Chipmaking #TsinghuaUniversity #FutureTech #Microchips #AdvancedChips #Lithography #ChinaTech #TechNews #Innovation #SemiconductorIndustry #TechnologyNews",
+ "tags": [],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The ASML monopoly",
+   "end_time": 35
+  },
+  {
+   "start_time": 35,
+   "title": "Engineering the light source",
+   "end_time": 181
+  },
+  {
+   "start_time": 181,
+   "title": "Maintaining the bottleneck",
+   "end_time": 301
+  },
+  {
+   "start_time": 301,
+   "title": "The impact of the monopoly",
+   "end_time": 434
+  },
+  {
+   "start_time": 434,
+   "title": "Steady state microbunching",
+   "end_time": 579
+  },
+  {
+   "start_time": 579,
+   "title": "The lithographic cannon",
+   "end_time": 748
+  },
+  {
+   "start_time": 748,
+   "title": "Proving the SSMB concept",
+   "end_time": 884
+  },
+  {
+   "start_time": 884,
+   "title": "Challenging export controls",
+   "end_time": 1021
+  },
+  {
+   "start_time": 1021,
+   "title": "The hurdles of scaling",
+   "end_time": 1154
+  },
+  {
+   "start_time": 1154,
+   "title": "The future of lithography",
+   "end_time": 1431
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/T_sAnmT-j50/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:25:02Z",
+ "source": "yt-dlp mweb player client (public)"
+}

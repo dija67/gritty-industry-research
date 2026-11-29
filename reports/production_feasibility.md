@@ -16,9 +16,9 @@ Across the 78 competitor listings, faceless channels in segments C and D (see `r
 | **Newman Tractor** (SANY dealer, KY) | SANY Georgia plant tour, SANY vs Bobcat showdown | Public, third-party creator — **permission required** | |
 | **Manufacturer press rooms** (sanyglobal.com/press_releases, PRNasia SANY room, Zoomlion PR Newswire) | Stills + text; occasionally video links | Press materials are generally supplied for editorial use — **confirm terms per item** | |
 | **Licensed news footage** (imagelinkglobal.com XCMG at CONEXPO/KOMATEK) | Event B-roll with soundbites | **Paid licence** | |
-| **Free-licence stock**: Mixkit (60 excavator clips, Mixkit licence), Coverr (excavator), Pexels/Pixabay (not yet checked) | Generic excavators, mining, factory | Free for commercial use under each site's licence — **check per clip** | Generic, not brand-specific |
+| **Free-licence stock**: Pexels (~4.6K excavator videos; free, no attribution, modification allowed; no endorsement implication, no standalone resale), Pixabay (107+ excavator 4K/HD clips; free, no attribution; no commercial use of clips containing recognisable trademarks/logos), Mixkit (60 excavator clips), Coverr | Generic excavators, loaders, dump trucks, cranes, mining, factory | **Verified 2026-11-29**: Pexels and Pixabay licences permit YouTube use without attribution — still check per clip for logos (Pixabay) and identifiable people | Generic, not brand-specific; best for B-roll between manufacturer segments |
 | **Paid stock**: Storyblocks, Adobe Stock, Getty, Envato, Depositphotos | Mining trucks, CAT/Komatsu at work, aerials | Royalty-free subscriptions | Needed for Western-brand comparison shots |
-| **US government / public domain** (DVIDS, USACE, DOE, NASA) | Military/engineering/energy | Public domain (US federal works) — **not yet verified for machinery content** | Follow-up search needed |
+| **US government** (DVIDS, USACE, DOE, NASA) | Military/engineering/energy | DVIDS copyright page (checked 2026-11-29): works by US Government employees are not copyright-protected, but third-party rights may apply; commercial use requires the DoW non-endorsement disclaimer and obscuring distinctive military markings; search results could not be retrieved (empty response) — **content coverage unverified** | Useful for US infrastructure/engineering B-roll (USACE), not for Chinese machines |
 | **Fortescue / mining-company media** | XCMG electric haul trucks and loaders in the Pilbara (2026) | Corporate media pages — **unverified** | Strong for the electric-mining opportunity |
 | **YouTube Creative Commons search** (filter: Creative Commons) | Misc. | CC BY only where the uploader held full rights | Verify the licence field on each video |
 | **AI-generated imagery** (current house practice) | Thumbnails, establishing shots | Owner-generated | Keep for thumbnails; limit as primary B-roll (policy and credibility risk) |
@@ -35,5 +35,5 @@ Across the 78 competitor listings, faceless channels in segments C and D (see `r
 
 ## 5. Open items
 1. Owner to state current footage sources and whether any licences/permissions exist.
-2. Pexels/Pixabay/DVIDS machinery coverage to be checked before the first production week.
+2. DVIDS/USACE machinery coverage to be checked in a browser (Pexels and Pixabay verified).
 3. Press-office permission requests to XCMG, SANY, Zoomlion, LiuGong (template drafted on request).
