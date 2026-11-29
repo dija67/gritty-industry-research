@@ -18,3 +18,8 @@
 
 ## Next (pending approval)
 Stage 2: full audit of Gritty Industry (40 videos: metadata, thumbnails, title taxonomy) → `data/channel_profile.json`, `data/own_video_analytics.json`, `reports/channel_diagnosis.md`.
+| 2026-11-29 19:45 | 1b | Received 6 further Studio exports (audience, new/returning, traffic, geography, age, gender); preserved with checksums | Stage 1b complete |
+| 2026-11-29 19:50 | 2 | Collected public metadata + thumbnails for all 40 own videos (`data/raw/cache/video`, `input/thumbnails/`) | OK |
+| 2026-11-29 20:00 | 2-3 | Title taxonomy, group stats, decay curves, thumbnail inspection (contact sheets) | `data/own_video_analytics.json`, `data/channel_profile.json` |
+| 2026-11-29 20:10 | 2-3 | Wrote `reports/channel_diagnosis.md` | Stage 2-3 complete (narration analysis pending transcripts) |
+| 2026-11-29 20:10 | 4 | Search sweep running: 75 queries × 3 filters (none / this year / long+this year) | in progress |

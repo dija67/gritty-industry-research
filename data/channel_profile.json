@@ -1,0 +1,110 @@
+{
+  "_schema": "channel_profile v1 — facts about the owner's channel. Fields marked measured come from Studio exports or public pages; fields marked judgement are analyst interpretation.",
+  "generated_at": "2026-11-29",
+  "identity": {
+    "channel_name": "Gritty Industry",
+    "former_name": "Biz Upscaling",
+    "handle": "@BizUpscaling",
+    "channel_id": "UCf9nkGJTkRJyl7oEJPi3Mmw",
+    "url": "https://www.youtube.com/@bizupscaling",
+    "description_public": "Gritty Industry explores the machines, factories, trucks, engines, and technologies reshaping the industrial world. Expect documentaries on manufacturing, engineering, infrastructure, and the global competition changing how the world builds, moves, and produces. New videos regularly.",
+    "language": "English",
+    "first_upload": "2026-07-23",
+    "last_upload_at_audit": "2026-11-14",
+    "public_video_count": 40,
+    "subscribers_public_2026-11-29": 1490
+  },
+  "production": {
+    "_source": "owner statement 2026-11-29 + analyst observation of thumbnails",
+    "format": "faceless documentary, narrated",
+    "voiceover": "Minimax AI (owner statement)",
+    "editing": "Claude Code assisted (owner statement)",
+    "thumbnails": "AI-generated composite images with 2-4 word block text, Chinese flag motif, red-vs-yellow brand contrast (analyst observation)",
+    "footage_sources": "not stated by owner; unknown",
+    "target_duration_min": [15, 20],
+    "actual_duration_min_measured": {"min": 14.0, "median": 21.1, "max": 25.9},
+    "upload_cadence_measured": {"2026-07": 5, "2026-08": 10, "2026-09": 12, "2026-10": 12, "2026-11": 1, "avg_per_week_lifetime": 2.46}
+  },
+  "performance_measured": {
+    "_source": "YouTube Studio exports 2025-11-29..2026-11-29 (channel active from 2026-07-23)",
+    "views_total": 375243,
+    "views_by_month": {"2026-07": 304, "2026-08": 203843, "2026-09": 138004, "2026-10": 27385, "2026-11_to_27th": 5707},
+    "views_last_28_days_to_2026-11-27": 5707,
+    "views_previous_28_days": 24041,
+    "peak_day": {"date": "2026-08-30", "views": 19501},
+    "impressions_total": 2747768,
+    "ctr_pct": 6.24,
+    "avg_view_duration": "0:05:37",
+    "avg_pct_viewed": 26.4,
+    "watch_time_hours": 24119,
+    "subscribers_gained": 1492,
+    "rpm_usd": 2.118,
+    "cpm_usd": 7.398,
+    "est_revenue_usd_lifetime_derived": 907,
+    "_revenue_note": "derived as sum(views*RPM/1000) per video; no revenue export supplied; owner reports ~$80/month currently (unverified)",
+    "median_views_per_video": 927,
+    "videos_over_10k_views": 5,
+    "videos_under_1k_views": 21
+  },
+  "traffic_sources_measured": {
+    "browse_features": {"views": 290717, "share_pct": 77.5, "ctr_pct": 7.44, "avd": "0:04:45", "impressions": 1577870},
+    "suggested_videos": {"views": 62498, "share_pct": 16.7, "ctr_pct": 4.55, "avd": "0:08:09", "impressions": 1090680},
+    "youtube_search": {"views": 8835, "share_pct": 2.4, "ctr_pct": 7.02, "avd": "0:03:59"},
+    "direct_or_unknown": {"views": 6144, "share_pct": 1.6},
+    "other_youtube_features": {"views": 3365}, "external": {"views": 1637}, "channel_pages": {"views": 1088},
+    "playlists": {"views": 759}, "notifications": {"views": 190}, "end_screens": {"views": 8}, "shorts_feed": {"views": 2},
+    "browse_by_month": {"2026-08": 148341, "2026-09": 118249, "2026-10": 20719, "2026-11": 3348},
+    "suggested_by_month": {"2026-08": 46393, "2026-09": 12601, "2026-10": 3032, "2026-11": 261},
+    "search_by_month": {"2026-08": 1160, "2026-09": 3343, "2026-10": 2645, "2026-11": 1682}
+  },
+  "audience_measured": {
+    "new_vs_returning": {"new_views": 286465, "new_share_pct": 76.3, "returning_views": 88778, "returning_ctr_pct": 7.9, "returning_avd": "0:06:20", "new_ctr_pct": 6.0, "new_avd": "0:05:22"},
+    "watch_behaviour": {"new_viewers_views": 360383, "casual_viewers_views": 14860, "regular_viewers_views": 0},
+    "gender": {"male_pct": 93.92, "female_pct": 6.0},
+    "age": {"13-17": 1.21, "18-24": 3.25, "25-34": 16.28, "35-44": 18.2, "45-54": 17.45, "55-64": 17.8, "65+": 25.8, "share_45_plus_pct": 61.05},
+    "age_retention": {"65+_avg_pct_viewed": 29.34, "18-24_avg_pct_viewed": 20.59},
+    "geography_top": {"US": 113246, "CA": 29020, "AU": 25113, "GB": 23382, "IN": 18763, "MY": 10913, "ZA": 9660, "NZ": 6617, "PH": 6485, "NL": 5499, "IE": 5399, "KE": 4792},
+    "geography_us_share_pct_by_month": {"2026-08": 28.3, "2026-09": 41.8, "2026-10": 42.2, "2026-11": 77.9},
+    "india_avd": "0:03:22", "us_avd": "0:05:39"
+  },
+  "content_history_judgement": {
+    "_source": "analyst taxonomy of 40 titles (scripts/own_title_taxonomy.py) joined to measured metrics",
+    "formats_ranked_by_median_views": [
+      {"format": "x_killer (China Built a <US brand> Killer)", "n": 12, "median_views": 6168, "median_ctr": 6.66, "median_impressions": 36216},
+      {"format": "china_built_a_city (civic infrastructure)", "n": 2, "median_views": 15827, "median_ctr": 4.17},
+      {"format": "inside_chinas_x_factory", "n": 3, "median_views": 1354, "median_ctr": 4.05},
+      {"format": "china_overtook_x (consumer brands)", "n": 2, "median_views": 3842, "median_ctr": 3.62},
+      {"format": "everything else (19 one-off formats)", "n": 21, "median_views": 566}
+    ],
+    "macro_subject_ranked": [
+      {"subject": "heavy_machinery_vehicles", "n": 25, "median_views": 3023, "median_ctr": 5.65},
+      {"subject": "infrastructure_energy_civic", "n": 6, "median_views": 1027, "median_ctr": 5.21},
+      {"subject": "consumer_tech (phones, appliances, chips)", "n": 4, "median_views": 639, "median_ctr": 3.58},
+      {"subject": "industry_macro (shipping, copying cars, machine tools)", "n": 5, "median_views": 566, "median_ctr": 5.53}
+    ],
+    "named_rival_brand_effect": {"with_brand_n": 19, "with_brand_median_views": 4665, "with_brand_median_ctr": 5.78, "with_brand_median_impressions": 20747, "without_brand_n": 21, "without_brand_median_views": 566, "without_brand_median_ctr": 4.5, "without_brand_median_impressions": 5734},
+    "x_killer_series_trajectory": [
+      {"date": "2026-08-06", "brand": "Caterpillar", "views": 157100, "impressions": 1396381, "ctr": 6.01},
+      {"date": "2026-08-16", "brand": "John Deere", "views": 40906, "impressions": 291941, "ctr": 7.17},
+      {"date": "2026-08-24", "brand": "Diesel (generic)", "views": 42253, "impressions": 273053, "ctr": 7.19},
+      {"date": "2026-08-25", "brand": "Diesel 350-ton", "views": 4665, "impressions": 41843, "ctr": 6.26},
+      {"date": "2026-08-28", "brand": "Ford F-150", "views": 4856, "impressions": 20747, "ctr": 8.45},
+      {"date": "2026-09-02", "brand": "Cummins", "views": 9292, "impressions": 46063, "ctr": 6.73},
+      {"date": "2026-09-12", "brand": "Dyson", "views": 641, "impressions": 2686, "ctr": 3.39},
+      {"date": "2026-09-14", "brand": "Peterbilt", "views": 7480, "impressions": 30588, "ctr": 8.71},
+      {"date": "2026-09-16", "brand": "School bus", "views": 30490, "impressions": 149626, "ctr": 8.4},
+      {"date": "2026-09-24", "brand": "Mack", "views": 4168, "impressions": 19548, "ctr": 6.59},
+      {"date": "2026-10-15", "brand": "Bobcat", "views": 828, "impressions": 9023, "ctr": 2.67},
+      {"date": "2026-10-20", "brand": "Trailer (no brand)", "views": 315, "impressions": 2847, "ctr": 4.07}
+    ],
+    "correlations_n40": {"log_impressions_vs_ctr": 0.435, "log_impressions_vs_pct_viewed": 0.046, "ctr_vs_pct_viewed": 0.098}
+  },
+  "thumbnail_audit_judgement": {
+    "_source": "analyst visual inspection of all 40 thumbnails 2026-11-29 (input/thumbnails/)",
+    "house_style": "AI-rendered photoreal composite; 2-4 word block text in white+yellow (often ending '?'); Chinese flag top-left; US flag right; red Chinese machine vs yellow/green US machine split",
+    "top5_common_traits": ["iconic, instantly recognisable American object (yellow CAT excavator, green Deere tractor, yellow school bus, garbage truck, red semi)", "question text that names the stake ('END OF CAT?', 'DIESEL IS DONE?', 'EVERY 4 MIN?', 'ALREADY HERE?')", "machine fills >50% of frame"],
+    "bottom12_common_traits": ["Xi Jinping face present in 5 of bottom 12 (subway, machine tools, copying cars, ships, pharmacy) and in 0 of top 12", "abstract text with no stake ('HIDDEN POWER', 'MADE IN CHINA', 'NOW #1?', 'ALL OF THEM', 'WHO OWNS THESE?')", "no American object to threaten (electric motor, 14,000-ton crane, bridge machine, nuclear plant)"],
+    "template_fatigue": "the 'X IN TROUBLE?' / 'CAT NEXT?' red-SANY-vs-yellow-CAT composition was reused in at least 5 thumbnails between 2026-09-20 and 2026-10-23 with views 3023, 828, 755, 674, 1354 (declining)",
+    "overall": "Thumbnails are technically competitive (contrast, legibility, mobile readability). The weakness is subject choice and repetition, not craft."
+  }
+}

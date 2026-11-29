@@ -1,0 +1,74 @@
+{
+ "video_id": "hLziKN3tpWM",
+ "url": "https://www.youtube.com/watch?v=hLziKN3tpWM",
+ "title": "100 Driverless Mining Trucks Have Run for a Year \u2014 Here\u2019s What Happened",
+ "channel_name": "Gritty Industry",
+ "channel_id": "UCf9nkGJTkRJyl7oEJPi3Mmw",
+ "channel_url": "https://www.youtube.com/channel/UCf9nkGJTkRJyl7oEJPi3Mmw",
+ "channel_subscribers_at_collection": 1490,
+ "view_count": 479,
+ "like_count": 1,
+ "comment_count": null,
+ "upload_date": "20260926",
+ "duration_s": 1338,
+ "description": "One hundred cabless, battery-electric mining trucks have spent over a year working inside one of China's largest open-pit coal mines \u2014 through Inner Mongolian winters that fall below -40\u00b0C. No drivers. No cabs. When the battery runs low, the truck drives itself to a swap station and is back to work in about five minutes. The mine reports costs down, safety up, and efficiency at roughly 120% of human-driven benchmarks.\n\nThis video breaks down how Yimin combined autonomy, electrification, and fleet-scale coordination into one working production system \u2014 and why China's autonomous mining industry has already scaled far past headlines.\n\nWe break down:\n\u2022 How a 5G-Advanced network lets one system coordinate 100 trucks without a single radio call\n\u2022 Why mining is both easier and harder to automate than public roads\n\u2022 How automated battery swapping solved the problem that stops every electric autonomous vehicle\n\u2022 Why Caterpillar, Fortescue, and Rio Tinto pioneered this technology \u2014 and where China moved faster\n\u2022 How EACON Mining scaled past 2,500 active autonomous trucks and 90 million kilometers of autonomous driving\n\u2022 Why the real fight ahead isn't about proving trucks can drive themselves \u2014 it's about who controls the software running the fleet\n\nIf you've never thought about where autonomous vehicles will actually take over first, this is the video that changes that.\n\n\ud83d\udd14 Subscribe for more deep dives into the technology quietly reshaping global industry.\n\ud83d\udcac Comment below: does autonomous heavy machinery spread faster than self-driving cars on public roads?",
+ "tags": [],
+ "categories": [
+  "People & Blogs"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The autonomous mining shift",
+   "end_time": 103
+  },
+  {
+   "start_time": 103,
+   "title": "Inside the Yimin operation",
+   "end_time": 207
+  },
+  {
+   "start_time": 207,
+   "title": "Software and fleet management",
+   "end_time": 310
+  },
+  {
+   "start_time": 310,
+   "title": "Navigating harsh environments",
+   "end_time": 414
+  },
+  {
+   "start_time": 414,
+   "title": "Years of testing and scaling",
+   "end_time": 515
+  },
+  {
+   "start_time": 515,
+   "title": "Electrification and autonomy",
+   "end_time": 645
+  },
+  {
+   "start_time": 645,
+   "title": "China's industrial expansion",
+   "end_time": 835
+  },
+  {
+   "start_time": 835,
+   "title": "The competitive landscape",
+   "end_time": 959
+  },
+  {
+   "start_time": 959,
+   "title": "Reality behind the milestone",
+   "end_time": 1084
+  },
+  {
+   "start_time": 1084,
+   "title": "Future of heavy machinery",
+   "end_time": 1338
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/hLziKN3tpWM/maxresdefault.jpg",
+ "collected_at": "2026-11-29T19:44:15Z",
+ "source": "yt-dlp mweb player client (public)"
+}

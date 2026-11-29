@@ -1,0 +1,59 @@
+{
+ "video_id": "Z_miulWocjg",
+ "url": "https://www.youtube.com/watch?v=Z_miulWocjg",
+ "title": "This Video Will Change the Way You See Caterpillar Forever",
+ "channel_name": "Gritty Industry",
+ "channel_id": "UCf9nkGJTkRJyl7oEJPi3Mmw",
+ "channel_url": "https://www.youtube.com/channel/UCf9nkGJTkRJyl7oEJPi3Mmw",
+ "channel_subscribers_at_collection": 1490,
+ "view_count": 761,
+ "like_count": 6,
+ "comment_count": null,
+ "upload_date": "20261023",
+ "duration_s": 1292,
+ "description": "",
+ "tags": [],
+ "categories": [
+  "People & Blogs"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The rise of XCMG",
+   "end_time": 91
+  },
+  {
+   "start_time": 91,
+   "title": "Understanding the rankings",
+   "end_time": 235
+  },
+  {
+   "start_time": 235,
+   "title": "Growth and technology shifts",
+   "end_time": 498
+  },
+  {
+   "start_time": 498,
+   "title": "Past ties to Caterpillar",
+   "end_time": 791
+  },
+  {
+   "start_time": 791,
+   "title": "The challenge of beating CAT",
+   "end_time": 1038
+  },
+  {
+   "start_time": 1038,
+   "title": "Future growth paths",
+   "end_time": 1213
+  },
+  {
+   "start_time": 1213,
+   "title": "Conclusion",
+   "end_time": 1292
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/Z_miulWocjg/maxresdefault.jpg",
+ "collected_at": "2026-11-29T19:44:32Z",
+ "source": "yt-dlp mweb player client (public)"
+}
