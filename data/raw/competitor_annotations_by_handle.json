@@ -562,5 +562,535 @@
   "recent_growth_evidence": "recent 26K-143K",
   "notes": null,
   "thumbnail_patterns": null
+ },
+ "/@XCMGgroup": {
+  "main_category": "Manufacturer official (XCMG)",
+  "content_formats": [
+   "1-6 min product/brand films",
+   "bauma CHINA 2026 live streams"
+  ],
+  "title_patterns": [],
+  "relevance": "Not a competitor; primary footage/news source for XCMG machines (crane records, electric mining, bauma 2026). 24K subs, 1-min films reach 100-265K.",
+  "study_priority": "D",
+  "recent_growth_evidence": "bauma CHINA 2026 content published Nov 2026",
+  "notes": "FOOTAGE SOURCE (licence unverified)",
+  "thumbnail_patterns": null
+ },
+ "/@unseenearth-wonders": {
+  "main_category": "China megaproject 4K compilations (faceless)",
+  "content_formats": [
+   "84-109 min compilations"
+  ],
+  "title_patterns": [
+   "Impossible China | Inside China's Ultra-Scale Engineering…",
+   "Inside China's Most [adj] Mega Projects… | 4K Documentary"
+  ],
+  "relevance": "3.7K subs with 50-113K on 90-min China megaproject compilations: long-watch-time compilation demand exists even for tiny channels. Not the Gritty Industry format.",
+  "study_priority": "C",
+  "recent_growth_evidence": "recent 2.6K-14K",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@TrueMachines1": {
+  "main_category": "Farm machinery listicles (faceless)",
+  "content_formats": [
+   "17-27 min \"10 Biggest/Forgotten X\" listicles"
+  ],
+  "title_patterns": [
+   "10 Abandoned Farm Giants Rusting Away",
+   "10 Biggest [farm implement] Ever Built",
+   "10 Forgotten [machines] That Were Years Ahead of Their Time"
+  ],
+  "relevance": "Same 55+ rural male audience; 21K subs, median 6.3K, 516K max on nostalgia/abandoned giants. Shows that \"biggest ever built\" + farm nostalgia carries without any China angle. Recent 1.1K-26K.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent mixed",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@Andresito1": {
+  "main_category": "Spanish-language China-vs-West auto/industry commentary",
+  "content_formats": [
+   "14-23 min"
+  ],
+  "title_patterns": [
+   "CHINA ATTACKS FORD BY COPYING ITS SUCCESSFUL PICKUP, THE NEW BYD SHARK"
+  ],
+  "relevance": "Spanish channel (288K subs, median 42K, 1.5M on BYD Shark vs Ford). Not a peer for the English channel; bookmark for the owner's Spanish channel project.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": "relevant to the separate Spanish-channel project",
+  "thumbnail_patterns": null
+ },
+ "/@Mandarintechmido": {
+  "main_category": "Megaproject / \"how country X did Y\" documentaries (faceless)",
+  "content_formats": [
+   "15-21 min faceless narrated"
+  ],
+  "title_patterns": [
+   "How [Country] [verb] [huge number] … [outcome]",
+   "[Country] Released Thousands of Ducks… — The Results Shocked the World",
+   "How Canada Built a 1,000 Meter Deep Mega Mine to Extract Millions of Tons of Potash"
+  ],
+  "relevance": "Format peer: 76K subs, median 8.9K, 3.9M max; country-rotating engineering stories with a concrete number in every title. Recent 4.3K-33K. The mining/dredging titles (15-33K) are closest to Gritty Industry territory.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 4K-33K",
+  "notes": null,
+  "thumbnail_patterns": "photoreal aerial, 2-4 words"
+ },
+ "/@ExteemeMachines": {
+  "main_category": "Truck/machine superlative listicles (faceless)",
+  "content_formats": [
+   "20-29 min \"10 BIGGEST\" lists"
+  ],
+  "title_patterns": [
+   "The BIGGEST INDUSTRIAL MACHINES ever built by mankind — MUST-SEE!",
+   "The 10 BIGGEST and Most LUXURIOUS Sleeper Cabs Ever Built — This Is INSANE!"
+  ],
+  "relevance": "68K subs, median 31K, 1.5M max on machine/truck superlatives; same older-male trucking audience. Recent 1.9K-11K: the all-caps INSANE/ABSURD style is cooling.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 1.9K-11K vs median 31K",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@Hiddenworlddocs1": {
+  "main_category": "China megaprojects, \"Even Americans Can't Believe\" (faceless)",
+  "content_formats": [
+   "31-35 min faceless narrated"
+  ],
+  "title_patterns": [
+   "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+   "[Country] Built a Future So Advanced Even Americans Admit They're Behind"
+  ],
+  "relevance": "Template case study: 33K subs, 62 videos, median 1.3K; five videos at 256K-1.2M all using \"Even Americans Can't Believe\"; the three newest uploads with the same template got 128-285 views. Textbook template burnout within ~6 uses — the same curve Gritty Industry's \"X Killer\" followed.",
+  "study_priority": "A",
+  "recent_growth_evidence": "newest uploads <300 views = template dead",
+  "notes": "Saturation evidence for the \"Americans can't believe\" phrase",
+  "thumbnail_patterns": null
+ },
+ "/@RoyHarwick": {
+  "main_category": "Tractor / right-to-repair commentary (faceless)",
+  "content_formats": [
+   "18-27 min faceless narrated"
+  ],
+  "title_patterns": [
+   "[Place] JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM…",
+   "Farmers Are Refusing to Give Up Their Old Tractors… And John Deere Is PANICKING",
+   "John Deere's New No-DEF Tractor Is Shocking Everyone"
+  ],
+  "relevance": "1,060 subs; 165K outlier on the \"tractor with no computer\" (right-to-repair / anti-DEF) angle, 13-25K on Deere panic titles, newest 213-549. Topic signal: the no-computer / no-DEF tractor is a live grievance for the 55+ farm audience; Chinese simple tractors fit it.",
+  "study_priority": "A",
+  "recent_growth_evidence": "breakout <3 months; newest weak",
+  "notes": "Topic source: no-computer tractor grievance",
+  "thumbnail_patterns": null
+ },
+ "/@DigforgeOficial": {
+  "main_category": "Gritty Industry clone (61 subs)",
+  "content_formats": [
+   "24-26 min"
+  ],
+  "title_patterns": [
+   "China Built a Caterpillar Rival — And It Costs Half as Much",
+   "KUBOTA'S $36,000 U17 VS CHINA'S $7,000 MINI EXCAVATOR: THE AUCTION RESULTS WILL SHAKE…"
+  ],
+  "relevance": "Direct copy of Gritty Industry's top title with \"Rival\" for \"Killer\" (9.1K views on a 61-sub channel = still a relative outlier). Proof the format is being cloned; also proof the literal template is now contested.",
+  "study_priority": "C",
+  "recent_growth_evidence": "new channel, 16 videos",
+  "notes": "clone / saturation evidence",
+  "thumbnail_patterns": null
+ },
+ "/@AgricultureInsightusa": {
+  "main_category": "Country-level agriculture documentaries (faceless)",
+  "content_formats": [
+   "46-51 min"
+  ],
+  "title_patterns": [
+   "How [Country] Makes Billions from Farming – Modern Farming at Massive Scale"
+  ],
+  "relevance": "Format cousin (264K subs, median 17K, 1M+ on country-farming docs); not machinery-focused. Recent 744-15K.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@Machines-TV": {
+  "main_category": "Raw bulldozer/landfill footage (Cambodia-style)",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer (60-160 min raw footage). Exclude.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@sciencechannel": {
+  "main_category": "TV network",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@WELTDocumentary": {
+  "main_category": "German broadcaster documentaries (English)",
+  "content_formats": [
+   "48-98 min"
+  ],
+  "title_patterns": [
+   "[Brand] - Inside the Factory | Full Documentary"
+  ],
+  "relevance": "Not a peer; \"Bugatti Chiron - Inside the Factory\" 12M shows factory-doc demand.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@CivilMentors": {
+  "main_category": "Civil engineering megaprojects (faceless)",
+  "content_formats": [
+   "6-16 min faceless"
+  ],
+  "title_patterns": [
+   "China's MEGAPROJECTS Are Changing Africa's Future",
+   "How Japan Builds Flood-Proof Cities",
+   "Huawei Just Built the Chip America Thought It Could Never Make"
+  ],
+  "relevance": "Megaproject peer (median 22K, 1.8M max). Its recent pivot to consumer tech (China's $30 smartwatches vs Apple: 3.7K; Huawei chip: 12K) underperforms its engineering median — corroborates Gritty Industry's own consumer-tech failures.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 3.7K-12K vs median 22K",
+  "notes": "Corroborates: consumer-tech pivot underperforms",
+  "thumbnail_patterns": null
+ },
+ "/@Killercrock88": {
+  "main_category": "Tractor cab-view / farming sim",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@ChinaNextYT": {
+  "main_category": "China-vs-brand \"Destroyed X's Monopoly\" (faceless)",
+  "content_formats": [
+   "14-20 min faceless"
+  ],
+  "title_patterns": [
+   "China's $15,000 Smart Tractor Just Destroyed John Deere's Monopoly",
+   "China's New Invention Could Replace [thing] Forever",
+   "China's New [product] Is Destroying [Brand]'s $[n]B Empire Here's How"
+  ],
+  "relevance": "5.4K subs, median 663; 235K on the $15,000 tractor vs Deere, 329K/315K on wheelchair/Huawei; the three newest uploads got 8-331 views. Another small channel whose brand-destroys template collapsed after a few hits. Note Gritty Industry used the same \"Destroying Caterpillar's $50 Billion Empire\" phrasing (3,023 views).",
+  "study_priority": "B",
+  "recent_growth_evidence": "newest 8-331 views = collapsed",
+  "notes": "Saturation evidence for \"Destroyed X's Empire/Monopoly\"",
+  "thumbnail_patterns": null
+ },
+ "/@FarmIronReport": {
+  "main_category": "Tractor commentary clone (124 subs)",
+  "content_formats": [],
+  "title_patterns": [
+   "CHINA DROPS A BOMBSHELL! Chinese Tractors Just Passed Case IH, New Holland And John Deere"
+  ],
+  "relevance": "124 subs, max 17K (\"The Tractor John Deere Doesn't Want You to Have — No Computer, Just Cummins Power\"). Unverified claims (Chinese tractors passing Case IH in NA not supported by trade press). Evidence of a crowded micro-niche.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@JackCallahan-yt": {
+  "main_category": "Old tractor / brand listicles for farmers (faceless)",
+  "content_formats": [
+   "24-34 min faceless"
+  ],
+  "title_patterns": [
+   "6 Old Tractors Nobody Wants — But They're Dirt-Cheap, Simple & Built to Last",
+   "Who actually builds the tractors for [brand]? The \"answer\" will surprise you",
+   "7 Tractor Brands Going Out of Business — 2 Already Shut Down"
+  ],
+  "relevance": "12K subs, median 7.4K, 317K/126K/115K/73K outliers. Audience = Gritty Industry's (55+ rural men). Winning angles: cheap-simple-durable, who-really-builds-it, brands going out of business. Recent 658-3.1K = repeating the same \"Old 2WD tractors\" title twice in a row.",
+  "study_priority": "A",
+  "recent_growth_evidence": "recent weak (repeated title)",
+  "notes": "Audience-insight source: simplicity/durability/anti-complexity values",
+  "thumbnail_patterns": null
+ },
+ "/@FrankDalton6": {
+  "main_category": "Mini-excavator listicle clone (131 subs)",
+  "content_formats": [],
+  "title_patterns": [
+   "13 Mini Excavators Buyers REGRET Buying in 2026 — From Bad to Disastrous",
+   "7 Mini Excavator Brands Going Out of Business in 2026"
+  ],
+  "relevance": "131 subs, max 6K. Crowded micro-niche evidence; \"brands going out of business\" template copied from Jack Callahan.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@historyexpoxed": {
+  "main_category": "General curiosity documentaries (faceless, 9-12 min)",
+  "content_formats": [],
+  "title_patterns": [
+   "Built Under the Sea: The World's Most Dangerous Tunnels",
+   "How Petrol Is Made: The Hidden Journey…"
+  ],
+  "relevance": "Generalist (122K subs, median 21K); its 852K \"China's Mega Machines Are Redefining Modern Engineering\" is a one-off within a mixed catalogue. Recent 9-44K.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@Inside_China_Business": {
+  "main_category": "China industry/geopolitics commentary (faceless, 7-12 min)",
+  "content_formats": [
+   "7-12 min narrated commentary"
+  ],
+  "title_patterns": [
+   "Chinese factories build fire trucks for $400,000 in six weeks. In the US it's $2 million",
+   "China's factories are in another world",
+   "Monopolies beget more monopolies: China begins takeover of the gas turbine industry"
+  ],
+  "relevance": "High-floor peer: 184K subs, median 89K, recent 112-152K. Plain declarative, fact-led titles with a number (no question marks, no \"shocked\"). Its fire-truck video (293K) is the same subject as Gritty Industry's fire-truck video (124 views) — packaging and audience, not topic, made the difference.",
+  "study_priority": "A",
+  "recent_growth_evidence": "recent 112K-152K = healthy",
+  "notes": "Direct A/B evidence on the fire-truck topic",
+  "thumbnail_patterns": null
+ },
+ "/@ChinaObserver0": {
+  "main_category": "China social/political commentary",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer (society/politics). Exclude from pattern stats.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@TechnologyFutureOfficial": {
+  "main_category": "China future-tech shorts-style docs (faceless, 9-12 min)",
+  "content_formats": [],
+  "title_patterns": [
+   "China's New Train Is Faster Than a Plane",
+   "China Surprises the World With Its New Construction Machine That Will Change Everything"
+  ],
+  "relevance": "27K subs, median 2.6K; 1.5M/1.2M/605K/523K hits ≥9 months old; newest 160-230. \"Will Change X Forever\" template collapsed.",
+  "study_priority": "C",
+  "recent_growth_evidence": "newest 160-230 = collapsed",
+  "notes": "Saturation evidence for \"Will Change Everything/Forever\"",
+  "thumbnail_patterns": null
+ },
+ "/@heavymaticyt": {
+  "main_category": "Heavy-equipment & truck brand histories (faceless)",
+  "content_formats": [
+   "20-39 min faceless narrated brand/engine histories"
+  ],
+  "title_patterns": [
+   "The Entire History of Caterpillar Inc.",
+   "The ENTIRE History of Peterbilt",
+   "Mack Maxidyne: The Engine That Killed the Twin Stick",
+   "Why Ford Quit the Trucking Industry",
+   "The W900 Never Lost. So Why Is Kenworth Killing It?"
+  ],
+  "relevance": "Strong peer for the same audience: 60K subs, 91 videos, median 71K, 1.4M on CAT history, 501K Peterbilt, 317K Mack engine. Brand-history and engine-story formats carry 300K-1.4M with zero China angle. Recent 3.1K-75K.",
+  "study_priority": "A",
+  "recent_growth_evidence": "recent 75K (Ford trucking) healthy; CAT history re-upload 3.1K",
+  "notes": "Format source: brand/engine history",
+  "thumbnail_patterns": null
+ },
+ "/@MilitaryFactory2026": {
+  "main_category": "Megaproject \"(Full Process)\" documentaries (faceless)",
+  "content_formats": [
+   "16-22 min faceless narrated; recent 65-74 min compilations"
+  ],
+  "title_patterns": [
+   "How [Country] Built [thing] (Full Process)",
+   "Inside the Impossible [project] – [Country]'s $[n]B [thing] (Full Process)"
+  ],
+  "relevance": "Peer: 65.8K subs, median 24K, 5.1M max. The \"(Full Process)\" badge + \"$[n]B\" + \"Impossible\" grammar. Newest three uploads are 65-74 min compilations at 174-2,900 views: switching to long compilations killed distribution.",
+  "study_priority": "A",
+  "recent_growth_evidence": "newest 174-2,900 (long compilations)",
+  "notes": "Lesson: keep 15-22 min; compilations cannibalise",
+  "thumbnail_patterns": null
+ },
+ "/@theharvestengineered": {
+  "main_category": "Chinese agri-tech clone (257 subs)",
+  "content_formats": [],
+  "title_patterns": [
+   "China Is Harvesting Oranges on Steep Mountains — Where No Tractor Can Reach"
+  ],
+  "relevance": "257 subs, max 20K; same \"China Is X-ing\" grammar as Gritty Industry; newest 17-402 views. Micro-niche saturation evidence.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@agri-moto": {
+  "main_category": "Tractor walkaround shorts (Europe)",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer; shows Chinese tractor models (Lovol, Iron Bull, Changfa) drawing 50-60K on 4-min walkarounds in Europe.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@Dirtmonkey": {
+  "main_category": "Landscaping/equipment on-camera (1.15M subs)",
+  "content_formats": [],
+  "title_patterns": [
+   "DO NOT buy that!",
+   "Bobcat Is Taking Things In A Whole New Direction"
+  ],
+  "relevance": "Audience benchmark (same dirt-world men). On-camera; not replicable. \"The Shocking Truth Behind Chinese Equipment\" 365K shows the topic reaches this audience.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@RockhillfarmYT": {
+  "main_category": "Compact equipment on-camera reviews (244K)",
+  "content_formats": [],
+  "title_patterns": [
+   "I Never Should Have Bought This Stupid Truck",
+   "What Tractor Manufacturers Won't Tell You"
+  ],
+  "relevance": "Audience benchmark; on-camera. Topic evidence for compact tractors/UTVs.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@NewmanTractor": {
+  "main_category": "Equipment dealer channel (SANY/Bell dealer, Kentucky)",
+  "content_formats": [
+   "2-13 min"
+  ],
+  "title_patterns": [
+   "Inside one of the USAs LARGEST Excavator Factories - SANY, GA",
+   "Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat"
+  ],
+  "relevance": "Dealer; 183K on a 2-min SANY Georgia factory tour and 162K on a SANY vs Bobcat showdown. Footage/topic source for SANY America (Peachtree City) and head-to-head tests.",
+  "study_priority": "B",
+  "recent_growth_evidence": null,
+  "notes": "FOOTAGE/TOPIC SOURCE: SANY America plant",
+  "thumbnail_patterns": null
+ },
+ "/@ChinasBiggestMachines": {
+  "main_category": "China machines/engineering (faceless, 17-23 min)",
+  "content_formats": [],
+  "title_patterns": [
+   "China's New Railway Construction Method Is Shocking Everyone",
+   "China Is Building Brand-New Chevy 350 V8 Engines for $1,500. Then Comes the Catch",
+   "China Built Two Islands in the Open Sea in 7 Months Instead of 3 Years"
+  ],
+  "relevance": "4.6K subs, 29 videos, median 9K, 127K/89K/83K outliers. The \"$1,500 Chevy 350 clone — then comes the catch\" angle (83K) is directly adjacent to Gritty Industry; newest 0-1.6K.",
+  "study_priority": "B",
+  "recent_growth_evidence": "newest weak",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@TeslaCarWorld": {
+  "main_category": "Tesla/Musk hype (faceless)",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer (Tesla fan content).",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@thechinareporteryt": {
+  "main_category": "China consumer-electronics vs Western brands (faceless)",
+  "content_formats": [
+   "21-24 min"
+  ],
+  "title_patterns": [
+   "Nobody Saw China's New [product] Coming – Now They're Challenging [Brand] & [Brand]",
+   "China's $55 Amplifiers Just Crushed Denon & Marantz's $1 Billion Empire — Here's Why",
+   "China's New Invention Could Make [product] Obsolete Forever"
+  ],
+  "relevance": "24K subs, median 4.8K, 790K/608K/520K on audio/TV. Consumer electronics (wrong subject for Gritty Industry) but the \"Nobody Saw X Coming — Now They're Challenging Y\" grammar is a reusable structure. Recent 9.8K-127K.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 9.8K-127K",
+  "notes": "Pattern source only; subject is wrong for GI",
+  "thumbnail_patterns": null
+ },
+ "/@ScaleAndSteel": {
+  "main_category": "Industrial commentary clone (105 subs)",
+  "content_formats": [],
+  "title_patterns": [
+   "How China's SANY Became a Threat to Caterpillar"
+  ],
+  "relevance": "105 subs, max 6.6K; SANY-vs-CAT at 3.7K. Micro-niche saturation evidence.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@Massivemachina": {
+  "main_category": "Bulldozer/excavator head-to-head showdowns (faceless)",
+  "content_formats": [
+   "8-15 min"
+  ],
+  "title_patterns": [
+   "MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?",
+   "Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?",
+   "Cat D8T versus John Deere 1050K | The Results Shock Everyone"
+  ],
+  "relevance": "5.5K subs, median 2K, 568K max; machine-vs-machine showdown format (CAT vs Komatsu/Deere/Hitachi) draws 55-568K for a tiny channel. Directly adaptable: Chinese machine vs CAT/Komatsu showdown. Recent 803-22K.",
+  "study_priority": "A",
+  "recent_growth_evidence": "recent 22K on Komatsu vs Cat",
+  "notes": "Format source: head-to-head showdown",
+  "thumbnail_patterns": null
+ },
+ "/@EngineeringMachines": {
+  "main_category": "Import-a-machine business listicles",
+  "content_formats": [],
+  "title_patterns": [
+   "15 Easy-to-Import Machines from CHINA to Start YOUR BUSINESS from Home"
+  ],
+  "relevance": "54.8K subs, median 1.6K, 1.2M max; \"import machines from China to make money\" angle. Different intent (business), recent 247-549.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@megaprojects9649": {
+  "main_category": "Megaprojects (Simon Whistler network)",
+  "content_formats": [
+   "21-33 min narrated"
+  ],
+  "title_patterns": [
+   "3D-Printed Houses Are Already Failing",
+   "[Country] Built the Weapon the US Couldn't",
+   "Is Snowy 2.0 the Worst Megaproject in [country]'s History?"
+  ],
+  "relevance": "Benchmark (1.62M subs, median 309K). Contrarian/\"already failing\" angles beat hype; skeptical framing is a differentiator against the shock-China crowd.",
+  "study_priority": "B",
+  "recent_growth_evidence": null,
+  "notes": "Angle source: skeptical/contrarian",
+  "thumbnail_patterns": null
+ },
+ "/@CyrusJanssen": {
+  "main_category": "China geopolitics commentary (on camera)",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer (geopolitics/interviews).",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@TechVibe8": {
+  "main_category": "Heavy equipment compilations",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Compilation format (median 92K, 3.1M max; recent 1.6K-4.3K = dead). Exclude from narrative stats.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
  }
 }

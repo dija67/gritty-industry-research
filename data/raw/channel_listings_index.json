@@ -834,5 +834,27 @@
   "max_views": 3300000,
   "top10_mean": 2080000,
   "collected_at": "2026-11-29T20:05:09Z"
+ },
+ "UCxEQsjgRRfGWiJJu_PDygxw": {
+  "name": "Cyrus Janssen",
+  "handle_url": "/@CyrusJanssen",
+  "kind": "extra",
+  "subscribers": 1060000,
+  "videos_listed": 300,
+  "median_views": 326000,
+  "max_views": 3200000,
+  "top10_mean": 1620000,
+  "collected_at": "2026-11-29T20:05:13Z"
+ },
+ "UCajWeHDISlTHXksiQjiqMpQ": {
+  "name": "Tech Vibe",
+  "handle_url": "/@TechVibe8",
+  "kind": "extra",
+  "subscribers": 51600,
+  "videos_listed": 66,
+  "median_views": 92000,
+  "max_views": 3100000,
+  "top10_mean": 1740000,
+  "collected_at": "2026-11-29T20:05:15Z"
  }
 }

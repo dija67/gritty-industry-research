@@ -35,7 +35,7 @@ for cid,c in idx.items():
     a=ann.get(cid,{})
     out.append({'channel_id':cid,'channel_name':c['name'],'channel_url':'https://www.youtube.com'+c['handle_url'] if c['handle_url'].startswith('/') else c['handle_url'],'kind':c['kind'],
       'measured':{'subscribers':c['subscribers'],'videos_listed':c['videos_listed'],'median_views':med,'max_views':c['max_views'],'top10_mean':c['top10_mean'],
-        'typical_duration_s':dur_med(vids),'recent10_median_views':statistics.median([v['view_count'] for v in recent if v.get('view_count') is not None]) if recent else None,
+        'typical_duration_s':dur_med(vids),'recent10_median_views':(lambda xs: statistics.median(xs) if xs else None)([v['view_count'] for v in recent if v.get('view_count') is not None]),
         'outlier_rate_3x':round(sum(1 for x in views if x>=3*med)/len(views),3) if med else None,'uploads_per_week_est':rec_rate,
         'search_surfaced_videos':agg['channels'].get(cid,{}).get('distinct_videos',0),'collected_at':c['collected_at'],'description':(L.get('description') or '')[:400]},
       'strongest_videos':[{'video_id':v['video_id'],'title':v['title'],'views':v['view_count'],'duration_s':v.get('duration_s'),'url':v['url']} for v in top],
