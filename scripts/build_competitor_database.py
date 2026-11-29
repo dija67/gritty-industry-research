@@ -4,7 +4,8 @@ and analyst annotations in data/raw/competitor_annotations.json (judgement). Cha
 import json, os, glob, statistics, datetime, re
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 idx=json.load(open(os.path.join(ROOT,'data','raw','channel_listings_index.json')))
-ann_p=os.path.join(ROOT,'data','raw','competitor_annotations.json'); ann=json.load(open(ann_p)) if os.path.exists(ann_p) else {}
+ann_p=os.path.join(ROOT,'data','raw','competitor_annotations_by_handle.json'); ann_h=json.load(open(ann_p)) if os.path.exists(ann_p) else {}
+ann={cid:ann_h[c['handle_url']] for cid,c in idx.items() if c.get('handle_url') in ann_h}
 agg=json.load(open(os.path.join(ROOT,'data','raw','search_aggregate.json')))
 listings={}
 for f in glob.glob(os.path.join(ROOT,'data','raw','cache','channel','*.json')):

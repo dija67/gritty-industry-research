@@ -1,0 +1,566 @@
+{
+ "/@TechInCheck": {
+  "main_category": "China tech & megaproject listicles/documentary (faceless)",
+  "content_formats": [
+   "faceless narrated documentary 20-25 min",
+   "\"Inside X megafactory\"",
+   "\"X is 100 years ahead\" shock listicle"
+  ],
+  "title_patterns": [
+   "Inside [Chinese brand]'s Megafactory",
+   "China's $[n] [thing] Just Shocked [institution]",
+   "[Thing] — Nothing Like This Exists in America"
+  ],
+  "relevance": "Direct peer: faceless, China-industrial, US-comparison framing, same length. 487 videos, median 3.7K: high-volume, low-floor; breakout videos are hotels/stadiums/BYD factory, not heavy machinery. Recent CATL battery uploads at 300-4,000 views = consumer/energy tech fails here too.",
+  "study_priority": "A",
+  "recent_growth_evidence": "recent uploads 300-4K views; breakouts 7mo+ old",
+  "notes": "Shows the ceiling and floor of the exact format Gritty Industry uses",
+  "thumbnail_patterns": null
+ },
+ "/@miracleprocess": {
+  "main_category": "Chinese factory process (no narration, ambient)",
+  "content_formats": [
+   "15-50 min factory floor process, minimal narration",
+   "\"Inside the Chinese Factory\" / \"How X is made\""
+  ],
+  "title_patterns": [
+   "Inside the Chinese Factory: [product]",
+   "How Chinese Craftsmen Make X"
+  ],
+  "relevance": "Not a format peer (ambient process, no story) but proves enormous demand for *inside Chinese factory* footage: median 171K, 24M max. Footage-style reference for factory segments.",
+  "study_priority": "B",
+  "recent_growth_evidence": "median 171K across 173 videos; recent 26K-114K",
+  "notes": "Process/ASMR format; the audience overlaps on \"factory\" curiosity only",
+  "thumbnail_patterns": null
+ },
+ "/@elliot-harrow": {
+  "main_category": "China vs US trucks/engines documentary (faceless) — near-clone of Gritty Industry",
+  "content_formats": [
+   "faceless narrated 20-28 min",
+   "brand-threat stories (Cummins, Kenworth, Peterbilt)",
+   "\"[Country] let Chinese trucks in — here's what happened\" case studies"
+  ],
+  "title_patterns": [
+   "China Copied the Legendary [US product] — Then Made It BETTER",
+   "China's \"Diesel Killer\" Just Arrived in [place] — And America Can't Stop It",
+   "This Country Let Chinese Trucks In With ZERO Tariffs — Here's What Happened",
+   "China's [n]HP [machine] Is Coming for [US brand]"
+  ],
+  "relevance": "CLOSEST PEER. 2,560 subs, 59 videos, median 7.2K, five videos 70K-158K in the last ~2 months using Gritty Industry's own \"Diesel Killer\" phrase and Cummins/Peterbilt/Kenworth rivals. Proves the topic cluster is alive in Nov 2026 and that a sub-3K channel can get 100K+ with it. Its flop (\"America Put a 25% Tariff on Its Own Trucks\", 1.2K) shows the policy-only angle without a Chinese machine fails.",
+  "study_priority": "A",
+  "recent_growth_evidence": "all top videos uploaded within ~2 months; channel is growing now",
+  "notes": "Study every title; note the \"Here's What Happened\" case-study variant and the \"copied then improved\" angle",
+  "thumbnail_patterns": null
+ },
+ "/@FD_Engineering": {
+  "main_category": "Broadcast engineering documentaries (Free Documentary)",
+  "content_formats": [
+   "50 min TV documentaries",
+   "full series compilations 3h+"
+  ],
+  "title_patterns": [
+   "[Brand] Manufacturing: Inside the Factories Building Behemoths",
+   "Construction of the Largest [thing] Ever Built"
+  ],
+  "relevance": "Not a peer (TV library) but the 6M \"Caterpillar Manufacturing\" doc shows CAT factory content has mass demand; evergreen titles use brand + superlative, no question marks.",
+  "study_priority": "C",
+  "recent_growth_evidence": "recent 17K-113K",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@YouCanDo_TV": {
+  "main_category": "Construction/manufacturing process documentaries (Asian megaprojects)",
+  "content_formats": [
+   "faceless 20-45 min process docs",
+   "country-framed (Japan/Korea/Russia/America)"
+  ],
+  "title_patterns": [
+   "How To Build X? Modern Technology & Construction Process",
+   "[Country]'s Amazing Modern [X] Technology"
+  ],
+  "relevance": "Format cousin; evergreen library (7.7M max) but recent uploads 2-7K: shows the \"process documentary\" format decays without a hook.",
+  "study_priority": "C",
+  "recent_growth_evidence": "recent uploads 1.9K-7.3K = declining",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@blazeandthemonstermachines": {
+  "main_category": "Children's animation",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "IRRELEVANT (kids' cartoon; surfaced by the word \"machines\"). Exclude from all analysis.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": "false positive",
+  "thumbnail_patterns": null
+ },
+ "/@BeastMachinesWorld-24k": {
+  "main_category": "Mining machinery compilations",
+  "content_formats": [
+   "10-16 min machine-at-work compilations",
+   "TOP 5 lists",
+   "Cat vs Liebherr comparisons"
+  ],
+  "title_patterns": [
+   "The Biggest [machine] Ever Used in Mining",
+   "TOP 5 Most Powerful [machines]",
+   "Cat vs Liebherr: Which Giant Excavator Wins?"
+  ],
+  "relevance": "Small (5.7K subs) with 86K-138K outliers on mining superlatives; recent uploads 3-6K. Evidence that mining-giant superlatives work even for tiny channels, but decays when repeated.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 3K-6.4K = cooling",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@wheelfactor360": {
+  "main_category": "Chinese vehicles (pickups/EVs/SUVs) listicles, Canada-focused",
+  "content_formats": [
+   "TOP 5/10 listicles 20-40 min",
+   "\"X Coming to SHOCK the World\""
+  ],
+  "title_patterns": [
+   "TOP 5 Chinese [vehicles] Coming to DESTROY [market]",
+   "This Is What China Was Building While We Were Laughing!",
+   "5 Chinese Pickup Trucks That Will DESTROY Ford, Chevy, and Ram"
+  ],
+  "relevance": "Adjacent peer (vehicles, same older-male NA audience). 62K subs, median 22K, 1.1M max. Shows pickup/ truck listicles with brand threats (Ford/Chevy/Ram) draw; recent 4-10K = listicle fatigue.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 4K-10K vs median 22K",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@ShanghaiEyeMagic": {
+  "main_category": "Chinese state-adjacent news shorts",
+  "content_formats": [
+   "1-5 min news clips"
+  ],
+  "title_patterns": [],
+  "relevance": "Not a peer; footage/news source only (e.g. first electric aircraft 1.5M). Exclude from pattern stats.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@MegaMachinesChannel": {
+  "main_category": "Caterpillar/Liebherr machines at work (Greek quarries), raw footage",
+  "content_formats": [
+   "7-20 min machine-at-work, no narration",
+   "brand+model in title"
+  ],
+  "title_patterns": [
+   "Caterpillar 390F Excavator Working High Above a Massive Coal Mine",
+   "Epic 1,500KM Caterpillar 777C Heavy Haul"
+  ],
+  "relevance": "Proves the CAT-brand audience: 1.9M subs built on Caterpillar model numbers. Not a story format. Thumbnail reference (photoreal, machine fills frame, no text).",
+  "study_priority": "C",
+  "recent_growth_evidence": "recent 12K-22K vs median 33K",
+  "notes": null,
+  "thumbnail_patterns": "photoreal single machine, no text"
+ },
+ "/@wmachinery": {
+  "main_category": "Road-construction machinery livestream-length footage",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer (90-180 min raw operator footage, median 2.5K). Exclude.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@HowToMakeThings96": {
+  "main_category": "Manufacturing process compilations",
+  "content_formats": [
+   "20-130 min \"How It's Made\" compilations"
+  ],
+  "title_patterns": [
+   "Top N Viewed Amazing Manufacturing Factory Videos"
+  ],
+  "relevance": "Process compilation; not a story peer. Recent 1-10K: compilation format is cooling.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@TodayMachine": {
+  "main_category": "Infrastructure/heavy-engineering process documentaries",
+  "content_formats": [
+   "17-43 min faceless process docs",
+   "\"How Do They X?\" questions"
+  ],
+  "title_patterns": [
+   "Inside America's Border Wall: Heavy Machinery on Extreme Mountain Cliffs",
+   "How [Country] Built a Massive [bridge]",
+   "How Do They [feat]? | Extreme Heavy Lifting"
+  ],
+  "relevance": "Format peer with 834K max but recent uploads 368-567 views: a 209K-sub channel whose \"How Do They…?\" question titles are now dead. Strong negative evidence for question-led titles.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent <600 views = collapsed",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@MachineEye": {
+  "main_category": "China megaprojects, \"America shocked\" framing",
+  "content_formats": [
+   "8-12 min (old hits) and 60-120 min compilations (recent)",
+   "\"shocked American president/engineers\""
+  ],
+  "title_patterns": [
+   "China's Mega Projects Shocked American President",
+   "China Builds the Impossible — America Can't Believe These Mega Projects",
+   "[n] INSANE Things in China's 8D City That Americans Won't Believe Exist"
+  ],
+  "relevance": "Peer on the China-vs-America axis; 335K subs on 4-12M megaproject hits, but recent uploads 2.9-3.6K: the \"shocked America\" phrasing + long compilations have burned out on this channel.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent ~3K vs median 15K = collapsed",
+  "notes": "Shows saturation of the \"America shocked\" template",
+  "thumbnail_patterns": null
+ },
+ "/@SnapShift2026": {
+  "main_category": "China tech/industry shock documentaries (faceless)",
+  "content_formats": [
+   "20-28 min faceless narrated",
+   "BYD/EV, materials, megaprojects, trucks"
+  ],
+  "title_patterns": [
+   "[Brand]'s 2027 Lineup Is INSANE — Entire [Industry] Is SHOCKED!",
+   "China's New Invention Could Replace [material] Forever",
+   "China Built The World's Largest [thing] — And [twist]"
+  ],
+  "relevance": "Direct peer: faceless, China-industry, 130K subs, median 39K, 758K max. Note Gritty Industry copied its BYD 2027 lineup title in October (808 views vs Snap Shift's 758K/109K) — copying a title without the audience fails. Recent 353-39K: volatile.",
+  "study_priority": "A",
+  "recent_growth_evidence": "recent 353 / 9.7K / 39K; breakouts 3-5 months old",
+  "notes": null,
+  "thumbnail_patterns": "3D-render/photoreal product + 2-4 word text"
+ },
+ "/@buildwitt": {
+  "main_category": "US heavy construction & mining documentaries (on-camera host)",
+  "content_formats": [
+   "13-32 min site-visit documentaries",
+   "\"Why/Inside\" + $ figure"
+  ],
+  "title_patterns": [
+   "Why Is [state] Building a [n] MILLION TON [thing]?",
+   "Inside [place]'s $[n] Billion [project]",
+   "The [n] Tonne Truck Driving 24/7/365 Across Australia"
+  ],
+  "relevance": "Aspirational benchmark for the same audience (dirt-world US men): 678K subs, median 96K, recent 201K-1.9M. On-camera access is not replicable, but title grammar (specific number + place + why/inside) is.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 201K-1.9M = growing strongly",
+  "notes": null,
+  "thumbnail_patterns": "photoreal site shot, host sometimes, 2-4 words"
+ },
+ "/@IndustrialNexus": {
+  "main_category": "Heavy equipment fails compilations",
+  "content_formats": [
+   "19-31 min fails compilations"
+  ],
+  "title_patterns": [
+   "Idiots with Fast Trucks: Heavy Equipment Fails #n"
+  ],
+  "relevance": "Not a story peer; proves fails/schadenfreude demand (median 19K, 2M max) but recent 3-7K.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@ChinaViewTV": {
+  "main_category": "Chinese state media",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer; potential footage source only.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@CaptainDiscover": {
+  "main_category": "Food \"How It's Made\" compilations",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "IRRELEVANT (food). Exclude.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": "false positive",
+  "thumbnail_patterns": null
+ },
+ "/@Jeffscavator": {
+  "main_category": "Chinese mini-excavator owner/dealer commentary (on camera)",
+  "content_formats": [
+   "5-10 min talking-head explainers",
+   "auction price reports"
+  ],
+  "title_patterns": [
+   "How a $4,000 Chinese Excavator Changed an Entire Industry",
+   "The Real Reason China Can Sell a $4,000 Excavator",
+   "DON'T Buy a Chinese Mini Excavator Until You Watch This!"
+  ],
+  "relevance": "10.8K subs with 321K/229K/159K outliers on the *economics* of $4,000 Chinese excavators. Topic evidence: price-anchored Chinese-excavator explainers have mass demand; a faceless documentary version is feasible.",
+  "study_priority": "A",
+  "recent_growth_evidence": "recent 2.6K-11K; breakouts <1y",
+  "notes": "Topic source for the \"cheap Chinese mini excavator phenomenon\" cluster",
+  "thumbnail_patterns": null
+ },
+ "/@nextgen_industry": {
+  "main_category": "Food factory tours",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "IRRELEVANT (confectionery). Exclude.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": "false positive",
+  "thumbnail_patterns": null
+ },
+ "/@NextGenManufacturings": {
+  "main_category": "\"How [country] built the impossible X\" megaproject documentaries (faceless)",
+  "content_formats": [
+   "15-18 min faceless narrated",
+   "country-rotating (Japan, Netherlands, Dubai, China, America)"
+  ],
+  "title_patterns": [
+   "How China Built an Impossible Bridge Above the Clouds",
+   "How [Country] Built the Impossible $[n]B [thing] that You've Never Heard Of",
+   "How [Country] is Building a $[n]B [thing] that [impossible feat]"
+  ],
+  "relevance": "High-value format peer: 176K subs, 70 videos, median 172K, 6.6M max, consistent 15-18 min. The \"How X Built the Impossible Y\" grammar is the strongest repeatable narrative pattern found. Recent 1.4K-16K suggests even this is cooling on the channel itself.",
+  "study_priority": "A",
+  "recent_growth_evidence": "recent 1.4K-16K vs median 172K",
+  "notes": "Template to adapt to machinery: \"How China Built the Impossible [machine]\"",
+  "thumbnail_patterns": null
+ },
+ "/@cgtn": {
+  "main_category": "Chinese state media",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer; footage source only.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@business": {
+  "main_category": "Bloomberg Originals",
+  "content_formats": [
+   "10-45 min broadcast docs"
+  ],
+  "title_patterns": [
+   "How China Came to Dominate Global Shipbuilding",
+   "Why China Generates Too Much Power"
+  ],
+  "relevance": "Not a peer (brand media) but shipbuilding/power docs at 1.3-2.4M show demand for China-industry explainers among a general audience; title grammar = plain declarative.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@satisfactoryprocess": {
+  "main_category": "Chinese factory process (ambient)",
+  "content_formats": [],
+  "title_patterns": [
+   "Inside China's [product] Production"
+  ],
+  "relevance": "Process format; proves Chinese factory footage demand (median 316K). Not a story peer.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@EbikeSchool": {
+  "main_category": "Chinese EV/vehicle purchase tests (on camera)",
+  "content_formats": [
+   "25-30 min unboxing/long-term tests"
+  ],
+  "title_patterns": [
+   "Unboxing & Testing My Chinese \"$2,000\" ELECTRIC Truck!",
+   "What 5 Years Did to My $2,000 Chinese Electric Truck",
+   "I bought a container full of Chinese electric construction equipment!"
+  ],
+  "relevance": "Not replicable faceless, but the \"$2,000 Chinese truck/container of equipment\" purchase stories (3-10M) define the demand for cheap-Chinese-machine content among NA viewers.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 39K-754K",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@TheFrame": {
+  "main_category": "Factory/manufacturing documentaries, Western brands (faceless)",
+  "content_formats": [
+   "17-21 min faceless narrated factory docs"
+  ],
+  "title_patterns": [
+   "How They Build the [product] by Hand in [country]",
+   "Inside [brand]'s [product] Factory in [country]",
+   "How They Rebuild the Massive [military hardware]"
+  ],
+  "relevance": "Format peer (faceless narrated factory docs, 1.15M subs, median 51K). Western-brand factories; recent 9.5K-49K.",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 9.5K-49K vs median 51K",
+  "notes": null,
+  "thumbnail_patterns": "photoreal factory, minimal text"
+ },
+ "/@frengen_engineering": {
+  "main_category": "Chinese mini-excavator import (on camera, Norway)",
+  "content_formats": [
+   "17-32 min purchase/arrival/factory-visit"
+  ],
+  "title_patterns": [
+   "I Bought a Mini Excavator From China and THIS Arrived!",
+   "Inside One of China's Largest Mini Excavator Factories – How They Do It",
+   "What it REALLY costs to import an excavator from China"
+  ],
+  "relevance": "100K subs with 5.6M/2.8M/1.2M on Chinese mini excavators; \"Inside one of China's largest mini excavator factories\" (1.2M) is a faceless-replicable topic. Factory footage is the manufacturer's (Rippa-type OEM).",
+  "study_priority": "A",
+  "recent_growth_evidence": "breakouts within 1y; recent 21K-182K",
+  "notes": "Topic + footage source: OEM factory visit",
+  "thumbnail_patterns": null
+ },
+ "/@DMachinery": {
+  "main_category": "Crusher/shredder ambient compilations",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer (ambient). Exclude from narrative pattern stats.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@lifederhello": {
+  "main_category": "Long-form documentary compilations (Spanish-origin, English dubs)",
+  "content_formats": [
+   "2-4 h compilations"
+  ],
+  "title_patterns": [
+   "CHINESE MEGASTRUCTURES | Wonders of Engineering"
+  ],
+  "relevance": "Not a peer; shows 19M for a 2h Chinese megastructures compilation — compilation/sleep-viewing demand.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@topfives": {
+  "main_category": "General listicles",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Not a peer (general top-N).",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@HankMercer-yt": {
+  "main_category": "Farm & construction equipment commentary (faceless)",
+  "content_formats": [
+   "21-36 min faceless narrated",
+   "dealer-lot/overstock exposés",
+   "brand-trouble stories"
+  ],
+  "title_patterns": [
+   "12 Brand New Combines Nobody Wants in 2026 — Rotting on Dealer Lots",
+   "Caterpillar's China Problem: It's Worse Than You Think!",
+   "Farmers REFUSE to Buy $1,000,000 Combines — And John Deere is in SERIOUS difficulties",
+   "American Engineers Tore Down a Chinese Excavator — What They Found Inside"
+  ],
+  "relevance": "CLOSE PEER: 4.4K subs, 73 videos, median 872, with 91K/79K/26K/23K outliers on Deere/CAT trouble and dealer-lot overstock. Same audience as Gritty Industry. Recent 238-646 views on \"real reason Chinese excavators are cheap\" and \"teardown\" titles (may still be young).",
+  "study_priority": "A",
+  "recent_growth_evidence": "breakouts within 2-4 months; newest uploads weak",
+  "notes": "Compare its CAT China Problem (79K) to Gritty Industry's CAT titles",
+  "thumbnail_patterns": null
+ },
+ "/@Titanstadio": {
+  "main_category": "Indonesian bus vlogs",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "IRRELEVANT. Exclude.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": "false positive",
+  "thumbnail_patterns": null
+ },
+ "/@OurLifeInTrees": {
+  "main_category": "Chinese mini equipment buyer (on camera, US)",
+  "content_formats": [
+   "9-38 min purchase/review"
+  ],
+  "title_patterns": [
+   "Trump's New Tariffs: Can You Afford To Buy From China?",
+   "The Real Cost of My Chinese Mini Skid Steer - Was It Worth It?",
+   "I Bought the CHEAPEST Mini Excavator on Amazon!",
+   "Chinese Equipment Auctions Are Dangerous for Your Wallet!"
+  ],
+  "relevance": "US buyer channel (100K subs) — tariffs + cheap Chinese equipment + auctions. Topic source; has a bauma China 2026 tour video (7.5K).",
+  "study_priority": "B",
+  "recent_growth_evidence": "recent 2.9K-12K",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@Earthmovers_media": {
+  "main_category": "Heavy equipment & mining documentaries (faceless/on-site)",
+  "content_formats": [
+   "16-27 min",
+   "\"How X Works / Inside the Y\""
+  ],
+  "title_patterns": [
+   "How Caterpillar D11 Bulldozers Are Rebuilt | Start to Finish",
+   "How Draglines Work (Inside One of the World's Largest Machines)",
+   "Inside the PC9000 - Komatsu's Largest Mining Shovel Ever"
+  ],
+  "relevance": "Strong benchmark: 40.8K subs, 47 videos, median 80K, 999K max on CAT D11 rebuild. Machine-centric, brand-named, no China angle needed. Shows the audience rewards depth on a single iconic machine.",
+  "study_priority": "A",
+  "recent_growth_evidence": "recent 0-44K (two newest off-niche Europe waterworks = weak)",
+  "notes": "Evidence that single-machine deep-dives (D11, PC9000, dragline) carry 500K-1M",
+  "thumbnail_patterns": null
+ },
+ "/@amazingtechnology0007": {
+  "main_category": "Pakistani workshop process videos",
+  "content_formats": [],
+  "title_patterns": [],
+  "relevance": "Ambient process; not a peer.",
+  "study_priority": "D",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@MightyBuild": {
+  "main_category": "Machine compilations",
+  "content_formats": [
+   "10-54 min compilations"
+  ],
+  "title_patterns": [
+   "100 Most Dangerous And Most Powerful Machines",
+   "The World's Top 10 Most Powerful Bulldozers Ever Built!"
+  ],
+  "relevance": "Compilation format; 2.7M on \"Top 10 Most Powerful Bulldozers\" shows superlative bulldozer demand; recent 1-11K = format dead on this channel.",
+  "study_priority": "C",
+  "recent_growth_evidence": null,
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@primeinsights01": {
+  "main_category": "China tech/EV/megacity shock documentaries (faceless)",
+  "content_formats": [
+   "21-28 min faceless narrated"
+  ],
+  "title_patterns": [
+   "These 10 Chinese Megacities Are 100 Years Ahead of New York City",
+   "China's New TV Technology Could Make Traditional Televisions Obsolete",
+   "China's 106 MPG Car Engine Shakes The Entire Car Industry"
+  ],
+  "relevance": "Format peer (faceless, 112K subs, median 31K, 1.8M max; a 1.5M video 3 days old). Consumer/EV/megacity rather than heavy machinery; recent uploads 3.5K-1.5M = hit-driven. \"Could Make X Obsolete\" obsolescence framing works here.",
+  "study_priority": "B",
+  "recent_growth_evidence": "1.5M video uploaded 3 days before collection",
+  "notes": null,
+  "thumbnail_patterns": null
+ },
+ "/@Mikefestiva": {
+  "main_category": "Rural DIY / Chinese mini excavator owner (on camera)",
+  "content_formats": [],
+  "title_patterns": [
+   "Chinese mini Excavator 1 Year 50 Hour Review",
+   "Long Term Review, Are Chinese Excavators Worth the Gamble?"
+  ],
+  "relevance": "Owner-review channel; topic evidence for Chinese mini excavator long-term reliability questions (1.4M, 66K). Not faceless-replicable.",
+  "study_priority": "C",
+  "recent_growth_evidence": "recent 26K-143K",
+  "notes": null,
+  "thumbnail_patterns": null
+ }
+}

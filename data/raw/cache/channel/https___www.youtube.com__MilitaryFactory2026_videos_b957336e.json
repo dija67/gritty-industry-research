@@ -1,0 +1,930 @@
+{
+ "channel_name": "Military Factory",
+ "channel_id": "UCJGvyTepPgicoTAW5sJZ_oA",
+ "channel_url": "https://www.youtube.com/channel/UCJGvyTepPgicoTAW5sJZ_oA",
+ "handle_url": "https://www.youtube.com/@MilitaryFactory2026/videos",
+ "subscriber_count": 65800,
+ "description": "Military Factory is a documentary-style YouTube channel exploring how modern military equipment is built inside massive, high-security defense factories around the world. \nFrom main battle tanks and armored vehicles to missiles, drones, radar systems, and heavy military machinery, each video reveals the industrial processes, automated production lines, and large-scale manufacturing systems behind modern warfare. The channel focuses on factory workflows, engineering scale, and technological precision in a neutral, educational, and cinematic documentary style, inspired by How It\u2019s Made and National Geographic. \n\n\u26a0\ufe0f DISCLAIMER\nAll videos on this channel are created using advanced AI technology for educational and documentary-style purposes.\n\n\u2696\ufe0f For Informational Use Only:\nThe content is not an exact replication of real factories or professional procedures.\nIt is designed solely for learning, inspiration, and entertainment.\n\n#militaryfactory #defenseindustry  #weaponsmanufacturing\n",
+ "video_count_listed": 131,
+ "listing_cap": 300,
+ "collected_at": "2026-11-29T20:04:16Z",
+ "videos": [
+  {
+   "video_id": "4KhGbdPjJD0",
+   "title": "How Hong Kong Conquered the Ocean \u2013 Inside Its 3 Greatest Ocean Engineering Projects (Full Process)",
+   "view_count": 174,
+   "duration_s": 3910,
+   "url": "https://www.youtube.com/watch?v=4KhGbdPjJD0"
+  },
+  {
+   "video_id": "ftPOFA8OH0k",
+   "title": "How Northern Europe Conquered the Ocean \u2013 3 Giant Engineering Mega Projects (Full Process)",
+   "view_count": 820,
+   "duration_s": 3997,
+   "url": "https://www.youtube.com/watch?v=ftPOFA8OH0k"
+  },
+  {
+   "video_id": "lnKsvG0CHVk",
+   "title": "Inside America\u2019s 3 Greatest Ocean Projects \u2013 Giant Bridges, Tunnels and Airports (Full Process)",
+   "view_count": 2900,
+   "duration_s": 4466,
+   "url": "https://www.youtube.com/watch?v=lnKsvG0CHVk"
+  },
+  {
+   "video_id": "ftMUIc6HQBM",
+   "title": "How the UAE Built the Impossible \u2013 The $Billion Island, Mega Airport and Underwater Tunnel",
+   "view_count": 12000,
+   "duration_s": 4822,
+   "url": "https://www.youtube.com/watch?v=ftMUIc6HQBM"
+  },
+  {
+   "video_id": "7KadErorE0I",
+   "title": "How Japan Conquered the Sea \u2013 3 Impossible Mega Projects That Changed the Nation (Full Process)",
+   "view_count": 34000,
+   "duration_s": 4037,
+   "url": "https://www.youtube.com/watch?v=7KadErorE0I"
+  },
+  {
+   "video_id": "dC86S-7Mrtg",
+   "title": "How Singapore Conquered the Ocean \u2013 3 Impossible Mega Projects Built on the Sea (Full Process)",
+   "view_count": 78000,
+   "duration_s": 3632,
+   "url": "https://www.youtube.com/watch?v=dC86S-7Mrtg"
+  },
+  {
+   "video_id": "v3Eq7mw4490",
+   "title": "How Europe Conquered the Sea \u2013 3 Impossible Mega Projects in the Netherlands and Denmark",
+   "view_count": 24000,
+   "duration_s": 3620,
+   "url": "https://www.youtube.com/watch?v=v3Eq7mw4490"
+  },
+  {
+   "video_id": "kXKJuw9chRw",
+   "title": "Inside China\u2019s 3 Impossible Ocean Mega Projects \u2013 Engineering Wonders Built Across the Sea",
+   "view_count": 60000,
+   "duration_s": 3196,
+   "url": "https://www.youtube.com/watch?v=kXKJuw9chRw"
+  },
+  {
+   "video_id": "pFYx_ECaLz0",
+   "title": "Inside Malaysia\u2019s 700m Mega Skyscraper \u2013 The Impossible Tower of the Future (Full Process)",
+   "view_count": 18000,
+   "duration_s": 1203,
+   "url": "https://www.youtube.com/watch?v=pFYx_ECaLz0"
+  },
+  {
+   "video_id": "lhM_6xGfiH4",
+   "title": "Inside Indonesia\u2019s Impossible Sea Bridge \u2013 Connecting Batam and Bintan Across the Ocean",
+   "view_count": 13000,
+   "duration_s": 1237,
+   "url": "https://www.youtube.com/watch?v=lhM_6xGfiH4"
+  },
+  {
+   "video_id": "z_UV2jKhqHA",
+   "title": "How South Korea Conquered the Ocean \u2013 Building Giant Airports, Undersea Tunnels and Sea Bridges",
+   "view_count": 119000,
+   "duration_s": 3968,
+   "url": "https://www.youtube.com/watch?v=z_UV2jKhqHA"
+  },
+  {
+   "video_id": "jG484DBQGgA",
+   "title": "China\u2019s Most Extreme Elevated Highway \u2013 Inside the Sujiaba Interchange in Chongqing (Full Process)",
+   "view_count": 15000,
+   "duration_s": 1231,
+   "url": "https://www.youtube.com/watch?v=jG484DBQGgA"
+  },
+  {
+   "video_id": "rcAy2_wsokc",
+   "title": "How Pakistan and China Built the Karakoram Highway \u2013 Blasting Through 3 Giant Mountain Ranges",
+   "view_count": 164000,
+   "duration_s": 1345,
+   "url": "https://www.youtube.com/watch?v=rcAy2_wsokc"
+  },
+  {
+   "video_id": "ESKHAlvvqgQ",
+   "title": "Inside Turkey\u2019s Impossible Underwater Tunnel \u2013 Connecting Europe and Asia Beneath the Bosporus",
+   "view_count": 113000,
+   "duration_s": 1209,
+   "url": "https://www.youtube.com/watch?v=ESKHAlvvqgQ"
+  },
+  {
+   "video_id": "tXgCLS9iqyY",
+   "title": "How America Extracts Oil From the Ocean \u2013 Inside Massive Offshore Oil Rigs (Full Process)",
+   "view_count": 14000,
+   "duration_s": 1215,
+   "url": "https://www.youtube.com/watch?v=tXgCLS9iqyY"
+  },
+  {
+   "video_id": "qwbWCzPuunQ",
+   "title": "Philippines\u2019 $8B Mega Bridge \u2013 Building a 33km Road Across Manila Bay (Full Process)",
+   "view_count": 294000,
+   "duration_s": 1216,
+   "url": "https://www.youtube.com/watch?v=qwbWCzPuunQ"
+  },
+  {
+   "video_id": "70sLT7LMy0k",
+   "title": "Inside Ethiopia\u2019s $12.5B Bishoftu Airport \u2013 Africa\u2019s New Mega Airport (Full Process)",
+   "view_count": 2600,
+   "duration_s": 1273,
+   "url": "https://www.youtube.com/watch?v=70sLT7LMy0k"
+  },
+  {
+   "video_id": "LlPcfWbhujk",
+   "title": "Impossible 450m Glass Skywalk \u2013 Why Millions Dare to Walk Above the Abyss (Full Process)",
+   "view_count": 6800,
+   "duration_s": 1255,
+   "url": "https://www.youtube.com/watch?v=LlPcfWbhujk"
+  },
+  {
+   "video_id": "wj8C0-Vx78Q",
+   "title": "Inside South Korea\u2019s $30B Undersea Highway \u2013 How Engineers Built the Impossible (Full Process)",
+   "view_count": 6800,
+   "duration_s": 1259,
+   "url": "https://www.youtube.com/watch?v=wj8C0-Vx78Q"
+  },
+  {
+   "video_id": "ohC4WsG_Vl0",
+   "title": "Japan\u2019s Impossible Underground River \u2013 How Engineers Built a Giant Tunnel to Swallow Floodwater",
+   "view_count": 7600,
+   "duration_s": 1356,
+   "url": "https://www.youtube.com/watch?v=ohC4WsG_Vl0"
+  },
+  {
+   "video_id": "gi1kFJsJG0Q",
+   "title": "Inside Japan\u2019s Impossible Shin-Aso Bridge \u2013 How Engineers Rebuilt It After the 2016 Earthquake",
+   "view_count": 32000,
+   "duration_s": 1305,
+   "url": "https://www.youtube.com/watch?v=gi1kFJsJG0Q"
+  },
+  {
+   "video_id": "WxbcoOCH0Sw",
+   "title": "The Impossible 20KM Andes Tunnel \u2013 How Peru Turned a Dead Desert Into a $15B Food Empire",
+   "view_count": 87000,
+   "duration_s": 1449,
+   "url": "https://www.youtube.com/watch?v=WxbcoOCH0Sw"
+  },
+  {
+   "video_id": "cQbA_R--beI",
+   "title": "Japan\u2019s Impossible Undersea Tunnel \u2013 How Engineers Control Massive Water Inflows (Full Process)",
+   "view_count": 10000,
+   "duration_s": 1211,
+   "url": "https://www.youtube.com/watch?v=cQbA_R--beI"
+  },
+  {
+   "video_id": "BJwKBy7kfVA",
+   "title": "How China Is Building an Impossible 800 km/h Train \u2013 The Future of High-Speed Rail (Full Process)",
+   "view_count": 38000,
+   "duration_s": 1388,
+   "url": "https://www.youtube.com/watch?v=BJwKBy7kfVA"
+  },
+  {
+   "video_id": "6vh6xu_vQ7c",
+   "title": "China\u2019s Impossible 1,860m Mega Bridge \u2013 How Engineers Built It With 4 Main Cables (Full Process)",
+   "view_count": 18000,
+   "duration_s": 1254,
+   "url": "https://www.youtube.com/watch?v=6vh6xu_vQ7c"
+  },
+  {
+   "video_id": "RnHpDLkGl60",
+   "title": "The Impossible Bridge \u2013 How India Built the World\u2019s Highest Railway Bridge Across the Himalayas",
+   "view_count": 100000,
+   "duration_s": 1236,
+   "url": "https://www.youtube.com/watch?v=RnHpDLkGl60"
+  },
+  {
+   "video_id": "onamgafLxhU",
+   "title": "Inside UAE\u2019s $200B Mega Pipeline \u2013 How Engineers Built a Giant Oil Route Around the Strait of Hormuz",
+   "view_count": 4700,
+   "duration_s": 1291,
+   "url": "https://www.youtube.com/watch?v=onamgafLxhU"
+  },
+  {
+   "video_id": "n91AxOn3PMs",
+   "title": "How South Korea Built the World\u2019s Longest Sea Wall \u2013 Surpassing the Dutch (Full Process)",
+   "view_count": 112000,
+   "duration_s": 1224,
+   "url": "https://www.youtube.com/watch?v=n91AxOn3PMs"
+  },
+  {
+   "video_id": "c__cLrWTIwQ",
+   "title": "Tajikistan\u2019s Impossible Dam \u2013 How Engineers Moved a Mountain to Build the World\u2019s Tallest Dam",
+   "view_count": 3600,
+   "duration_s": 1257,
+   "url": "https://www.youtube.com/watch?v=c__cLrWTIwQ"
+  },
+  {
+   "video_id": "GgaGhqsBNPk",
+   "title": "How Dubai Is Building the World\u2019s Largest Airport \u2013 The $35B Mega Project (Full Process)",
+   "view_count": 7100,
+   "duration_s": 1301,
+   "url": "https://www.youtube.com/watch?v=GgaGhqsBNPk"
+  },
+  {
+   "video_id": "DIVLabBI6tY",
+   "title": "How Nepal Is Building Impossible Shields to Survive the Next Glacier Flood (Full Process)",
+   "view_count": 10000,
+   "duration_s": 1310,
+   "url": "https://www.youtube.com/watch?v=DIVLabBI6tY"
+  },
+  {
+   "video_id": "IVkz2jmI154",
+   "title": "The Impossible 2,800-Km River Under the Sahara \u2013 How Libya Built It (Full Process)",
+   "view_count": 5500,
+   "duration_s": 1304,
+   "url": "https://www.youtube.com/watch?v=IVkz2jmI154"
+  },
+  {
+   "video_id": "Ycao_xWkrmc",
+   "title": "Nepal\u2019s $500M Himalayan Power Plant \u2013 Built for Years, Destroyed by a Flash Flood (Full Process)",
+   "view_count": 38000,
+   "duration_s": 1209,
+   "url": "https://www.youtube.com/watch?v=Ycao_xWkrmc"
+  },
+  {
+   "video_id": "A8SHSMURwic",
+   "title": "The Impossible 24-Mile Bridge \u2013 How America Built It Over Open Water With No GPS (Full Process)",
+   "view_count": 18000,
+   "duration_s": 969,
+   "url": "https://www.youtube.com/watch?v=A8SHSMURwic"
+  },
+  {
+   "video_id": "i1mkHZ01m-4",
+   "title": "Inside Turkey\u2019s Impossible Earthquake-Proof Bridge \u2013 How It Was Built (Full Process)",
+   "view_count": 11000,
+   "duration_s": 1271,
+   "url": "https://www.youtube.com/watch?v=i1mkHZ01m-4"
+  },
+  {
+   "video_id": "3L0zcTXALSY",
+   "title": "How Engineers Built Hong Kong\u2019s Impossible Rail Tunnel Underwater (Full Process)",
+   "view_count": 36000,
+   "duration_s": 1222,
+   "url": "https://www.youtube.com/watch?v=3L0zcTXALSY"
+  },
+  {
+   "video_id": "9dXOL3aM_Ao",
+   "title": "Inside India\u2019s $10B River Tunnel \u2013 How Engineers Built a Road-Rail Megaproject (Full Process)",
+   "view_count": 301000,
+   "duration_s": 1316,
+   "url": "https://www.youtube.com/watch?v=9dXOL3aM_Ao"
+  },
+  {
+   "video_id": "PeWaJM1vADM",
+   "title": "Inside China\u2019s Impossible Huajiang Bridge \u2013 How Engineers Built the Giant Suspension Bridge",
+   "view_count": 214000,
+   "duration_s": 1236,
+   "url": "https://www.youtube.com/watch?v=PeWaJM1vADM"
+  },
+  {
+   "video_id": "EdIUbkWuQDk",
+   "title": "How China Turned a Deadly Desert Into Green Oases With Mega Irrigation (Full Process)",
+   "view_count": 116000,
+   "duration_s": 1256,
+   "url": "https://www.youtube.com/watch?v=EdIUbkWuQDk"
+  },
+  {
+   "video_id": "9Zf1lTC3Nac",
+   "title": "Inside Qatar\u2019s $600M Tower \u2013 The Impossible Building That Should Be Underwater (Full Process)",
+   "view_count": 11000,
+   "duration_s": 1254,
+   "url": "https://www.youtube.com/watch?v=9Zf1lTC3Nac"
+  },
+  {
+   "video_id": "9xv4H6r3GA0",
+   "title": "Inside China\u2019s $170M Longtan Swan Bridge \u2013 The World\u2019s Longest Concrete Arch (Full Process)",
+   "view_count": 36000,
+   "duration_s": 1259,
+   "url": "https://www.youtube.com/watch?v=9xv4H6r3GA0"
+  },
+  {
+   "video_id": "ioC_4cfwLCQ",
+   "title": "How China Built a $17B Football Park Shaped Like a Giant Lotus (Full Process)",
+   "view_count": 31000,
+   "duration_s": 1242,
+   "url": "https://www.youtube.com/watch?v=ioC_4cfwLCQ"
+  },
+  {
+   "video_id": "qYMsag8z9Ok",
+   "title": "Inside Saudi Arabia\u2019s 1km Tower \u2013 Building the World\u2019s Tallest Skyscraper (Full Process)",
+   "view_count": 424000,
+   "duration_s": 1315,
+   "url": "https://www.youtube.com/watch?v=qYMsag8z9Ok"
+  },
+  {
+   "video_id": "ztAciWL9Y4M",
+   "title": "How South Korea Built a $20B Wall Across the Sea \u2013 The Impossible Megaproject (Full Process)",
+   "view_count": 207000,
+   "duration_s": 1399,
+   "url": "https://www.youtube.com/watch?v=ztAciWL9Y4M"
+  },
+  {
+   "video_id": "pkMspgk9ago",
+   "title": "Inside the $15B Channel Tunnel \u2013 How the World\u2019s Longest Undersea Tunnel Was Built (Full Process)",
+   "view_count": 24000,
+   "duration_s": 1298,
+   "url": "https://www.youtube.com/watch?v=pkMspgk9ago"
+  },
+  {
+   "video_id": "Rviv540JhDo",
+   "title": "Inside China\u2019s Mega Sea Bridge \u2013 Building the Hong Kong\u2013Zhuhai\u2013Macao Link (Full Process)",
+   "view_count": 90000,
+   "duration_s": 1298,
+   "url": "https://www.youtube.com/watch?v=Rviv540JhDo"
+  },
+  {
+   "video_id": "LEWbxORJHxA",
+   "title": "Inside Japan\u2019s Seikan Tunnel \u2013 How the World\u2019s Longest Undersea Rail Tunnel Was Built (Full Process)",
+   "view_count": 88000,
+   "duration_s": 1317,
+   "url": "https://www.youtube.com/watch?v=LEWbxORJHxA"
+  },
+  {
+   "video_id": "L76IJhYt1zo",
+   "title": "Inside China\u2019s $150M Beipanjiang Bridge \u2013 Building a 720m Span Above a 565m Gorge (Full Process)",
+   "view_count": 5100,
+   "duration_s": 1339,
+   "url": "https://www.youtube.com/watch?v=L76IJhYt1zo"
+  },
+  {
+   "video_id": "q0-MwENkL4E",
+   "title": "How Pakistan Split the Desert to Build a 500km Mega Canal That Changed the Nation (Full Process)",
+   "view_count": 149000,
+   "duration_s": 860,
+   "url": "https://www.youtube.com/watch?v=q0-MwENkL4E"
+  },
+  {
+   "video_id": "7OsubL00nUk",
+   "title": "How China Is Building the Impossible $160B Dam to Triple Three Gorges Power (Full Process)",
+   "view_count": 162000,
+   "duration_s": 1222,
+   "url": "https://www.youtube.com/watch?v=7OsubL00nUk"
+  },
+  {
+   "video_id": "E2_0ULmihA4",
+   "title": "How the Netherlands Built Giant Sea Walls to Protect a Nation Below Sea Level (Full Process)",
+   "view_count": 9600,
+   "duration_s": 799,
+   "url": "https://www.youtube.com/watch?v=E2_0ULmihA4"
+  },
+  {
+   "video_id": "aa3x24IISXE",
+   "title": "Inside China\u2019s $2B Sea Bridge & Tunnel \u2013 How Engineers Built the Impossible (Full Process)",
+   "view_count": 8600,
+   "duration_s": 770,
+   "url": "https://www.youtube.com/watch?v=aa3x24IISXE"
+  },
+  {
+   "video_id": "lUFjwXez8fw",
+   "title": "The Impossible Hotel \u2013 How Dubai Built the $1B Burj Al Arab on a Man-Made Island (Full Process)",
+   "view_count": 13000,
+   "duration_s": 794,
+   "url": "https://www.youtube.com/watch?v=lUFjwXez8fw"
+  },
+  {
+   "video_id": "vS9yTdOfmNo",
+   "title": "Inside Tokyo Bay\u2019s Impossible Highway \u2013 How Japan Built Roads Beneath the Sea (Full Process)",
+   "view_count": 1200000,
+   "duration_s": 813,
+   "url": "https://www.youtube.com/watch?v=vS9yTdOfmNo"
+  },
+  {
+   "video_id": "Wauyi3m9ulg",
+   "title": "Inside Dubai\u2019s $2.5B Peacock-Inspired Hotel \u2013 The Ultimate Luxury Megaproject (Full Process)",
+   "view_count": 147000,
+   "duration_s": 946,
+   "url": "https://www.youtube.com/watch?v=Wauyi3m9ulg"
+  },
+  {
+   "video_id": "YwN9MqtVhAQ",
+   "title": "Inside Europe\u2019s 18km Undersea Tunnel \u2013 Sinking Concrete Into the Sea (Full Process)",
+   "view_count": 12000,
+   "duration_s": 1042,
+   "url": "https://www.youtube.com/watch?v=YwN9MqtVhAQ"
+  },
+  {
+   "video_id": "E8b2GeKQVN0",
+   "title": "Inside China\u2019s $1B Artificial Island Fortress \u2013 How Engineers Built a Military Megaproject",
+   "view_count": 231000,
+   "duration_s": 969,
+   "url": "https://www.youtube.com/watch?v=E8b2GeKQVN0"
+  },
+  {
+   "video_id": "BgClbj4X44U",
+   "title": "Inside Saudi Arabia\u2019s Giant Offshore Oil Pipelines \u2013 Moving Millions of Barrels (Full Process)",
+   "view_count": 11000,
+   "duration_s": 1089,
+   "url": "https://www.youtube.com/watch?v=BgClbj4X44U"
+  },
+  {
+   "video_id": "SKhkkySVmzA",
+   "title": "How Norway Is Building a $50B Floating Underwater Tunnel (Full Process)",
+   "view_count": 16000,
+   "duration_s": 1076,
+   "url": "https://www.youtube.com/watch?v=SKhkkySVmzA"
+  },
+  {
+   "video_id": "aCuWqLlViFY",
+   "title": "How America Split the Colorado River to Build a Mega Dam Holding Billions of Gallons (Full Process)",
+   "view_count": 13000,
+   "duration_s": 1038,
+   "url": "https://www.youtube.com/watch?v=aCuWqLlViFY"
+  },
+  {
+   "video_id": "9ia6qhnDyjw",
+   "title": "Inside Japan\u2019s Floating Airport \u2013 How Japan Built Chubu Centrair International Airport",
+   "view_count": 19000,
+   "duration_s": 996,
+   "url": "https://www.youtube.com/watch?v=9ia6qhnDyjw"
+  },
+  {
+   "video_id": "agvU06bW538",
+   "title": "How Swiss Engineers Hollowed Out a Giant Mountain to Build an Underground Hydropower Plant",
+   "view_count": 8400,
+   "duration_s": 1106,
+   "url": "https://www.youtube.com/watch?v=agvU06bW538"
+  },
+  {
+   "video_id": "vh4FBtws1K4",
+   "title": "Inside Japan\u2019s 400km Tsunami Great Wall \u2013 The Impossible Coastal Defense (Full Process)",
+   "view_count": 280000,
+   "duration_s": 1218,
+   "url": "https://www.youtube.com/watch?v=vh4FBtws1K4"
+  },
+  {
+   "video_id": "GvuH6f7JCUA",
+   "title": "Inside China\u2019s 600km Mega Railway That Transformed an African Nation (Full Process)",
+   "view_count": 10000,
+   "duration_s": 1091,
+   "url": "https://www.youtube.com/watch?v=GvuH6f7JCUA"
+  },
+  {
+   "video_id": "cyq9rO_-p5E",
+   "title": "How Tajikistan Is Building the World\u2019s Tallest Hydropower Dam in the Mountains (Full Process)",
+   "view_count": 212000,
+   "duration_s": 1059,
+   "url": "https://www.youtube.com/watch?v=cyq9rO_-p5E"
+  },
+  {
+   "video_id": "ZJww-sx2ou4",
+   "title": "How Japan Built a Giant Steel Bridge Across Kesennuma Bay Against Tsunamis (Full Process)",
+   "view_count": 9700,
+   "duration_s": 957,
+   "url": "https://www.youtube.com/watch?v=ZJww-sx2ou4"
+  },
+  {
+   "video_id": "igJHMVMMOUk",
+   "title": "How China Built 20,000m Mountain Tunnels That Shocked the World (Full Process)",
+   "view_count": 185000,
+   "duration_s": 928,
+   "url": "https://www.youtube.com/watch?v=igJHMVMMOUk"
+  },
+  {
+   "video_id": "m957fae8uwA",
+   "title": "The Impossible Bridge \u2013 How a $10B Megaproject Could Link America and Russia (Full Process)",
+   "view_count": 10000,
+   "duration_s": 996,
+   "url": "https://www.youtube.com/watch?v=m957fae8uwA"
+  },
+  {
+   "video_id": "XggkU1tB_2I",
+   "title": "Inside China\u2019s 5,000m Sea Bridge and Tunnel \u2013 How Engineers Built the Impossible (Full Process)",
+   "view_count": 15000,
+   "duration_s": 1120,
+   "url": "https://www.youtube.com/watch?v=XggkU1tB_2I"
+  },
+  {
+   "video_id": "us1KaFgLcqc",
+   "title": "How Egypt Split the Sahara Desert to Build a Massive Artificial River (Full Process)",
+   "view_count": 8100,
+   "duration_s": 1193,
+   "url": "https://www.youtube.com/watch?v=us1KaFgLcqc"
+  },
+  {
+   "video_id": "Jt7W4z_93sM",
+   "title": "How India Built a Mega Tunnel at 3,000m Through the Himalayas and Shocked the World (Full Process)",
+   "view_count": 30000,
+   "duration_s": 993,
+   "url": "https://www.youtube.com/watch?v=Jt7W4z_93sM"
+  },
+  {
+   "video_id": "qDl8W_dp74g",
+   "title": "How Singapore Built Jewel Changi Into Asia\u2019s Most Advanced Airport Complex (Full Process)",
+   "view_count": 10000,
+   "duration_s": 1135,
+   "url": "https://www.youtube.com/watch?v=qDl8W_dp74g"
+  },
+  {
+   "video_id": "-Ti4uQMKXvg",
+   "title": "How China Built a $50M Glass Bridge 1,500ft Above the Ground \u2013 The Dangerous Wonder (Full Process)",
+   "view_count": 1400000,
+   "duration_s": 1041,
+   "url": "https://www.youtube.com/watch?v=-Ti4uQMKXvg"
+  },
+  {
+   "video_id": "r9wysCsMLbE",
+   "title": "How China Split the Desert to Build a 2,700 km Mega Railway (Full Process)",
+   "view_count": 293000,
+   "duration_s": 1133,
+   "url": "https://www.youtube.com/watch?v=r9wysCsMLbE"
+  },
+  {
+   "video_id": "bI_oj4uNJTQ",
+   "title": "Inside Israel\u2019s Massive Desert River \u2013 The Water Megaproject That Changed a Nation (Full Process)",
+   "view_count": 190000,
+   "duration_s": 1155,
+   "url": "https://www.youtube.com/watch?v=bI_oj4uNJTQ"
+  },
+  {
+   "video_id": "ytQpQZoRc9k",
+   "title": "Inside China\u2019s $20B Sky Bridge Network \u2013 Impossible Roads Above Mountains (Full Process)",
+   "view_count": 215000,
+   "duration_s": 1203,
+   "url": "https://www.youtube.com/watch?v=ytQpQZoRc9k"
+  },
+  {
+   "video_id": "Fcewg1NJM3M",
+   "title": "How Saudi Arabia Pumps Seawater Across the Desert Through Giant Pipelines (Full Process)",
+   "view_count": 71000,
+   "duration_s": 1012,
+   "url": "https://www.youtube.com/watch?v=Fcewg1NJM3M"
+  },
+  {
+   "video_id": "jxcI4X8ttxQ",
+   "title": "How Hong Kong Built a Massive Airport Between Mountains and Ocean (Full Process)",
+   "view_count": 47000,
+   "duration_s": 983,
+   "url": "https://www.youtube.com/watch?v=jxcI4X8ttxQ"
+  },
+  {
+   "video_id": "s3gWuAbSi8M",
+   "title": "Inside Saudi Arabia\u2019s $33B Floating City \u2013 How the World\u2019s Largest Floating City Is Being Built",
+   "view_count": 5000,
+   "duration_s": 1043,
+   "url": "https://www.youtube.com/watch?v=s3gWuAbSi8M"
+  },
+  {
+   "video_id": "otX9EIM8Cdg",
+   "title": "The Impossible Train Station \u2013 How China Built the World\u2019s Largest Train Station on a Mountain",
+   "view_count": 104000,
+   "duration_s": 1398,
+   "url": "https://www.youtube.com/watch?v=otX9EIM8Cdg"
+  },
+  {
+   "video_id": "eqL06qVXrwo",
+   "title": "How Europe Is Building the $10B Seine Canal Mega Project (Full Process)",
+   "view_count": 7000,
+   "duration_s": 981,
+   "url": "https://www.youtube.com/watch?v=eqL06qVXrwo"
+  },
+  {
+   "video_id": "wJyxpnLMiKg",
+   "title": "How Engineers Built Fiber Optic Cables Beneath the Strait of Hormuz (Full Process)",
+   "view_count": 14000,
+   "duration_s": 1090,
+   "url": "https://www.youtube.com/watch?v=wJyxpnLMiKg"
+  },
+  {
+   "video_id": "SXMUX6PCQMA",
+   "title": "How Japan Built an Underwater Bullet Train Tunnel Beneath the Ocean (Full Process)",
+   "view_count": 5100000,
+   "duration_s": 1338,
+   "url": "https://www.youtube.com/watch?v=SXMUX6PCQMA"
+  },
+  {
+   "video_id": "7yZMxxuw7t0",
+   "title": "The Impossible Airport \u2013 How Bhutan Built Paro Airport at 2,200m in the Himalayas (Full Process)",
+   "view_count": 1900000,
+   "duration_s": 1028,
+   "url": "https://www.youtube.com/watch?v=7yZMxxuw7t0"
+  },
+  {
+   "video_id": "8UIEN_1bHx8",
+   "title": "Inside China\u2019s $20B Deep-Sea Bridge \u2013 The Impossible Ocean Tunnel (Full Process)",
+   "view_count": 28000,
+   "duration_s": 1112,
+   "url": "https://www.youtube.com/watch?v=8UIEN_1bHx8"
+  },
+  {
+   "video_id": "3b4EvxoniGY",
+   "title": "Inside the Impossible Great Wall \u2013 How China Built a World Wonder (Full Process)",
+   "view_count": 16000,
+   "duration_s": 1000,
+   "url": "https://www.youtube.com/watch?v=3b4EvxoniGY"
+  },
+  {
+   "video_id": "DNTveaFi33c",
+   "title": "Inside Japan\u2019s $40B Ocean Bridge \u2013 The Impossible Sea Crossing (Full Process)",
+   "view_count": 1300000,
+   "duration_s": 933,
+   "url": "https://www.youtube.com/watch?v=DNTveaFi33c"
+  },
+  {
+   "video_id": "_KVdDalsTkQ",
+   "title": "Inside the Impossible Hamad Airport - How Qatar Built a $15B Airport on the Sea (Full Process)",
+   "view_count": 31000,
+   "duration_s": 1097,
+   "url": "https://www.youtube.com/watch?v=_KVdDalsTkQ"
+  },
+  {
+   "video_id": "iiSjMEtaC98",
+   "title": "The Impossible Skyscraper \u2013 How Engineers Built the $1B Brooklyn Tower in New York (Full Process)",
+   "view_count": 3100,
+   "duration_s": 943,
+   "url": "https://www.youtube.com/watch?v=iiSjMEtaC98"
+  },
+  {
+   "video_id": "yKH1lWV_sfE",
+   "title": "Inside the Impossible Kansai Airport \u2013 Japan\u2019s $20B Floating Mega Project (Full Process)",
+   "view_count": 2200000,
+   "duration_s": 1050,
+   "url": "https://www.youtube.com/watch?v=yKH1lWV_sfE"
+  },
+  {
+   "video_id": "WtBeer6E6aw",
+   "title": "How the USA Built the Panama Canal \u2013 The World\u2019s Strategic Sea Route (Full Process)",
+   "view_count": 12000,
+   "duration_s": 899,
+   "url": "https://www.youtube.com/watch?v=WtBeer6E6aw"
+  },
+  {
+   "video_id": "IXR0TuFlByw",
+   "title": "Inside the Impossible $15B City \u2013 Uzbekistan\u2019s Mega Build for 2M People (Full Process)",
+   "view_count": 23000,
+   "duration_s": 1201,
+   "url": "https://www.youtube.com/watch?v=IXR0TuFlByw"
+  },
+  {
+   "video_id": "uUCux-LMCYA",
+   "title": "Inside the Impossible $5B Zayed Airport \u2013 UAE\u2019s Futuristic Mega Hub (Full Process)",
+   "view_count": 28000,
+   "duration_s": 1375,
+   "url": "https://www.youtube.com/watch?v=uUCux-LMCYA"
+  },
+  {
+   "video_id": "B1vcTOJIfgY",
+   "title": "Inside the Impossible Three Gorges Dam - How China Built the $50B Three Gorges Dam (Full Process)",
+   "view_count": 18000,
+   "duration_s": 1004,
+   "url": "https://www.youtube.com/watch?v=B1vcTOJIfgY"
+  },
+  {
+   "video_id": "777hqbTJLwE",
+   "title": "How Dubai Built the World\u2019s Most Expensive Artificial Island $12B (Full Process)",
+   "view_count": 6800,
+   "duration_s": 888,
+   "url": "https://www.youtube.com/watch?v=777hqbTJLwE"
+  },
+  {
+   "video_id": "rfz_JzVkMsw",
+   "title": "Inside China\u2019s Daxing Airport \u2013 The World\u2019s Largest Terminal (Full Process)",
+   "view_count": 144000,
+   "duration_s": 1674,
+   "url": "https://www.youtube.com/watch?v=rfz_JzVkMsw"
+  },
+  {
+   "video_id": "Rv_gVVf6Qw4",
+   "title": "How Singapore Built a Ship-Sized Infinity Pool 200 Meters Above the City (Full Process)",
+   "view_count": 6700,
+   "duration_s": 1030,
+   "url": "https://www.youtube.com/watch?v=Rv_gVVf6Qw4"
+  },
+  {
+   "video_id": "LTKduvZ7WDc",
+   "title": "Inside the Burj Khalifa: How the UAE Built the $2 Billion World\u2019s Tallest Building (Full Process)",
+   "view_count": 141000,
+   "duration_s": 1200,
+   "url": "https://www.youtube.com/watch?v=LTKduvZ7WDc"
+  },
+  {
+   "video_id": "Oovwmpu-Ni0",
+   "title": "How Saudi Arabia Is Building THE LINE NEOM $500B in the Desert (Full Process)",
+   "view_count": 3400,
+   "duration_s": 1318,
+   "url": "https://www.youtube.com/watch?v=Oovwmpu-Ni0"
+  },
+  {
+   "video_id": "6IwQdo564-I",
+   "title": "Inside the Impossible Pentagon - How America Built the Pentagon in Just 16 Months (Full Process)",
+   "view_count": 4300,
+   "duration_s": 967,
+   "url": "https://www.youtube.com/watch?v=6IwQdo564-I"
+  },
+  {
+   "video_id": "7DN6jfSJ81k",
+   "title": "How India Built the World\u2019s Highest Railway Bridge in the Himalayas (Full Process)",
+   "view_count": 90000,
+   "duration_s": 756,
+   "url": "https://www.youtube.com/watch?v=7DN6jfSJ81k"
+  },
+  {
+   "video_id": "6KchP8QikwQ",
+   "title": "Inside the Impossible Desert Stadium - How Saudi Arabia Built a Giant Stadium in the Desert",
+   "view_count": 5100,
+   "duration_s": 950,
+   "url": "https://www.youtube.com/watch?v=6KchP8QikwQ"
+  },
+  {
+   "video_id": "wTziqUbc4VQ",
+   "title": "Inside the Impossible Bullet Train: How Japan Is Building a $72B Train That Flies Through Mountains",
+   "view_count": 6000,
+   "duration_s": 997,
+   "url": "https://www.youtube.com/watch?v=wTziqUbc4VQ"
+  },
+  {
+   "video_id": "1mU8y7UThIk",
+   "title": "Inside the Impossible B1 Bridge \u2013 Iran\u2019s Tallest Middle East Mega Bridge (Full Process)",
+   "view_count": 298000,
+   "duration_s": 1170,
+   "url": "https://www.youtube.com/watch?v=1mU8y7UThIk"
+  },
+  {
+   "video_id": "7cbM3yDV49c",
+   "title": "How Japan Built a $10B Airport on an Artificial Island (Full Process)",
+   "view_count": 514000,
+   "duration_s": 1116,
+   "url": "https://www.youtube.com/watch?v=7cbM3yDV49c"
+  },
+  {
+   "video_id": "CQWMf7BDfws",
+   "title": "Inside the Impossible Oil Pipeline \u2013 How UAE Built a Giant Oil Pipeline Across the Desert",
+   "view_count": 3100,
+   "duration_s": 957,
+   "url": "https://www.youtube.com/watch?v=CQWMf7BDfws"
+  },
+  {
+   "video_id": "4kTPaDAZ6qA",
+   "title": "Inside the Impossible Artificial Island \u2013 How China Made Land from Ocean (Full Process)",
+   "view_count": 5300,
+   "duration_s": 873,
+   "url": "https://www.youtube.com/watch?v=4kTPaDAZ6qA"
+  },
+  {
+   "video_id": "agjYYCT70WY",
+   "title": "Inside the Impossible Oil Extraction \u2013 Iran\u2019s Offshore Drilling to Tankers (Full Process)",
+   "view_count": 15000,
+   "duration_s": 1558,
+   "url": "https://www.youtube.com/watch?v=agjYYCT70WY"
+  },
+  {
+   "video_id": "HDbPOseAZ9E",
+   "title": "Inside the Impossible $300B Canal \u2013 Bypassing the Strait of Hormuz (Full Process)",
+   "view_count": 591000,
+   "duration_s": 662,
+   "url": "https://www.youtube.com/watch?v=HDbPOseAZ9E"
+  },
+  {
+   "video_id": "g2H0cdMGa4Y",
+   "title": "Inside the Impossible Three Gorges Dam \u2013 China\u2019s $37B Mega Project (Full Process)",
+   "view_count": 25000,
+   "duration_s": 1119,
+   "url": "https://www.youtube.com/watch?v=g2H0cdMGa4Y"
+  },
+  {
+   "video_id": "4sJFIiv771o",
+   "title": "Inside the Impossible Island City \u2013 UAE\u2019s 400 Buildings in the Ocean (Full Process)",
+   "view_count": 170000,
+   "duration_s": 1121,
+   "url": "https://www.youtube.com/watch?v=4sJFIiv771o"
+  },
+  {
+   "video_id": "PKbI22R_SGw",
+   "title": "Inside the Impossible Undersea Railway \u2013 Qatar\u2019s $4 5B Mega Tunnel Full Process",
+   "view_count": 195000,
+   "duration_s": 1113,
+   "url": "https://www.youtube.com/watch?v=PKbI22R_SGw"
+  },
+  {
+   "video_id": "esaYxBdgqLs",
+   "title": "How China Built the $300M Bridge Over a Massive Canyon (Full Process)",
+   "view_count": 977000,
+   "duration_s": 1112,
+   "url": "https://www.youtube.com/watch?v=esaYxBdgqLs"
+  },
+  {
+   "video_id": "P8im-46EoJw",
+   "title": "Inside the Impossible Twisted Tower \u2013 China\u2019s $2.4B Shanghai Tower (Full Process)",
+   "view_count": 6700,
+   "duration_s": 1119,
+   "url": "https://www.youtube.com/watch?v=P8im-46EoJw"
+  },
+  {
+   "video_id": "cs3lvcZtLyU",
+   "title": "Inside the Impossible Floating Airport \u2013 China\u2019s $15B Ocean Runway (Full Process)",
+   "view_count": 8200,
+   "duration_s": 1116,
+   "url": "https://www.youtube.com/watch?v=cs3lvcZtLyU"
+  },
+  {
+   "video_id": "uvMJ9mutEg0",
+   "title": "Inside the Impossible 20km Mountain Tunnel \u2013 How China Builds Mega Tunnels (Full Process)",
+   "view_count": 181000,
+   "duration_s": 1108,
+   "url": "https://www.youtube.com/watch?v=uvMJ9mutEg0"
+  },
+  {
+   "video_id": "uwVPX0afnks",
+   "title": "How Iran Built an Airport on Abu Musa Island in the Persian Gulf (Full Process)",
+   "view_count": 539000,
+   "duration_s": 956,
+   "url": "https://www.youtube.com/watch?v=uwVPX0afnks"
+  },
+  {
+   "video_id": "6PoRKQUHkLU",
+   "title": "Inside the Impossible Channel Tunnel \u2013 The $15B Undersea Mega Tunnel (Full Process)",
+   "view_count": 75000,
+   "duration_s": 1015,
+   "url": "https://www.youtube.com/watch?v=6PoRKQUHkLU"
+  },
+  {
+   "video_id": "IoegvG83Ero",
+   "title": "Inside Iran\u2019s Secret Underground Airbase \u2013 The $8B Mountain Bunker Hiding 100 Fighter Jets",
+   "view_count": 95000,
+   "duration_s": 1113,
+   "url": "https://www.youtube.com/watch?v=IoegvG83Ero"
+  },
+  {
+   "video_id": "cLxxSlIRDGY",
+   "title": "Inside the Impossible: How Qatar Built a $16 Billion Airport on the Sea",
+   "view_count": 226000,
+   "duration_s": 1121,
+   "url": "https://www.youtube.com/watch?v=cLxxSlIRDGY"
+  },
+  {
+   "video_id": "k6U2bWNsT8E",
+   "title": "Inside the Impossible Sand City: How Dubai Built a $12 Billion Artificial Island in the Ocean",
+   "view_count": 14000,
+   "duration_s": 1121,
+   "url": "https://www.youtube.com/watch?v=k6U2bWNsT8E"
+  },
+  {
+   "video_id": "37qIgRvj-Z4",
+   "title": "Inside the Mega Breakwater: How China Built a 20km Sea Wall Against Powerful Ocean Storms",
+   "view_count": 6500,
+   "duration_s": 881,
+   "url": "https://www.youtube.com/watch?v=37qIgRvj-Z4"
+  },
+  {
+   "video_id": "_HuxxJmgwl0",
+   "title": "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+   "view_count": 1000000,
+   "duration_s": 1121,
+   "url": "https://www.youtube.com/watch?v=_HuxxJmgwl0"
+  },
+  {
+   "video_id": "Nftmc9xyH6s",
+   "title": "Inside the Impossible Cliff Airport: How China Built an Airport by Removing 400 Mountains",
+   "view_count": 161000,
+   "duration_s": 868,
+   "url": "https://www.youtube.com/watch?v=Nftmc9xyH6s"
+  },
+  {
+   "video_id": "gdSOB4KKWiA",
+   "title": "Inside the Impossible Strait Bridge: How Japan Suspended a Mega Bridge Over Open Sea (Full Process)",
+   "view_count": 5600,
+   "duration_s": 915,
+   "url": "https://www.youtube.com/watch?v=gdSOB4KKWiA"
+  },
+  {
+   "video_id": "Op9AttEB-Cw",
+   "title": "Inside the Impossible Artificial Island Airport \u2013 How China Built on Sand (Full Process)",
+   "view_count": 11000,
+   "duration_s": 846,
+   "url": "https://www.youtube.com/watch?v=Op9AttEB-Cw"
+  },
+  {
+   "video_id": "I9aB7cTwRe8",
+   "title": "Inside the Impossible Ghost Island: How Japan Built Mega Projects Where No One Lives",
+   "view_count": 6100,
+   "duration_s": 868,
+   "url": "https://www.youtube.com/watch?v=I9aB7cTwRe8"
+  },
+  {
+   "video_id": "fHXmt9cvcfg",
+   "title": "Inside the Impossible Sea Bridge: How Japan Connected Land Across Open Water (Full Process)",
+   "view_count": 68000,
+   "duration_s": 844,
+   "url": "https://www.youtube.com/watch?v=fHXmt9cvcfg"
+  },
+  {
+   "video_id": "fXRyNzk62QQ",
+   "title": "Inside the Impossible Land Reclamation: How UAE Created a New City from the Open Sea (Full Process)",
+   "view_count": 4300,
+   "duration_s": 969,
+   "url": "https://www.youtube.com/watch?v=fXRyNzk62QQ"
+  },
+  {
+   "video_id": "hiMpzBKk2Kg",
+   "title": "Inside the Impossible Mega Dam: How China Stopped a Wild River with Concrete (Full Process)",
+   "view_count": 5000,
+   "duration_s": 962,
+   "url": "https://www.youtube.com/watch?v=hiMpzBKk2Kg"
+  },
+  {
+   "video_id": "QSOmsryG1uU",
+   "title": "Inside the Impossible Floating City: How China Built a City That Moves with the Ocean",
+   "view_count": 45000,
+   "duration_s": 903,
+   "url": "https://www.youtube.com/watch?v=QSOmsryG1uU"
+  }
+ ]
+}
