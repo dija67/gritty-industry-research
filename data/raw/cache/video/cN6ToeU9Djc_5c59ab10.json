@@ -1,0 +1,89 @@
+{
+ "video_id": "cN6ToeU9Djc",
+ "url": "https://www.youtube.com/watch?v=cN6ToeU9Djc",
+ "title": "Mankind's Greatest Inventions! | How It's Made | Science Channel",
+ "channel_name": "Science Channel",
+ "channel_id": "UCvJiYiBUbw4tmpRSZT2r1Hw",
+ "channel_url": "https://www.youtube.com/channel/UCvJiYiBUbw4tmpRSZT2r1Hw",
+ "channel_subscribers_at_collection": 5380000,
+ "view_count": 315904,
+ "like_count": 1023,
+ "comment_count": 29,
+ "upload_date": "20260911",
+ "duration_s": 3885,
+ "description": "From prosthetic limbs to peanut butter, watch as we show you how some of mankind's greatest inventions are made! \n\nArtificial Limbs - 00:00 - 04:45\nPeanut Butter - 04:45 - 09:31\nBacon - 09:31 - 14:31\nIMAX Projectors - 14:31 - 19:31\nAxes - 19:31 - 24:22 \nFlatware - 24:22 - 29:21\nEscalators - 29:21 - 34:21\nFiber Optics - 34:21 - 39:32\nAircraft Wings - 39:32 - 44:32\nThermometers - 44:32 - 49:32\nJaws of Life - 49:32 - 54:32 \nVinyl Records - 54:32 - 59:31\nAirships - 59:31 - 1:04:41",
+ "tags": [],
+ "categories": [
+  "Entertainment"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "Artificial Limbs.",
+   "end_time": 285
+  },
+  {
+   "start_time": 285,
+   "title": "Peanut Butter.",
+   "end_time": 571
+  },
+  {
+   "start_time": 571,
+   "title": "Bacon.",
+   "end_time": 871
+  },
+  {
+   "start_time": 871,
+   "title": "IMAX Projectors.",
+   "end_time": 1171
+  },
+  {
+   "start_time": 1171,
+   "title": "Axes.",
+   "end_time": 1462
+  },
+  {
+   "start_time": 1462,
+   "title": "Flatware.",
+   "end_time": 1761
+  },
+  {
+   "start_time": 1761,
+   "title": "Escalators.",
+   "end_time": 2061
+  },
+  {
+   "start_time": 2061,
+   "title": "Fiber Optics.",
+   "end_time": 2372
+  },
+  {
+   "start_time": 2372,
+   "title": "Aircraft Wings.",
+   "end_time": 2672
+  },
+  {
+   "start_time": 2672,
+   "title": "Thermometers.",
+   "end_time": 2972
+  },
+  {
+   "start_time": 2972,
+   "title": "Jaws of Life.",
+   "end_time": 3272
+  },
+  {
+   "start_time": 3272,
+   "title": "Vinyl Records.",
+   "end_time": 3571
+  },
+  {
+   "start_time": 3571,
+   "title": "Airships.",
+   "end_time": 3885
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/cN6ToeU9Djc/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:22:20Z",
+ "source": "yt-dlp mweb player client (public)"
+}

@@ -1,0 +1,59 @@
+{
+ "video_id": "9FbooOsxX80",
+ "url": "https://www.youtube.com/watch?v=9FbooOsxX80",
+ "title": "China Just Built What ASML Said Was Impossible",
+ "channel_name": "Prime Insights",
+ "channel_id": "UCpQd9myRItXqMsZA_Eq_C9A",
+ "channel_url": "https://www.youtube.com/channel/UCpQd9myRItXqMsZA_Eq_C9A",
+ "channel_subscribers_at_collection": 112000,
+ "view_count": 245277,
+ "like_count": 6021,
+ "comment_count": 431,
+ "upload_date": "20260815",
+ "duration_s": 1338,
+ "description": "China's Tsinghua University has sparked a potential revolution in semiconductor manufacturing by demonstrating a completely different way to produce extreme ultraviolet (EUV) light, the critical ingredient for printing the world's most advanced computer chips. Right now, only one company on Earth makes the machines that can do this: ASML, headquartered in the Netherlands. ASML's EUV lithography machines cost over $380 million each and rely on an astonishingly complex process\u2014blasting 50,000 molten tin droplets per second with powerful lasers from Germany's Trumpf, vaporizing them into 200,000-degree plasma hotter than the surface of the sun, all to generate 13.5-nanometer light. The mirrors come from Zeiss, the plasma tech from California's Cymer, and the whole system took roughly 30 years and tens of billions of dollars to develop. This monopoly gave ASML a market value exceeding $670 billion and handed the United States and the Netherlands unprecedented leverage over the global chip supply chain, since export controls could simply block ASML's machines to slow down competitors like China.\n\nBut a physics concept called steady state micro bunching (SSMB), first proposed by Stanford accelerator scientist Alexander Chao and his student Daniel Ratner around 2010, points to a second road to that same EUV light. Instead of exploding tin, SSMB uses a particle accelerator\u2014a storage ring where electrons circle at nearly the speed of light. By nudging those electrons into tightly packed micro-bunches using a laser and an undulator, the beam radiates a steady, laser-like river of EUV light with no debris, no tin cleanup, and potentially kilowatt-level power that could dwarf ASML's current output. In 2021, a Tsinghua-led team collaborating with Germany's National Metrology Institute and the Helmholtz Center in Berlin proved the SSMB mechanism actually works using the Metrology Light Source ring, publishing the result in the journal Nature. Chinese media dubbed the concept a 'lithographic cannon' because one ring could feed multiple printing stations simultaneously, potentially upending ASML's one-machine-one-source economics. While enormous challenges remain\u2014from the yield gap identified by IMEC researchers to building a 100-to-150-meter accelerator facility in China's Xiong'an District\u2014the experiment signaled that ASML's tin-plasma bottleneck may not be the only path. A U.S. startup called X Light is pursuing a similar accelerator-based approach, and China has poured tens of billions into domestic lithography including SSMB and laser-induced discharge plasma alternatives. The question now is whether particle accelerators will define the next era of chipmaking, and whether ASML's monopoly can survive a world where physics offers a second road.",
+ "tags": [],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The discovery of a disruption",
+   "end_time": 94
+  },
+  {
+   "start_time": 94,
+   "title": "Physics beyond the monopoly",
+   "end_time": 226
+  },
+  {
+   "start_time": 226,
+   "title": "The difficulty of EUV light",
+   "end_time": 436
+  },
+  {
+   "start_time": 436,
+   "title": "The power of the bottleneck",
+   "end_time": 631
+  },
+  {
+   "start_time": 631,
+   "title": "How the storage ring works",
+   "end_time": 842
+  },
+  {
+   "start_time": 842,
+   "title": "Economic shifts and leverage",
+   "end_time": 1056
+  },
+  {
+   "start_time": 1056,
+   "title": "Challenges and future outlook",
+   "end_time": 1338
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/9FbooOsxX80/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:24:12Z",
+ "source": "yt-dlp mweb player client (public)"
+}

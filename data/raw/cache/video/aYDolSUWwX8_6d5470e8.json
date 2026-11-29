@@ -1,0 +1,49 @@
+{
+ "video_id": "aYDolSUWwX8",
+ "url": "https://www.youtube.com/watch?v=aYDolSUWwX8",
+ "title": "Inside China's 3D printing universe in Shenzhen",
+ "channel_name": "New China TV",
+ "channel_id": "UCHBDXQDmqnaqIEPdEapEFVQ",
+ "channel_url": "https://www.youtube.com/channel/UCHBDXQDmqnaqIEPdEapEFVQ",
+ "channel_subscribers_at_collection": 4030000,
+ "view_count": 372722,
+ "like_count": 5128,
+ "comment_count": 182,
+ "upload_date": "20260605",
+ "duration_s": 1256,
+ "description": "In Shenzhen, China's hub of technology, 3D printing is changing people's lives. From customized consumer products to hands-on classroom learning, it's closer than you might think. Join Xinhua correspondent to find out more. (recorded)",
+ "tags": [],
+ "categories": [
+  "Travel & Events"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The 3D printing capital",
+   "end_time": 69
+  },
+  {
+   "start_time": 69,
+   "title": "Automated production farms",
+   "end_time": 396
+  },
+  {
+   "start_time": 396,
+   "title": "STEM and AI in schools",
+   "end_time": 750
+  },
+  {
+   "start_time": 750,
+   "title": "Consumer retail experiences",
+   "end_time": 1112
+  },
+  {
+   "start_time": 1112,
+   "title": "The future of the industry",
+   "end_time": 1256
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/aYDolSUWwX8/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:20:28Z",
+ "source": "yt-dlp mweb player client (public)"
+}

@@ -1,0 +1,74 @@
+{
+ "video_id": "mKJXzd2wSr8",
+ "url": "https://www.youtube.com/watch?v=mKJXzd2wSr8",
+ "title": "China Just Built What Everyone Said Was Impossible",
+ "channel_name": "Gain Theory",
+ "channel_id": "UCcmM1Xke8c3fCoJPQ3aGwMA",
+ "channel_url": "https://www.youtube.com/channel/UCcmM1Xke8c3fCoJPQ3aGwMA",
+ "channel_subscribers_at_collection": 35400,
+ "view_count": 343074,
+ "like_count": 7889,
+ "comment_count": 433,
+ "upload_date": "20260703",
+ "duration_s": 1380,
+ "description": "China just announced a new way to build advanced chips without relying on the most cutting-edge machines that the rest of the industry depends on, and it could change how we think about performance. Instead of focusing only on making transistors smaller, Huawei is exploring a different path by stacking parts of a chip on top of each other to reduce the distance data has to travel. This approach targets one of the biggest hidden problems in modern computing, where a large portion of energy is spent just moving information across the chip rather than actually processing it. By shortening these distances, the company claims it can achieve much higher efficiency and pack more computing power into the same space, reaching density levels comparable to what people associate with 1.4 nanometer technology, even without using EUV lithography.\n\nAt the center of this strategy is an extremely ambitious manufacturing goal, shrinking the connections between stacked chip layers down to around 1.5 microns, far tighter than what is widely used today. If successful, this would allow the stacked layers to behave almost like a single unified chip, unlocking major performance gains. However, this approach also introduces serious challenges, especially around heat, since stacking active logic layers can trap thermal energy in a very small space, which is particularly difficult to manage in devices like smartphones. While the concept builds on ideas already being explored across the semiconductor industry, Huawei is pushing it further and faster than most, making execution the key factor to watch in the coming years.\n\nCredit:\nCinematic Technology | Cybernetic Dreams by Alex-Productions https://www.youtube.com/watch?v=NDYRjTti5Bw\nMusic promoted by https://onsound.eu/",
+ "tags": [],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The impossible breakthrough",
+   "end_time": 122
+  },
+  {
+   "start_time": 122,
+   "title": "The end of Moore's law",
+   "end_time": 244
+  },
+  {
+   "start_time": 244,
+   "title": "Sanctions and restrictions",
+   "end_time": 352
+  },
+  {
+   "start_time": 352,
+   "title": "Creative manufacturing",
+   "end_time": 439
+  },
+  {
+   "start_time": 439,
+   "title": "The real chip bottleneck",
+   "end_time": 583
+  },
+  {
+   "start_time": 583,
+   "title": "Huawei's Tau scaling",
+   "end_time": 768
+  },
+  {
+   "start_time": 768,
+   "title": "The bonding pitch challenge",
+   "end_time": 898
+  },
+  {
+   "start_time": 898,
+   "title": "The thermal wall",
+   "end_time": 1066
+  },
+  {
+   "start_time": 1066,
+   "title": "System-level implications",
+   "end_time": 1232
+  },
+  {
+   "start_time": 1232,
+   "title": "The road ahead",
+   "end_time": 1380
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/mKJXzd2wSr8/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:21:15Z",
+ "source": "yt-dlp mweb player client (public)"
+}
