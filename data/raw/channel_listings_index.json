@@ -768,5 +768,71 @@
   "max_views": 127000,
   "top10_mean": 43700,
   "collected_at": "2026-11-29T20:04:40Z"
+ },
+ "UCCZLVYAGIoGvaFUrTyyeaXA": {
+  "name": "TESLA CAR WORLD",
+  "handle_url": "/@TeslaCarWorld",
+  "kind": "extra",
+  "subscribers": 330000,
+  "videos_listed": 300,
+  "median_views": 21000,
+  "max_views": 1800000,
+  "top10_mean": 465800,
+  "collected_at": "2026-11-29T20:04:48Z"
+ },
+ "UCyFMbrEx37EmIWOA2Pam3-w": {
+  "name": "The China Reporter",
+  "handle_url": "/@thechinareporteryt",
+  "kind": "extra",
+  "subscribers": 24400,
+  "videos_listed": 84,
+  "median_views": 4800,
+  "max_views": 790000,
+  "top10_mean": 352400,
+  "collected_at": "2026-11-29T20:04:50Z"
+ },
+ "UCRkFwScoX09AtIetG7mMfkw": {
+  "name": "Scale & Steel",
+  "handle_url": "/@ScaleAndSteel",
+  "kind": "extra",
+  "subscribers": 105,
+  "videos_listed": 33,
+  "median_views": 308,
+  "max_views": 6600,
+  "top10_mean": 2570,
+  "collected_at": "2026-11-29T20:04:54Z"
+ },
+ "UCNv0Q2tGNHLDwy1LIkSi-mA": {
+  "name": "Massive Machina",
+  "handle_url": "/@Massivemachina",
+  "kind": "extra",
+  "subscribers": 5460,
+  "videos_listed": 96,
+  "median_views": 2000,
+  "max_views": 568000,
+  "top10_mean": 106800,
+  "collected_at": "2026-11-29T20:04:58Z"
+ },
+ "UCu3sMiMpV_GhyyKtEjLOi2w": {
+  "name": "Engineering & Machines",
+  "handle_url": "/@EngineeringMachines",
+  "kind": "extra",
+  "subscribers": 54800,
+  "videos_listed": 197,
+  "median_views": 1600,
+  "max_views": 1200000,
+  "top10_mean": 400900,
+  "collected_at": "2026-11-29T20:05:04Z"
+ },
+ "UC0woBco6Dgcxt0h8SwyyOmw": {
+  "name": "Megaprojects",
+  "handle_url": "/@megaprojects9649",
+  "kind": "extra",
+  "subscribers": 1620000,
+  "videos_listed": 300,
+  "median_views": 309000,
+  "max_views": 3300000,
+  "top10_mean": 2080000,
+  "collected_at": "2026-11-29T20:05:09Z"
  }
 }
