@@ -27,3 +27,8 @@ Stage 2: full audit of Gritty Industry (40 videos: metadata, thumbnails, title t
 | 2026-11-29 20:05 | 4 | Search sweep complete: 218 pages, 2,098 videos, 1,279 channels → `data/raw/search_aggregate.json`, `competitor_candidates.json` | OK |
 | 2026-11-29 20:15 | 8 | Regex title-pattern mining over sweep (`scripts/mine_title_patterns.py` → `data/raw/title_pattern_stats.json`); 60 recent top thumbnails inspected (`research_logs/thumbnail_observations.md`) | OK |
 | 2026-11-29 20:20 | 5 | Channel listing collection restarted with 300-video cap (news channel with thousands of videos stalled it) | in progress |
+| 2026-11-29 21:10 | 5 | Channel listings complete: 79 channels (300-video cap); 1,450 videos selected, reprioritised, first pass of 500 collecting | in progress |
+| 2026-11-29 21:30 | 4 | `data/competitor_database.json` (78 channels, 77 annotated) + `reports/competitor_landscape.md` | OK |
+| 2026-11-29 21:50 | 9-11 | `reports/competitive_gaps.md`, `reports/production_feasibility.md`, `data/title_patterns.json`, `data/thumbnail_patterns.json`, `reports/packaging_intelligence.md` | OK |
+| 2026-11-29 22:10 | 10-11 | `data/content_opportunities.json` (32 scored; recalibrated to 6/18/8 tiers), `reports/content_opportunities.md` (generated), `reports/90_day_strategy.md`, README | OK |
+| 2026-11-29 22:15 | 6-7 | Waiting on first-pass video metadata (500) → outliers, reverse-engineering, winning patterns, executive summary | pending |
