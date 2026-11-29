@@ -1,15 +1,34 @@
 {
-  "_schema": "data/research_history.json v1 — one entry per research session; never delete entries",
-  "sessions": [
-    {
-      "session_id": "2026-11-29-stage1",
-      "date": "2026-11-29",
-      "stages_completed": ["STAGE 1: environment inspection and input inventory"],
-      "stages_pending": ["STAGE 2 through STAGE 13"],
-      "inputs_received": ["Content_2026-07-20_2026-11-27_Gritty_Industry.zip"],
-      "capabilities_confirmed": ["youtube_search", "channel_listing", "video_metadata_mweb", "thumbnails", "csv", "json_validation", "headless_browser_channel_pages"],
-      "capabilities_unavailable": ["transcripts", "watch_page_browser_playback", "youtube_data_api"],
-      "notes": "Paused for owner approval before full research. See research_logs/environment_readiness_report.md"
-    }
-  ]
+ "_schema": "data/research_history.json v1 \u2014 one entry per research session; never delete entries",
+ "sessions": [
+  {
+   "session_id": "2026-11-29-stage1",
+   "date": "2026-11-29",
+   "stages_completed": [
+    "STAGE 1: environment inspection and input inventory"
+   ],
+   "stages_pending": [
+    "STAGE 2 through STAGE 13"
+   ],
+   "inputs_received": [
+    "Content_2026-07-20_2026-11-27_Gritty_Industry.zip"
+   ],
+   "capabilities_confirmed": [
+    "youtube_search",
+    "channel_listing",
+    "video_metadata_mweb",
+    "thumbnails",
+    "csv",
+    "json_validation",
+    "headless_browser_channel_pages"
+   ],
+   "capabilities_unavailable": [
+    "transcripts",
+    "watch_page_browser_playback",
+    "youtube_data_api"
+   ],
+   "notes": "Paused for owner approval before full research. See research_logs/environment_readiness_report.md"
+  }
+ ],
+ "generated_at": "2026-11-29T20:30:00Z"
 }

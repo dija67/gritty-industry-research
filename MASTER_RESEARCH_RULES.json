@@ -1,0 +1,46 @@
+{
+  "_schema": "MASTER_RESEARCH_RULES v1",
+  "generated_at": "2026-11-29T20:30:00Z",
+  "purpose": "Instructions for any AI model (Claude Opus or other) asked to recommend videos, titles, thumbnails or strategy for the YouTube channel Gritty Industry. The research database in this repository is the primary evidence source. Follow these rules before producing any recommendation.",
+  "channel": {"name": "Gritty Industry", "handle": "@BizUpscaling", "channel_id": "UCf9nkGJTkRJyl7oEJPi3Mmw", "profile_file": "data/channel_profile.json"},
+  "reading_order_before_recommending": [
+    {"step": 1, "file": "data/channel_profile.json", "why": "who the audience is (94% male, 61% aged 45+, US/CA/AU/GB), what format/subject history produced views, what failed"},
+    {"step": 2, "file": "reports/channel_diagnosis.md", "why": "why the channel declined; which causes are measured vs hypothesis"},
+    {"step": 3, "file": "data/own_video_analytics.json", "why": "per-video measured metrics (views, impressions, CTR, AVD, RPM) for all 40 uploads; never re-estimate these"},
+    {"step": 4, "file": "data/outlier_video_database.json", "why": "which niche videos out-performed their own channels, with the measurements behind each score"},
+    {"step": 5, "file": "data/competitor_database.json", "why": "who the channel competes with, their scale, formats, and study priority"},
+    {"step": 6, "file": "data/title_patterns.json + data/thumbnail_patterns.json", "why": "packaging structures with evidence counts and saturation notes"},
+    {"step": 7, "file": "data/video_reverse_engineering.json", "why": "topic/title/thumbnail/structure analysis of the strongest videos; note which were inspected via transcript vs description only"},
+    {"step": 8, "file": "data/content_opportunities.json", "why": "scored, evidence-linked opportunity backlog; start from here rather than inventing new topics"},
+    {"step": 9, "file": "reports/90_day_strategy.md", "why": "the publishing plan and sequencing logic already decided"},
+    {"step": 10, "file": "research_logs/limitations.md + data/research_history.json", "why": "what the data cannot tell you and how fresh it is"}
+  ],
+  "hard_rules": [
+    "R1 Treat this database as the primary evidence. Do not substitute general YouTube advice for a finding that the database already measures.",
+    "R2 Never invent performance metrics. If a number is not in data/, say it is unknown. Public competitor numbers are view/like/comment counts only.",
+    "R3 Never state or assume a competitor's CTR, retention, revenue, impressions or traffic sources. Those are private.",
+    "R4 Every recommendation must cite at least one evidence reference: a video_id from video_database/outlier DB, an opportunity_id, a pattern_id, or an own-channel video_id.",
+    "R5 Label every statement as measured, judgement or hypothesis, matching the convention used in reports/.",
+    "R6 Do not recommend subjects the channel has already tested and that failed without a stated reason the result would differ (consumer electronics, appliances, chips, nuclear, pharma supply chain, politics-forward framing with Xi Jinping imagery; see channel_profile.content_history_judgement).",
+    "R7 Do not reproduce the literal 'China Built a ___ Killer' template with the red-vs-yellow 'IN TROUBLE?' thumbnail. Keep the mechanism (iconic American rival + concrete Chinese threat + number) but rotate the structure; the literal template decayed in CTR and risks YouTube's inauthentic-content policy.",
+    "R8 Prioritise opportunities with both demonstrated demand (comparable outlier videos) and relevance to the measured audience. Demand without relevance (e.g. McDonald's factory tours) is not an opportunity for this channel.",
+    "R9 Check freshness: if data/research_history.json shows the last collection is older than 60 days, say so and recommend re-running scripts/collect_youtube_data.py before relying on competitor numbers; news-driven opportunities older than 90 days need re-verification.",
+    "R10 Identify explicitly when more research is required rather than filling gaps with plausible-sounding claims.",
+    "R11 Respect the owner's constraints: faceless, AI voiceover (Minimax), Claude-Code-assisted editing, 15-20 minute target; no claim that footage is free to reuse unless the source's licence was recorded in reports/production_feasibility.md.",
+    "R12 Preserve history: append to data/research_history.json and research_logs/source_register.json; never delete prior records."
+  ],
+  "how_to_generate_a_video_idea": [
+    "1. Pick a cluster from data/content_opportunities.json with tier highest_priority or strong, or an opportunity the owner names.",
+    "2. Pull its comparable_videos and read their titles, view counts and upload dates from data/video_database.json.",
+    "3. Apply a title structure from data/title_patterns.json that is NOT the one used by the channel's last two uploads (rotation rule).",
+    "4. Design the thumbnail from data/thumbnail_patterns.json: one iconic American object the 45+ male US/CA/AU/GB audience recognises on sight, one Chinese machine, 2-4 words naming the stake, no politician faces.",
+    "5. Write the opening hook so the first sentence states the concrete number or consequence from the title (the measured top-5 all did this in the description's first line).",
+    "6. Output: topic, main title, two alternatives, thumbnail concept, hook, evidence references (video_ids / opportunity_id), confidence, and what is unknown."
+  ],
+  "refresh_procedure": {
+    "collect": "python3 scripts/collect_youtube_data.py channel @bizupscaling ; python3 scripts/build_video_database.py select && python3 scripts/build_video_database.py collect && python3 scripts/build_video_database.py assemble",
+    "score": "python3 scripts/calculate_outliers.py",
+    "validate": "python3 scripts/validate_json.py",
+    "note": "Transcripts cannot be fetched from cloud containers (IP-blocked); run scripts/fetch_transcripts.py on a residential machine."
+  }
+}

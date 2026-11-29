@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "competitor_database record",
+  "type": "object",
+  "required": ["channel_id", "channel_name", "channel_url", "kind", "measured", "analysis", "research"],
+  "properties": {
+    "channel_id": {"type": "string"}, "channel_name": {"type": "string"}, "channel_url": {"type": "string"},
+    "kind": {"enum": ["creator", "manufacturer_official", "news_media", "extra", "search_only"]},
+    "measured": {"type": "object", "required": ["subscribers", "videos_listed", "median_views", "max_views", "collected_at"],
+      "properties": {"subscribers": {"type": ["integer", "null"]}, "videos_listed": {"type": "integer"}, "median_views": {"type": ["number", "null"]}, "max_views": {"type": ["integer", "null"]},
+        "top10_mean": {"type": ["number", "null"]}, "typical_duration_s": {"type": ["number", "null"]}, "outlier_rate_3x": {"type": ["number", "null"]}, "collected_at": {"type": "string"}}},
+    "analysis": {"type": "object", "required": ["main_category", "relevance_to_gritty_industry", "_source"],
+      "properties": {"_source": {"type": "string"}, "main_category": {"type": "string"}, "content_formats": {"type": "array"}, "title_patterns": {"type": "array"}, "thumbnail_patterns": {"type": ["array", "string", "null"]},
+        "recent_growth_evidence": {"type": ["string", "null"]}, "relevance_to_gritty_industry": {"type": "string"}, "study_priority": {"enum": ["A", "B", "C", "D"]}}},
+    "strongest_videos": {"type": "array"},
+    "research": {"type": "object", "required": ["collected_at", "source_urls"]}
+  }
+}

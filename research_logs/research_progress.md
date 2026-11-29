@@ -23,3 +23,4 @@ Stage 2: full audit of Gritty Industry (40 videos: metadata, thumbnails, title t
 | 2026-11-29 20:00 | 2-3 | Title taxonomy, group stats, decay curves, thumbnail inspection (contact sheets) | `data/own_video_analytics.json`, `data/channel_profile.json` |
 | 2026-11-29 20:10 | 2-3 | Wrote `reports/channel_diagnosis.md` | Stage 2-3 complete (narration analysis pending transcripts) |
 | 2026-11-29 20:10 | 4 | Search sweep running: 75 queries × 3 filters (none / this year / long+this year) | in progress |
+| 2026-11-29 20:35 | 12 | Wrote schemas/, scripts/validate_json.py (passes), MASTER_RESEARCH_RULES.json draft, scripts/fetch_transcripts.py (for a home machine) | OK |

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "generic research file envelope (used for outlier DB, reverse-engineering, patterns, history, source register)",
+  "type": "object",
+  "required": ["_schema", "generated_at"],
+  "properties": {"_schema": {"type": "string"}, "generated_at": {"type": "string"}},
+  "additionalProperties": true
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "content_opportunities record",
+  "type": "object",
+  "required": ["opportunity_id", "topic", "why_interesting", "evidence", "packaging", "production", "scoring", "research"],
+  "properties": {
+    "opportunity_id": {"type": "string", "pattern": "^OPP-\\d{3}$"},
+    "topic": {"type": "string"}, "cluster": {"type": "string"}, "why_interesting": {"type": "string"},
+    "evidence": {"type": "object", "required": ["audience_demand", "comparable_videos"],
+      "properties": {"audience_demand": {"type": "string"}, "comparable_videos": {"type": "array", "items": {"type": "object", "required": ["video_id", "title", "views"]}},
+        "own_channel_evidence": {"type": ["string", "null"]}, "news_hooks": {"type": "array"}}},
+    "packaging": {"type": "object", "required": ["title_main", "title_alternatives", "thumbnail_direction", "opening_hook"],
+      "properties": {"title_main": {"type": "string"}, "title_alternatives": {"type": "array", "minItems": 2}, "thumbnail_direction": {"type": "string"}, "opening_hook": {"type": "string"}, "storytelling_approach": {"type": "string"}}},
+    "production": {"type": "object", "required": ["footage_availability", "difficulty", "competition_level", "risks"],
+      "properties": {"footage_availability": {"type": "string"}, "footage_sources": {"type": "array"}, "difficulty": {"enum": ["low", "medium", "high"]}, "competition_level": {"enum": ["low", "medium", "high", "saturated"]}, "risks": {"type": "array"}}},
+    "scoring": {"type": "object", "required": ["components", "total", "tier", "confidence"],
+      "properties": {"components": {"type": "object", "required": ["audience_demand_20", "outlier_evidence_15", "relevance_15", "competitive_opportunity_10", "packaging_potential_10", "freshness_10", "feasibility_10", "retention_potential_5", "monetisation_5"]},
+        "total": {"type": "number", "minimum": 0, "maximum": 100}, "tier": {"enum": ["highest_priority", "strong", "experimental", "low_priority"]}, "confidence": {"enum": ["high", "medium", "low"]}, "rationale": {"type": "string"}}},
+    "research": {"type": "object", "required": ["created_at", "source_urls"], "properties": {"created_at": {"type": "string"}, "source_urls": {"type": "array"}}}
+  }
+}

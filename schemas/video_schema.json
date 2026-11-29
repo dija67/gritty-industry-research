@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "video_database record",
+  "type": "object",
+  "required": ["video_id", "url", "title", "channel_name", "channel_id", "performance", "content", "packaging", "research"],
+  "properties": {
+    "video_id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{11}$"},
+    "url": {"type": "string", "format": "uri"},
+    "title": {"type": "string"},
+    "channel_name": {"type": ["string", "null"]},
+    "channel_id": {"type": "string"},
+    "channel_url": {"type": ["string", "null"]},
+    "channel_kind": {"type": "string"},
+    "performance": {"type": "object", "required": ["views", "upload_date", "age_days", "duration_s"],
+      "properties": {"views": {"type": ["integer", "null"]}, "likes": {"type": ["integer", "null"]}, "comments": {"type": ["integer", "null"]},
+        "upload_date": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}, "age_days": {"type": ["integer", "null"]}, "duration_s": {"type": ["number", "null"]},
+        "channel_subscribers_at_collection": {"type": ["integer", "null"]}, "views_per_day": {"type": ["number", "null"]}}},
+    "content": {"type": "object", "required": ["transcript_available"], "properties": {"transcript_available": {"type": "boolean"}}},
+    "packaging": {"type": "object", "required": ["title"]},
+    "research": {"type": "object", "required": ["collected_at", "source", "evidence_quality", "confidence"],
+      "properties": {"collected_at": {"type": "string"}, "evidence_quality": {"type": "string"}, "confidence": {"enum": ["high", "medium", "low"]}, "missing": {"type": "array"}}}
+  }
+}
