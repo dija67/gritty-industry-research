@@ -1,0 +1,46 @@
+{
+ "UC5vZnAW-l2PisHVwc4ZUeBQ": {
+  "name": "Tech In Check",
+  "handle_url": "/@TechInCheck",
+  "kind": "creator",
+  "subscribers": 38900,
+  "videos_listed": 487,
+  "median_views": 3700,
+  "max_views": 530000,
+  "top10_mean": 264700,
+  "collected_at": "2026-11-29T19:56:35Z"
+ },
+ "UC-b5z1biw_Qra-eOfC4kuqQ": {
+  "name": "Miracle Process",
+  "handle_url": "/@miracleprocess",
+  "kind": "creator",
+  "subscribers": 352000,
+  "videos_listed": 173,
+  "median_views": 171000,
+  "max_views": 24000000,
+  "top10_mean": 7640000,
+  "collected_at": "2026-11-29T19:56:38Z"
+ },
+ "UCSYbDFX8dHwaR8l-eC9lkNw": {
+  "name": "Elliot Harrow",
+  "handle_url": "/@elliot-harrow",
+  "kind": "creator",
+  "subscribers": 2560,
+  "videos_listed": 59,
+  "median_views": 7200,
+  "max_views": 158000,
+  "top10_mean": 80400,
+  "collected_at": "2026-11-29T19:56:41Z"
+ },
+ "UCKFjNynYRgDfnSIXzELPqTA": {
+  "name": "Free Documentary - Engineering",
+  "handle_url": "/@FD_Engineering",
+  "kind": "creator",
+  "subscribers": 574000,
+  "videos_listed": 223,
+  "median_views": 142000,
+  "max_views": 7000000,
+  "top10_mean": 3550000,
+  "collected_at": "2026-11-29T19:56:48Z"
+ }
+}

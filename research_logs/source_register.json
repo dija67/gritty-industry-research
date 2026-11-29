@@ -1,33 +1,323 @@
 {
-  "_schema": "research_logs/source_register.json v1 — every external source consulted; entries are appended, never rewritten",
-  "sources": [
-    {
-      "source_id": "SRC-0001",
-      "type": "owner_supplied_analytics",
-      "title": "YouTube Studio Content export, Gritty Industry, 2026-07-20 to 2026-11-27",
-      "location": "input/analytics/Content_2026-07-20_2026-11-27/",
-      "sha256_file": "input/analytics/CHECKSUMS.sha256",
-      "received": "2026-11-29",
-      "evidence_quality": "measured (first-party analytics)",
-      "notes": "Content tab only; Chart data covers top 5 videos; several per-video columns empty"
-    },
-    {
-      "source_id": "SRC-0002",
-      "type": "public_youtube_channel_listing",
-      "title": "Gritty Industry public videos tab",
-      "url": "https://www.youtube.com/@bizupscaling/videos",
-      "collected": "2026-11-29",
-      "location": "data/raw/own_channel_public_listing_2026-11-29.json",
-      "evidence_quality": "measured (public, rounded view counts above 10K)"
-    },
-    {
-      "source_id": "SRC-0003",
-      "type": "public_youtube_video_metadata",
-      "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
-      "url": "https://www.youtube.com/watch?v=2jTOpL00puc",
-      "collected": "2026-11-29",
-      "location": "data/raw/sample_video_metadata_2jTOpL00puc_2026-11-29.json",
-      "evidence_quality": "measured (exact public counts)"
-    }
-  ]
+ "_schema": "research_logs/source_register.json v1 — every external source consulted; entries are appended, never rewritten",
+ "sources": [
+  {
+   "source_id": "SRC-0001",
+   "type": "owner_supplied_analytics",
+   "title": "YouTube Studio Content export, Gritty Industry, 2026-07-20 to 2026-11-27",
+   "location": "input/analytics/Content_2026-07-20_2026-11-27/",
+   "sha256_file": "input/analytics/CHECKSUMS.sha256",
+   "received": "2026-11-29",
+   "evidence_quality": "measured (first-party analytics)",
+   "notes": "Content tab only; Chart data covers top 5 videos; several per-video columns empty"
+  },
+  {
+   "source_id": "SRC-0002",
+   "type": "public_youtube_channel_listing",
+   "title": "Gritty Industry public videos tab",
+   "url": "https://www.youtube.com/@bizupscaling/videos",
+   "collected": "2026-11-29",
+   "location": "data/raw/own_channel_public_listing_2026-11-29.json",
+   "evidence_quality": "measured (public, rounded view counts above 10K)"
+  },
+  {
+   "source_id": "SRC-0003",
+   "type": "public_youtube_video_metadata",
+   "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
+   "url": "https://www.youtube.com/watch?v=2jTOpL00puc",
+   "collected": "2026-11-29",
+   "location": "data/raw/sample_video_metadata_2jTOpL00puc_2026-11-29.json",
+   "evidence_quality": "measured (exact public counts)"
+  },
+  {
+   "source_id": "SRC-0004",
+   "type": "web_article",
+   "url": "https://air.io/en/news-air/how-youtube-treats-ai-in-2026-new-update",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0005",
+   "type": "web_article",
+   "url": "https://bauma-china.com/en/trade-fair/press/press-releases/detail/bauma-china-2026-in-full-swing.html",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0006",
+   "type": "web_article",
+   "url": "https://comprerural.com/china-e-india-ja-desafiam-gigantes-dos-tratores-no-brasil/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0007",
+   "type": "web_article",
+   "url": "https://coverr.co/stock-video-footage/excavator",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0008",
+   "type": "web_article",
+   "url": "https://electrek.co/2026/02/13/xcmg-unveils-worlds-biggest-all-electric-wheel-loader/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0009",
+   "type": "web_article",
+   "url": "https://globalnews.ca/news/12106044/chinese-xcmg-lawsuit-defrauding-equipment/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0010",
+   "type": "web_article",
+   "url": "https://im-mining.com/2026/02/03/xcmg-completes-ultra-class-battery-wheel-loader-dozer-for-fortescue/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0011",
+   "type": "web_article",
+   "url": "https://kr-asia.com/chinese-electric-truck-maker-windrose-rolls-into-us-through-trump-fog/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0012",
+   "type": "web_article",
+   "url": "https://mixkit.co/free-stock-video/backhoe/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0013",
+   "type": "web_article",
+   "url": "https://support.google.com/youtube/answer/2797468",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0014",
+   "type": "web_article",
+   "url": "https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0015",
+   "type": "web_article",
+   "url": "https://technode.global/?p=997832",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0016",
+   "type": "web_article",
+   "url": "https://thedriven.io/2026/02/04/fortescue-to-take-delivery-of-first-massive-battery-electric-trucks-from-china-supplier/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0017",
+   "type": "web_article",
+   "url": "https://thedriven.io/2026/10/20/first-electric-wheel-loaders-dozers-water-carts-and-graders-set-sail-for-fortescue-mines-and-its-real-zero-target/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0018",
+   "type": "web_article",
+   "url": "https://www.aap.com.au/aapreleases/cision20260408ae29565/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0019",
+   "type": "web_article",
+   "url": "https://www.agweb.com/news/machinery/new-machinery/exclusive-how-john-deere-navigating-ag-downturn-equipment-costs-and-",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0020",
+   "type": "web_article",
+   "url": "https://www.automotiveworld.com/news/chinas-windrose-breaks-into-us-electric-heavy-truck-segment/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0021",
+   "type": "web_article",
+   "url": "https://www.caixinglobal.com/2026-05-12/chinas-machinery-giants-hike-excavator-prices-to-offset-rising-costs-102443317.html",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0022",
+   "type": "web_article",
+   "url": "https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0023",
+   "type": "web_article",
+   "url": "https://www.chinadaily.com.cn/a/202106/03/WS60b833caa31024ad0bac3529.html",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0024",
+   "type": "web_article",
+   "url": "https://www.constructionequipment.com/industry-news/news/55371187/john-deere-recalls-nearly-50-workers-as-production-demand-ticks-up",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0025",
+   "type": "web_article",
+   "url": "https://www.constructionworld.in/heavy-construction-equipment/zoomlion-to-showcase-60+-ai-powered-machines-at-bauma-china/100344",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0026",
+   "type": "web_article",
+   "url": "https://www.equipmentworld.com/market-pulse/article/15827092/worlds-largest-construction-equipment-manufacturers-in-2025",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0027",
+   "type": "web_article",
+   "url": "https://www.equipmentworld.com/regulations/article/15838342/us-customs-xcmg-evaded-tariffs-for-imported-scissor-lifts",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0028",
+   "type": "web_article",
+   "url": "https://www.farmersjournal.ie/amp/machinery/news/chinese-agri-machinery-exports-rise-by-29-for-first-quarter-919850",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0029",
+   "type": "web_article",
+   "url": "https://www.freightwaves.com/news/lawmakers-slam-china-controlled-truck-maker-byd-as-threat-to-u-s",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0030",
+   "type": "web_article",
+   "url": "https://www.sanyamerica.com/2026/03/03/20-years/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0031",
+   "type": "web_article",
+   "url": "https://www.schoolbusfleet.com/10178121/california-school-district-partners-with-byd-for-electric-buses",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0032",
+   "type": "web_article",
+   "url": "https://www.scmp.com/economy/china-economy/article/3359726/chinas-excavator-exports-surge-33-first-half-industry-pivots-electric-power",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0033",
+   "type": "web_article",
+   "url": "https://www.theconstructionindex.co.uk/news/view/liugong-and-cat-lose-tariff-appeal",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0034",
+   "type": "web_article",
+   "url": "https://www.truckingdive.com/news/paccar-growth-section-232-tariffs/804761/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0035",
+   "type": "web_article",
+   "url": "https://www.ttnews.com/articles/mexican-truck-output-tariffs",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0036",
+   "type": "web_article",
+   "url": "https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0037",
+   "type": "web_article",
+   "url": "https://www.ustariffrates.com/import/construction-equipment/from/china",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0038",
+   "type": "web_article",
+   "url": "https://www.yicaiglobal.com/news/us-tariffs-to-have-manageable-impact-on-chinas-construction-machinery-exports-report-says",
+   "collected": "2026-11-29",
+   "evidence_quality": "secondary coverage unless primary (manufacturer/press release/regulator)",
+   "notes": "see research_logs/web_research_notes.md"
+  },
+  {
+   "source_id": "SRC-0039",
+   "type": "youtube_search_sweep",
+   "title": "218 YouTube search result pages, 75 queries x 3 filters, categories A-O + owner topics",
+   "location": "data/raw/cache/search/ (raw) ; data/raw/search_aggregate.json",
+   "collected": "2026-11-29",
+   "evidence_quality": "measured (public, approximate view counts)",
+   "notes": "2,098 distinct videos, 1,279 channels surfaced"
+  }
+ ],
+ "generated_at": "2026-11-29T21:00:00Z"
 }
