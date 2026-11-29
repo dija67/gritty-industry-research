@@ -1,0 +1,89 @@
+{
+ "video_id": "oJdm4y80u-g",
+ "url": "https://www.youtube.com/watch?v=oJdm4y80u-g",
+ "title": "What the World\u2019s Largest Electric Truck Charging Site Looks Like - 100 MW",
+ "channel_name": "eTechvolution",
+ "channel_id": "UCNV91hjH4O3BKvj2tH28a1Q",
+ "channel_url": "https://www.youtube.com/channel/UCNV91hjH4O3BKvj2tH28a1Q",
+ "channel_subscribers_at_collection": 1700,
+ "view_count": 89690,
+ "like_count": 1955,
+ "comment_count": 402,
+ "upload_date": "20260611",
+ "duration_s": 1601,
+ "description": "Newsletter: https://www.etechvolution.com/\nConsulting: https://www.etechvolution.com/consulting\nLinkedin: https://www.linkedin.com/in/syed-haseeb-hassan-2736ab11/\n____\n\nI visited the largest electric truck charging site I have ever seen, located in Beichuan, Sichuan, around 150 km north of Chengdu, China.\n\nThe site is planned for 100 MW scale. In stage one, around 51 MW is already installed from 72 Huawei 720 kW power units. I counted 108 charging spots with dual dispensers, meaning 216 plugs, plus 18 megawatt charging positions. Stage two is planned to add 33 more 1.44 MW charging systems, bringing the site close to 100 MW.\n\nIn this video, I show the full site walkaround:\n\n- Huawei's 1.44 MW charging system\n- 72 x 720 kW Huawei power units\n- 108 charging spots\n- 216 plugs\n- 18 megawatt charging positions\n- 600 kW truck charging dispensers\n- 1 MW solar installation\n- Huawei battery storage units\n- electric truck battery sizes from around 281 kWh to 601 kWh\n- the operator/press-release claim of around 700 trucks/day\n- why this works for middle-mile logistics\n\nThe most important lesson for me was not only charging power. It was the operating model.\n\nThese trucks appear to run predictable regional routes, roughly 200 to 300 km, and return to the same charging area. That kind of route predictability changes the business case for electric truck charging.\n\nMy name is Syed Haseeb Hassan. I am an e-mobility consultant and founder of eTechvolution. I write about EV charging infrastructure, automotive strategy, and electric mobility.\n\nChapters:\n00:00 - The largest truck charging site\n00:53 - Location\n02:05 - The 1.44 MW Huawei charger\n03:27 - Power units, solar & BESS details\n05:32 - How the trucks charge in China\n07:01 - Fixed and Swappable battery trucks\n08:05 - Use Case: Middle mile logistics\n10:52 - Explaining the charging plugs\n13:05 - Daily traffic & Max energy delivered/day\n14:37 - Stage two: the road to 100 MW\n16:09 - Verfiying the number of charger (Xiaomi SU7 Ultra)\n18:42 - How the charging rows are laid out\n23:20 - Final thoughts",
+ "tags": [],
+ "categories": [
+  "Autos & Vehicles"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The largest truck charging site",
+   "end_time": 53
+  },
+  {
+   "start_time": 53,
+   "title": "Location",
+   "end_time": 125
+  },
+  {
+   "start_time": 125,
+   "title": "The 1.44 MW Huawei charger",
+   "end_time": 207
+  },
+  {
+   "start_time": 207,
+   "title": "Power units, solar & BESS details",
+   "end_time": 332
+  },
+  {
+   "start_time": 332,
+   "title": "How the trucks charge in China",
+   "end_time": 421
+  },
+  {
+   "start_time": 421,
+   "title": "Fixed and Swappable battery trucks",
+   "end_time": 485
+  },
+  {
+   "start_time": 485,
+   "title": "Use Case: Middle mile logistics",
+   "end_time": 652
+  },
+  {
+   "start_time": 652,
+   "title": "Explaining the charging plugs",
+   "end_time": 785
+  },
+  {
+   "start_time": 785,
+   "title": "Daily traffic & Max energy delivered/day",
+   "end_time": 877
+  },
+  {
+   "start_time": 877,
+   "title": "Stage two: the road to 100 MW",
+   "end_time": 969
+  },
+  {
+   "start_time": 969,
+   "title": "Verfiying the number of charger (Xiaomi SU7 Ultra)",
+   "end_time": 1122
+  },
+  {
+   "start_time": 1122,
+   "title": "How the charging rows are laid out",
+   "end_time": 1400
+  },
+  {
+   "start_time": 1400,
+   "title": "Final thoughts",
+   "end_time": 1601
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/oJdm4y80u-g/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:35:52Z",
+ "source": "yt-dlp mweb player client (public)"
+}

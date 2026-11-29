@@ -1,6 +1,6 @@
 {
  "_schema": "title_patterns v1",
- "generated_at": "2026-11-29T20:13:22Z",
+ "generated_at": "2026-11-29T20:58:03Z",
  "method": "Regex-tagged titles (scripts/mine_title_patterns.py) over 1,694 recent long-form niche videos (search sweep, approximate public views) and the exact-view video database; own-channel medians from Studio export. Medians are descriptive, not causal.",
  "headline_findings": [
   "Structures ranked by recent niche median: i_bought_from_china 86K > china_built_impossible 55K > listicle 46K > worlds_biggest 34K > inside_factory 28K > china_shocks_america 18K > how_china_built 7.4K > x_killer_rival 6.5K > why_china 4.5K > named_us_brand 3.8K > dollar_price 3.2K > cheaper_half 2.9K > question_title 2.6K.",
@@ -30,7 +30,13 @@
      "ge_100k": 26,
      "ge_1m": 16
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 13,
+     "median_views": 793099,
+     "p75_views": 1587975.5,
+     "ge_100k": 13,
+     "ge_1m": 6
+    },
     "own_channel": null
    },
    "example_titles": [
@@ -89,7 +95,13 @@
      "ge_100k": 90,
      "ge_1m": 39
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 57,
+     "median_views": 315904,
+     "p75_views": 1225973.5,
+     "ge_100k": 54,
+     "ge_1m": 15
+    },
     "own_channel": null
    },
    "example_titles": [
@@ -148,7 +160,13 @@
      "ge_100k": 8,
      "ge_1m": 4
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 6,
+     "median_views": 297268.5,
+     "p75_views": 1986706.25,
+     "ge_100k": 6,
+     "ge_1m": 2
+    },
     "own_channel": null
    },
    "example_titles": [
@@ -207,7 +225,13 @@
      "ge_100k": 14,
      "ge_1m": 5
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 14,
+     "median_views": 606709.0,
+     "p75_views": 1071779.25,
+     "ge_100k": 14,
+     "ge_1m": 5
+    },
     "own_channel": {
      "n": 1,
      "median_views": 427
@@ -331,7 +355,13 @@
      "ge_100k": 46,
      "ge_1m": 20
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 24,
+     "median_views": 220652.5,
+     "p75_views": 837079.25,
+     "ge_100k": 22,
+     "ge_1m": 4
+    },
     "own_channel": {
      "n": 1,
      "median_views": 4416
@@ -393,7 +423,13 @@
      "ge_100k": 56,
      "ge_1m": 22
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 28,
+     "median_views": 216869.5,
+     "p75_views": 880574.75,
+     "ge_100k": 24,
+     "ge_1m": 5
+    },
     "own_channel": {
      "n": 1,
      "median_views": 7046
@@ -455,7 +491,13 @@
      "ge_100k": 43,
      "ge_1m": 11
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 32,
+     "median_views": 279539.5,
+     "p75_views": 698197.25,
+     "ge_100k": 30,
+     "ge_1m": 4
+    },
     "own_channel": {
      "n": 3,
      "median_views": 1354
@@ -517,7 +559,13 @@
      "ge_100k": 23,
      "ge_1m": 2
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 23,
+     "median_views": 318429,
+     "p75_views": 567163.0,
+     "ge_100k": 22,
+     "ge_1m": 2
+    },
     "own_channel": {
      "n": 17,
      "median_views": 4665
@@ -579,7 +627,13 @@
      "ge_100k": 14,
      "ge_1m": 7
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 7,
+     "median_views": 191447,
+     "p75_views": 1300404.0,
+     "ge_100k": 7,
+     "ge_1m": 3
+    },
     "own_channel": {
      "n": 1,
      "median_views": 808
@@ -700,7 +754,13 @@
      "ge_100k": 4,
      "ge_1m": 1
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 4,
+     "median_views": 568824.0,
+     "p75_views": 1104883.25,
+     "ge_100k": 4,
+     "ge_1m": 1
+    },
     "own_channel": null
    },
    "example_titles": [
@@ -759,7 +819,13 @@
      "ge_100k": 24,
      "ge_1m": 8
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 17,
+     "median_views": 373937,
+     "p75_views": 732217.0,
+     "ge_100k": 17,
+     "ge_1m": 3
+    },
     "own_channel": {
      "n": 2,
      "median_views": 1573.5
@@ -821,7 +887,13 @@
      "ge_100k": 4,
      "ge_1m": 2
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 3,
+     "median_views": 520083,
+     "p75_views": 1589866,
+     "ge_100k": 3,
+     "ge_1m": 1
+    },
     "own_channel": {
      "n": 1,
      "median_views": 1462
@@ -942,7 +1014,13 @@
      "ge_100k": 6,
      "ge_1m": 1
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 6,
+     "median_views": 329140.0,
+     "p75_views": 5681865.75,
+     "ge_100k": 6,
+     "ge_1m": 1
+    },
     "own_channel": null
    },
    "example_titles": [
@@ -1001,7 +1079,13 @@
      "ge_100k": 13,
      "ge_1m": 5
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 10,
+     "median_views": 511546.0,
+     "p75_views": 1040201.5,
+     "ge_100k": 10,
+     "ge_1m": 4
+    },
     "own_channel": null
    },
    "example_titles": [
@@ -1122,7 +1206,13 @@
      "ge_100k": 6,
      "ge_1m": 2
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 3,
+     "median_views": 911808,
+     "p75_views": 1301375,
+     "ge_100k": 3,
+     "ge_1m": 1
+    },
     "own_channel": {
      "n": 1,
      "median_views": 911
@@ -1184,7 +1274,13 @@
      "ge_100k": 49,
      "ge_1m": 21
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 22,
+     "median_views": 159574.0,
+     "p75_views": 649060.75,
+     "ge_100k": 18,
+     "ge_1m": 3
+    },
     "own_channel": {
      "n": 12,
      "median_views": 4512.0
@@ -1246,7 +1342,13 @@
      "ge_100k": 16,
      "ge_1m": 3
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 14,
+     "median_views": 278715.5,
+     "p75_views": 793692.0,
+     "ge_100k": 14,
+     "ge_1m": 2
+    },
     "own_channel": {
      "n": 3,
      "median_views": 315
@@ -1370,7 +1472,13 @@
      "ge_100k": 16,
      "ge_1m": 3
     },
-    "video_database_recent_1y_exact_views": null,
+    "video_database_recent_1y_exact_views": {
+     "n": 12,
+     "median_views": 275279.0,
+     "p75_views": 354614.5,
+     "ge_100k": 11,
+     "ge_1m": 0
+    },
     "own_channel": null
    },
    "example_titles": [

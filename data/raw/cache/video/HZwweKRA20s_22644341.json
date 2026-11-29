@@ -1,0 +1,49 @@
+{
+ "video_id": "HZwweKRA20s",
+ "url": "https://www.youtube.com/watch?v=HZwweKRA20s",
+ "title": "Building a beautiful new million-dollar home in rural China.",
+ "channel_name": "Quantum Technology",
+ "channel_id": "UCNp2wuLt17XM8zixJ92oujw",
+ "channel_url": "https://www.youtube.com/channel/UCNp2wuLt17XM8zixJ92oujw",
+ "channel_subscribers_at_collection": 149000,
+ "view_count": 133893,
+ "like_count": 1069,
+ "comment_count": 9,
+ "upload_date": "20260407",
+ "duration_s": 4773,
+ "description": "",
+ "tags": [],
+ "categories": [
+  "People & Blogs"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "Introduction to quantum tech",
+   "end_time": 1037
+  },
+  {
+   "start_time": 1037,
+   "title": "Operational phase",
+   "end_time": 2239
+  },
+  {
+   "start_time": 2239,
+   "title": "System transition",
+   "end_time": 2855
+  },
+  {
+   "start_time": 2855,
+   "title": "Thermal monitoring",
+   "end_time": 4252
+  },
+  {
+   "start_time": 4252,
+   "title": "Concluding technical analysis",
+   "end_time": 4773
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/HZwweKRA20s/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:30:15Z",
+ "source": "yt-dlp mweb player client (public)"
+}

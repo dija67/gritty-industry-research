@@ -1781,6 +1781,631 @@
      ]
     ]
    }
+  },
+  "video_db_recent_1y": {
+   "i_bought_from_china": {
+    "n": 6,
+    "median_views": 297268.5,
+    "p75_views": 1986706.25,
+    "ge_100k": 6,
+    "ge_1m": 2,
+    "mechanism": "first-person purchase reveal; outcome withheld",
+    "regex": "\\bI (bought|ordered|imported|got)\\b.*\\b(china|chinese)\\b|\\bfrom china\\b.*\\b(arrived|this arrived)\\b",
+    "examples": [
+     [
+      "I Bought 20 Tons of Mini Excavators from China, and THIS Arrived!",
+      2884196,
+      "Frengen Engineering"
+     ],
+     [
+      "I Bought A MINI Tractor From China And THIS Arrived",
+      1687543,
+      "Laura Farms"
+     ],
+     [
+      "I imported tractors from China!",
+      353447,
+      "Tom's Brook Farm"
+     ],
+     [
+      "I Bought A Chinese Mini Excavator at a Farm Auction",
+      241090,
+      "Craigin Around"
+     ],
+     [
+      "I Bought a 5-Ton Electric Tractor From China. Here's What Showed Up",
+      220027,
+      "EbikeSchool.com"
+     ]
+    ]
+   },
+   "china_built_impossible": {
+    "n": 14,
+    "median_views": 606709.0,
+    "p75_views": 1071779.25,
+    "ge_100k": 14,
+    "ge_1m": 5,
+    "mechanism": "achievement framed as defying belief",
+    "regex": "\\bchina (built|is building|just built)\\b.*\\b(impossible|nobody|no one|can't believe|said was)\\b",
+    "examples": [
+     [
+      "China Built 400 Apartment Buildings on an Island — Nobody Lives Here",
+      2431471,
+      "CN Walking"
+     ],
+     [
+      "How China Built an Impossible Bridge Above the Clouds",
+      1730343,
+      "NextGen Manufacturing"
+     ],
+     [
+      "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+      1268586,
+      "Hidden World Docs"
+     ],
+     [
+      "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+      1006177,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+      1004984,
+      "Military Factory"
+     ]
+    ]
+   },
+   "china_built_x": {
+    "n": 23,
+    "median_views": 318429,
+    "p75_views": 567163.0,
+    "ge_100k": 22,
+    "ge_1m": 2,
+    "mechanism": "China as builder; object is the curiosity",
+    "regex": "^china (built|just built|has built|is building)\\b",
+    "examples": [
+     [
+      "China Built 400 Apartment Buildings on an Island — Nobody Lives Here",
+      2431471,
+      "CN Walking"
+     ],
+     [
+      "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+      1268586,
+      "Hidden World Docs"
+     ],
+     [
+      "China built a city inside a mountain that defies logic EP. 3",
+      904592,
+      "Steven Ndukwu"
+     ],
+     [
+      "China Built a Highway That Disappears Into the Sea Even Americans Can't Believe It's Real",
+      613775,
+      "Hidden World Docs"
+     ],
+     [
+      "China Built an Impossible Luxury Hotel 88 Metres Underground! Here's How",
+      599643,
+      "FactZaara"
+     ]
+    ]
+   },
+   "how_china_built": {
+    "n": 10,
+    "median_views": 511546.0,
+    "p75_views": 1040201.5,
+    "ge_100k": 10,
+    "ge_1m": 4,
+    "mechanism": "process/explanation promise",
+    "regex": "^how china (built|builds|is building|makes|became)",
+    "examples": [
+     [
+      "How China Built an Impossible Bridge Above the Clouds",
+      1730343,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built the World’s Biggest Train Station on Top of a Mountain",
+      1142275,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+      1006177,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+      1004984,
+      "Military Factory"
+     ],
+     [
+      "How China Is Building the Impossible $167B Dams that Triples Three Gorges Power",
+      783505,
+      "NextGen Manufacturing"
+     ]
+    ]
+   },
+   "why_china": {
+    "n": 3,
+    "median_views": 911808,
+    "p75_views": 1301375,
+    "ge_100k": 3,
+    "ge_1m": 1,
+    "mechanism": "causal explanation promise",
+    "regex": "^why china\\b|^why (chinese|is china)\\b",
+    "examples": [
+     [
+      "Why China Generates Too Much Power",
+      1301375,
+      "Bloomberg Originals"
+     ],
+     [
+      "Why China Is Building the World’s First $2 Trillion Megacity",
+      911808,
+      "Bloomberg Originals"
+     ],
+     [
+      "Why Is China’s Bridge Building Technology So Powerful That It Leaves the World Stunned",
+      191447,
+      "China Trends"
+     ]
+    ]
+   },
+   "inside_factory": {
+    "n": 32,
+    "median_views": 279539.5,
+    "p75_views": 698197.25,
+    "ge_100k": 30,
+    "ge_1m": 4,
+    "mechanism": "access to hidden place",
+    "regex": "\\binside\\b.*\\b(factory|factories|plant|megafactory|mega factory|facility)\\b",
+    "examples": [
+     [
+      "Inside a Chinese PC Power Supply Factory How It's Made",
+      3487785,
+      "Miracle Process"
+     ],
+     [
+      "How Millions of Papayas Are Processed | Inside the Factory to Premium Desserts Step by Step",
+      2138565,
+      "AutoLeather Line"
+     ],
+     [
+      "Inside China's Giant Electric Motor Factory",
+      1402945,
+      "Miracle Process"
+     ],
+     [
+      "Inside One of China’s Largest Mini Excavator Factories – How They Do It",
+      1201729,
+      "Frengen Engineering"
+     ],
+     [
+      "Inside the Largest High-Tech Banana Factory: How Banana Leaves and Blossoms Are Processed",
+      972437,
+      "FactoryFlow"
+     ]
+    ]
+   },
+   "named_us_brand": {
+    "n": 22,
+    "median_views": 159574.0,
+    "p75_views": 649060.75,
+    "ge_100k": 18,
+    "ge_1m": 3,
+    "mechanism": "incumbent brand recognition",
+    "regex": "\\b(caterpillar|\\bcat\\b|john deere|deere|cummins|peterbilt|kenworth|mack|freightliner|bobcat|ford|tesla|boeing|gm\\b|chevy|harley)\\b",
+    "examples": [
+     [
+      "Caterpillar Song - Kids Songs and Nursery Rhymes - Songs for Toddlers - Ms Rachel Songs on YouTube",
+      28700800,
+      "Ms Rachel - Toddler Learning Videos"
+     ],
+     [
+      "Finally...Our Tractor Is Modified 😍 | हमारे John Deere का New Look",
+      7606173,
+      "MR. INDIAN HACKER"
+     ],
+     [
+      "Our FIRST Look Inside the NEW 2026 6.7L Cummins… What Did They Change?!",
+      1112909,
+      "Dave's Auto Center"
+     ],
+     [
+      "Inside Caterpillar’s Mega Factories: Manufacturing a Monster",
+      912142,
+      "Pure Engine"
+     ],
+     [
+      "We Installed a 1.3L Diesel Engine from China into a Ford Ranger",
+      897385,
+      "CarsandCameras"
+     ]
+    ]
+   },
+   "china_shocks_america": {
+    "n": 7,
+    "median_views": 191447,
+    "p75_views": 1300404.0,
+    "ge_100k": 7,
+    "ge_1m": 3,
+    "mechanism": "emotional nationalism trigger",
+    "regex": "\\b(shock|shocks|shocked|stunned|terrify|terrified|scared|panic|cooked|doesn't know what's coming|america is)\\b",
+    "examples": [
+     [
+      "I Run a US Factory. What I Just Saw in China Should Terrify You.",
+      2441864,
+      "David Heacock"
+     ],
+     [
+      "China's Factories are NEXT level! (America is cooked)",
+      1300404,
+      "Living in China"
+     ],
+     [
+      "America Doesn't Know What's Coming...China's Robot Factories",
+      1008933,
+      "Living in China"
+     ],
+     [
+      "Why Is China’s Bridge Building Technology So Powerful That It Leaves the World Stunned",
+      191447,
+      "China Trends"
+     ],
+     [
+      "How China Builds Mountain Tunnels Over 22,000 Meters Long That Stunned the World",
+      143260,
+      "The Curious Mind"
+     ]
+    ]
+   },
+   "america_cant_cant_believe": {
+    "n": 4,
+    "median_views": 568824.0,
+    "p75_views": 1104883.25,
+    "ge_100k": 4,
+    "ge_1m": 1,
+    "mechanism": "West-vs-China comparison with implied failure",
+    "regex": "\\b(america|americans|the west|us engineers)\\b.*\\b(can't|cannot|couldn't|refuse|won't|don't)\\b",
+    "examples": [
+     [
+      "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+      1268586,
+      "Hidden World Docs"
+     ],
+     [
+      "China Built a Highway That Disappears Into the Sea Even Americans Can't Believe It's Real",
+      613775,
+      "Hidden World Docs"
+     ],
+     [
+      "China Built the World's Best Ideas So Big Even Americans Can't Believe It",
+      523873,
+      "Hidden World Docs"
+     ],
+     [
+      "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
+      102249,
+      "Elliot Harrow"
+     ]
+    ]
+   },
+   "worlds_biggest": {
+    "n": 28,
+    "median_views": 216869.5,
+    "p75_views": 880574.75,
+    "ge_100k": 24,
+    "ge_1m": 5,
+    "mechanism": "superlative scale",
+    "regex": "\\b(world's|worlds|world’s) (biggest|largest|most powerful|deepest|longest|tallest|first)\\b|\\bbiggest .* (in the world|ever built|of mankind)\\b",
+    "examples": [
+     [
+      "Norway is Building The World's Deepest Mega-Tunnel",
+      2685371,
+      "The B1M"
+     ],
+     [
+      "The BIGGEST INDUSTRIAL MACHINES ever built by mankind — MUST-SEE!",
+      1597686,
+      "Extreme Machines"
+     ],
+     [
+      "World's Biggest Biryani Factory - Complete Production Process | Food Manufacturing",
+      1512561,
+      "Product MFG"
+     ],
+     [
+      "How China Built the World’s Biggest Train Station on Top of a Mountain",
+      1142275,
+      "NextGen Manufacturing"
+     ],
+     [
+      "The Biggest Machines Ever Built Explained",
+      1057093,
+      "Overscaled"
+     ]
+    ]
+   },
+   "number_scale": {
+    "n": 17,
+    "median_views": 373937,
+    "p75_views": 732217.0,
+    "ge_100k": 17,
+    "ge_1m": 3,
+    "mechanism": "concrete number",
+    "regex": "\\b\\d[\\d,\\.]*\\s*(ton|tons|tonne|hp|horsepower|billion|million|meters|metres|km|miles|feet|ft)\\b",
+    "examples": [
+     [
+      "I Bought 20 Tons of Mini Excavators from China, and THIS Arrived!",
+      2884196,
+      "Frengen Engineering"
+     ],
+     [
+      "Inside China’s Controversial $167 Billion Mega-Dam",
+      2269238,
+      "Bloomberg Originals"
+     ],
+     [
+      "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+      1006177,
+      "NextGen Manufacturing"
+     ],
+     [
+      "Heavy SANY spreading crusher run gravel to build a road through the fields of length 30 km",
+      864791,
+      "Machine Activities"
+     ],
+     [
+      "China Built an Impossible Luxury Hotel 88 Metres Underground! Here's How",
+      599643,
+      "FactZaara"
+     ]
+    ]
+   },
+   "dollar_price": {
+    "n": 14,
+    "median_views": 278715.5,
+    "p75_views": 793692.0,
+    "ge_100k": 14,
+    "ge_1m": 2,
+    "mechanism": "price anchor",
+    "regex": "\\$\\s?\\d[\\d,\\.]*\\s*(k|m|billion|million)?\\b",
+    "examples": [
+     [
+      "You Can Buy a $535 Mini Excavator from China...",
+      2392604,
+      "HappilyEverHanks"
+     ],
+     [
+      "Inside China’s Controversial $167 Billion Mega-Dam",
+      2269238,
+      "Bloomberg Originals"
+     ],
+     [
+      "Why China Is Building the World’s First $2 Trillion Megacity",
+      911808,
+      "Bloomberg Originals"
+     ],
+     [
+      "What 5 Years Did to My $2,000 Chinese Electric Truck",
+      754320,
+      "EbikeSchool.com"
+     ],
+     [
+      "Bell Manufacturing: Crafting a $9 Million Twin-Engine Helicopter | FD Engineering",
+      502667,
+      "Free Documentary - Engineering"
+     ]
+    ]
+   },
+   "listicle_top_n": {
+    "n": 24,
+    "median_views": 220652.5,
+    "p75_views": 837079.25,
+    "ge_100k": 22,
+    "ge_1m": 4,
+    "mechanism": "countdown format",
+    "regex": "^(top\\s?\\d+|\\d+ (most|biggest|largest|insane|incredible|amazing|chinese|machines))\\b|\\b\\d+ (most|biggest|largest|machines|factories)\\b",
+    "examples": [
+     [
+      "4 Incredible Chinese Mega Factories You Must See",
+      2827725,
+      "Miracle Process"
+     ],
+     [
+      "TOP 5 Mind-Blowing Recycling & Manufacturing Processes You Won't Believe! | Incredible Process",
+      1954388,
+      "Amazing Business Skills"
+     ],
+     [
+      "TOP 5 Most Powerful Mega Factory Manufacturing And Mass Production Process Videos",
+      1089258,
+      "Manufacturing Insights"
+     ],
+     [
+      "100 Most Dangerous And Biggest Heavy Equipment Machines Working At Another Level ▶7",
+      1075997,
+      "Tech Vibe"
+     ],
+     [
+      "TOP5 Satisfying Mega Factories! Incredible Manufacturing Processes！",
+      940602,
+      "Satisfying Tech"
+     ]
+    ]
+   },
+   "satisfying_process": {
+    "n": 57,
+    "median_views": 315904,
+    "p75_views": 1225973.5,
+    "ge_100k": 54,
+    "ge_1m": 15,
+    "mechanism": "ambient process watching",
+    "regex": "\\b(satisfying|amazing process|manufacturing process|mass production|production process|how it's made|how its made)\\b",
+    "examples": [
+     [
+      "Most Satisfying Factory Machines and Ingenious Tools | Extreme Industrial Technology",
+      10529782,
+      "Modern Tech"
+     ],
+     [
+      "30 Minutes Satisfying Video Working & Exciting Factory Machines, Ingenious Tool, Admirable Worker▶34",
+      6337861,
+      "D.Machinery"
+     ],
+     [
+      "The Most Satisfying Machines and Industrial Processes Ever Filmed",
+      4975405,
+      "Awed"
+     ],
+     [
+      "Amazing Process of Making Millions of Padlocks & key In Factory | Manufacturing process",
+      4351767,
+      "Amazing Making Skills"
+     ],
+     [
+      "30 Minutes Satisfying Video Working & Exciting Factory Machines, Ingenious Tool, Admirable Worker▶27",
+      4314074,
+      "D.Machinery"
+     ]
+    ]
+   },
+   "fails_idiots": {
+    "n": 13,
+    "median_views": 793099,
+    "p75_views": 1587975.5,
+    "ge_100k": 13,
+    "ge_1m": 6,
+    "mechanism": "disaster/schadenfreude",
+    "regex": "\\b(fails?|idiots?|dangerous|crash|crashes)\\b",
+    "examples": [
+     [
+      "We Found PAW PATROL and BLAZE Monster Trucks Abandoned After SHOCKING Crash!",
+      3210693,
+      "SLAV's ADVENTURES"
+     ],
+     [
+      "Idiots with Fast Trucks: Heavy Equipment Fails | Extreme Oversized Truck Transport #25",
+      2057713,
+      "Industrial Nexus"
+     ],
+     [
+      "We Found BLAZE Truck Abandoned After SHOCKING Crash! Monster Machines in DANGER!",
+      1802859,
+      "SLAV's ADVENTURES"
+     ],
+     [
+      "Heavy Equipment Fails That Hit Different",
+      1373092,
+      "#Mind Warehouse"
+     ],
+     [
+      "Worst Tractor Drivers | Farm Machinery Fails Caught on Camera",
+      1233121,
+      "#Mind Warehouse"
+     ]
+    ]
+   },
+   "secret_truth_real_reason": {
+    "n": 6,
+    "median_views": 329140.0,
+    "p75_views": 5681865.75,
+    "ge_100k": 6,
+    "ge_1m": 1,
+    "mechanism": "revelation promise",
+    "regex": "\\b(secret|truth|real reason|dark side|what they don't|nobody talks|hidden)\\b",
+    "examples": [
+     [
+      "The Dark Side of China’s Perfect Cars",
+      21246438,
+      "Mrwhosetheboss"
+     ],
+     [
+      "I went to 7 Chinese factories in 7 days to see the truth",
+      493675,
+      "EbikeSchool.com"
+     ],
+     [
+      "The Shocking Truth Behind Chinese Equipment",
+      365318,
+      "Stanley \"Dirt Monkey\" Genadek"
+     ],
+     [
+      "18 Secret Machines from China Almost Nobody Is Using to Make Money (Huge Opportunity)",
+      292962,
+      "Garage Profits"
+     ],
+     [
+      "The Real Reason China Can Sell a $4,000 Excavator",
+      229743,
+      "JEFFSCAVATOR"
+     ]
+    ]
+   },
+   "question_title": {
+    "n": 12,
+    "median_views": 275279.0,
+    "p75_views": 354614.5,
+    "ge_100k": 11,
+    "ge_1m": 0,
+    "mechanism": "open question",
+    "regex": "\\?\\s*$",
+    "examples": [
+     [
+      "Testing a REAL Solid-State Battery - Finally Here?",
+      430777,
+      "Two Bit da Vinci"
+     ],
+     [
+      "Is China becoming the next Japan after all?",
+      423037,
+      "Money & Macro"
+     ],
+     [
+      "2 Years, 2 Chinese Mini Excavators: Was it a Huge Mistake?",
+      355603,
+      "Mike festiva"
+     ],
+     [
+      "El Bulldozer Chino Más Grande Del Mundo. ¿De Qué Es Capaz Este Monstruo?",
+      351649,
+      "Mastodonte"
+     ],
+     [
+      "China Built A Fake London… What’s Inside?",
+      320263,
+      "Nahana"
+     ]
+    ]
+   },
+   "could_replace_end_of": {
+    "n": 3,
+    "median_views": 520083,
+    "p75_views": 1589866,
+    "ge_100k": 3,
+    "ge_1m": 1,
+    "mechanism": "obsolescence threat",
+    "regex": "\\b(could replace|will replace|replacing|end of|is done|is over|obsolete|useless)\\b",
+    "examples": [
+     [
+      "China's New TV Technology Could Make Traditional Televisions Obsolete",
+      1589866,
+      "Prime Insights"
+     ],
+     [
+      "China's New TV Technology Could Make Traditional Televisions Obsolete",
+      520083,
+      "The China Reporter"
+     ],
+     [
+      "End of the SUMMER Back to the Grind! | How It's Made | Science Channel",
+      178495,
+      "Science Channel"
+     ]
+    ]
+   }
   }
  }
 }

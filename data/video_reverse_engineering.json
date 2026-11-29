@@ -1,0 +1,3809 @@
+{
+ "_schema": "video_reverse_engineering v1",
+ "generated_at": "2026-11-29T20:57:25Z",
+ "count": 90,
+ "note": "inspection_level states exactly what was examined; no video was watched end-to-end; transcripts pending (research_logs/limitations.md)",
+ "videos": [
+  {
+   "video_id": "7wLhJ7q7By4",
+   "url": "https://www.youtube.com/watch?v=7wLhJ7q7By4",
+   "title": "CHINESE MEGASTRUCTURES | Wonders of Engineering",
+   "channel_name": "Lifeder",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 19722587,
+    "upload_date": "2026-10-25",
+    "duration_s": 8215,
+    "views_to_channel_median": 17.93,
+    "views_to_subs": 26.44,
+    "outlier_score": 100.0,
+    "likes": 61482,
+    "comments": 2300,
+    "like_rate_per_1k": 3.12
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "A documentary exploring China's most extraordinary megastructures and engineering marvels.",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/7wLhJ7q7By4.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "qTgOK9NrYjg",
+   "url": "https://www.youtube.com/watch?v=qTgOK9NrYjg",
+   "title": "China's New TV Technology Could Make Traditional Televisions Obsolete",
+   "channel_name": "Prime Insights",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1589866,
+    "upload_date": "2026-11-26",
+    "duration_s": 1621,
+    "views_to_channel_median": 51.29,
+    "views_to_subs": 14.2,
+    "outlier_score": 99.9,
+    "likes": 11945,
+    "comments": 204,
+    "like_rate_per_1k": 7.51
+   },
+   "title_pattern_tags": [
+    "could_replace_end_of"
+   ],
+   "description_first_line": "In Guangzhou, southern China, TCL has built a roughly $4.1 billion (29.5 billion yuan) factory designed to print OLED screens with inkjet printing instead of the vacuum evaporation method that has defined premium televisions for over a decade. The plant, announced in September 2025 with partners own",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/qTgOK9NrYjg.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "HS51IziSUwY",
+   "url": "https://www.youtube.com/watch?v=HS51IziSUwY",
+   "title": "WOW!! 😱 EXTREME LAND FILLING SUCCESS! KOMATSU Bulldozer & Heavy Dump Truck Complete Massive Project",
+   "channel_name": "Machines TV",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 3203275,
+    "upload_date": "2026-10-31",
+    "duration_s": 9466,
+    "views_to_channel_median": 460.9,
+    "views_to_subs": 8.7,
+    "outlier_score": 99.8,
+    "likes": 929,
+    "comments": 7,
+    "like_rate_per_1k": 0.29
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "#Machines_TV",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/HS51IziSUwY.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "vU8Xr4NVeww",
+   "url": "https://www.youtube.com/watch?v=vU8Xr4NVeww",
+   "title": "Inside a Chinese PC Power Supply Factory How It's Made",
+   "channel_name": "Miracle Process",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 3487785,
+    "upload_date": "2026-10-13",
+    "duration_s": 1269,
+    "views_to_channel_median": 20.4,
+    "views_to_subs": 9.91,
+    "outlier_score": 99.6,
+    "likes": 13800,
+    "comments": 1200,
+    "like_rate_per_1k": 3.96
+   },
+   "title_pattern_tags": [
+    "inside_factory",
+    "satisfying_process"
+   ],
+   "description_first_line": "00:00 Highlights                                   ",
+   "chapters": [
+    "Highlights",
+    "Stamping PC Power Supply Casing",
+    "SMT Manufacturing & Power Supply Assembly"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/vU8Xr4NVeww.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "hk3S71ViRJo",
+   "url": "https://www.youtube.com/watch?v=hk3S71ViRJo",
+   "title": "4 Incredible Chinese Mega Factories You Must See",
+   "channel_name": "Miracle Process",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 2827725,
+    "upload_date": "2026-08-21",
+    "duration_s": 5138,
+    "views_to_channel_median": 16.54,
+    "views_to_subs": 8.03,
+    "outlier_score": 96.2,
+    "likes": 13003,
+    "comments": 545,
+    "like_rate_per_1k": 4.6
+   },
+   "title_pattern_tags": [
+    "listicle_top_n"
+   ],
+   "description_first_line": "00:00        Manufacturing  Hub Motor   ",
+   "chapters": [
+    "Manufacturing Hub Motor",
+    "Manufacturing Electric Tricycle",
+    "Manufacturing Precast Concrete Components",
+    "Manufacturing Mini Twin Tub Washing Machines"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/hk3S71ViRJo.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "MhABdAVExhA",
+   "url": "https://www.youtube.com/watch?v=MhABdAVExhA",
+   "title": "I Bought 20 Tons of Mini Excavators from China, and THIS Arrived!",
+   "channel_name": "Frengen Engineering",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 2884196,
+    "upload_date": "2026-08-08",
+    "duration_s": 1930,
+    "views_to_channel_median": 72.1,
+    "views_to_subs": 28.84,
+    "outlier_score": 96.0,
+    "likes": 21797,
+    "comments": 1200,
+    "like_rate_per_1k": 7.56
+   },
+   "title_pattern_tags": [
+    "i_bought_from_china",
+    "number_scale"
+   ],
+   "description_first_line": "The big day finally arrived.",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/MhABdAVExhA.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "5iFsRHIfTUQ",
+   "url": "https://www.youtube.com/watch?v=5iFsRHIfTUQ",
+   "title": "China's New Humanoid Robot Is Shocking The Entire World!",
+   "channel_name": "Prime Insights",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 556832,
+    "upload_date": "2026-11-24",
+    "duration_s": 1743,
+    "views_to_channel_median": 17.96,
+    "views_to_subs": 4.97,
+    "outlier_score": 95.9,
+    "likes": 5730,
+    "comments": 97,
+    "like_rate_per_1k": 10.29
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "China is rolling out new humanoid robots at a pace the rest of the world can barely keep up with, and ten of them are genuinely shocking. From a robot traffic officer in Hangzhou called the Supcon T2 that has already handed out more than 170,000 warnings on real city streets, to EngineAI's T800 figh",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/5iFsRHIfTUQ.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "31DGbn2w7zo",
+   "url": "https://www.youtube.com/watch?v=31DGbn2w7zo",
+   "title": "China's New TV Technology Could Make Traditional Televisions Obsolete",
+   "channel_name": "The China Reporter",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 520083,
+    "upload_date": "2026-11-19",
+    "duration_s": 1313,
+    "views_to_channel_median": 107.23,
+    "views_to_subs": 21.31,
+    "outlier_score": 95.2,
+    "likes": 5476,
+    "comments": 166,
+    "like_rate_per_1k": 10.53
+   },
+   "title_pattern_tags": [
+    "could_replace_end_of"
+   ],
+   "description_first_line": "China is pushing television technology to a whole new level, and the latest innovations could completely change how we watch our favorite shows, movies, and entertainment. From next-generation displays and incredibly sharp picture quality to advanced screen technology and smarter features, Chinese m",
+   "chapters": [
+    "The promise of printed OLED",
+    "The dominance of evaporation",
+    "The limitations of the mask",
+    "TCL's inkjet printing bet",
+    "Lessons from Japan's failure",
+    "Scaling the technology",
+    "Real-world products",
+    "Advantages of inkjet printing",
+    "Industry reaction and moves",
+    "Remaining challenges",
+    "The future of display manufacturing"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/31DGbn2w7zo.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "y7GFrNHSZ4E",
+   "url": "https://www.youtube.com/watch?v=y7GFrNHSZ4E",
+   "title": "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+   "channel_name": "Hidden World Docs",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1268586,
+    "upload_date": "2026-07-18",
+    "duration_s": 1867,
+    "views_to_channel_median": 874.89,
+    "views_to_subs": 38.44,
+    "outlier_score": 95.1,
+    "likes": 11109,
+    "comments": 1100,
+    "like_rate_per_1k": 8.76
+   },
+   "title_pattern_tags": [
+    "china_built_impossible",
+    "china_built_x",
+    "america_cant_cant_believe"
+   ],
+   "description_first_line": "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real 🌍",
+   "chapters": [
+    "The extreme engineering feat",
+    "Overcoming the delta's défis",
+    "Bridge becomes a tunnel",
+    "Artificial island construction",
+    "Survival and design standards",
+    "The human and material scale",
+    "Comparing global infrastructure",
+    "The economic impact",
+    "Addressing the controversy",
+    "Ranking among world giants",
+    "The unseen manual labor",
+    "A road that never ends"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/y7GFrNHSZ4E.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "gvo1jA-buxc",
+   "url": "https://www.youtube.com/watch?v=gvo1jA-buxc",
+   "title": "Idiots with Fast Trucks: Heavy Equipment Fails | Extreme Oversized Truck Transport #16",
+   "channel_name": "Industrial Nexus",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 497116,
+    "upload_date": "2026-10-10",
+    "duration_s": 8313,
+    "views_to_channel_median": 26.16,
+    "views_to_subs": 17.5,
+    "outlier_score": 93.7,
+    "likes": 2209,
+    "comments": 8,
+    "like_rate_per_1k": 4.44
+   },
+   "title_pattern_tags": [
+    "fails_idiots"
+   ],
+   "description_first_line": "One bad decision. One second too fast. Steel and gravity never forgive.",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/gvo1jA-buxc.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "lxDNrvxNWe8",
+   "url": "https://www.youtube.com/watch?v=lxDNrvxNWe8",
+   "title": "WOW!! Amazingly Excavator Clearing Forest Hit Big Snake, Excavator KOBELCO Clearing Land",
+   "channel_name": "Machines TV",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 12085783,
+    "upload_date": "2026-03-05",
+    "duration_s": 4271,
+    "views_to_channel_median": 1738.96,
+    "views_to_subs": 32.84,
+    "outlier_score": 93.4,
+    "likes": 7253,
+    "comments": 143,
+    "like_rate_per_1k": 0.6
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "#Machines_TV",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/lxDNrvxNWe8.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "X75zy6j-p4w",
+   "url": "https://www.youtube.com/watch?v=X75zy6j-p4w",
+   "title": "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+   "channel_name": "NextGen Manufacturing",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1006177,
+    "upload_date": "2026-10-27",
+    "duration_s": 914,
+    "views_to_channel_median": 5.64,
+    "views_to_subs": 5.72,
+    "outlier_score": 91.8,
+    "likes": 3920,
+    "comments": 265,
+    "like_rate_per_1k": 3.9
+   },
+   "title_pattern_tags": [
+    "china_built_impossible",
+    "how_china_built",
+    "number_scale"
+   ],
+   "description_first_line": "The InterContinental Shanghai Wonderland (Shimao Wonderland) is a 5-star quarry hotel in Shanghai, China, 88 metres down an abandoned quarry, with 2 floors underwater in a 10-metre aquarium. Here's how engineers built it with no building codes, a 23-degree leaning steel frame, and 12,777 bolts holdi",
+   "chapters": [
+    "How Do You Build a Hotel Inside a Hole?",
+    "Stitching a Crumbling Cliff Safe",
+    "Pouring Concrete 88 Metres Down",
+    "The 23-Degree Leaning Steel Frame",
+    "Inside the Glass Waterfall Atrium",
+    "Inside the Underwater Suites - Fish Outside the Window"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/X75zy6j-p4w.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "xmoce97yH88",
+   "url": "https://www.youtube.com/watch?v=xmoce97yH88",
+   "title": "Idiots with Fast Trucks: Heavy Equipment Fails | Extreme Oversized Truck Transport #25",
+   "channel_name": "Industrial Nexus",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 2057713,
+    "upload_date": "2026-02-16",
+    "duration_s": 1848,
+    "views_to_channel_median": 108.3,
+    "views_to_subs": 72.45,
+    "outlier_score": 91.7,
+    "likes": 9428,
+    "comments": 99,
+    "like_rate_per_1k": 4.58
+   },
+   "title_pattern_tags": [
+    "fails_idiots"
+   ],
+   "description_first_line": "One bad decision. One second too fast. Steel and gravity never forgive.",
+   "chapters": [
+    "Road incidents and hazards",
+    "Heavy machinery operation",
+    "Industrial transport logistics",
+    "Tractor and truck feats",
+    "Nature vs machinery",
+    "Recovering heavy loads",
+    "Convoys and engineering",
+    "Amphibious and off-road",
+    "Team coordination",
+    "Demolition and aftermath"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/xmoce97yH88.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "OojAbcSArJU",
+   "url": "https://www.youtube.com/watch?v=OojAbcSArJU",
+   "title": "How China Built an Impossible Bridge Above the Clouds",
+   "channel_name": "NextGen Manufacturing",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1730343,
+    "upload_date": "2026-04-07",
+    "duration_s": 846,
+    "views_to_channel_median": 9.69,
+    "views_to_subs": 9.83,
+    "outlier_score": 91.3,
+    "likes": 10088,
+    "comments": 561,
+    "like_rate_per_1k": 5.83
+   },
+   "title_pattern_tags": [
+    "china_built_impossible",
+    "how_china_built"
+   ],
+   "description_first_line": "China built a highway so high the cars pass through the clouds. The Beipanjiang Bridge sits 565 metres above the canyon floor — deeper than the Empire State Building is tall — and until 2025, it was the highest bridge on Earth.",
+   "chapters": [
+    "The impossible bridge",
+    "Design and site challenges",
+    "Foundation and tower work",
+    "The cable system",
+    "Deck construction",
+    "Testing and validation",
+    "Grand opening"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/OojAbcSArJU.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "iVjEOVhxE1Q",
+   "url": "https://www.youtube.com/watch?v=iVjEOVhxE1Q",
+   "title": "The BIGGEST INDUSTRIAL MACHINES ever built by mankind — MUST-SEE!",
+   "channel_name": "Extreme Machines",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1597686,
+    "upload_date": "2026-01-16",
+    "duration_s": 1365,
+    "views_to_channel_median": 50.72,
+    "views_to_subs": 23.43,
+    "outlier_score": 91.0,
+    "likes": 14133,
+    "comments": 285,
+    "like_rate_per_1k": 8.85
+   },
+   "title_pattern_tags": [
+    "worlds_biggest"
+   ],
+   "description_first_line": "Welcome to Extreme Machines!",
+   "chapters": [
+    "Introduction to giants",
+    "Kress coal haulers",
+    "Komatsu D575A dozer",
+    "Caterpillar 797F truck",
+    "Belaz 75710 colossus",
+    "Hitachi EX8000-6 excavator",
+    "Bucyrus 495HR shovel",
+    "Komatsu P&H 4800 XPC",
+    "Bertha tunnel machine",
+    "Big Musky dragline",
+    "Bagger 293 excavator"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/iVjEOVhxE1Q.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "-0j6EVvAzHg",
+   "url": "https://www.youtube.com/watch?v=-0j6EVvAzHg",
+   "title": "China Built a Highway That Disappears Into the Sea Even Americans Can't Believe It's Real",
+   "channel_name": "Hidden World Docs",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 613775,
+    "upload_date": "2026-07-31",
+    "duration_s": 2032,
+    "views_to_channel_median": 423.29,
+    "views_to_subs": 18.6,
+    "outlier_score": 90.9,
+    "likes": 4821,
+    "comments": 605,
+    "like_rate_per_1k": 7.85
+   },
+   "title_pattern_tags": [
+    "china_built_impossible",
+    "china_built_x",
+    "america_cant_cant_believe"
+   ],
+   "description_first_line": "🌊 Somewhere in the middle of the South China Sea, a six-lane highway runs out of land — and then it goes under.",
+   "chapters": [
+    "The impossible crossing",
+    "Engineering the unsolvable",
+    "Navigating the delta",
+    "Precedent and innovation",
+    "Creating islands from scratch",
+    "The submerged tunnel",
+    "Scale and longevity",
+    "Political and logistics",
+    "Impact and reality"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/-0j6EVvAzHg.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "TVEPni8WJOg",
+   "url": "https://www.youtube.com/watch?v=TVEPni8WJOg",
+   "title": "Inside China's Giant Electric Motor Factory",
+   "channel_name": "Miracle Process",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1402945,
+    "upload_date": "2026-07-07",
+    "duration_s": 1121,
+    "views_to_channel_median": 8.2,
+    "views_to_subs": 3.99,
+    "outlier_score": 90.6,
+    "likes": 5264,
+    "comments": 237,
+    "like_rate_per_1k": 3.75
+   },
+   "title_pattern_tags": [
+    "inside_factory"
+   ],
+   "description_first_line": "00:00 Highlights                                   ",
+   "chapters": [
+    "Highlights",
+    "Stamping, Coil Inserting, Impregnation",
+    "Machining & Motor Final Assembly"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/TVEPni8WJOg.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "HZ3qElALX-E",
+   "url": "https://www.youtube.com/watch?v=HZ3qElALX-E",
+   "title": "Heavy Machinery At Another Level | Extreme Logging Operations",
+   "channel_name": "Tech Vibe",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 1109924,
+    "upload_date": "2026-02-26",
+    "duration_s": 4059,
+    "views_to_channel_median": 11.87,
+    "views_to_subs": 21.51,
+    "outlier_score": 90.4,
+    "likes": 19183,
+    "comments": 2700,
+    "like_rate_per_1k": 17.28
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Step into the world of extreme logging operations, where heavy machinery operates at another level.",
+   "chapters": [
+    "biggest heavy equipment machines",
+    "logging machines",
+    "giant heavy equipment",
+    "construction machines",
+    "amazing equipment"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/HZ3qElALX-E.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "_HuxxJmgwl0",
+   "url": "https://www.youtube.com/watch?v=_HuxxJmgwl0",
+   "title": "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+   "channel_name": "Military Factory",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 1004984,
+    "upload_date": "2026-03-09",
+    "duration_s": 1120,
+    "views_to_channel_median": 41.87,
+    "views_to_subs": 15.27,
+    "outlier_score": 90.2,
+    "likes": 4791,
+    "comments": 117,
+    "like_rate_per_1k": 4.77
+   },
+   "title_pattern_tags": [
+    "china_built_impossible",
+    "how_china_built"
+   ],
+   "description_first_line": "⛰️ Building a highway on flat land is difficult.Building one along vertical cliffs seems impossible.",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/_HuxxJmgwl0.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "uzPrIa75Ga4",
+   "url": "https://www.youtube.com/watch?v=uzPrIa75Ga4",
+   "title": "Inside One of China’s Largest Mini Excavator Factories – How They Do It",
+   "channel_name": "Frengen Engineering",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1201729,
+    "upload_date": "2026-01-02",
+    "duration_s": 1802,
+    "views_to_channel_median": 30.04,
+    "views_to_subs": 12.02,
+    "outlier_score": 90.0,
+    "likes": 27839,
+    "comments": 2500,
+    "like_rate_per_1k": 23.17
+   },
+   "title_pattern_tags": [
+    "inside_factory"
+   ],
+   "description_first_line": "This was not a sponsored video. However, I was invited by the manufacturer and the trip was provided free of charge. Making a video was entirely my own decision — in fact, I asked if I could film and share the experience.",
+   "chapters": [
+    "How I Ended Up in This Situation",
+    "Traveling to China",
+    "Our Big Surprise",
+    "The Metal Cutting Factory",
+    "The Metal Fabrication Factory",
+    "The New Giga Factory",
+    "The Assembly Factory",
+    "Engines",
+    "My Biggest Question",
+    "Testing & Quality Control",
+    "The Undercarriage",
+    "The Rubber Tracks",
+    "“Everything Is Made in China” & 500 kg Power Lift",
+    "Driving a Mini Skid Steer",
+    "Attachments",
+    "Pricing",
+    "Dealers & FrengenMaskin.com",
+    "Some Thoughts & a Xiaomi Car",
+    "A Big Thank You & Michael’s Office",
+    "Other Interesting Projects",
+    "A $1,300 Fail"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/uzPrIa75Ga4.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "G3PRr4v9s4U",
+   "url": "https://www.youtube.com/watch?v=G3PRr4v9s4U",
+   "title": "100 Most Dangerous And Biggest Heavy Equipment Machines Working At Another Level ▶7",
+   "channel_name": "Tech Vibe",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 1075997,
+    "upload_date": "2025-12-28",
+    "duration_s": 2640,
+    "views_to_channel_median": 11.51,
+    "views_to_subs": 20.85,
+    "outlier_score": 89.7,
+    "likes": 25198,
+    "comments": 3100,
+    "like_rate_per_1k": 23.42
+   },
+   "title_pattern_tags": [
+    "listicle_top_n",
+    "fails_idiots"
+   ],
+   "description_first_line": "Prepare for an explosive showcase of raw power, extreme danger, and giant-scale engineering.",
+   "chapters": [
+    "biggest heavy equipment machines",
+    "giant excavator",
+    "powerful machines",
+    "amazing equipment",
+    "mighty machines"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/G3PRr4v9s4U.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "4JLHUHkOC5s",
+   "url": "https://www.youtube.com/watch?v=4JLHUHkOC5s",
+   "title": "How Elon Musk is Building the World’s Most Impossible Chip Factory",
+   "channel_name": "NextGen Manufacturing",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 933284,
+    "upload_date": "2026-09-11",
+    "duration_s": 1012,
+    "views_to_channel_median": 5.23,
+    "views_to_subs": 5.3,
+    "outlier_score": 89.6,
+    "likes": 6696,
+    "comments": 650,
+    "like_rate_per_1k": 7.17
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Terafab construction: how SpaceX, Tesla, and Intel are building the world's largest chip factory on 6,000 acres of dead Texas coal plant — $119 billion, 100 million square feet, 1.4 nanometre chips.",
+   "chapters": [
+    "The $119B Terafab Vision",
+    "Demolition & Soil Decontamination",
+    "Bedrock Anchoring: 50,000 Concrete Piles",
+    "The One-Mile Steel Skeleton & Subfab",
+    "Engineering an ISO Class 1 Cleanroom",
+    "The 5-Gigawatt Off-Grid Power Plant",
+    "Producing Ultra-Pure Water at Scale",
+    "Installing the $400M ASML EUV Machines",
+    "600-Step Atomic Chip Fabrication",
+    "Autonomous Wafer Routing & Facility AI"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/4JLHUHkOC5s.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "vyrp03YGrdA",
+   "url": "https://www.youtube.com/watch?v=vyrp03YGrdA",
+   "title": "China’s Mega Machines Are Redefining Modern Engineering",
+   "channel_name": "History Expoxed",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 852000,
+    "upload_date": "2026-04-25",
+    "duration_s": 652,
+    "views_to_channel_median": 39.63,
+    "views_to_subs": 6.98,
+    "outlier_score": 89.3,
+    "likes": 10610,
+    "comments": 222,
+    "like_rate_per_1k": 12.45
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "China’s Mega Machines Are Redefining Modern Engineering",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/vyrp03YGrdA.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "e0gzOU6O-jI",
+   "url": "https://www.youtube.com/watch?v=e0gzOU6O-jI",
+   "title": "CHINESE FUTURISTIC ENGINEERING: The most amazing wonders",
+   "channel_name": "Lifeder",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 11178474,
+    "upload_date": "2025-10-31",
+    "duration_s": 4223,
+    "views_to_channel_median": 10.16,
+    "views_to_subs": 14.98,
+    "outlier_score": 89.2,
+    "likes": 63994,
+    "comments": 5000,
+    "like_rate_per_1k": 5.72
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Chinese futuristic megastructures that seem ahead of their time.",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/e0gzOU6O-jI.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "mJ8kgZoNGjg",
+   "url": "https://www.youtube.com/watch?v=mJ8kgZoNGjg",
+   "title": "I Bought a Mini Excavator From China and THIS Arrived!",
+   "channel_name": "Frengen Engineering",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 5613948,
+    "upload_date": "2025-10-24",
+    "duration_s": 1052,
+    "views_to_channel_median": 140.35,
+    "views_to_subs": 56.14,
+    "outlier_score": 88.6,
+    "likes": 58824,
+    "comments": 5000,
+    "like_rate_per_1k": 10.48
+   },
+   "title_pattern_tags": [
+    "i_bought_from_china"
+   ],
+   "description_first_line": "This video absolutely took off ! Onething led to another.",
+   "chapters": [
+    "The big day!",
+    "List of requirements",
+    "Unboxing mini excavator",
+    "Engine check and startup",
+    "First test",
+    "Attaching bucket",
+    "Actual work",
+    "Fuel consumption",
+    "Reolink install",
+    "CyberPlow and demolition",
+    "Testing pallet forks"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/mJ8kgZoNGjg.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "YSyyHL2WQlI",
+   "url": "https://www.youtube.com/watch?v=YSyyHL2WQlI",
+   "title": "China Built the World's Best Ideas So Big Even Americans Can't Believe It",
+   "channel_name": "Hidden World Docs",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 523873,
+    "upload_date": "2026-06-13",
+    "duration_s": 2097,
+    "views_to_channel_median": 361.29,
+    "views_to_subs": 15.87,
+    "outlier_score": 88.5,
+    "likes": 8766,
+    "comments": 738,
+    "like_rate_per_1k": 16.73
+   },
+   "title_pattern_tags": [
+    "china_built_impossible",
+    "china_built_x",
+    "america_cant_cant_believe"
+   ],
+   "description_first_line": "China Took the World's Best Ideas and Built Them So Big Even Americans Can't Believe It",
+   "chapters": [
+    "The philosophy of scale",
+    "High-speed rail transformation",
+    "Engineering records and tourism",
+    "The skyscraper revolution",
+    "Port infrastructure dominance",
+    "Scaling the solar industry",
+    "Electric vehicle leadership",
+    "5G network deployment",
+    "Tunneling at massive scale",
+    "Hydroelectric power mastery",
+    "Mastery of global innovation"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/YSyyHL2WQlI.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "RIk2X0GPnqI",
+   "url": "https://www.youtube.com/watch?v=RIk2X0GPnqI",
+   "title": "Inside the Chinese Factory The Fascinating Mass Production Journey of Gasoline Powered Chainsaws",
+   "channel_name": "Miracle Process",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 8238910,
+    "upload_date": "2024-12-05",
+    "duration_s": 1118,
+    "views_to_channel_median": 48.18,
+    "views_to_subs": 23.41,
+    "outlier_score": 88.4,
+    "likes": 35936,
+    "comments": 2500,
+    "like_rate_per_1k": 4.36
+   },
+   "title_pattern_tags": [
+    "inside_factory",
+    "satisfying_process"
+   ],
+   "description_first_line": "00:00 Highlights                                   ",
+   "chapters": [
+    "Highlights",
+    "Aluminum Die Casting & Precision Machining",
+    "Pre-assembled Chainsaw Engines",
+    "Assembling Chainsaw Engines",
+    "Testing Chainsaw Performance"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/RIk2X0GPnqI.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "nRLqld_jD_g",
+   "url": "https://www.youtube.com/watch?v=nRLqld_jD_g",
+   "title": "3D-Printed Houses Are Already Failing",
+   "channel_name": "Megaprojects",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 3389909,
+    "upload_date": "2026-07-13",
+    "duration_s": 1700,
+    "views_to_channel_median": 10.97,
+    "views_to_subs": 2.09,
+    "outlier_score": 88.3,
+    "likes": 58238,
+    "comments": 9000,
+    "like_rate_per_1k": 17.18
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Can 3D-printed homes solve the housing crisis—or are they overhyped? Discover why groundbreaking projects failed, the engineering challenges, regulatory roadblocks, and what’s really holding this technology back.",
+   "chapters": [
+    "The promise of 3D printing",
+    "How 3D construction works",
+    "Technical and design hurdles",
+    "Structural and regulatory risks",
+    "Bureaucracy and skepticism",
+    "The Cairo, Illinois project",
+    "Management and funding failures",
+    "Dubious business operations",
+    "Political entanglements",
+    "The aftermath of the failure",
+    "Future of 3D printed homes"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/nRLqld_jD_g.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "6I6D3TT5Vmk",
+   "url": "https://www.youtube.com/watch?v=6I6D3TT5Vmk",
+   "title": "Caterpillar Manufacturing: Inside the Factories Building Behemoths | FD Engineering",
+   "channel_name": "Free Documentary - Engineering",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 6065224,
+    "upload_date": "2024-12-06",
+    "duration_s": 2992,
+    "views_to_channel_median": 42.71,
+    "views_to_subs": 10.57,
+    "outlier_score": 88.0,
+    "likes": 35672,
+    "comments": 1300,
+    "like_rate_per_1k": 5.88
+   },
+   "title_pattern_tags": [
+    "inside_factory",
+    "named_us_brand"
+   ],
+   "description_first_line": "Caterpillar Manufacturing: Inside the Factories Building Behemoths | FD Engineering",
+   "chapters": [
+    "The colossal dump truck",
+    "Foundry frame casting",
+    "Frame machining and welding",
+    "Robotic welding and testing",
+    "Tire manufacturing",
+    "Engine assembly",
+    "Engine installation",
+    "Cab construction",
+    "Dump box fabrication",
+    "Final assembly",
+    "Delivery and testing"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/6I6D3TT5Vmk.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "xTr39yYKFu0",
+   "url": "https://www.youtube.com/watch?v=xTr39yYKFu0",
+   "title": "Construction of the Largest Container Ship Ever Built | Mega Projects | FD Engineering",
+   "channel_name": "Free Documentary - Engineering",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 4686296,
+    "upload_date": "2025-06-01",
+    "duration_s": 2995,
+    "views_to_channel_median": 33.0,
+    "views_to_subs": 8.16,
+    "outlier_score": 88.0,
+    "likes": 27462,
+    "comments": 1300,
+    "like_rate_per_1k": 5.86
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Construction of the Largest Cargo Ship Ever Built | China's Mega Projects | FD Engineering",
+   "chapters": [
+    "Project overview",
+    "The massive challenge",
+    "Shipyard infrastructure",
+    "Block assembly method",
+    "Structural support system",
+    "LNG propulsion innovation",
+    "Insulating the LNG tanks",
+    "Gas mast installation",
+    "Engine construction",
+    "Propeller installation",
+    "Final assembly and welding",
+    "Propeller attachment",
+    "Painting the hull",
+    "Loading container systems",
+    "Bridge and navigation",
+    "Sea trials and testing",
+    "Project completion"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/xTr39yYKFu0.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "QERQMVpLHuI",
+   "url": "https://www.youtube.com/watch?v=QERQMVpLHuI",
+   "title": "Another 20 Tons From China! This 3-Ton Excavator Is Seriously Impressive!",
+   "channel_name": "Frengen Engineering",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 373937,
+    "upload_date": "2026-09-19",
+    "duration_s": 1500,
+    "views_to_channel_median": 9.35,
+    "views_to_subs": 3.74,
+    "outlier_score": 87.3,
+    "likes": 5272,
+    "comments": 357,
+    "like_rate_per_1k": 14.1
+   },
+   "title_pattern_tags": [
+    "number_scale"
+   ],
+   "description_first_line": "Machines available in Norway:",
+   "chapters": [
+    "Fancy delivery",
+    "Opening the container, and struggle",
+    "Unloading the machines",
+    "A bad plan",
+    "Cake and Max",
+    "First machine delivery",
+    "Inspection and preparation",
+    "A look at the machines",
+    "A strange sofa story",
+    "A closer look at the 3-ton excavator",
+    "Filling up with diesel",
+    "Pressure washing the machines",
+    "Truck pickups"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/QERQMVpLHuI.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "RKMaXcA0ISk",
+   "url": "https://www.youtube.com/watch?v=RKMaXcA0ISk",
+   "title": "Made in China 2.0: Top 10 Factory Processes You Must See",
+   "channel_name": "SatisFactory Process",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 3860617,
+    "upload_date": "2025-01-02",
+    "duration_s": 9058,
+    "views_to_channel_median": 12.22,
+    "views_to_subs": 10.58,
+    "outlier_score": 87.2,
+    "likes": 15914,
+    "comments": 871,
+    "like_rate_per_1k": 4.12
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Step inside the world of Made in China 2.0 with these 10 incredible factory processes! Witness cutting-edge technology and precision craftsmanship as we explore the production of:",
+   "chapters": [
+    "Power Bank",
+    "Water Cooling Radiator",
+    "PC Case",
+    "PC Metal 3D Printing",
+    "Led Chip",
+    "Bluetooth Speaker",
+    "Commercial TV",
+    "Smartwatch",
+    "Toilet Bowls",
+    "Premium Phone Cases"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/RKMaXcA0ISk.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "eM3SygETyyg",
+   "url": "https://www.youtube.com/watch?v=eM3SygETyyg",
+   "title": "China's $15,000 Smart Tractor Just Destroyed John Deere's Monopoly",
+   "channel_name": "China Next",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 235739,
+    "upload_date": "2026-09-29",
+    "duration_s": 1134,
+    "views_to_channel_median": 347.95,
+    "views_to_subs": 43.66,
+    "outlier_score": 86.8,
+    "likes": 905,
+    "comments": 58,
+    "like_rate_per_1k": 3.84
+   },
+   "title_pattern_tags": [
+    "named_us_brand",
+    "dollar_price"
+   ],
+   "description_first_line": "Discover how China's $15,000 Smart Tractor Just Destroyed John Deere's Monopoly. Amid the massive John Deere right to repair lawsuit, Chinese smart tractors and autonomous farming tech are taking over.",
+   "chapters": [
+    "The $404,000 Trap: Standing in an Iowa cornfield.",
+    "The $12 Sensor: Why your modern tractor suddenly stops working.",
+    "The Digital Handshake: Paying permission fees for equipment you already own.",
+    "Right to Repair: The lawsuit and the reality of the monopoly.",
+    "The Challenger: Inside the massive 52-hectare smart factory in Weifang.",
+    "The $15,000 Alternative: Real specs of the new smart tractors.",
+    "The Math: Vertical integration and why they build it so cheap.",
+    "Beidou vs. GPS: Built-in autonomy without the subscription lock-in.",
+    "The Autonomous Future: Driverless farms and the electric Honghu T-70.",
+    "Global Expansion: How the shift is spreading through Africa, Europe, and South America.",
+    "The Falling King: Why the closed ecosystem business model is dying.",
+    "The Final Choice: Which key are you turning tomorrow morning?"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/eM3SygETyyg.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "EWbEXCrdRYk",
+   "url": "https://www.youtube.com/watch?v=EWbEXCrdRYk",
+   "title": "Inside Factory Producing World's Largest European Aircraft",
+   "channel_name": "FRAME",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 4782622,
+    "upload_date": "2025-08-02",
+    "duration_s": 1048,
+    "views_to_channel_median": 93.78,
+    "views_to_subs": 4.16,
+    "outlier_score": 86.6,
+    "likes": 17747,
+    "comments": 33,
+    "like_rate_per_1k": 3.71
+   },
+   "title_pattern_tags": [
+    "inside_factory",
+    "worlds_biggest"
+   ],
+   "description_first_line": "Today on the FRAME, we are showing you the production of some of the largest commercial and cargo aircraft in service in the world.",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/EWbEXCrdRYk.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "fxm9NCe4anc",
+   "url": "https://www.youtube.com/watch?v=fxm9NCe4anc",
+   "title": "Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering",
+   "channel_name": "Free Documentary - Engineering",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 3040619,
+    "upload_date": "2024-12-22",
+    "duration_s": 3151,
+    "views_to_channel_median": 21.41,
+    "views_to_subs": 5.3,
+    "outlier_score": 86.5,
+    "likes": 24876,
+    "comments": 797,
+    "like_rate_per_1k": 8.18
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering",
+   "chapters": [
+    "Introduction to the crane",
+    "Factory production",
+    "Technical specifications",
+    "Assembling the chassis",
+    "Hydraulic suspension",
+    "Power pack installation",
+    "Steering and braking",
+    "Turning the carrier",
+    "Superstructure assembly",
+    "On-site rigging",
+    "Boom fabrication",
+    "Engine and radiator",
+    "Superstructure marriage",
+    "Driver cabin installation",
+    "Functional testing",
+    "Carrier testing",
+    "Wheel assembly",
+    "Hoist cable installation",
+    "Boom completion",
+    "Final marriage",
+    "Luffing cylinder install",
+    "Boom installation",
+    "Initial function tests",
+    "Load testing",
+    "Final testing and delivery"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/fxm9NCe4anc.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "JIPXsvWPcGI",
+   "url": "https://www.youtube.com/watch?v=JIPXsvWPcGI",
+   "title": "What 5 Years Did to My $2,000 Chinese Electric Truck",
+   "channel_name": "EbikeSchool.com",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 754320,
+    "upload_date": "2026-10-31",
+    "duration_s": 1523,
+    "views_to_channel_median": 8.77,
+    "views_to_subs": 1.73,
+    "outlier_score": 86.4,
+    "likes": 9391,
+    "comments": 1100,
+    "like_rate_per_1k": 12.45
+   },
+   "title_pattern_tags": [
+    "dollar_price"
+   ],
+   "description_first_line": "My book \"DIY Lithium Batteries\" on sale at http://amzn.to/2jbxvzS",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/JIPXsvWPcGI.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "s8ZxURYGaUo",
+   "url": "https://www.youtube.com/watch?v=s8ZxURYGaUo",
+   "title": "The Real Reason China Can Sell a $4,000 Excavator",
+   "channel_name": "JEFFSCAVATOR",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 229743,
+    "upload_date": "2026-09-21",
+    "duration_s": 609,
+    "views_to_channel_median": 54.7,
+    "views_to_subs": 21.27,
+    "outlier_score": 86.2,
+    "likes": 1633,
+    "comments": 485,
+    "like_rate_per_1k": 7.11
+   },
+   "title_pattern_tags": [
+    "dollar_price",
+    "secret_truth_real_reason"
+   ],
+   "description_first_line": "How is it possible to manufacture a complete mini excavator in China, ship it across the ocean, deliver it in the United States — and still sell it for around $4,000?",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/s8ZxURYGaUo.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "cyh2UimDWjw",
+   "url": "https://www.youtube.com/watch?v=cyh2UimDWjw",
+   "title": "China Is Printing Entire Buildings Like Lego — Then Stacking Them In 28 Hours",
+   "channel_name": "Snap Shift",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 486169,
+    "upload_date": "2026-07-21",
+    "duration_s": 1412,
+    "views_to_channel_median": 12.47,
+    "views_to_subs": 3.74,
+    "outlier_score": 85.9,
+    "likes": 7790,
+    "comments": 232,
+    "like_rate_per_1k": 16.02
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "China is reinventing how buildings get made. This video explores two companies flipping construction on its head: Broad Group, founded by former air conditioning salesman Zhang Yue after the 2008 Sichuan earthquake, which factory-builds fully finished steel modules and bolts them together on site — ",
+   "chapters": [
+    "The revolution in building",
+    "Origins of a new approach",
+    "Modular construction methods",
+    "Proving the speed and scale",
+    "Safety and environmental impact",
+    "The emergence of 3D printing",
+    "Market demand and adoption",
+    "Barriers to universal progress"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/cyh2UimDWjw.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "XVywvmCp4Ng",
+   "url": "https://www.youtube.com/watch?v=XVywvmCp4Ng",
+   "title": "China Built The World's Largest Building — And Put A Beach Inside It",
+   "channel_name": "Snap Shift",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 504460,
+    "upload_date": "2026-06-13",
+    "duration_s": 1223,
+    "views_to_channel_median": 12.93,
+    "views_to_subs": 3.88,
+    "outlier_score": 85.8,
+    "likes": 8064,
+    "comments": 293,
+    "like_rate_per_1k": 15.99
+   },
+   "title_pattern_tags": [
+    "china_built_x",
+    "worlds_biggest"
+   ],
+   "description_first_line": "Inside a city most people have never heard of, more than 1,000 kilometers from the nearest ocean, China built the largest building on Earth by floor area. The New Century Global Center in Chengdu is so massive that the entire Pentagon could fit inside it roughly 3 times over. Under one roof it holds",
+   "chapters": [
+    "The world's largest building",
+    "Dimensions and features",
+    "The Paradise Island Water Park",
+    "Chengdu's growth ambitions",
+    "Construction and engineering",
+    "Opening and legal controversy",
+    "The unfulfilled public promise",
+    "Financial evolution",
+    "A lasting urban landmark"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/XVywvmCp4Ng.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "u0WD6ApD7fI",
+   "url": "https://www.youtube.com/watch?v=u0WD6ApD7fI",
+   "title": "70 Most Expensive Heavy Equipment Machines Working At Another Level ▶4",
+   "channel_name": "Tech Vibe",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 2193688,
+    "upload_date": "2024-12-22",
+    "duration_s": 2381,
+    "views_to_channel_median": 23.46,
+    "views_to_subs": 42.51,
+    "outlier_score": 85.7,
+    "likes": 49383,
+    "comments": 2700,
+    "like_rate_per_1k": 22.51
+   },
+   "title_pattern_tags": [
+    "listicle_top_n"
+   ],
+   "description_first_line": "Step into the world of 70 of the most expensive heavy equipment machines, showcasing unmatched power and precision as they operate at another level! From heavy bulldozers taking on massive tasks to industrial machinery transforming operations, this video is packed with incredible feats of engineerin",
+   "chapters": [
+    "biggest heavy equipment machines",
+    "heavy bulldozer working",
+    "extreme dangerous transport",
+    "industrial machinery",
+    "woodworking machines"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/u0WD6ApD7fI.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "F9e5RlfHfbw",
+   "url": "https://www.youtube.com/watch?v=F9e5RlfHfbw",
+   "title": "How China Built the World’s Biggest Train Station on Top of a Mountain",
+   "channel_name": "NextGen Manufacturing",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1142275,
+    "upload_date": "2026-05-09",
+    "duration_s": 950,
+    "views_to_channel_median": 6.4,
+    "views_to_subs": 6.49,
+    "outlier_score": 85.4,
+    "likes": 8365,
+    "comments": 669,
+    "like_rate_per_1k": 7.32
+   },
+   "title_pattern_tags": [
+    "how_china_built",
+    "worlds_biggest"
+   ],
+   "description_first_line": "How did China build the world's largest train station — on top of a mountain — in just 38 months? And how do you install a 16,500-tonne curved steel roof with no walls to build from?",
+   "chapters": [
+    "Project overview",
+    "Site excavation",
+    "Foundation engineering",
+    "Structural frame construction",
+    "Steel column installation",
+    "Roof assembly",
+    "Enclosure and connectivity",
+    "Systems integration",
+    "Testing and validation",
+    "Station completion"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/F9e5RlfHfbw.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "lm4UVGU6qBY",
+   "url": "https://www.youtube.com/watch?v=lm4UVGU6qBY",
+   "title": "How a $4,000 Chinese Excavator Changed an Entire Industry",
+   "channel_name": "JEFFSCAVATOR",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 321692,
+    "upload_date": "2026-08-17",
+    "duration_s": 457,
+    "views_to_channel_median": 76.59,
+    "views_to_subs": 29.79,
+    "outlier_score": 85.2,
+    "likes": 2820,
+    "comments": 418,
+    "like_rate_per_1k": 8.77
+   },
+   "title_pattern_tags": [
+    "dollar_price"
+   ],
+   "description_first_line": "Not long ago, the idea of an average homeowner owning an excavator was almost unthinkable. A name-brand mini excavator could cost $30,000 to $60,000, leaving most property owners with only two choices: rent a machine or hire someone else.",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/lm4UVGU6qBY.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "seS7xDj9fq4",
+   "url": "https://www.youtube.com/watch?v=seS7xDj9fq4",
+   "title": "30 Minutes Of Amazing Continuous Production Machinery & Most Admirable Worker Ever Before ▶31",
+   "channel_name": "D.Machinery",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 6866893,
+    "upload_date": "2026-01-20",
+    "duration_s": 1447,
+    "views_to_channel_median": 5.49,
+    "views_to_subs": 6.8,
+    "outlier_score": 85.0,
+    "likes": 18464,
+    "comments": 193,
+    "like_rate_per_1k": 2.69
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "30 Minutes Of Amazing Continuous Production Machinery & Most Admirable Worker Ever Before ▶31",
+   "chapters": [
+    "Industrial crushing and forms",
+    "Welding and metal fabrication",
+    "Precision metal and stone work",
+    "Construction and surface tech",
+    "Automated assembly and tools"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/seS7xDj9fq4.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "BXLGV0Sj0n8",
+   "url": "https://www.youtube.com/watch?v=BXLGV0Sj0n8",
+   "title": "China Found Something Better Than Oil",
+   "channel_name": "Maxinomics",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 7433203,
+    "upload_date": "2026-09-11",
+    "duration_s": 1646,
+    "views_to_channel_median": null,
+    "views_to_subs": 8.64,
+    "outlier_score": 84.7,
+    "likes": 145753,
+    "comments": 9200,
+    "like_rate_per_1k": 19.61
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "A coil of copper, a battery, and a magnet can spin until the battery dies. That quiet rotation is also why phones, cars, and missiles depend on a handful of metals that almost nobody else can turn into magnets at scale.",
+   "chapters": [
+    "Why China Controls the Magnets",
+    "How a Motor Actually Works",
+    "The Magnet That Changed Everything",
+    "China Doesn't Own the Dirt",
+    "Selling America's Magnet Company",
+    "The Separation Problem",
+    "The Dirty Business Nobody Wanted",
+    "How China Builds a Monopoly",
+    "Missiles, Heat, and One Rare Metal",
+    "The Day the Monopoly Stopped Pretending",
+    "Breaking Free"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/BXLGV0Sj0n8.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "ZW2sv8qJAzE",
+   "url": "https://www.youtube.com/watch?v=ZW2sv8qJAzE",
+   "title": "Las 5 Máquinas Más Gigantes de China que No Existen en Ningún Otro Lugar del Mundo",
+   "channel_name": "Dentro del Mecanismo",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 2555424,
+    "upload_date": "2026-10-28",
+    "duration_s": 1438,
+    "views_to_channel_median": null,
+    "views_to_subs": 104.73,
+    "outlier_score": 84.7,
+    "likes": 13379,
+    "comments": 147,
+    "like_rate_per_1k": 5.24
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Las máquinas gigantes de China no nacieron por los récords: cada una se construyó para un trabajo para el que no existía herramienta en el mundo. ⚙️ En este video analizamos cinco megamáquinas que en solo nueve años trasladaron los récords mundiales a China: la lanzadora de vigas Kunlun, la grúa Tai",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/ZW2sv8qJAzE.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "BnIKrcU2yOQ",
+   "url": "https://www.youtube.com/watch?v=BnIKrcU2yOQ",
+   "title": "China Copied the Legendary 12-Valve Cummins — Then Made It BETTER",
+   "channel_name": "Elliot Harrow",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 158794,
+    "upload_date": "2026-10-25",
+    "duration_s": 1675,
+    "views_to_channel_median": 19.37,
+    "views_to_subs": 62.03,
+    "outlier_score": 84.6,
+    "likes": 1269,
+    "comments": 131,
+    "like_rate_per_1k": 7.99
+   },
+   "title_pattern_tags": [
+    "named_us_brand"
+   ],
+   "description_first_line": "#china #dieselmotor #cummins ",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/BnIKrcU2yOQ.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "pKK2IFTRNpA",
+   "url": "https://www.youtube.com/watch?v=pKK2IFTRNpA",
+   "title": "30 Minutes Satisfying Video Working & Exciting Factory Machines, Ingenious Tool, Admirable Worker▶34",
+   "channel_name": "D.Machinery",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 6337861,
+    "upload_date": "2026-05-12",
+    "duration_s": 1742,
+    "views_to_channel_median": 5.07,
+    "views_to_subs": 6.28,
+    "outlier_score": 84.5,
+    "likes": 9498,
+    "comments": 125,
+    "like_rate_per_1k": 1.5
+   },
+   "title_pattern_tags": [
+    "satisfying_process"
+   ],
+   "description_first_line": "30 Minutes Satisfying Video Working & Exciting Factory Machines, Ingenious Tool, Admirable Worker ▶36",
+   "chapters": [
+    "Industrial metal processing",
+    "Woodworking and fabrication",
+    "Precision crafting techniques",
+    "Automated assembly systems",
+    "Earth moving and excavation",
+    "Advanced material cutting",
+    "Manufacturing efficiency",
+    "Precision mechanical assembly",
+    "Metal forging and finishing",
+    "Final processing and summary"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/pKK2IFTRNpA.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "3mgCDEhX_B4",
+   "url": "https://www.youtube.com/watch?v=3mgCDEhX_B4",
+   "title": "I Saw the Future of 3D Printing in Shenzhen, China",
+   "channel_name": "the JaYoe Nation",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 1071026,
+    "upload_date": "2026-11-03",
+    "duration_s": 2961,
+    "views_to_channel_median": null,
+    "views_to_subs": 7.99,
+    "outlier_score": 84.4,
+    "likes": 9725,
+    "comments": 686,
+    "like_rate_per_1k": 9.08
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "3D printed shoes, incredibly fast printers, and a scanner that captures my face—join me and Lee Barrett as we explore Formnext Asia Shenzhen, a 3D printing exhibition packed with surprising technology.",
+   "chapters": [
+    "In this episode…",
+    "Exploring Formnext Shenzhen with Lee Barrett",
+    "First finds & metal printing samples",
+    "Adding metal to existing parts",
+    "Flexible materials & unexpected applications",
+    "Filament-making machinery & detailed metal prints",
+    "Desktop CNC with automatic tool changing",
+    "Resin printing & fine detail",
+    "Live English translation at the show",
+    "The supply chain behind 3D printing",
+    "Flexible prints, dragons & maker creations",
+    "Dental applications & custom assembly jigs",
+    "Exploring 3D scanners",
+    "Getting my face scanned",
+    "How prototyping has changed",
+    "Extruder components & more show-floor finds",
+    "This fast printer is running in real time",
+    "Bambu Lab CyberBrick & printed RC projects",
+    "Filament machinery prototype",
+    "Soft polymers & surprising printed structures",
+    "Lattice engineering & printed footwear",
+    "Cushioning, rebound & protective padding",
+    "Trying on 3D printed shoes",
+    "Can I buy these now?",
+    "Snapmaker tool changing & intricate prints",
+    "Ideas, opportunities & more exhibition finds",
+    "Metal supports & watch frames",
+    "Giant printers & large prototypes",
+    "Filament materials & the manufacturing ecosystem",
+    "Final thoughts with Lee"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/3mgCDEhX_B4.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "bVxwCGai5nM",
+   "url": "https://www.youtube.com/watch?v=bVxwCGai5nM",
+   "title": "This Automated 3D House-Printing Machine Could Put Millions of Construction Workers Out of Work",
+   "channel_name": "Mandarin Tech",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 253056,
+    "upload_date": "2026-10-06",
+    "duration_s": 965,
+    "views_to_channel_median": 28.12,
+    "views_to_subs": 3.32,
+    "outlier_score": 84.1,
+    "likes": 742,
+    "comments": 70,
+    "like_rate_per_1k": 2.93
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "This Automated 3D House-Printing Machine Could Put Millions of Construction Workers Out of Work",
+   "chapters": [
+    "Intro",
+    "The Concrete Revolution",
+    "Awakening the Giant",
+    "Walls Without Bricks",
+    "The Secret Concrete Formula",
+    "The Skeleton Behind the Print",
+    "The Moment the House Comes Together",
+    "Cloning an Entire Neighborhood",
+    "Reaching New Heights",
+    "When 3D Printing Conquers the Bridge",
+    "Outro"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/bVxwCGai5nM.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "Z_yJ6gCdSPQ",
+   "url": "https://www.youtube.com/watch?v=Z_yJ6gCdSPQ",
+   "title": "Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator",
+   "channel_name": "Mike festiva",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1447024,
+    "upload_date": "2025-01-10",
+    "duration_s": 1178,
+    "views_to_channel_median": 18.09,
+    "views_to_subs": 4.67,
+    "outlier_score": 84.0,
+    "likes": 18448,
+    "comments": 951,
+    "like_rate_per_1k": 12.75
+   },
+   "title_pattern_tags": [
+    "year_later_review"
+   ],
+   "description_first_line": "1 year 50 Hour review of my Rippa R319 1 ton Chinese mini excavator. I decided on the Rippa R319 mini excavator after doing months of research looking at AGT Groundhog Kymron China Coal, lots of models like H12 FF12 QH12 DM12C.",
+   "chapters": [
+    "Introduction to the mini x",
+    "Pros of the Rippa excavator",
+    "Cons and design improvements",
+    "Land clearing and terracing",
+    "Gravel work and grading tips",
+    "Weeding and back saving",
+    "Firewood and sawmill use",
+    "Lifting rocks and quick jobs",
+    "Future plans and new model",
+    "New R10 features and conclusion"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/Z_yJ6gCdSPQ.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "niuYHMegWdU",
+   "url": "https://www.youtube.com/watch?v=niuYHMegWdU",
+   "title": "Heavy SANY spreading crusher run gravel to build a road through the fields of length 30 km",
+   "channel_name": "Machine Activities",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 864791,
+    "upload_date": "2026-11-14",
+    "duration_s": 2650,
+    "views_to_channel_median": null,
+    "views_to_subs": 35.3,
+    "outlier_score": 83.6,
+    "likes": 2089,
+    "comments": 39,
+    "like_rate_per_1k": 2.42
+   },
+   "title_pattern_tags": [
+    "number_scale"
+   ],
+   "description_first_line": "Heavy SANY spreading crusher run gravel to build a road through the fields of length 30 km",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/niuYHMegWdU.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "Dz-vUGHWUtM",
+   "url": "https://www.youtube.com/watch?v=Dz-vUGHWUtM",
+   "title": "🔥 20 MACHINES that NOBODY imports from CHINA because they do NOT know they EXIST (2026) 🔴",
+   "channel_name": "Engineering & Machines",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 457927,
+    "upload_date": "2026-03-31",
+    "duration_s": 1384,
+    "views_to_channel_median": 286.2,
+    "views_to_subs": 8.36,
+    "outlier_score": 83.1,
+    "likes": 3852,
+    "comments": 107,
+    "like_rate_per_1k": 8.41
+   },
+   "title_pattern_tags": [
+    "listicle_top_n"
+   ],
+   "description_first_line": "Click on the link and learn how to import these Machines. Importing Course - Only $17 USD on SALE!",
+   "chapters": [
+    "Introduction to hidden opps",
+    "Essential goods production",
+    "Niche product manufacturing",
+    "Industrial supply production",
+    "Daily essentials production",
+    "Specialized craft machines",
+    "Mass market packaging",
+    "Eco-friendly innovations",
+    "Strategic business recap"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/Dz-vUGHWUtM.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "7gKCVbalcT4",
+   "url": "https://www.youtube.com/watch?v=7gKCVbalcT4",
+   "title": "China’s New Railway Construction Method Is Shocking Everyone",
+   "channel_name": "China's Biggest Machines",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 127017,
+    "upload_date": "2026-10-30",
+    "duration_s": 1118,
+    "views_to_channel_median": 14.11,
+    "views_to_subs": 27.43,
+    "outlier_score": 83.1,
+    "likes": 2599,
+    "comments": 118,
+    "like_rate_per_1k": 20.46
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "China’s New Railway Construction Method Is Shocking Everyone",
+   "chapters": [
+    "The nine-hour Longyan railway rebuild",
+    "Why traditional ballast causes problems",
+    "Building railways across permafrost",
+    "Machines that place massive bridge beams",
+    "How China rebuilds live rail junctions",
+    "The railway’s hidden monitoring system",
+    "The scale and impact of China’s network",
+    "The future of factory-made railroads"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/7gKCVbalcT4.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "JVFhi5nQRNM",
+   "url": "https://www.youtube.com/watch?v=JVFhi5nQRNM",
+   "title": "$119B Elon Musk's Terafab Inside Is Impossible!",
+   "channel_name": "TESLA CAR WORLD",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 515102,
+    "upload_date": "2026-09-05",
+    "duration_s": 1662,
+    "views_to_channel_median": 24.53,
+    "views_to_subs": 1.56,
+    "outlier_score": 83.0,
+    "likes": 4139,
+    "comments": 231,
+    "like_rate_per_1k": 8.04
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "$119B Elon Musk's Terafab Inside Is Impossible! ",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/JVFhi5nQRNM.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "GZpJYX9wqsY",
+   "url": "https://www.youtube.com/watch?v=GZpJYX9wqsY",
+   "title": "Top 6 INSANE Giant Hot Steel Rolling Factory Processes | Extreme Manufacturing You've Never Seen",
+   "channel_name": "The Asian Works",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 887220,
+    "upload_date": "2026-09-19",
+    "duration_s": 5459,
+    "views_to_channel_median": null,
+    "views_to_subs": 37.44,
+    "outlier_score": 82.7,
+    "likes": 2631,
+    "comments": 111,
+    "like_rate_per_1k": 2.97
+   },
+   "title_pattern_tags": [
+    "listicle_top_n"
+   ],
+   "description_first_line": "Top 6 INSANE Giant Hot Steel Rolling Factory Processes | Extreme Manufacturing You've Never Seen | How it's Made",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/GZpJYX9wqsY.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "CSgPYcwYD-w",
+   "url": "https://www.youtube.com/watch?v=CSgPYcwYD-w",
+   "title": "Inside BYD’s Megafactory — The World’s Most Advanced Car Factory",
+   "channel_name": "Tech In Check",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 368775,
+    "upload_date": "2026-04-03",
+    "duration_s": 1482,
+    "views_to_channel_median": 98.34,
+    "views_to_subs": 9.48,
+    "outlier_score": 81.2,
+    "likes": 2032,
+    "comments": 113,
+    "like_rate_per_1k": 5.51
+   },
+   "title_pattern_tags": [
+    "inside_factory"
+   ],
+   "description_first_line": "Inside BYD’s megafactory in China, a brand new electric car rolls off the line every 30 seconds. This video breaks down how BYD went from a small battery company founded in 1995 to the world’s biggest EV maker, surpassing Tesla in revenue and vehicle sales. You’ll see how BYD’s fully automated megaf",
+   "chapters": [
+    "The BYD phenomenon",
+    "From batteries to vehicles",
+    "The cathedral of automation",
+    "The AI brain behind the line",
+    "Vertical integration",
+    "The blade battery revolution",
+    "The global factory network",
+    "Rebuilding the future"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/CSgPYcwYD-w.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "wjL7r4NglPA",
+   "url": "https://www.youtube.com/watch?v=wjL7r4NglPA",
+   "title": "How China Is Building the Impossible $167B Dams that Triples Three Gorges Power",
+   "channel_name": "NextGen Manufacturing",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 783505,
+    "upload_date": "2026-07-21",
+    "duration_s": 1022,
+    "views_to_channel_median": 4.39,
+    "views_to_subs": 4.45,
+    "outlier_score": 81.1,
+    "likes": 5823,
+    "comments": 686,
+    "like_rate_per_1k": 7.43
+   },
+   "title_pattern_tags": [
+    "china_built_impossible",
+    "how_china_built"
+   ],
+   "description_first_line": "China's Medog dam construction: 60 gigawatts of engineering built in the deepest canyon on Earth — triple the power of Three Gorges.",
+   "chapters": [
+    "Project overview",
+    "Logistics and site access",
+    "River diversion and foundation",
+    "Tunneling operations",
+    "Cascade dam construction",
+    "Powerhouse and turbine setup",
+    "Grid connection and transmission",
+    "Geopolitical impact"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/wjL7r4NglPA.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "gW8foxXtMNo",
+   "url": "https://www.youtube.com/watch?v=gW8foxXtMNo",
+   "title": "You Can Buy a $535 Mini Excavator from China...",
+   "channel_name": "HappilyEverHanks",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 2392604,
+    "upload_date": "2026-08-27",
+    "duration_s": 1859,
+    "views_to_channel_median": null,
+    "views_to_subs": 6.09,
+    "outlier_score": 81.0,
+    "likes": 28727,
+    "comments": 1500,
+    "like_rate_per_1k": 12.01
+   },
+   "title_pattern_tags": [
+    "dollar_price"
+   ],
+   "description_first_line": "This series draws inspiration from creators like Haxman and Ambition Strikes, combining adventure and heartfelt storytelling. If you enjoy their content, this video is for you.",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/gW8foxXtMNo.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "78LAu6wsdgk",
+   "url": "https://www.youtube.com/watch?v=78LAu6wsdgk",
+   "title": "TOP 5 Mind-Blowing Recycling & Manufacturing Processes You Won't Believe! | Incredible Process",
+   "channel_name": "Amazing Business Skills",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 1954388,
+    "upload_date": "2026-08-23",
+    "duration_s": 3692,
+    "views_to_channel_median": null,
+    "views_to_subs": 78.81,
+    "outlier_score": 80.8,
+    "likes": 4992,
+    "comments": 375,
+    "like_rate_per_1k": 2.55
+   },
+   "title_pattern_tags": [
+    "listicle_top_n"
+   ],
+   "description_first_line": "TOP 5 Mind-Blowing Recycling & Manufacturing Processes You Won't Believe! | Incredible Process",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/78LAu6wsdgk.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "t0TlZVIWY0M",
+   "url": "https://www.youtube.com/watch?v=t0TlZVIWY0M",
+   "title": "How Concrete Houses Are Built In Just 10 Days",
+   "channel_name": "Miracle Process",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 926970,
+    "upload_date": "2026-08-03",
+    "duration_s": 1413,
+    "views_to_channel_median": 5.42,
+    "views_to_subs": 2.63,
+    "outlier_score": 80.8,
+    "likes": 3674,
+    "comments": 126,
+    "like_rate_per_1k": 3.96
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "00:00 Highlights                                   ",
+   "chapters": [
+    "Highlights",
+    "Making Concrete",
+    "Rebar Bending & Framework Fabrication",
+    "Pouring Concrete Wall Panels & Staircases",
+    "Testing, Transportation & House Assembly"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/t0TlZVIWY0M.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "fqe39Dx-rQ0",
+   "url": "https://www.youtube.com/watch?v=fqe39Dx-rQ0",
+   "title": "I Run a US Factory. What I Just Saw in China Should Terrify You.",
+   "channel_name": "David Heacock",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 2441864,
+    "upload_date": "2026-07-17",
+    "duration_s": 565,
+    "views_to_channel_median": null,
+    "views_to_subs": 10.44,
+    "outlier_score": 80.7,
+    "likes": 51529,
+    "comments": 4300,
+    "like_rate_per_1k": 21.1
+   },
+   "title_pattern_tags": [
+    "china_shocks_america"
+   ],
+   "description_first_line": "If you own a Boring Business doing at least 1 million dollars in revenue and want to take it to the next level, I wanna hear from you! Fill the application at https://boringmoneypodcast.com/",
+   "chapters": [
+    "Intro",
+    "The 30 second TLDR",
+    "We Forgot How to Make Stuff",
+    "Speed is The Real Weapon",
+    "Ecosystems Compound",
+    "The Cost of Building in America",
+    "The Hidden American Advantages",
+    "Roadmap for the Future",
+    "The Real Lesson"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/fqe39Dx-rQ0.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "YN8Lbr2BOwM",
+   "url": "https://www.youtube.com/watch?v=YN8Lbr2BOwM",
+   "title": "A 60-Year-Old Master Turns Simple Iron Rods Into Gun Barrels In Factory — Professionals Are Amazed!",
+   "channel_name": "How To Make Things",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 358946,
+    "upload_date": "2026-09-13",
+    "duration_s": 1544,
+    "views_to_channel_median": 7.18,
+    "views_to_subs": 2.8,
+    "outlier_score": 80.7,
+    "likes": 859,
+    "comments": 36,
+    "like_rate_per_1k": 2.39
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "A 60-Year-Old Master Turns Simple Iron Rods Into Gun Barrels In Factory — Professionals Are Amazed!",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/YN8Lbr2BOwM.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "BKr3E9hjUOc",
+   "url": "https://www.youtube.com/watch?v=BKr3E9hjUOc",
+   "title": "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
+   "channel_name": "Elliot Harrow",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 102249,
+    "upload_date": "2026-10-26",
+    "duration_s": 1659,
+    "views_to_channel_median": 12.47,
+    "views_to_subs": 39.94,
+    "outlier_score": 80.7,
+    "likes": 586,
+    "comments": 161,
+    "like_rate_per_1k": 5.73
+   },
+   "title_pattern_tags": [
+    "x_killer_rival",
+    "america_cant_cant_believe",
+    "already_here_landed"
+   ],
+   "description_first_line": "#trucks  #electricsemi #windrose ",
+   "chapters": [
+    "The Windrose arrival",
+    "Industry giants in Denton",
+    "Market dominance and tension",
+    "The startup controversy",
+    "The economics of efficiency",
+    "Operational challenges",
+    "Policy and trade barriers",
+    "Global scale and future",
+    "Transparency and disruption"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/BKr3E9hjUOc.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "thUFT5hazjA",
+   "url": "https://www.youtube.com/watch?v=thUFT5hazjA",
+   "title": "Caterpillar 395 Excavator Loading Overburden At Massive Mine - Sotiriadis Mining Works 4K",
+   "channel_name": "Mega Machines Channel",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 4073349,
+    "upload_date": "2025-09-13",
+    "duration_s": 1118,
+    "views_to_channel_median": 123.43,
+    "views_to_subs": 2.12,
+    "outlier_score": 80.6,
+    "likes": 18399,
+    "comments": 529,
+    "like_rate_per_1k": 4.52
+   },
+   "title_pattern_tags": [
+    "named_us_brand"
+   ],
+   "description_first_line": "Caterpillar 395 Excavator Loading Overburden at Massive Mine – Full Fleet in Action",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/thUFT5hazjA.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "yx6-7xglSl0",
+   "url": "https://www.youtube.com/watch?v=yx6-7xglSl0",
+   "title": "Full Production! China's Super Factory Mass Produces Gasoline Generators",
+   "channel_name": "Miracle Process",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1112367,
+    "upload_date": "2026-02-11",
+    "duration_s": 2153,
+    "views_to_channel_median": 6.51,
+    "views_to_subs": 3.16,
+    "outlier_score": 80.6,
+    "likes": 6974,
+    "comments": 487,
+    "like_rate_per_1k": 6.27
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "00:00 Highlights                                   ",
+   "chapters": [
+    "Highlights",
+    "Gasoline Engine Housing Machining",
+    "Stamping & Welding & Powder Coating",
+    "Power Unit Assembly",
+    "Gasoline Generator Final Assembly & Testing"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/yx6-7xglSl0.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "JaKBSEvYp4s",
+   "url": "https://www.youtube.com/watch?v=JaKBSEvYp4s",
+   "title": "How It's Made: Nutella Mega Factory Tour",
+   "channel_name": "Nextgen Industry",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 93675,
+    "upload_date": "2026-11-03",
+    "duration_s": 1225,
+    "views_to_channel_median": 141.93,
+    "views_to_subs": 14.92,
+    "outlier_score": 80.6,
+    "likes": 425,
+    "comments": 3,
+    "like_rate_per_1k": 4.54
+   },
+   "title_pattern_tags": [
+    "satisfying_process"
+   ],
+   "description_first_line": "How It's Made: Nutella Mega Factory Tour | Food Manufacturing Documentary",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/JaKBSEvYp4s.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "UqZzRT02kg4",
+   "url": "https://www.youtube.com/watch?v=UqZzRT02kg4",
+   "title": "La Cosechadora Más Grande Del Mundo: Cómo Cosecha 100 Hectáreas En Un Día",
+   "channel_name": "Mastodonte",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 554166,
+    "upload_date": "2026-11-12",
+    "duration_s": 1200,
+    "views_to_channel_median": null,
+    "views_to_subs": 290.14,
+    "outlier_score": 80.5,
+    "likes": 1544,
+    "comments": 16,
+    "like_rate_per_1k": 2.79
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Cómo las cosechadoras más grandes del mundo logran cosechar cien hectáreas de trigo en un solo día. El video sigue el recorrido de la espiga dentro de la máquina, desde el cabezal y los rotores hasta la limpieza, la tolva y la descarga en movimiento. Explica por qué el rocío y la humedad del grano l",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/UqZzRT02kg4.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "nW2sgZRbp7A",
+   "url": "https://www.youtube.com/watch?v=nW2sgZRbp7A",
+   "title": "The Making of a Premium Laptop: An In-Depth Factory Documentary | ASMR",
+   "channel_name": "SatisFactory Process",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 1549912,
+    "upload_date": "2026-01-23",
+    "duration_s": 2341,
+    "views_to_channel_median": 4.9,
+    "views_to_subs": 4.25,
+    "outlier_score": 80.2,
+    "likes": 13821,
+    "comments": 768,
+    "like_rate_per_1k": 8.92
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "#laptop,  #notebook  #computer , #chinesefactory ",
+   "chapters": [
+    "Highlights",
+    "Keyboard Manufacturing",
+    "Display Assembly",
+    "Case Manufacturing",
+    "Final Assembly",
+    "Quality & Reliability Testing"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/nW2sgZRbp7A.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "IA0WNomK0v8",
+   "url": "https://www.youtube.com/watch?v=IA0WNomK0v8",
+   "title": "FAW Trucks Manufacturing Process! Amazing Heavy Trucks Factory!",
+   "channel_name": "Satisfying Tech",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 1477754,
+    "upload_date": "2026-07-02",
+    "duration_s": 1634,
+    "views_to_channel_median": null,
+    "views_to_subs": 6.21,
+    "outlier_score": 80.2,
+    "likes": 8262,
+    "comments": 350,
+    "like_rate_per_1k": 5.59
+   },
+   "title_pattern_tags": [
+    "satisfying_process"
+   ],
+   "description_first_line": "Inside a Modern China Truck Factory , FAW Heavy Truck Manufacturing Process, Factory Since 1954",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/IA0WNomK0v8.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "WcqPOu7aZns",
+   "url": "https://www.youtube.com/watch?v=WcqPOu7aZns",
+   "title": "At 50, We Want to Buy Our Own Truck in China...",
+   "channel_name": "Shyla's Chinese life",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 588539,
+    "upload_date": "2026-10-21",
+    "duration_s": 1720,
+    "views_to_channel_median": null,
+    "views_to_subs": 6.39,
+    "outlier_score": 80.2,
+    "likes": 7424,
+    "comments": 526,
+    "like_rate_per_1k": 12.61
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "My husband is a long-haul truck driver in China, often spending more than ten days on the road. Now, he wants to buy a truck of his own and start his own business.",
+   "chapters": [
+    "Life in rural China",
+    "Considering a career shift",
+    "Inspecting a used truck",
+    "Evaluating a second vehicle",
+    "Exploring brand new options",
+    "Deciding on a smaller truck",
+    "Shopping at the market",
+    "A special moment at home"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/WcqPOu7aZns.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "CEEqp5QQQ4s",
+   "url": "https://www.youtube.com/watch?v=CEEqp5QQQ4s",
+   "title": "The Machines That Built the World Trade Center (1966-1973)",
+   "channel_name": "Construction Legends",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 1051926,
+    "upload_date": "2026-06-13",
+    "duration_s": 2092,
+    "views_to_channel_median": null,
+    "views_to_subs": 14.59,
+    "outlier_score": 79.5,
+    "likes": 12334,
+    "comments": 963,
+    "like_rate_per_1k": 11.73
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "In 1968, eight machines arrived in New York from the other side of the world. Australian-built kangaroo cranes, designed to sit inside the two tallest buildings ever attempted and climb them as the steel rose beneath them. America had been building skyscrapers for seventy years, but no crane in the ",
+   "chapters": [
+    "Eight Machines From Australia",
+    "Clearing Radio Row",
+    "The Bathtub and the Slurry Wall",
+    "The Steel War",
+    "Kangaroo Cranes Climb the Sky",
+    "Topping Out and Coming Down"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/CEEqp5QQQ4s.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "ctycRkf-Crw",
+   "url": "https://www.youtube.com/watch?v=ctycRkf-Crw",
+   "title": "Giant Logs Are Turned Into Thin Plywood Sheets | Amazing Factory Manufacturing Process",
+   "channel_name": "Amazing skills",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 514210,
+    "upload_date": "2026-09-26",
+    "duration_s": 2083,
+    "views_to_channel_median": null,
+    "views_to_subs": 9.08,
+    "outlier_score": 78.6,
+    "likes": 956,
+    "comments": 14,
+    "like_rate_per_1k": 1.86
+   },
+   "title_pattern_tags": [
+    "satisfying_process"
+   ],
+   "description_first_line": "Giant Logs Are Turned Into Thin Plywood Sheets | Amazing Factory Manufacturing Process",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/ctycRkf-Crw.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "ef6rvdkVsu8",
+   "url": "https://www.youtube.com/watch?v=ef6rvdkVsu8",
+   "title": "How It's Made: Sardines, Baguettes, Pasta, Jam",
+   "channel_name": "Captain Discovery",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 456952,
+    "upload_date": "2026-06-24",
+    "duration_s": 1968,
+    "views_to_channel_median": 12.19,
+    "views_to_subs": 1.84,
+    "outlier_score": 78.6,
+    "likes": 2565,
+    "comments": 61,
+    "like_rate_per_1k": 5.61
+   },
+   "title_pattern_tags": [
+    "satisfying_process"
+   ],
+   "description_first_line": "A sardine can sit on a shelf for years…",
+   "chapters": [
+    "The science of canned fish",
+    "The art of baguette baking",
+    "Engineering pasta shapes",
+    "The chemistry of fruit jam"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/ef6rvdkVsu8.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "DPgSt_MsPco",
+   "url": "https://www.youtube.com/watch?v=DPgSt_MsPco",
+   "title": "Most Satisfying Factory Machines and Ingenious Tools | Extreme Industrial Technology",
+   "channel_name": "Modern Tech",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 10529782,
+    "upload_date": "2026-02-28",
+    "duration_s": 1357,
+    "views_to_channel_median": null,
+    "views_to_subs": 80.38,
+    "outlier_score": 78.4,
+    "likes": 12291,
+    "comments": 146,
+    "like_rate_per_1k": 1.17
+   },
+   "title_pattern_tags": [
+    "satisfying_process"
+   ],
+   "description_first_line": "In this video, we showcase some of the most satisfying factory machines and brilliantly engineered tools ever created. From high-speed production lines to genius mechanical inventions, these machines operate with extreme precision, efficiency, and power.",
+   "chapters": [
+    "Industrial metal shaping",
+    "Fast cutting and punching",
+    "Automated packaging and cutting",
+    "Plastic and metal bending",
+    "Custom tool manufacturing",
+    "Surface cleaning and food prep",
+    "Industrial cleaning and slicing",
+    "Packaging and agricultural cleanup",
+    "Precision metal cutting",
+    "Tree shaping machinery",
+    "Autonomous construction work",
+    "Automated garment production",
+    "Plastic tank manufacturing",
+    "Precision egg sorting",
+    "Automated vehicle cleaning",
+    "Log processing and soil collection",
+    "Railway maintenance tools",
+    "Metal hardening and fabrication",
+    "Toy manufacturing and cutting",
+    "Automated bottling processes",
+    "Drain cleaning and track demolition",
+    "Wood cutting and heavy lifting",
+    "Concrete cutting and stump removal",
+    "Heavy chain production",
+    "Track laying and tree maintenance",
+    "High-powered cleaning and finishing"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/DPgSt_MsPco.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "PECmQSMIfMM",
+   "url": "https://www.youtube.com/watch?v=PECmQSMIfMM",
+   "title": "TOP 5 Most INSANE Chinese PICKUPS Coming to SHOCK the World!",
+   "channel_name": "WheelFactor",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 461548,
+    "upload_date": "2025-10-11",
+    "duration_s": 1405,
+    "views_to_channel_median": 20.98,
+    "views_to_subs": 7.4,
+    "outlier_score": 77.8,
+    "likes": 5192,
+    "comments": 457,
+    "like_rate_per_1k": 11.25
+   },
+   "title_pattern_tags": [
+    "china_shocks_america",
+    "listicle_top_n",
+    "already_here_landed"
+   ],
+   "description_first_line": "China’s pickup revolution is here — and it’s terrifying for American brands. 🚨",
+   "chapters": [
+    "Introduction",
+    "Jack Hunter EV",
+    "GWM Shanhai Cannon",
+    "GAC Pickup 01",
+    "Geely Radar RD6",
+    "BYD Shark"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/PECmQSMIfMM.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "qHRkfSo3Skg",
+   "url": "https://www.youtube.com/watch?v=qHRkfSo3Skg",
+   "title": "How Draglines Work (Inside One of the World's Largest Machines)",
+   "channel_name": "Earthmovers Media",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 636856,
+    "upload_date": "2025-10-25",
+    "duration_s": 1564,
+    "views_to_channel_median": 7.81,
+    "views_to_subs": 15.61,
+    "outlier_score": 77.7,
+    "likes": 5960,
+    "comments": 328,
+    "like_rate_per_1k": 9.36
+   },
+   "title_pattern_tags": [
+    "worlds_biggest"
+   ],
+   "description_first_line": "How do North America's biggest earthmovers work? We visit Saskatchewan's largest coal mine to give you an inside look at the draglines that move millions of cubic yards of dirt.",
+   "chapters": [
+    "Intro",
+    "Estevan Coal Mine History",
+    "Inside the Engineering Department",
+    "Dragline Working",
+    "How Draglines are Powered",
+    "What Bulldozers Do",
+    "P&H 9020B Dragline History",
+    "How Draglines Dig Cuts",
+    "In The Dragline Cab",
+    "Inside the Dragline House",
+    "How Draglines Move",
+    "How Drilling & Blasting Works",
+    "How Coal is Mined",
+    "Outro"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/qHRkfSo3Skg.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "LD8MKrdAFKs",
+   "url": "https://www.youtube.com/watch?v=LD8MKrdAFKs",
+   "title": "MEGA CONSTRUCTION PROJECTS. How Billion-dollar Sea-crossing Bridges Are Built. Machinery & Equipment",
+   "channel_name": "YouCanDo TV",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 805924,
+    "upload_date": "2025-02-24",
+    "duration_s": 3303,
+    "views_to_channel_median": 12.4,
+    "views_to_subs": 3.09,
+    "outlier_score": 77.5,
+    "likes": 2750,
+    "comments": 51,
+    "like_rate_per_1k": 3.41
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "MEGA CONSTRUCTION PROJECTS. How Billion-dollar Sea-crossing Bridges Are Built. Machinery & Equipment",
+   "chapters": [
+    "<Untitled Chapter 1>",
+    "Construction of Nissibi Bridge, Türkiye's third largest suspension bridge",
+    "Construction of the Vidalta Bridge",
+    "Osman Gazi Bridge construction mega project",
+    "Concrete fence post manufacturing",
+    "Rail laying for railway systems",
+    "Replacing wooden rails on the MetroLink light rail system",
+    "Reconstruction of the lower bridge of Scarborough Bridge",
+    "Construction of the FIFA 2022 World Cup Stadium",
+    "Runway construction at Western Sydney International Airport",
+    "Concrete pouring process in downtown Seattle"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/LD8MKrdAFKs.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "cslEk3VF5aA",
+   "url": "https://www.youtube.com/watch?v=cslEk3VF5aA",
+   "title": "TOP5 Satisfying Mega Factories! Incredible Manufacturing Processes！",
+   "channel_name": "Satisfying Tech",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 940602,
+    "upload_date": "2026-07-29",
+    "duration_s": 4886,
+    "views_to_channel_median": null,
+    "views_to_subs": 3.95,
+    "outlier_score": 77.4,
+    "likes": 4320,
+    "comments": 65,
+    "like_rate_per_1k": 4.59
+   },
+   "title_pattern_tags": [
+    "listicle_top_n",
+    "satisfying_process"
+   ],
+   "description_first_line": "00:00 Massive Marine Propeller Shaft Forging Process! Amazing Modern Plant!",
+   "chapters": [
+    "Massive Marine Propeller Shaft Forging Process! Amazing Modern Plant!",
+    "Amazing Bulldozer Mass Production Process! Impressive Modern Factory！",
+    "Amazing Navy Anchor Chain Forging Process ! 68-Year-Old Factory !",
+    "Amazing Process! 300 Days Handcrafting the World’s Largest Paper – Mill Since 1951!",
+    "Amazing Rotten Sheepskin Refurbishment Process ! How To Turn Waste Into Treasure !"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/cslEk3VF5aA.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "ECyDBJChP3k",
+   "url": "https://www.youtube.com/watch?v=ECyDBJChP3k",
+   "title": "How Affordable SUVs are Made in China - FULL Production Process (how a car is made)",
+   "channel_name": "CarInspector",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 3440231,
+    "upload_date": "2025-12-26",
+    "duration_s": 1028,
+    "views_to_channel_median": null,
+    "views_to_subs": 50.08,
+    "outlier_score": 77.3,
+    "likes": 9823,
+    "comments": 1200,
+    "like_rate_per_1k": 2.86
+   },
+   "title_pattern_tags": [
+    "satisfying_process"
+   ],
+   "description_first_line": "Full production process of the Jetta VS5 in China, showcasing every major stage from body stamping and welding to painting, final assembly, and quality inspection, while highlighting the role of advanced automation, robotics, and skilled workers. ",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/ECyDBJChP3k.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "NOGfCkUM1Qg",
+   "url": "https://www.youtube.com/watch?v=NOGfCkUM1Qg",
+   "title": "Real Fridge Manufacturing Process in China Factory | Inside a Refrigerator Factory |",
+   "channel_name": "Green Modern Making ",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 376155,
+    "upload_date": "2026-11-04",
+    "duration_s": 2355,
+    "views_to_channel_median": null,
+    "views_to_subs": 15.42,
+    "outlier_score": 77.3,
+    "likes": 1317,
+    "comments": 44,
+    "like_rate_per_1k": 3.5
+   },
+   "title_pattern_tags": [
+    "inside_factory",
+    "satisfying_process"
+   ],
+   "description_first_line": "Refrigerator Complete Manufacturing video, how refrigerator are made in factory. #refrigerator #fridge #fridgemakeover",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/NOGfCkUM1Qg.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "XEzN74PoNkI",
+   "url": "https://www.youtube.com/watch?v=XEzN74PoNkI",
+   "title": "Amazing Manufacturing Process of Ship Propellers || How to Make Ships Propeller",
+   "channel_name": "Discovering Skills ",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 1790652,
+    "upload_date": "2026-05-27",
+    "duration_s": 4280,
+    "views_to_channel_median": null,
+    "views_to_subs": 5.18,
+    "outlier_score": 77.2,
+    "likes": 6253,
+    "comments": 453,
+    "like_rate_per_1k": 3.49
+   },
+   "title_pattern_tags": [
+    "satisfying_process"
+   ],
+   "description_first_line": "Amazing Manufacturing Process of Ship Propellers || How to Make Ships Propeller",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/XEzN74PoNkI.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "N4BZCTCYdsE",
+   "url": "https://www.youtube.com/watch?v=N4BZCTCYdsE",
+   "title": "Amazing Old but Gold Factory Processes You Won’t Believe | Incredible Manufacturing",
+   "channel_name": "LS Skills",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 387190,
+    "upload_date": "2026-10-25",
+    "duration_s": 8429,
+    "views_to_channel_median": null,
+    "views_to_subs": 25.47,
+    "outlier_score": 77.2,
+    "likes": 942,
+    "comments": 42,
+    "like_rate_per_1k": 2.43
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Amazing Old but Gold Factory Processes You Won’t Believe | Incredible Manufacturing",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/N4BZCTCYdsE.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "9LcGy6tEKtA",
+   "url": "https://www.youtube.com/watch?v=9LcGy6tEKtA",
+   "title": "El Bulldozer Chino Más Grande Del Mundo. ¿De Qué Es Capaz Este Monstruo?",
+   "channel_name": "Mastodonte",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 351649,
+    "upload_date": "2026-11-15",
+    "duration_s": 1206,
+    "views_to_channel_median": null,
+    "views_to_subs": 184.11,
+    "outlier_score": 77.2,
+    "likes": 1023,
+    "comments": 32,
+    "like_rate_per_1k": 2.91
+   },
+   "title_pattern_tags": [
+    "question_title"
+   ],
+   "description_first_line": "El Shantui SD90 pesa ciento seis toneladas, su motor Cummins de treinta litros y medio desarrolla setecientos ocho kilovatios y el diente del escarificador penetra en la roca un metro sesenta y siete centímetros. Es el bulldozer más grande de China, pero no del mundo: el japonés Komatsu D575A pesa u",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/9LcGy6tEKtA.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "sGaoBzTVg8o",
+   "url": "https://www.youtube.com/watch?v=sGaoBzTVg8o",
+   "title": "30 Minutes Satisfying Video Working & Exciting Factory Machines, Ingenious Tool, Admirable Worker▶27",
+   "channel_name": "D.Machinery",
+   "channel_kind": "creator",
+   "measured": {
+    "views": 4314074,
+    "upload_date": "2025-12-02",
+    "duration_s": 1600,
+    "views_to_channel_median": 3.45,
+    "views_to_subs": 4.27,
+    "outlier_score": 77.1,
+    "likes": 7369,
+    "comments": 109,
+    "like_rate_per_1k": 1.71
+   },
+   "title_pattern_tags": [
+    "satisfying_process"
+   ],
+   "description_first_line": "30 Minutes Satisfying Video Working & Exciting Factory Machines, Ingenious Tool, Admirable Worker▶27",
+   "chapters": [
+    "Heavy machinery in action",
+    "Agricultural automation",
+    "Efficient processing tools",
+    "Smart harvesting solutions",
+    "Advanced soil preparation",
+    "Smart agricultural tech",
+    "Efficient sorting and harvest"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/sGaoBzTVg8o.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "_OR5gWu7DJo",
+   "url": "https://www.youtube.com/watch?v=_OR5gWu7DJo",
+   "title": "China Built an Impossible Luxury Hotel 88 Metres Underground! Here's How",
+   "channel_name": "FactZaara",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 599643,
+    "upload_date": "2026-11-10",
+    "duration_s": 1050,
+    "views_to_channel_median": null,
+    "views_to_subs": 3.19,
+    "outlier_score": 77.1,
+    "likes": 1809,
+    "comments": 27,
+    "like_rate_per_1k": 3.02
+   },
+   "title_pattern_tags": [
+    "china_built_impossible",
+    "china_built_x",
+    "number_scale"
+   ],
+   "description_first_line": "What does it take to build a luxury hotel 88 metres underground, inside an abandoned water-filled quarry? China made this impossible engineering project a reality!",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/_OR5gWu7DJo.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "GhIJs4zbH0o",
+   "url": "https://www.youtube.com/watch?v=GhIJs4zbH0o",
+   "title": "Inside OpenAI's Stargate Megafactory with Sam Altman | The Circuit",
+   "channel_name": "Bloomberg Originals",
+   "channel_kind": "news_media",
+   "measured": {
+    "views": 6805335,
+    "upload_date": "2025-05-20",
+    "duration_s": 2531,
+    "views_to_channel_median": 16.76,
+    "views_to_subs": 1.3,
+    "outlier_score": 76.8,
+    "likes": 91977,
+    "comments": 6000,
+    "like_rate_per_1k": 13.52
+   },
+   "title_pattern_tags": [
+    "inside_factory"
+   ],
+   "description_first_line": "Emily Chang visits the Stargate site in Abilene, Texas for an exclusive first look at the historic $500 billion bet on the future of AI, announced by President Trump the day after his inauguration. She speaks with OpenAI CEO Sam Altman & Softbank CEO Masayoshi Son about why they have partnered, alon",
+   "chapters": [
+    "Stargate intro",
+    "Touring Stargate",
+    "Big Tech AI race",
+    "Sam Altman’s vision",
+    "SoftBank’s Masayoshi Son",
+    "Crusoe founding story",
+    "Touring Data center",
+    "OpenAI Studio Ghibli moment",
+    "Energy challenges",
+    "Bloomberg reporter reflection",
+    "Risks",
+    "Abilene local perspective",
+    "AI and jobs",
+    "Trump tariffs",
+    "Booms and busts"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/GhIJs4zbH0o.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "o3wYuJMA_Vk",
+   "url": "https://www.youtube.com/watch?v=o3wYuJMA_Vk",
+   "title": "I imported tractors from China!",
+   "channel_name": "Tom's Brook Farm",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 353447,
+    "upload_date": "2026-11-03",
+    "duration_s": 2324,
+    "views_to_channel_median": null,
+    "views_to_subs": 11.59,
+    "outlier_score": 76.8,
+    "likes": 3716,
+    "comments": 304,
+    "like_rate_per_1k": 10.51
+   },
+   "title_pattern_tags": [
+    "i_bought_from_china"
+   ],
+   "description_first_line": "Yep I got these from China, they are to go onto my field bins and I'm looking forward to seeing how they go.",
+   "chapters": [
+    "Picking up the container",
+    "Unboxing the tractors",
+    "Extracting the machinery",
+    "Checking the tractors",
+    "Cost and procurement",
+    "Vehicle inspection and drive",
+    "Importing guide and wrap up"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/o3wYuJMA_Vk.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "jCsC8OWIEM8",
+   "url": "https://www.youtube.com/watch?v=jCsC8OWIEM8",
+   "title": "Momentum keeps rising! ZOOMLION shines at bauma CHINA 2026",
+   "channel_name": "Zoomlion Global",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 300572,
+    "upload_date": "2026-11-25",
+    "duration_s": 44,
+    "views_to_channel_median": null,
+    "views_to_subs": 41.34,
+    "outlier_score": 76.8,
+    "likes": 44,
+    "comments": 3,
+    "like_rate_per_1k": 0.15
+   },
+   "title_pattern_tags": [
+    "bauma_show"
+   ],
+   "description_first_line": null,
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/jCsC8OWIEM8.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "TLxwHv88J8U",
+   "url": "https://www.youtube.com/watch?v=TLxwHv88J8U",
+   "title": "China Built 400 Apartment Buildings on an Island — Nobody Lives Here",
+   "channel_name": "CN Walking",
+   "channel_kind": "search_only",
+   "measured": {
+    "views": 2431471,
+    "upload_date": "2025-12-20",
+    "duration_s": 1221,
+    "views_to_channel_median": null,
+    "views_to_subs": 12.53,
+    "outlier_score": 76.6,
+    "likes": 15199,
+    "comments": 2000,
+    "like_rate_per_1k": 6.25
+   },
+   "title_pattern_tags": [
+    "china_built_impossible",
+    "china_built_x"
+   ],
+   "description_first_line": "Can you believe you can live in a sea-view apartment for just $50 a month? Welcome to Ocean Flower Island (Haihua Island) in Hainan, China. 🇨🇳",
+   "chapters": [
+    "Intro: China's Largest Artificial Island",
+    "First Impressions: Walking through the \"Ghost City\"",
+    "Exploring the Massive Residential Zone (400+ Buildings)",
+    "Rooftop Views: $160 Billion Infrastructure",
+    "Room Tour: Inside a $50/Month Sea-View Apartment",
+    "The Reality of Island Life: Weather & Atmosphere",
+    "Building Quality & Infrastructure Check",
+    "Cost of Living: Supermarkets & Local Food"
+   ],
+   "thumbnail_file": "data/raw/thumbnails/TLxwHv88J8U.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  },
+  {
+   "video_id": "PeWaJM1vADM",
+   "url": "https://www.youtube.com/watch?v=PeWaJM1vADM",
+   "title": "Inside China’s Impossible Huajiang Bridge – How Engineers Built the Giant Suspension Bridge",
+   "channel_name": "Military Factory",
+   "channel_kind": "extra",
+   "measured": {
+    "views": 214398,
+    "upload_date": "2026-08-27",
+    "duration_s": 1235,
+    "views_to_channel_median": 8.93,
+    "views_to_subs": 3.26,
+    "outlier_score": 76.6,
+    "likes": 718,
+    "comments": 15,
+    "like_rate_per_1k": 3.35
+   },
+   "title_pattern_tags": [],
+   "description_first_line": "Explore the engineering behind the massive Huajiang Grand Canyon Bridge, a spectacular suspension bridge rising high above a dramatic mountain canyon. This mega project combines enormous towers, massive suspension cables, deep foundations, steel structures, and precision construction in extreme terr",
+   "chapters": null,
+   "thumbnail_file": "data/raw/thumbnails/PeWaJM1vADM.jpg",
+   "transcript_available": false,
+   "analysis": {
+    "_source": "not_yet_analysed",
+    "inspection_level": "description_and_thumbnail",
+    "topic_psychology": null,
+    "title_psychology": null,
+    "thumbnail_psychology": null,
+    "structure_notes": "narration not inspected (no transcript)",
+    "repeatability": null,
+    "relevance_to_gritty_industry": null,
+    "cluster": null
+   }
+  }
+ ]
+}

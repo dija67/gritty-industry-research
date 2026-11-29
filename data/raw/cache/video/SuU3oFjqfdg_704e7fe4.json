@@ -1,0 +1,84 @@
+{
+ "video_id": "SuU3oFjqfdg",
+ "url": "https://www.youtube.com/watch?v=SuU3oFjqfdg",
+ "title": "Throwing the Best Party | How It's Made | Science Channel",
+ "channel_name": "Science Channel",
+ "channel_id": "UCvJiYiBUbw4tmpRSZT2r1Hw",
+ "channel_url": "https://www.youtube.com/channel/UCvJiYiBUbw4tmpRSZT2r1Hw",
+ "channel_subscribers_at_collection": 5380000,
+ "view_count": 181510,
+ "like_count": 773,
+ "comment_count": 44,
+ "upload_date": "20260924",
+ "duration_s": 3636,
+ "description": "From pool tables to gin, we show you how to make the products that make for a great party!\n\nWhiskey - 00:00 - 05:00\nGin - 05:00 - 10:00\nCharcoal BBQ - 10:00 - 15:00\nPotato Chips - 15:00 - 19:46\nHotdogs - 19:46 - 24:45\nWine - 24:45 - 29:31\nLiquor - 29:31 - 35:02 \nBeer - 35:02 - 40:32\nPool Tables - 40:32 - 45:33\nPool Cues - 45:33 - 50:32\nPlaying Cards - 50:32 - 55:24\nTequila - 55:24 - 1:00:35",
+ "tags": [],
+ "categories": [
+  "Entertainment"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "Whiskey.",
+   "end_time": 300
+  },
+  {
+   "start_time": 300,
+   "title": "Gin.",
+   "end_time": 600
+  },
+  {
+   "start_time": 600,
+   "title": "Charcoal BBQ.",
+   "end_time": 900
+  },
+  {
+   "start_time": 900,
+   "title": "Potato Chips.",
+   "end_time": 1186
+  },
+  {
+   "start_time": 1186,
+   "title": "Hotdogs.",
+   "end_time": 1485
+  },
+  {
+   "start_time": 1485,
+   "title": "Wine.",
+   "end_time": 1771
+  },
+  {
+   "start_time": 1771,
+   "title": "Liquor.",
+   "end_time": 2102
+  },
+  {
+   "start_time": 2102,
+   "title": "Beer.",
+   "end_time": 2432
+  },
+  {
+   "start_time": 2432,
+   "title": "Pool Tables.",
+   "end_time": 2733
+  },
+  {
+   "start_time": 2733,
+   "title": "Pool Cues.",
+   "end_time": 3032
+  },
+  {
+   "start_time": 3032,
+   "title": "Playing Cards.",
+   "end_time": 3324
+  },
+  {
+   "start_time": 3324,
+   "title": "Tequila.",
+   "end_time": 3636
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/SuU3oFjqfdg/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:27:11Z",
+ "source": "yt-dlp mweb player client (public)"
+}

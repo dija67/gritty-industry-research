@@ -1,0 +1,121 @@
+{
+ "video_id": "tbT2ogwa49Y",
+ "url": "https://www.youtube.com/watch?v=tbT2ogwa49Y",
+ "title": "The Most Important Robot at China | ICRA 2026",
+ "channel_name": "PRO ROBOTS",
+ "channel_id": "UCu8luTDe_Xxd2ahAXsCWX5g",
+ "channel_url": "https://www.youtube.com/channel/UCu8luTDe_Xxd2ahAXsCWX5g",
+ "channel_subscribers_at_collection": 373000,
+ "view_count": 138349,
+ "like_count": 2559,
+ "comment_count": 156,
+ "upload_date": "20260709",
+ "duration_s": 1788,
+ "description": "\ud83d\udc49 Official website: https://wuji.tech/en/ \n\ud83d\udccc Product consultation: sales@wuji.tech \n\ud83c\udfac YouTube: https://www.youtube.com/@WUJI_TECH \nX: https://x.com/wuji_global \nLinkedIn: https://www.linkedin.com/company/wuji-tech \n\nWhy artificial intelligence still can't pull a $5 bill out of your wallet.\nWe live in an era where AI can write flawless code, generate photorealistic video, and beat humans at complex strategy games. Yet, the entire multi-billion-dollar embodied AI industry is currently hitting a massive, unspoken wall. The bottleneck isn't the digital \"brain\"\u2014it\u2019s the mechanical hand.\n\nWhile Elon Musk keeps Tesla\u2019s Optimus Gen 3 designs strictly behind closed doors and Boston Dynamics settles for a \"good enough\" heavy-labor gripper for Atlas, a small engineering team from Shenzhen has quietly broken the traditional rules of robotics.\n\nIn this video, we investigate how Wuji Technology\u2014a company that started just six years ago making basic electric motors\u2014built a 20-DoF robotic hand and a matching data-collection glove that completely bypasses the biggest challenge in AI: data scarcity. From OpenAI\u2019s abandoned robotics projects to Foxconn\u2019s failed attempts to automate iPhone assembly, we look at why the world's wealthiest tech giants couldn't replace human fingers, and how a $5,000 piece of hardware from China just disrupted the global humanoid race at ICRA 2026 in Vienna.\n\nIn this video:\n*The hidden engineering compromise behind Boston Dynamics' Atlas.\n*Why OpenAI quietly disbanded its robotics team and why they are returning now.\n*The \"Tendon Nightmare\" vs. Direct Rigid Drive systems.\n*Embodiment-agnostic learning: How Wuji's sensor glove solves the data bottleneck for Google DeepMind and Physical Intelligence.\n*A live look at Booth 121 at ICRA 2026: Does the Wuji Hand 2 actually deliver?\n\nWhat do you think will determine the winner of the humanoid race by 2030\u2014smarter AI models, stronger bodies, or high-fidelity hands? Let\u2019s discuss in the comments.\n\n#wujihand2 #ICRA2026 #robot #robotics",
+ "tags": [
+  "robot hand",
+  "robotics",
+  "automation",
+  "engineering",
+  "embodied ai",
+  "humanoid robots",
+  "future of robotics",
+  "robotics industry 2026",
+  "ai bottleneck",
+  "artificial intelligence",
+  "why robots fail",
+  "robotic dexterity",
+  "humanoid race",
+  "data collection glove",
+  "robotic hardware",
+  "direct drive robots",
+  "actuators robotics",
+  "teleoperation glove",
+  "tactile sensing",
+  "robot training data",
+  "tech news",
+  "future technology",
+  "mechanical engineering",
+  "humanoid robot",
+  "robot",
+  "robots",
+  "robotic",
+  "icra 2026",
+  "exhibition",
+  "expo",
+  "ai robot"
+ ],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The disruptive breakthrough",
+   "end_time": 60
+  },
+  {
+   "start_time": 60,
+   "title": "The hidden robotics crisis",
+   "end_time": 164
+  },
+  {
+   "start_time": 164,
+   "title": "Engineering limits of hands",
+   "end_time": 362
+  },
+  {
+   "start_time": 362,
+   "title": "The labor bottleneck",
+   "end_time": 444
+  },
+  {
+   "start_time": 444,
+   "title": "The gold standard's failure",
+   "end_time": 521
+  },
+  {
+   "start_time": 521,
+   "title": "Wuji's architectural shift",
+   "end_time": 696
+  },
+  {
+   "start_time": 696,
+   "title": "Introducing Wuji Hand",
+   "end_time": 789
+  },
+  {
+   "start_time": 789,
+   "title": "Wuji Hand 2 capabilities",
+   "end_time": 1004
+  },
+  {
+   "start_time": 1004,
+   "title": "The data scarcity challenge",
+   "end_time": 1218
+  },
+  {
+   "start_time": 1218,
+   "title": "Embodiment agnostic learning",
+   "end_time": 1351
+  },
+  {
+   "start_time": 1351,
+   "title": "Unsolved tasks in robotics",
+   "end_time": 1453
+  },
+  {
+   "start_time": 1453,
+   "title": "ICRA 2026 performance",
+   "end_time": 1541
+  },
+  {
+   "start_time": 1541,
+   "title": "The future of the humanoid",
+   "end_time": 1788
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/tbT2ogwa49Y/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:29:55Z",
+ "source": "yt-dlp mweb player client (public)"
+}
