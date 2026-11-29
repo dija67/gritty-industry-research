@@ -24,3 +24,6 @@ Stage 2: full audit of Gritty Industry (40 videos: metadata, thumbnails, title t
 | 2026-11-29 20:10 | 2-3 | Wrote `reports/channel_diagnosis.md` | Stage 2-3 complete (narration analysis pending transcripts) |
 | 2026-11-29 20:10 | 4 | Search sweep running: 75 queries × 3 filters (none / this year / long+this year) | in progress |
 | 2026-11-29 20:35 | 12 | Wrote schemas/, scripts/validate_json.py (passes), MASTER_RESEARCH_RULES.json draft, scripts/fetch_transcripts.py (for a home machine) | OK |
+| 2026-11-29 20:05 | 4 | Search sweep complete: 218 pages, 2,098 videos, 1,279 channels → `data/raw/search_aggregate.json`, `competitor_candidates.json` | OK |
+| 2026-11-29 20:15 | 8 | Regex title-pattern mining over sweep (`scripts/mine_title_patterns.py` → `data/raw/title_pattern_stats.json`); 60 recent top thumbnails inspected (`research_logs/thumbnail_observations.md`) | OK |
+| 2026-11-29 20:20 | 5 | Channel listing collection restarted with 300-video cap (news channel with thousands of videos stalled it) | in progress |

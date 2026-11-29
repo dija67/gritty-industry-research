@@ -1,0 +1,1786 @@
+{
+ "patterns": [
+  {
+   "name": "i_bought_from_china",
+   "regex": "\\bI (bought|ordered|imported|got)\\b.*\\b(china|chinese)\\b|\\bfrom china\\b.*\\b(arrived|this arrived)\\b",
+   "mechanism": "first-person purchase reveal; outcome withheld"
+  },
+  {
+   "name": "china_built_impossible",
+   "regex": "\\bchina (built|is building|just built)\\b.*\\b(impossible|nobody|no one|can't believe|said was)\\b",
+   "mechanism": "achievement framed as defying belief"
+  },
+  {
+   "name": "china_built_x",
+   "regex": "^china (built|just built|has built|is building)\\b",
+   "mechanism": "China as builder; object is the curiosity"
+  },
+  {
+   "name": "how_china_built",
+   "regex": "^how china (built|builds|is building|makes|became)",
+   "mechanism": "process/explanation promise"
+  },
+  {
+   "name": "why_china",
+   "regex": "^why china\\b|^why (chinese|is china)\\b",
+   "mechanism": "causal explanation promise"
+  },
+  {
+   "name": "inside_factory",
+   "regex": "\\binside\\b.*\\b(factory|factories|plant|megafactory|mega factory|facility)\\b",
+   "mechanism": "access to hidden place"
+  },
+  {
+   "name": "x_killer_rival",
+   "regex": "\\bkiller\\b|\\brival\\b|\\bputs .* out of business\\b|\\bout of business\\b",
+   "mechanism": "direct threat to named incumbent"
+  },
+  {
+   "name": "named_us_brand",
+   "regex": "\\b(caterpillar|\\bcat\\b|john deere|deere|cummins|peterbilt|kenworth|mack|freightliner|bobcat|ford|tesla|boeing|gm\\b|chevy|harley)\\b",
+   "mechanism": "incumbent brand recognition"
+  },
+  {
+   "name": "china_shocks_america",
+   "regex": "\\b(shock|shocks|shocked|stunned|terrify|terrified|scared|panic|cooked|doesn't know what's coming|america is)\\b",
+   "mechanism": "emotional nationalism trigger"
+  },
+  {
+   "name": "america_cant_cant_believe",
+   "regex": "\\b(america|americans|the west|us engineers)\\b.*\\b(can't|cannot|couldn't|refuse|won't|don't)\\b",
+   "mechanism": "West-vs-China comparison with implied failure"
+  },
+  {
+   "name": "worlds_biggest",
+   "regex": "\\b(world's|worlds|world’s) (biggest|largest|most powerful|deepest|longest|tallest|first)\\b|\\bbiggest .* (in the world|ever built|of mankind)\\b",
+   "mechanism": "superlative scale"
+  },
+  {
+   "name": "number_scale",
+   "regex": "\\b\\d[\\d,\\.]*\\s*(ton|tons|tonne|hp|horsepower|billion|million|meters|metres|km|miles|feet|ft)\\b",
+   "mechanism": "concrete number"
+  },
+  {
+   "name": "dollar_price",
+   "regex": "\\$\\s?\\d[\\d,\\.]*\\s*(k|m|billion|million)?\\b",
+   "mechanism": "price anchor"
+  },
+  {
+   "name": "cheaper_half_price",
+   "regex": "\\b(cheaper|half (as much|the price)|costs? (half|less)|\\d+% (less|cheaper))\\b",
+   "mechanism": "price-gap curiosity"
+  },
+  {
+   "name": "listicle_top_n",
+   "regex": "^(top\\s?\\d+|\\d+ (most|biggest|largest|insane|incredible|amazing|chinese|machines))\\b|\\b\\d+ (most|biggest|largest|machines|factories)\\b",
+   "mechanism": "countdown format"
+  },
+  {
+   "name": "satisfying_process",
+   "regex": "\\b(satisfying|amazing process|manufacturing process|mass production|production process|how it's made|how its made)\\b",
+   "mechanism": "ambient process watching"
+  },
+  {
+   "name": "fails_idiots",
+   "regex": "\\b(fails?|idiots?|dangerous|crash|crashes)\\b",
+   "mechanism": "disaster/schadenfreude"
+  },
+  {
+   "name": "secret_truth_real_reason",
+   "regex": "\\b(secret|truth|real reason|dark side|what they don't|nobody talks|hidden)\\b",
+   "mechanism": "revelation promise"
+  },
+  {
+   "name": "already_here_landed",
+   "regex": "\\b(already (here|in america|arrived)|just (landed|arrived|showed up)|is coming|coming to)\\b",
+   "mechanism": "imminence"
+  },
+  {
+   "name": "question_title",
+   "regex": "\\?\\s*$",
+   "mechanism": "open question"
+  },
+  {
+   "name": "this_machine_that",
+   "regex": "^(this|the) (machine|factory|tractor|truck|excavator|crane)\\b.*\\b(that|can|will|could)\\b",
+   "mechanism": "object-led mystery"
+  },
+  {
+   "name": "could_replace_end_of",
+   "regex": "\\b(could replace|will replace|replacing|end of|is done|is over|obsolete|useless)\\b",
+   "mechanism": "obsolescence threat"
+  },
+  {
+   "name": "year_later_review",
+   "regex": "\\b(\\d+ (years?|months?|hours?) later|long[- ]term|review|worth (it|buying|the gamble))\\b",
+   "mechanism": "verdict after use"
+  },
+  {
+   "name": "bauma_show",
+   "regex": "\\bbauma|conexpo|expo\\b",
+   "mechanism": "trade show"
+  }
+ ],
+ "stats": {
+  "search_recent_1y": {
+   "i_bought_from_china": {
+    "n": 14,
+    "median_views": 85822.0,
+    "p75_views": 686802.0,
+    "ge_100k": 7,
+    "ge_1m": 3,
+    "mechanism": "first-person purchase reveal; outcome withheld",
+    "regex": "\\bI (bought|ordered|imported|got)\\b.*\\b(china|chinese)\\b|\\bfrom china\\b.*\\b(arrived|this arrived)\\b",
+    "examples": [
+     [
+      "I Bought a Mini Excavator From China and THIS Arrived!",
+      5613929,
+      "Frengen Engineering"
+     ],
+     [
+      "I Bought 20 Tons of Mini Excavators from China, and THIS Arrived!",
+      2883849,
+      "Frengen Engineering"
+     ],
+     [
+      "I Bought A MINI Tractor From China And THIS Arrived",
+      1687269,
+      "Laura Farms"
+     ],
+     [
+      "I imported tractors from China!",
+      353313,
+      "Tom's Brook Farm"
+     ],
+     [
+      "I Bought A Chinese Mini Excavator at a Farm Auction",
+      241094,
+      "Craigin Around"
+     ]
+    ]
+   },
+   "china_built_impossible": {
+    "n": 32,
+    "median_views": 54732.0,
+    "p75_views": 591246.5,
+    "ge_100k": 14,
+    "ge_1m": 5,
+    "mechanism": "achievement framed as defying belief",
+    "regex": "\\bchina (built|is building|just built)\\b.*\\b(impossible|nobody|no one|can't believe|said was)\\b",
+    "examples": [
+     [
+      "China Built 400 Apartment Buildings on an Island — Nobody Lives Here",
+      2431404,
+      "CN Walking"
+     ],
+     [
+      "How China Built an Impossible Bridge Above the Clouds",
+      1730330,
+      "NextGen Manufacturing"
+     ],
+     [
+      "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+      1268586,
+      "Hidden World Docs"
+     ],
+     [
+      "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+      1006022,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+      1004984,
+      "Military Factory"
+     ]
+    ]
+   },
+   "china_built_x": {
+    "n": 78,
+    "median_views": 21306.0,
+    "p75_views": 177776.5,
+    "ge_100k": 23,
+    "ge_1m": 2,
+    "mechanism": "China as builder; object is the curiosity",
+    "regex": "^china (built|just built|has built|is building)\\b",
+    "examples": [
+     [
+      "China Built 400 Apartment Buildings on an Island — Nobody Lives Here",
+      2431404,
+      "CN Walking"
+     ],
+     [
+      "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+      1268586,
+      "Hidden World Docs"
+     ],
+     [
+      "China built a city inside a mountain that defies logic EP. 3",
+      904552,
+      "Steven Ndukwu"
+     ],
+     [
+      "China Built a Highway That Disappears Into the Sea Even Americans Can't Believe It's Real",
+      613775,
+      "Hidden World Docs"
+     ],
+     [
+      "China Built an Impossible Luxury Hotel 88 Metres Underground! Here's How",
+      599275,
+      "FactZaara"
+     ]
+    ]
+   },
+   "how_china_built": {
+    "n": 40,
+    "median_views": 7372.5,
+    "p75_views": 176893.75,
+    "ge_100k": 12,
+    "ge_1m": 4,
+    "mechanism": "process/explanation promise",
+    "regex": "^how china (built|builds|is building|makes|became)",
+    "examples": [
+     [
+      "How China Built an Impossible Bridge Above the Clouds",
+      1730330,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built the World’s Biggest Train Station on Top of a Mountain",
+      1142253,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+      1006022,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+      1004984,
+      "Military Factory"
+     ],
+     [
+      "How China Is Building the Impossible $167B Dams that Triples Three Gorges Power",
+      783458,
+      "NextGen Manufacturing"
+     ]
+    ]
+   },
+   "why_china": {
+    "n": 18,
+    "median_views": 4468.0,
+    "p75_views": 221620.75,
+    "ge_100k": 5,
+    "ge_1m": 1,
+    "mechanism": "causal explanation promise",
+    "regex": "^why china\\b|^why (chinese|is china)\\b",
+    "examples": [
+     [
+      "Why China Generates Too Much Power",
+      1301337,
+      "Bloomberg Originals"
+     ],
+     [
+      "Why China Is Building the World’s First $2 Trillion Megacity",
+      911760,
+      "Bloomberg Originals"
+     ],
+     [
+      "Why China’s Manufacturing Dominance Is Unbreakable 🇨🇳",
+      518261,
+      "FactoPiaX"
+     ],
+     [
+      "Why China's manufacturing economy is dominating — Arthur Kroeber",
+      312238,
+      "Dwarkesh Patel"
+     ],
+     [
+      "Why Is China’s Bridge Building Technology So Powerful That It Leaves the World Stunned",
+      191415,
+      "China Trends"
+     ]
+    ]
+   },
+   "inside_factory": {
+    "n": 108,
+    "median_views": 28158.5,
+    "p75_views": 223009.0,
+    "ge_100k": 40,
+    "ge_1m": 9,
+    "mechanism": "access to hidden place",
+    "regex": "\\binside\\b.*\\b(factory|factories|plant|megafactory|mega factory|facility)\\b",
+    "examples": [
+     [
+      "Inside the Chinese Factory The Fascinating Mass Production Journey of Gasoline Powered Chainsaws",
+      8237920,
+      "Miracle Process"
+     ],
+     [
+      "Inside OpenAI's Stargate Megafactory with Sam Altman | The Circuit",
+      6805286,
+      "Bloomberg Originals"
+     ],
+     [
+      "Caterpillar Manufacturing: Inside the Factories Building Behemoths | FD Engineering",
+      6065164,
+      "Free Documentary - Engineering"
+     ],
+     [
+      "Inside Factory Producing World's Largest European Aircraft",
+      4782557,
+      "FRAME"
+     ],
+     [
+      "Inside a Chinese PC Power Supply Factory How It's Made",
+      3487039,
+      "Miracle Process"
+     ]
+    ]
+   },
+   "x_killer_rival": {
+    "n": 47,
+    "median_views": 6483,
+    "p75_views": 47863.0,
+    "ge_100k": 6,
+    "ge_1m": 1,
+    "mechanism": "direct threat to named incumbent",
+    "regex": "\\bkiller\\b|\\brival\\b|\\bputs .* out of business\\b|\\bout of business\\b",
+    "examples": [
+     [
+      "This will be the TRACTOR that puts John Deere OUT OF BUSINESS!",
+      1536470,
+      "Tractor Ready"
+     ],
+     [
+      "Kiralık Katil Hitman  Contract Killer   1998   Türkçe Dublajlı Film   Aksiyon Filmi   JET Lİ FİLMİ",
+      997386,
+      "Film Şimdi!"
+     ],
+     [
+      "I Tried Getting EVERY Forsaken Killer Skin in 24 Hours...",
+      906486,
+      "Lampsie"
+     ],
+     [
+      "China Built a Caterpillar Killer — And It Costs Half as Much",
+      157237,
+      "Gritty Industry"
+     ],
+     [
+      "I Test China’s “Toyota Killer” Engine… and It’s GLORIOUS!",
+      142792,
+      "CarSauce"
+     ]
+    ]
+   },
+   "named_us_brand": {
+    "n": 193,
+    "median_views": 3755,
+    "p75_views": 58544.5,
+    "ge_100k": 31,
+    "ge_1m": 9,
+    "mechanism": "incumbent brand recognition",
+    "regex": "\\b(caterpillar|\\bcat\\b|john deere|deere|cummins|peterbilt|kenworth|mack|freightliner|bobcat|ford|tesla|boeing|gm\\b|chevy|harley)\\b",
+    "examples": [
+     [
+      "Caterpillar Song - Kids Songs and Nursery Rhymes - Songs for Toddlers - Ms Rachel Songs on YouTube",
+      28699242,
+      "Ms Rachel - Toddler Learning Videos"
+     ],
+     [
+      "Finally...Our Tractor Is Modified 😍 | हमारे John Deere का New Look",
+      7606113,
+      "MR. INDIAN HACKER"
+     ],
+     [
+      "Caterpillar Manufacturing: Inside the Factories Building Behemoths | FD Engineering",
+      6065164,
+      "Free Documentary - Engineering"
+     ],
+     [
+      "Caterpillar 395 Excavator Loading Overburden At Massive Mine - Sotiriadis Mining Works 4K",
+      4073237,
+      "Mega Machines Channel"
+     ],
+     [
+      "Ford Ranger vs Toyota Hilux vs BYD Shark - OFF-ROAD BATTLE!",
+      3410877,
+      "carwow"
+     ]
+    ]
+   },
+   "china_shocks_america": {
+    "n": 50,
+    "median_views": 17884.0,
+    "p75_views": 117392.0,
+    "ge_100k": 13,
+    "ge_1m": 6,
+    "mechanism": "emotional nationalism trigger",
+    "regex": "\\b(shock|shocks|shocked|stunned|terrify|terrified|scared|panic|cooked|doesn't know what's coming|america is)\\b",
+    "examples": [
+     [
+      "China SHOCKS America: Humanoid Robots, Smart Cities, and Supercars! 🇨🇳",
+      55739908,
+      "Joe HaTTab"
+     ],
+     [
+      "China SHOCKS America AGAIN: AI Robots, Smart Factories & Supercars! 🇨🇳",
+      10644603,
+      "Joe HaTTab"
+     ],
+     [
+      "China Just Shocked the World With What They’re Building!",
+      4764555,
+      "DeCode"
+     ],
+     [
+      "I Run a US Factory. What I Just Saw in China Should Terrify You.",
+      2441776,
+      "David Heacock"
+     ],
+     [
+      "China's Factories are NEXT level! (America is cooked)",
+      1299971,
+      "Living in China"
+     ]
+    ]
+   },
+   "america_cant_cant_believe": {
+    "n": 18,
+    "median_views": 12944.0,
+    "p75_views": 68654.25,
+    "ge_100k": 4,
+    "ge_1m": 1,
+    "mechanism": "West-vs-China comparison with implied failure",
+    "regex": "\\b(america|americans|the west|us engineers)\\b.*\\b(can't|cannot|couldn't|refuse|won't|don't)\\b",
+    "examples": [
+     [
+      "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+      1268586,
+      "Hidden World Docs"
+     ],
+     [
+      "China Built a Highway That Disappears Into the Sea Even Americans Can't Believe It's Real",
+      613775,
+      "Hidden World Docs"
+     ],
+     [
+      "China Built the World's Best Ideas So Big Even Americans Can't Believe It",
+      523872,
+      "Hidden World Docs"
+     ],
+     [
+      "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
+      102213,
+      "Elliot Harrow"
+     ],
+     [
+      "China Built a Bridge in a Sea Engineers Said Was Impossible — Even Americans Can't Believe It",
+      57468,
+      "Hidden World Docs"
+     ]
+    ]
+   },
+   "worlds_biggest": {
+    "n": 98,
+    "median_views": 33682.5,
+    "p75_views": 215982.5,
+    "ge_100k": 35,
+    "ge_1m": 7,
+    "mechanism": "superlative scale",
+    "regex": "\\b(world's|worlds|world’s) (biggest|largest|most powerful|deepest|longest|tallest|first)\\b|\\bbiggest .* (in the world|ever built|of mankind)\\b",
+    "examples": [
+     [
+      "Inside Factory Producing World's Largest European Aircraft",
+      4782557,
+      "FRAME"
+     ],
+     [
+      "Norway is Building The World's Deepest Mega-Tunnel",
+      2685301,
+      "The B1M"
+     ],
+     [
+      "The BIGGEST INDUSTRIAL MACHINES ever built by mankind — MUST-SEE!",
+      1597686,
+      "Extreme Machines"
+     ],
+     [
+      "World's Biggest Biryani Factory - Complete Production Process | Food Manufacturing",
+      1512552,
+      "Product MFG"
+     ],
+     [
+      "How China Built the World’s Biggest Train Station on Top of a Mountain",
+      1142253,
+      "NextGen Manufacturing"
+     ]
+    ]
+   },
+   "number_scale": {
+    "n": 88,
+    "median_views": 10473.5,
+    "p75_views": 66250.25,
+    "ge_100k": 19,
+    "ge_1m": 3,
+    "mechanism": "concrete number",
+    "regex": "\\b\\d[\\d,\\.]*\\s*(ton|tons|tonne|hp|horsepower|billion|million|meters|metres|km|miles|feet|ft)\\b",
+    "examples": [
+     [
+      "I Bought 20 Tons of Mini Excavators from China, and THIS Arrived!",
+      2883849,
+      "Frengen Engineering"
+     ],
+     [
+      "Inside China’s Controversial $167 Billion Mega-Dam",
+      2269181,
+      "Bloomberg Originals"
+     ],
+     [
+      "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+      1006022,
+      "NextGen Manufacturing"
+     ],
+     [
+      "Heavy SANY spreading crusher run gravel to build a road through the fields of length 30 km",
+      864347,
+      "Machine Activities"
+     ],
+     [
+      "China Built an Impossible Luxury Hotel 88 Metres Underground! Here's How",
+      599275,
+      "FactZaara"
+     ]
+    ]
+   },
+   "dollar_price": {
+    "n": 88,
+    "median_views": 3156.5,
+    "p75_views": 46014.5,
+    "ge_100k": 14,
+    "ge_1m": 2,
+    "mechanism": "price anchor",
+    "regex": "\\$\\s?\\d[\\d,\\.]*\\s*(k|m|billion|million)?\\b",
+    "examples": [
+     [
+      "You Can Buy a $535 Mini Excavator from China...",
+      2392211,
+      "HappilyEverHanks"
+     ],
+     [
+      "Inside China’s Controversial $167 Billion Mega-Dam",
+      2269181,
+      "Bloomberg Originals"
+     ],
+     [
+      "Why China Is Building the World’s First $2 Trillion Megacity",
+      911760,
+      "Bloomberg Originals"
+     ],
+     [
+      "What 5 Years Did to My $2,000 Chinese Electric Truck",
+      754297,
+      "EbikeSchool.com"
+     ],
+     [
+      "Bell Manufacturing: Crafting a $9 Million Twin-Engine Helicopter | FD Engineering",
+      502692,
+      "Free Documentary - Engineering"
+     ]
+    ]
+   },
+   "cheaper_half_price": {
+    "n": 11,
+    "median_views": 2928,
+    "p75_views": 11354.0,
+    "ge_100k": 2,
+    "ge_1m": 1,
+    "mechanism": "price-gap curiosity",
+    "regex": "\\b(cheaper|half (as much|the price)|costs? (half|less)|\\d+% (less|cheaper))\\b",
+    "examples": [
+     [
+      "I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)",
+      3101589,
+      "HAXMAN"
+     ],
+     [
+      "China Built a Caterpillar Killer — And It Costs Half as Much",
+      157237,
+      "Gritty Industry"
+     ],
+     [
+      "China Built a Caterpillar Killer — And It Costs Half as Much",
+      11354,
+      "Tech In Check"
+     ],
+     [
+      "China Built a Caterpillar Rival — And It Costs Half as Much",
+      9132,
+      "Digforge"
+     ],
+     [
+      "China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run",
+      4098,
+      "Gritty Industry"
+     ]
+    ]
+   },
+   "listicle_top_n": {
+    "n": 87,
+    "median_views": 45614,
+    "p75_views": 160709.0,
+    "ge_100k": 30,
+    "ge_1m": 7,
+    "mechanism": "countdown format",
+    "regex": "^(top\\s?\\d+|\\d+ (most|biggest|largest|insane|incredible|amazing|chinese|machines))\\b|\\b\\d+ (most|biggest|largest|machines|factories)\\b",
+    "examples": [
+     [
+      "TOP 5 Most Powerful Liquid to Fantastic Manufacturing And Mass Production Process Videos",
+      3002205,
+      "Discovery Skills"
+     ],
+     [
+      "4 Incredible Chinese Mega Factories You Must See",
+      2827480,
+      "Miracle Process"
+     ],
+     [
+      "5 Most Gigantic Machines of China That Exist Nowhere Else in the World",
+      2555291,
+      "Dentro del Mecanismo"
+     ],
+     [
+      "70 Most Expensive Heavy Equipment Machines Working At Another Level ▶4",
+      2193665,
+      "Tech Vibe"
+     ],
+     [
+      "TOP 5 Mind-Blowing Recycling & Manufacturing Processes You Won't Believe! | Incredible Process",
+      1954200,
+      "Amazing Business Skills"
+     ]
+    ]
+   },
+   "satisfying_process": {
+    "n": 121,
+    "median_views": 141069,
+    "p75_views": 724554.5,
+    "ge_100k": 71,
+    "ge_1m": 24,
+    "mechanism": "ambient process watching",
+    "regex": "\\b(satisfying|amazing process|manufacturing process|mass production|production process|how it's made|how its made)\\b",
+    "examples": [
+     [
+      "Most Satisfying Factory Machines and Ingenious Tools | Extreme Industrial Technology",
+      10531275,
+      "Modern Tech"
+     ],
+     [
+      "Inside the Chinese Factory The Fascinating Mass Production Journey of Gasoline Powered Chainsaws",
+      8237920,
+      "Miracle Process"
+     ],
+     [
+      "German Cars built in CHINA - FULL Production Process (how a car is made from scratch)",
+      7216383,
+      "CarInspector"
+     ],
+     [
+      "30 Minutes Satisfying Video Working & Exciting Factory Machines, Ingenious Tool, Admirable Worker▶34",
+      6337842,
+      "D.Machinery"
+     ],
+     [
+      "The Most Satisfying Machines and Industrial Processes Ever Filmed",
+      4975367,
+      "Awed"
+     ]
+    ]
+   },
+   "fails_idiots": {
+    "n": 33,
+    "median_views": 460330,
+    "p75_views": 1496272.5,
+    "ge_100k": 23,
+    "ge_1m": 13,
+    "mechanism": "disaster/schadenfreude",
+    "regex": "\\b(fails?|idiots?|dangerous|crash|crashes)\\b",
+    "examples": [
+     [
+      "Dangerous Idiots Fastest Truck & Heavy Equipment Fails | Extreme Oversized Truck Transport #10",
+      5587238,
+      " Titan Tech"
+     ],
+     [
+      "Dangerous Idiots Fastest Truck & Heavy Equipment Fails | Extreme Oversized Truck Transport #7",
+      5190054,
+      " Titan Tech"
+     ],
+     [
+      "Extreme Dangerous Transport Skill Operations Oversize Truck | Biggest Heavy Equipment Machines  #23",
+      4524506,
+      "Eagle Z"
+     ],
+     [
+      "We Found PAW PATROL and BLAZE Monster Trucks Abandoned After SHOCKING Crash!",
+      3210569,
+      "SLAV's ADVENTURES"
+     ],
+     [
+      "Idiots with Fast Trucks: Heavy Equipment Fails | Extreme Oversized Truck Transport #25",
+      2057634,
+      "Industrial Nexus"
+     ]
+    ]
+   },
+   "secret_truth_real_reason": {
+    "n": 33,
+    "median_views": 7506,
+    "p75_views": 48762.5,
+    "ge_100k": 6,
+    "ge_1m": 1,
+    "mechanism": "revelation promise",
+    "regex": "\\b(secret|truth|real reason|dark side|what they don't|nobody talks|hidden)\\b",
+    "examples": [
+     [
+      "The Dark Side of China’s Perfect Cars",
+      21237214,
+      "Mrwhosetheboss"
+     ],
+     [
+      "I went to 7 Chinese factories in 7 days to see the truth",
+      493697,
+      "EbikeSchool.com"
+     ],
+     [
+      "The Shocking Truth Behind Chinese Equipment",
+      365318,
+      "Stanley \"Dirt Monkey\" Genadek"
+     ],
+     [
+      "18 Secret Machines from China Almost Nobody Is Using to Make Money (Huge Opportunity)",
+      292954,
+      "Garage Profits"
+     ],
+     [
+      "The Real Reason China Can Sell a $4,000 Excavator",
+      229734,
+      "JEFFSCAVATOR"
+     ]
+    ]
+   },
+   "already_here_landed": {
+    "n": 8,
+    "median_views": 46000.5,
+    "p75_views": 96415.75,
+    "ge_100k": 2,
+    "ge_1m": 0,
+    "mechanism": "imminence",
+    "regex": "\\b(already (here|in america|arrived)|just (landed|arrived|showed up)|is coming|coming to)\\b",
+    "examples": [
+     [
+      "TOP 5 Most INSANE Chinese PICKUPS Coming to SHOCK the World!",
+      461545,
+      "WheelFactor"
+     ],
+     [
+      "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
+      102213,
+      "Elliot Harrow"
+     ],
+     [
+      "TOP 10 Most INSANE Chinese PICKUPS Coming to SHOCK the World!",
+      79024,
+      "WheelFactor"
+     ],
+     [
+      "5 Most RELIABLE Chinese Pickup Trucks Coming to SHOCK the World!",
+      77555,
+      "WheelFactor"
+     ],
+     [
+      "China's Trucks Just Landed in Europe — America Is Next",
+      14446,
+      "Highway Iron"
+     ]
+    ]
+   },
+   "question_title": {
+    "n": 76,
+    "median_views": 2635.0,
+    "p75_views": 57805.75,
+    "ge_100k": 12,
+    "ge_1m": 0,
+    "mechanism": "open question",
+    "regex": "\\?\\s*$",
+    "examples": [
+     [
+      "How China Built the World’s Largest Underwater Tunnel in 110 Days?",
+      474685,
+      "SkyBuilds"
+     ],
+     [
+      "Testing a REAL Solid-State Battery - Finally Here?",
+      430780,
+      "Two Bit da Vinci"
+     ],
+     [
+      "Is China becoming the next Japan after all?",
+      421511,
+      "Money & Macro"
+     ],
+     [
+      "2 Years, 2 Chinese Mini Excavators: Was it a Huge Mistake?",
+      355543,
+      "Mike festiva"
+     ],
+     [
+      "The Biggest Chinese Bulldozer In The World. What Can This Monster Do?",
+      351198,
+      "Mastodonte"
+     ]
+    ]
+   },
+   "could_replace_end_of": {
+    "n": 13,
+    "median_views": 8651,
+    "p75_views": 349260.5,
+    "ge_100k": 4,
+    "ge_1m": 2,
+    "mechanism": "obsolescence threat",
+    "regex": "\\b(could replace|will replace|replacing|end of|is done|is over|obsolete|useless)\\b",
+    "examples": [
+     [
+      "China's New TV Technology Could Replace Traditional TVs Forever",
+      1588893,
+      "Prime Insights"
+     ],
+     [
+      "The World’s Biggest Land Vehicle Will Soon Be Useless",
+      1018995,
+      "Triston Smith"
+     ],
+     [
+      "China's New TV Technology Could Make Traditional Televisions Obsolete",
+      520028,
+      "The China Reporter"
+     ],
+     [
+      "End of the SUMMER Back to the Grind! | How It's Made | Science Channel",
+      178493,
+      "Science Channel"
+     ],
+     [
+      "China's New Invention That Could Make Wood Obsolete",
+      83599,
+      "davidhh brown"
+     ]
+    ]
+   },
+   "year_later_review": {
+    "n": 36,
+    "median_views": 16095.5,
+    "p75_views": 67150.25,
+    "ge_100k": 6,
+    "ge_1m": 1,
+    "mechanism": "verdict after use",
+    "regex": "\\b(\\d+ (years?|months?|hours?) later|long[- ]term|review|worth (it|buying|the gamble))\\b",
+    "examples": [
+     [
+      "Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator",
+      1447015,
+      "Mike festiva"
+     ],
+     [
+      "BYD Shark 6 DETAILED review (inc. 0-100, off-road & hoist): This is a BARGAIN",
+      792973,
+      "CarExpert"
+     ],
+     [
+      "2026 BYD Shark 6 DMO Review | A Worthy Challenger",
+      390132,
+      "AutoDeal.com.ph"
+     ],
+     [
+      "Rippa R13 review, best value packed mini Excavator on the market.",
+      368872,
+      "Mike festiva"
+     ],
+     [
+      "Better Than Name Brand? Rhinoceros RH18 Mini Excavator Test & Review",
+      355231,
+      "Mike festiva"
+     ]
+    ]
+   },
+   "bauma_show": {
+    "n": 18,
+    "median_views": 7509.0,
+    "p75_views": 37376.5,
+    "ge_100k": 1,
+    "ge_1m": 0,
+    "mechanism": "trade show",
+    "regex": "\\bbauma|conexpo|expo\\b",
+    "examples": [
+     [
+      "China CNC Machine And Tool Expo 2026 Walkthrough | +100 Suppliers and Factory Newest Products",
+      117899,
+      "China Expo And Sourcing with Abed"
+     ],
+     [
+      "China’s Mind-Blowing Robot Expo! Humanoid Robots, Robot Dogs & Future Tech",
+      99292,
+      "Technology in China"
+     ],
+     [
+      "Join XCMG live from Shanghai at bauma CHINA 2026",
+      54696,
+      "XCMGGroup"
+     ],
+     [
+      "Inside China's MASSIVE Machines Expo | BAUMA 2026 Shanghai",
+      38218,
+      "Barrett"
+     ],
+     [
+      "Join XCMG live from Shanghai at bauma CHINA 2026",
+      37096,
+      "XCMGGroup"
+     ]
+    ]
+   }
+  },
+  "search_all": {
+   "i_bought_from_china": {
+    "n": 16,
+    "median_views": 85822.0,
+    "p75_views": 1353780.0,
+    "ge_100k": 8,
+    "ge_1m": 4,
+    "mechanism": "first-person purchase reveal; outcome withheld",
+    "regex": "\\bI (bought|ordered|imported|got)\\b.*\\b(china|chinese)\\b|\\bfrom china\\b.*\\b(arrived|this arrived)\\b",
+    "examples": [
+     [
+      "I Bought a Mini Excavator From China and THIS Arrived!",
+      5613929,
+      "Frengen Engineering"
+     ],
+     [
+      "I bought a container full of Chinese electric construction equipment!",
+      3266324,
+      "EbikeSchool.com"
+     ],
+     [
+      "I Bought 20 Tons of Mini Excavators from China, and THIS Arrived!",
+      2883849,
+      "Frengen Engineering"
+     ],
+     [
+      "I Bought A MINI Tractor From China And THIS Arrived",
+      1687269,
+      "Laura Farms"
+     ],
+     [
+      "I imported tractors from China!",
+      353313,
+      "Tom's Brook Farm"
+     ]
+    ]
+   },
+   "china_built_impossible": {
+    "n": 32,
+    "median_views": 54732.0,
+    "p75_views": 591246.5,
+    "ge_100k": 14,
+    "ge_1m": 5,
+    "mechanism": "achievement framed as defying belief",
+    "regex": "\\bchina (built|is building|just built)\\b.*\\b(impossible|nobody|no one|can't believe|said was)\\b",
+    "examples": [
+     [
+      "China Built 400 Apartment Buildings on an Island — Nobody Lives Here",
+      2431404,
+      "CN Walking"
+     ],
+     [
+      "How China Built an Impossible Bridge Above the Clouds",
+      1730330,
+      "NextGen Manufacturing"
+     ],
+     [
+      "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+      1268586,
+      "Hidden World Docs"
+     ],
+     [
+      "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+      1006022,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+      1004984,
+      "Military Factory"
+     ]
+    ]
+   },
+   "china_built_x": {
+    "n": 78,
+    "median_views": 21306.0,
+    "p75_views": 177776.5,
+    "ge_100k": 23,
+    "ge_1m": 2,
+    "mechanism": "China as builder; object is the curiosity",
+    "regex": "^china (built|just built|has built|is building)\\b",
+    "examples": [
+     [
+      "China Built 400 Apartment Buildings on an Island — Nobody Lives Here",
+      2431404,
+      "CN Walking"
+     ],
+     [
+      "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+      1268586,
+      "Hidden World Docs"
+     ],
+     [
+      "China built a city inside a mountain that defies logic EP. 3",
+      904552,
+      "Steven Ndukwu"
+     ],
+     [
+      "China Built a Highway That Disappears Into the Sea Even Americans Can't Believe It's Real",
+      613775,
+      "Hidden World Docs"
+     ],
+     [
+      "China Built an Impossible Luxury Hotel 88 Metres Underground! Here's How",
+      599275,
+      "FactZaara"
+     ]
+    ]
+   },
+   "how_china_built": {
+    "n": 41,
+    "median_views": 10133,
+    "p75_views": 207422.5,
+    "ge_100k": 13,
+    "ge_1m": 5,
+    "mechanism": "process/explanation promise",
+    "regex": "^how china (built|builds|is building|makes|became)",
+    "examples": [
+     [
+      "How China Became So Powerful",
+      5220181,
+      "Johnny Harris"
+     ],
+     [
+      "How China Built an Impossible Bridge Above the Clouds",
+      1730330,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built the World’s Biggest Train Station on Top of a Mountain",
+      1142253,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+      1006022,
+      "NextGen Manufacturing"
+     ],
+     [
+      "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+      1004984,
+      "Military Factory"
+     ]
+    ]
+   },
+   "why_china": {
+    "n": 19,
+    "median_views": 4667,
+    "p75_views": 312238.0,
+    "ge_100k": 6,
+    "ge_1m": 2,
+    "mechanism": "causal explanation promise",
+    "regex": "^why china\\b|^why (chinese|is china)\\b",
+    "examples": [
+     [
+      "Why Chinese Manufacturing Wins",
+      6294411,
+      "Wendover Productions"
+     ],
+     [
+      "Why China Generates Too Much Power",
+      1301337,
+      "Bloomberg Originals"
+     ],
+     [
+      "Why China Is Building the World’s First $2 Trillion Megacity",
+      911760,
+      "Bloomberg Originals"
+     ],
+     [
+      "Why China’s Manufacturing Dominance Is Unbreakable 🇨🇳",
+      518261,
+      "FactoPiaX"
+     ],
+     [
+      "Why China's manufacturing economy is dominating — Arthur Kroeber",
+      312238,
+      "Dwarkesh Patel"
+     ]
+    ]
+   },
+   "inside_factory": {
+    "n": 112,
+    "median_views": 33107.0,
+    "p75_views": 239129.25,
+    "ge_100k": 43,
+    "ge_1m": 11,
+    "mechanism": "access to hidden place",
+    "regex": "\\binside\\b.*\\b(factory|factories|plant|megafactory|mega factory|facility)\\b",
+    "examples": [
+     [
+      "Inside the Chinese Factory The Fascinating Mass Production Journey of Gasoline Powered Chainsaws",
+      8237920,
+      "Miracle Process"
+     ],
+     [
+      "Inside Apple's iPhone Factory In China",
+      7153479,
+      "VISION"
+     ],
+     [
+      "Inside OpenAI's Stargate Megafactory with Sam Altman | The Circuit",
+      6805286,
+      "Bloomberg Originals"
+     ],
+     [
+      "Caterpillar Manufacturing: Inside the Factories Building Behemoths | FD Engineering",
+      6065164,
+      "Free Documentary - Engineering"
+     ],
+     [
+      "Inside Micron Taiwan’s Semiconductor Factory | Taiwan’s Mega Factories EP1",
+      5021181,
+      "TaiwanPlus Docs"
+     ]
+    ]
+   },
+   "x_killer_rival": {
+    "n": 48,
+    "median_views": 7401.5,
+    "p75_views": 54852.25,
+    "ge_100k": 7,
+    "ge_1m": 1,
+    "mechanism": "direct threat to named incumbent",
+    "regex": "\\bkiller\\b|\\brival\\b|\\bputs .* out of business\\b|\\bout of business\\b",
+    "examples": [
+     [
+      "This will be the TRACTOR that puts John Deere OUT OF BUSINESS!",
+      1536470,
+      "Tractor Ready"
+     ],
+     [
+      "Kiralık Katil Hitman  Contract Killer   1998   Türkçe Dublajlı Film   Aksiyon Filmi   JET Lİ FİLMİ",
+      997386,
+      "Film Şimdi!"
+     ],
+     [
+      "I Tried Getting EVERY Forsaken Killer Skin in 24 Hours...",
+      906486,
+      "Lampsie"
+     ],
+     [
+      "Silent Diesel Killer…Diesel Exhaust Gas Temperature (EGT)! #diesel #egt #dieselengine",
+      330765,
+      "Freedom Worx"
+     ],
+     [
+      "China Built a Caterpillar Killer — And It Costs Half as Much",
+      157237,
+      "Gritty Industry"
+     ]
+    ]
+   },
+   "named_us_brand": {
+    "n": 214,
+    "median_views": 6183.5,
+    "p75_views": 85358.5,
+    "ge_100k": 49,
+    "ge_1m": 21,
+    "mechanism": "incumbent brand recognition",
+    "regex": "\\b(caterpillar|\\bcat\\b|john deere|deere|cummins|peterbilt|kenworth|mack|freightliner|bobcat|ford|tesla|boeing|gm\\b|chevy|harley)\\b",
+    "examples": [
+     [
+      "Caterpillar Song - Kids Songs and Nursery Rhymes - Songs for Toddlers - Ms Rachel Songs on YouTube",
+      28699242,
+      "Ms Rachel - Toddler Learning Videos"
+     ],
+     [
+      "Finally...Our Tractor Is Modified 😍 | हमारे John Deere का New Look",
+      7606113,
+      "MR. INDIAN HACKER"
+     ],
+     [
+      "Caterpillar Manufacturing: Inside the Factories Building Behemoths | FD Engineering",
+      6065164,
+      "Free Documentary - Engineering"
+     ],
+     [
+      "Inside Tesla's $5 billion Gigafactory",
+      5741937,
+      "VISION"
+     ],
+     [
+      "Amazing Caterpillar 6015B Excavator Loading Caterpillar 775E Dumpers -Sotiriadis Mining Works",
+      4127894,
+      "Mega Machines Channel"
+     ]
+    ]
+   },
+   "china_shocks_america": {
+    "n": 52,
+    "median_views": 17884.0,
+    "p75_views": 119680.0,
+    "ge_100k": 14,
+    "ge_1m": 7,
+    "mechanism": "emotional nationalism trigger",
+    "regex": "\\b(shock|shocks|shocked|stunned|terrify|terrified|scared|panic|cooked|doesn't know what's coming|america is)\\b",
+    "examples": [
+     [
+      "China SHOCKS America: Humanoid Robots, Smart Cities, and Supercars! 🇨🇳",
+      55739908,
+      "Joe HaTTab"
+     ],
+     [
+      "China SHOCKS America AGAIN: AI Robots, Smart Factories & Supercars! 🇨🇳",
+      10644603,
+      "Joe HaTTab"
+     ],
+     [
+      "China Just Shocked the World With What They’re Building!",
+      4764555,
+      "DeCode"
+     ],
+     [
+      "I Run a US Factory. What I Just Saw in China Should Terrify You.",
+      2441776,
+      "David Heacock"
+     ],
+     [
+      "Swiss Engineers Shocked China - Mobile Bridge - Asphalt Construction Without Stopping Traffic",
+      1966832,
+      "AKLA GELEN"
+     ]
+    ]
+   },
+   "america_cant_cant_believe": {
+    "n": 18,
+    "median_views": 12944.0,
+    "p75_views": 68654.25,
+    "ge_100k": 4,
+    "ge_1m": 1,
+    "mechanism": "West-vs-China comparison with implied failure",
+    "regex": "\\b(america|americans|the west|us engineers)\\b.*\\b(can't|cannot|couldn't|refuse|won't|don't)\\b",
+    "examples": [
+     [
+      "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+      1268586,
+      "Hidden World Docs"
+     ],
+     [
+      "China Built a Highway That Disappears Into the Sea Even Americans Can't Believe It's Real",
+      613775,
+      "Hidden World Docs"
+     ],
+     [
+      "China Built the World's Best Ideas So Big Even Americans Can't Believe It",
+      523872,
+      "Hidden World Docs"
+     ],
+     [
+      "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
+      102213,
+      "Elliot Harrow"
+     ],
+     [
+      "China Built a Bridge in a Sea Engineers Said Was Impossible — Even Americans Can't Believe It",
+      57468,
+      "Hidden World Docs"
+     ]
+    ]
+   },
+   "worlds_biggest": {
+    "n": 121,
+    "median_views": 66375,
+    "p75_views": 673468.5,
+    "ge_100k": 56,
+    "ge_1m": 22,
+    "mechanism": "superlative scale",
+    "regex": "\\b(world's|worlds|world’s) (biggest|largest|most powerful|deepest|longest|tallest|first)\\b|\\bbiggest .* (in the world|ever built|of mankind)\\b",
+    "examples": [
+     [
+      "World's Largest Land Vehicles",
+      18342818,
+      "Supercar Blondie"
+     ],
+     [
+      "How The World's Largest Paper Company Makes 1/3 of Cardboard Boxes In America | World Wide Waste",
+      12251415,
+      "Business Insider"
+     ],
+     [
+      "10 Biggest Megaprojects in The World",
+      8912590,
+      "Underworld"
+     ],
+     [
+      "Inside Factory Producing World's Largest European Aircraft",
+      4782557,
+      "FRAME"
+     ],
+     [
+      "The World's Biggest Mining Excavators: Top 5 Giants in Action! #Excavators #MiningMachines",
+      4020403,
+      "Mighty Builds"
+     ]
+    ]
+   },
+   "number_scale": {
+    "n": 95,
+    "median_views": 12777,
+    "p75_views": 111864.0,
+    "ge_100k": 24,
+    "ge_1m": 8,
+    "mechanism": "concrete number",
+    "regex": "\\b\\d[\\d,\\.]*\\s*(ton|tons|tonne|hp|horsepower|billion|million|meters|metres|km|miles|feet|ft)\\b",
+    "examples": [
+     [
+      "Construction of 350km/h High-Speed Railway with SL900/32 Bridge Girder Erection Machine",
+      7641249,
+      "PhyXs Vision"
+     ],
+     [
+      "Mega Diesel Engines - How To Build A 13,600 HP Engine | Full Documentary",
+      7180961,
+      "WELT Documentary"
+     ],
+     [
+      "Inside Tesla's $5 billion Gigafactory",
+      5741937,
+      "VISION"
+     ],
+     [
+      "BIGGEST EXCAVATOR IN THE WORLD! 4000 HP & 800 TONS -  LIEBHERR R 9800",
+      3287921,
+      "Bauforum24"
+     ],
+     [
+      "I Bought 20 Tons of Mini Excavators from China, and THIS Arrived!",
+      2883849,
+      "Frengen Engineering"
+     ]
+    ]
+   },
+   "dollar_price": {
+    "n": 90,
+    "median_views": 3448.0,
+    "p75_views": 50012.0,
+    "ge_100k": 16,
+    "ge_1m": 3,
+    "mechanism": "price anchor",
+    "regex": "\\$\\s?\\d[\\d,\\.]*\\s*(k|m|billion|million)?\\b",
+    "examples": [
+     [
+      "Inside Tesla's $5 billion Gigafactory",
+      5741937,
+      "VISION"
+     ],
+     [
+      "You Can Buy a $535 Mini Excavator from China...",
+      2392211,
+      "HappilyEverHanks"
+     ],
+     [
+      "Inside China’s Controversial $167 Billion Mega-Dam",
+      2269181,
+      "Bloomberg Originals"
+     ],
+     [
+      "Why China Is Building the World’s First $2 Trillion Megacity",
+      911760,
+      "Bloomberg Originals"
+     ],
+     [
+      "What 5 Years Did to My $2,000 Chinese Electric Truck",
+      754297,
+      "EbikeSchool.com"
+     ]
+    ]
+   },
+   "cheaper_half_price": {
+    "n": 11,
+    "median_views": 2928,
+    "p75_views": 11354.0,
+    "ge_100k": 2,
+    "ge_1m": 1,
+    "mechanism": "price-gap curiosity",
+    "regex": "\\b(cheaper|half (as much|the price)|costs? (half|less)|\\d+% (less|cheaper))\\b",
+    "examples": [
+     [
+      "I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)",
+      3101589,
+      "HAXMAN"
+     ],
+     [
+      "China Built a Caterpillar Killer — And It Costs Half as Much",
+      157237,
+      "Gritty Industry"
+     ],
+     [
+      "China Built a Caterpillar Killer — And It Costs Half as Much",
+      11354,
+      "Tech In Check"
+     ],
+     [
+      "China Built a Caterpillar Rival — And It Costs Half as Much",
+      9132,
+      "Digforge"
+     ],
+     [
+      "China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run",
+      4098,
+      "Gritty Industry"
+     ]
+    ]
+   },
+   "listicle_top_n": {
+    "n": 106,
+    "median_views": 73475.0,
+    "p75_views": 461654.75,
+    "ge_100k": 46,
+    "ge_1m": 20,
+    "mechanism": "countdown format",
+    "regex": "^(top\\s?\\d+|\\d+ (most|biggest|largest|insane|incredible|amazing|chinese|machines))\\b|\\b\\d+ (most|biggest|largest|machines|factories)\\b",
+    "examples": [
+     [
+      "Top 6 Viewed Amazing Manufacturing Factory Videos | How It's Made",
+      9771553,
+      "How To Make Things"
+     ],
+     [
+      "100 Most Dangerous And Most Powerful Machines | Ingenious Tools And Equipment EVER BUILT",
+      9109326,
+      "Mighty Builds"
+     ],
+     [
+      "10 Biggest Megaprojects in The World",
+      8912590,
+      "Underworld"
+     ],
+     [
+      "Top 10 Incredible Mass Production And Manufacturing Process Videos",
+      5021765,
+      "Random Things"
+     ],
+     [
+      "TOP 5 Most Powerful Liquid to Fantastic Manufacturing And Mass Production Process Videos",
+      3002205,
+      "Discovery Skills"
+     ]
+    ]
+   },
+   "satisfying_process": {
+    "n": 141,
+    "median_views": 222497,
+    "p75_views": 1271683.0,
+    "ge_100k": 90,
+    "ge_1m": 39,
+    "mechanism": "ambient process watching",
+    "regex": "\\b(satisfying|amazing process|manufacturing process|mass production|production process|how it's made|how its made)\\b",
+    "examples": [
+     [
+      "China's Top 5 Manufacturing and Mass Production Videos | by @miracleprocess",
+      14637857,
+      "Quantum Makers"
+     ],
+     [
+      "How Crayons are Made | How It's Made",
+      12220372,
+      "Discovery UK"
+     ],
+     [
+      "Most Satisfying Industrial Manufacturing Processes with Modern Machinery.",
+      10751687,
+      "미스터 프로세스 Mr.Process "
+     ],
+     [
+      "Most Satisfying Factory Machines and Ingenious Tools | Extreme Industrial Technology",
+      10531275,
+      "Modern Tech"
+     ],
+     [
+      "Top 6 Viewed Amazing Manufacturing Factory Videos | How It's Made",
+      9771553,
+      "How To Make Things"
+     ]
+    ]
+   },
+   "fails_idiots": {
+    "n": 36,
+    "median_views": 540736.0,
+    "p75_views": 1756975.0,
+    "ge_100k": 26,
+    "ge_1m": 16,
+    "mechanism": "disaster/schadenfreude",
+    "regex": "\\b(fails?|idiots?|dangerous|crash|crashes)\\b",
+    "examples": [
+     [
+      "100 Most Dangerous And Most Powerful Machines | Ingenious Tools And Equipment EVER BUILT",
+      9109326,
+      "Mighty Builds"
+     ],
+     [
+      "Dangerous Idiots Fastest Truck & Heavy Equipment Fails | Extreme Oversized Truck Transport #10",
+      5587238,
+      " Titan Tech"
+     ],
+     [
+      "Dangerous Idiots Fastest Truck & Heavy Equipment Fails | Extreme Oversized Truck Transport #7",
+      5190054,
+      " Titan Tech"
+     ],
+     [
+      "Extreme Dangerous Transport Skill Operations Oversize Truck | Biggest Heavy Equipment Machines  #23",
+      4524506,
+      "Eagle Z"
+     ],
+     [
+      "We Found PAW PATROL and BLAZE Monster Trucks Abandoned After SHOCKING Crash!",
+      3210569,
+      "SLAV's ADVENTURES"
+     ]
+    ]
+   },
+   "secret_truth_real_reason": {
+    "n": 33,
+    "median_views": 7506,
+    "p75_views": 48762.5,
+    "ge_100k": 6,
+    "ge_1m": 1,
+    "mechanism": "revelation promise",
+    "regex": "\\b(secret|truth|real reason|dark side|what they don't|nobody talks|hidden)\\b",
+    "examples": [
+     [
+      "The Dark Side of China’s Perfect Cars",
+      21237214,
+      "Mrwhosetheboss"
+     ],
+     [
+      "I went to 7 Chinese factories in 7 days to see the truth",
+      493697,
+      "EbikeSchool.com"
+     ],
+     [
+      "The Shocking Truth Behind Chinese Equipment",
+      365318,
+      "Stanley \"Dirt Monkey\" Genadek"
+     ],
+     [
+      "18 Secret Machines from China Almost Nobody Is Using to Make Money (Huge Opportunity)",
+      292954,
+      "Garage Profits"
+     ],
+     [
+      "The Real Reason China Can Sell a $4,000 Excavator",
+      229734,
+      "JEFFSCAVATOR"
+     ]
+    ]
+   },
+   "already_here_landed": {
+    "n": 8,
+    "median_views": 46000.5,
+    "p75_views": 96415.75,
+    "ge_100k": 2,
+    "ge_1m": 0,
+    "mechanism": "imminence",
+    "regex": "\\b(already (here|in america|arrived)|just (landed|arrived|showed up)|is coming|coming to)\\b",
+    "examples": [
+     [
+      "TOP 5 Most INSANE Chinese PICKUPS Coming to SHOCK the World!",
+      461545,
+      "WheelFactor"
+     ],
+     [
+      "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
+      102213,
+      "Elliot Harrow"
+     ],
+     [
+      "TOP 10 Most INSANE Chinese PICKUPS Coming to SHOCK the World!",
+      79024,
+      "WheelFactor"
+     ],
+     [
+      "5 Most RELIABLE Chinese Pickup Trucks Coming to SHOCK the World!",
+      77555,
+      "WheelFactor"
+     ],
+     [
+      "China's Trucks Just Landed in Europe — America Is Next",
+      14446,
+      "Highway Iron"
+     ]
+    ]
+   },
+   "question_title": {
+    "n": 81,
+    "median_views": 2810,
+    "p75_views": 66948.5,
+    "ge_100k": 16,
+    "ge_1m": 3,
+    "mechanism": "open question",
+    "regex": "\\?\\s*$",
+    "examples": [
+     [
+      "My Chinese Electric Mini-Truck 18 Months Later: Did It RUST OUT?",
+      1634368,
+      "EbikeSchool.com"
+     ],
+     [
+      "Cummins Or Duramax! Which One Is Better?",
+      1318231,
+      "Truck Master"
+     ],
+     [
+      "Is the Chinese-Built BYD Shark BETTER Than the All-American Tesla Cybertruck & Rivian R1T?",
+      1107753,
+      "TFLEV"
+     ],
+     [
+      "How China Built the World’s Largest Underwater Tunnel in 110 Days?",
+      474685,
+      "SkyBuilds"
+     ],
+     [
+      "Testing a REAL Solid-State Battery - Finally Here?",
+      430780,
+      "Two Bit da Vinci"
+     ]
+    ]
+   },
+   "could_replace_end_of": {
+    "n": 13,
+    "median_views": 8651,
+    "p75_views": 349260.5,
+    "ge_100k": 4,
+    "ge_1m": 2,
+    "mechanism": "obsolescence threat",
+    "regex": "\\b(could replace|will replace|replacing|end of|is done|is over|obsolete|useless)\\b",
+    "examples": [
+     [
+      "China's New TV Technology Could Replace Traditional TVs Forever",
+      1588893,
+      "Prime Insights"
+     ],
+     [
+      "The World’s Biggest Land Vehicle Will Soon Be Useless",
+      1018995,
+      "Triston Smith"
+     ],
+     [
+      "China's New TV Technology Could Make Traditional Televisions Obsolete",
+      520028,
+      "The China Reporter"
+     ],
+     [
+      "End of the SUMMER Back to the Grind! | How It's Made | Science Channel",
+      178493,
+      "Science Channel"
+     ],
+     [
+      "China's New Invention That Could Make Wood Obsolete",
+      83599,
+      "davidhh brown"
+     ]
+    ]
+   },
+   "year_later_review": {
+    "n": 41,
+    "median_views": 19574,
+    "p75_views": 98604.0,
+    "ge_100k": 10,
+    "ge_1m": 2,
+    "mechanism": "verdict after use",
+    "regex": "\\b(\\d+ (years?|months?|hours?) later|long[- ]term|review|worth (it|buying|the gamble))\\b",
+    "examples": [
+     [
+      "My Chinese Electric Mini-Truck 18 Months Later: Did It RUST OUT?",
+      1634368,
+      "EbikeSchool.com"
+     ],
+     [
+      "Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator",
+      1447015,
+      "Mike festiva"
+     ],
+     [
+      "BYD Shark 6 DETAILED review (inc. 0-100, off-road & hoist): This is a BARGAIN",
+      792973,
+      "CarExpert"
+     ],
+     [
+      "The Cheap Chinese Loader-2 years later...",
+      707398,
+      "Stanley \"Dirt Monkey\" Genadek"
+     ],
+     [
+      "800+ Hour Chinese Mini Excavator Review",
+      623190,
+      "NexGen Landscapes"
+     ]
+    ]
+   },
+   "bauma_show": {
+    "n": 18,
+    "median_views": 7509.0,
+    "p75_views": 37376.5,
+    "ge_100k": 1,
+    "ge_1m": 0,
+    "mechanism": "trade show",
+    "regex": "\\bbauma|conexpo|expo\\b",
+    "examples": [
+     [
+      "China CNC Machine And Tool Expo 2026 Walkthrough | +100 Suppliers and Factory Newest Products",
+      117899,
+      "China Expo And Sourcing with Abed"
+     ],
+     [
+      "China’s Mind-Blowing Robot Expo! Humanoid Robots, Robot Dogs & Future Tech",
+      99292,
+      "Technology in China"
+     ],
+     [
+      "Join XCMG live from Shanghai at bauma CHINA 2026",
+      54696,
+      "XCMGGroup"
+     ],
+     [
+      "Inside China's MASSIVE Machines Expo | BAUMA 2026 Shanghai",
+      38218,
+      "Barrett"
+     ],
+     [
+      "Join XCMG live from Shanghai at bauma CHINA 2026",
+      37096,
+      "XCMGGroup"
+     ]
+    ]
+   }
+  }
+ }
+}

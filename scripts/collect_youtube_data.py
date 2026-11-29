@@ -107,13 +107,13 @@ def channel_listing(handle_or_url, refresh=False):
     if not url.rstrip('/').endswith('/videos'): url = url.rstrip('/') + '/videos'
     cp = _cache_path('channel', url)
     if os.path.exists(cp) and not refresh: return json.load(open(cp))
-    out = _ytdlp(['--flat-playlist', '--dump-single-json', url], timeout=600)
+    out = _ytdlp(['--flat-playlist', '--playlist-items', '1:300', '--dump-single-json', url], timeout=600)
     d = json.loads(out)
     rec = {
         'channel_name': d.get('channel') or d.get('uploader'), 'channel_id': d.get('channel_id'),
         'channel_url': d.get('channel_url') or url, 'handle_url': url,
         'subscriber_count': d.get('channel_follower_count'), 'description': d.get('description'),
-        'video_count_listed': len(d.get('entries', [])),
+        'video_count_listed': len(d.get('entries', [])), 'listing_cap': 300,
         'collected_at': datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         'videos': [{'video_id': e.get('id'), 'title': e.get('title'), 'view_count': e.get('view_count'),
                     'duration_s': e.get('duration'), 'url': f"https://www.youtube.com/watch?v={e.get('id')}"} for e in d.get('entries', [])],
