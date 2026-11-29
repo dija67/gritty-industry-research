@@ -1,0 +1,49 @@
+{
+ "video_id": "_mp_wD-2b1A",
+ "url": "https://www.youtube.com/watch?v=_mp_wD-2b1A",
+ "title": "Life Inside The World's LARGEST Fish Factory Ship",
+ "channel_name": "Jahomes",
+ "channel_id": "UCC84XJGdtXoKnM-BCkQH_nw",
+ "channel_url": "https://www.youtube.com/channel/UCC84XJGdtXoKnM-BCkQH_nw",
+ "channel_subscribers_at_collection": 3560,
+ "view_count": 957299,
+ "like_count": 4339,
+ "comment_count": 218,
+ "upload_date": "20260318",
+ "duration_s": 680,
+ "description": "Life Inside The World's LARGEST Fish Factory Ship",
+ "tags": [],
+ "categories": [
+  "People & Blogs"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "Intro",
+   "end_time": 90
+  },
+  {
+   "start_time": 90,
+   "title": "How It Works",
+   "end_time": 280
+  },
+  {
+   "start_time": 280,
+   "title": "Daily Life",
+   "end_time": 342
+  },
+  {
+   "start_time": 342,
+   "title": "Work Schedule",
+   "end_time": 440
+  },
+  {
+   "start_time": 440,
+   "title": "Freezer Hold",
+   "end_time": 680
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/_mp_wD-2b1A/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:13:12Z",
+ "source": "yt-dlp mweb player client (public)"
+}

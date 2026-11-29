@@ -1,0 +1,65 @@
+{
+ "video_id": "w4YLL8DKbn8",
+ "url": "https://www.youtube.com/watch?v=w4YLL8DKbn8",
+ "title": "Intelligent Mining: 5G-A & AI Take Driving Seat",
+ "channel_name": "Huawei",
+ "channel_id": "UCtjV1_XU6gvPYyreaFScxBQ",
+ "channel_url": "https://www.youtube.com/channel/UCtjV1_XU6gvPYyreaFScxBQ",
+ "channel_subscribers_at_collection": 1390000,
+ "view_count": 737038,
+ "like_count": 272,
+ "comment_count": 15,
+ "upload_date": "20250530",
+ "duration_s": 265,
+ "description": "What happens when #5GAdvanced & #AI meet in a mine? Watch how #Huawei & partners launched the world's first fleet of 100 autonomous electric mining trucks at Yimin Open-Pit Mine, driving (or not) a smarter, safer, and more sustainable industry! This intelligent transformation will blow your mind\u2026 \ud83e\udd2f",
+ "tags": [
+  "Huawei",
+  "Huawei Technologies",
+  "5g",
+  "mobile",
+  "Ren Zhengfei"
+ ],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The autonomous mining site",
+   "end_time": 55
+  },
+  {
+   "start_time": 55,
+   "title": "Advanced truck technology",
+   "end_time": 105
+  },
+  {
+   "start_time": 105,
+   "title": "Obstacle detection and detour",
+   "end_time": 133
+  },
+  {
+   "start_time": 133,
+   "title": "5G network and connectivity",
+   "end_time": 161
+  },
+  {
+   "start_time": 161,
+   "title": "Battery and charging system",
+   "end_time": 180
+  },
+  {
+   "start_time": 180,
+   "title": "Intelligent fleet management",
+   "end_time": 210
+  },
+  {
+   "start_time": 210,
+   "title": "The future of mining jobs",
+   "end_time": 265
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/w4YLL8DKbn8/sddefault.jpg",
+ "collected_at": "2026-11-29T20:15:17Z",
+ "source": "yt-dlp mweb player client (public)"
+}

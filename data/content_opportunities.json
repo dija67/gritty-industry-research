@@ -1,0 +1,2949 @@
+{
+ "_schema": "content_opportunities v1",
+ "generated_at": "2026-11-29T20:20:24Z",
+ "count": 32,
+ "scoring_rubric": {
+  "audience_demand_20": "comparable videos with public view counts, weighted to recent (<=1y) and to channels of similar size",
+  "outlier_evidence_15": "views relative to the comparable channel's own median/subs (data/outlier_video_database.json)",
+  "relevance_15": "fit with Gritty Industry's measured audience and the heavy-machinery/vehicle cluster",
+  "competitive_opportunity_10": "absence of a faceless documentary owner of the angle",
+  "packaging_potential_10": "strength of title/thumbnail per data/title_patterns.json and data/thumbnail_patterns.json",
+  "freshness_10": "dated 2026 news hook or evergreen with a new development",
+  "feasibility_10": "footage availability and research load (reports/production_feasibility.md)",
+  "retention_potential_5": "structure supports 15-20 min narration",
+  "monetisation_5": "US/CA/AU/GB heavy-equipment audience RPM relevance",
+  "tiers": ">=80 highest_priority; 65-79 strong; 50-64 experimental; <50 low_priority",
+  "caveat": "Scores are analyst judgement constrained by the rubric and evidence; they are not statistically validated predictions of views."
+ },
+ "tier_counts": {
+  "highest_priority": 12,
+  "strong": 20
+ },
+ "opportunities": [
+  {
+   "opportunity_id": "OPP-001",
+   "cluster": "1 Showdowns",
+   "topic": "SANY SY500H vs Caterpillar 349: spec-by-spec, price, dealer support, resale — the verdict",
+   "why_interesting": "The audience's proven click (CAT vs SANY) delivered as a comparison with a verdict instead of a \"killer\" threat; the showdown format carries 55–568K on a 5.5K-sub channel.",
+   "evidence": {
+    "audience_demand": "Massive Machina D11 vs D475 568K and CAT vs Komatsu/Deere 55–105K; Newman Tractor SANY vs Bobcat 162K; Rockhill 6-excavator test 81K; GI's own CAT-vs-SANY video 157K.",
+    "comparable_videos": [
+     {
+      "video_id": "y4qqegwXclc",
+      "title": "MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?",
+      "channel": "Massive Machina",
+      "views": 568000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=y4qqegwXclc"
+     },
+     {
+      "video_id": "PKiU4az6fv8",
+      "title": "Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?",
+      "channel": "Massive Machina",
+      "views": 105000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=PKiU4az6fv8"
+     },
+     {
+      "video_id": "azD-J7xK-BE",
+      "title": "Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat",
+      "channel": "Newman Tractor",
+      "views": 162441,
+      "upload_date": "3y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=azD-J7xK-BE"
+     },
+     {
+      "video_id": "1tuYJ6zcSzw",
+      "title": "We Tested 6 Excavators for 2 Days — Here is the Winner",
+      "channel": "Rockhill farm ",
+      "views": 81734,
+      "upload_date": "3mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=1tuYJ6zcSzw"
+     },
+     {
+      "video_id": "2jTOpL00puc",
+      "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
+      "channel": "Gritty Industry",
+      "views": 157100,
+      "upload_date": "2026-08-06",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=2jTOpL00puc"
+     }
+    ],
+    "own_channel_evidence": "2jTOpL00puc 157,100 views / 6.0% CTR; dMcTEWngyGk (\"$200K Excavator Is Destroying CAT\") 3,023 — the threat phrasing decayed, the subject did not.",
+    "news_hooks": [
+     "SANY 2025 net profit +41% (Apr 2026)",
+     "Caterpillar Q3 2026 sales +17%, record backlog",
+     "Chinese OEMs raised excavator prices May 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "SANY vs Caterpillar: We Compared the $75,000 Excavator to the $140,000 One",
+    "title_alternatives": [
+     "The SANY SY500H vs the CAT 349 — Every Number, Side by Side",
+     "What a $75,000 SANY Excavator Actually Gives Up Against a $140,000 CAT"
+    ],
+    "thumbnail_direction": "Photoreal split: red SANY left, yellow CAT right, both filling frame; text \"$75K vs $140K\"; no flags needed (TH-07/TH-04).",
+    "opening_hook": "\"Same 50-ton class, same job. One costs $140,000, the other $75,000. By the end of this video you will know exactly where the $65,000 went.\"",
+    "storytelling_approach": "Spec table → price breakdown → dealer/parts reality (SANY America Georgia) → resale data → verdict. 15–18 min."
+   },
+   "production": {
+    "footage_availability": "manufacturer films (SANY Group, Caterpillar), SANY America press, dealer walkarounds, stock quarry footage",
+    "footage_sources": [
+     "https://www.youtube.com/@SANY_Group",
+     "https://www.sanyamerica.com/2026/03/03/20-years/",
+     "https://www.youtube.com/@MegaMachinesChannel (CAT footage, permission needed)"
+    ],
+    "difficulty": "low",
+    "competition_level": "medium",
+    "risks": [
+     "must be factually careful on specs/prices (cite SANY America list prices)",
+     "CAT fans in comments if the verdict is one-sided"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 18,
+     "outlier_evidence_15": 13,
+     "relevance_15": 15,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 9,
+     "freshness_10": 7,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 88,
+    "tier": "highest_priority",
+    "confidence": "high",
+    "rationale": "Demand 18/20: the exact subject produced GI's 157K and the showdown format has outliers at tiny scale. Outlier 13/15: 568K on 5.5K subs. Relevance 15/15: heavy machinery + CAT. Competition 8/10: no faceless Chinese-vs-CAT showdown exists. Packaging 9/10: two-price thumbnail. Freshness 7/10: evergreen plus 2026 price-hike hook. Feasibility 9/10: abundant footage. Retention 4/5: comparison structure holds. Monetisation 5/5: US/CA/AU heavy-equipment audience RPM."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=y4qqegwXclc",
+     "https://www.youtube.com/watch?v=azD-J7xK-BE",
+     "https://www.sanyamerica.com/2026/03/03/20-years/",
+     "https://www.caixinglobal.com/2026-05-12/chinas-machinery-giants-hike-excavator-prices-to-offset-rising-costs-102443317.html"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-004",
+   "cluster": "4 Brand history + China epilogue",
+   "topic": "The Cummins 5.9: the engine that built America's pickups — and the licensed Chinese version (DCEC) that outsells it",
+   "why_interesting": "Heavymatic proves engine/brand history carries 300K–1.4M for this audience; Elliot Harrow's \"China copied the 12-valve Cummins\" hit 158K on 2.5K subs; GI's own Cummins video (9.3K) was its 6th best. A documented, accurate version (Dongfeng Cummins is a 30-year licensed JV) beats the clone myth.",
+   "evidence": {
+    "audience_demand": "Heavymatic Mack Maxidyne 317K, CAT history 1.4M, Peterbilt 501K; Elliot Harrow Cummins 158K; GI Cummins Killer 9.3K.",
+    "comparable_videos": [
+     {
+      "video_id": "9TPfQWHGajU",
+      "title": "Mack Maxidyne: The Engine That Killed the Twin Stick",
+      "channel": "Heavymatic",
+      "views": 317000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=9TPfQWHGajU"
+     },
+     {
+      "video_id": "46_EC6teOqg",
+      "title": "The Entire History of Caterpillar Inc.",
+      "channel": "Heavymatic",
+      "views": 1400000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=46_EC6teOqg"
+     },
+     {
+      "video_id": "BnIKrcU2yOQ",
+      "title": "China Copied the Legendary 12-Valve Cummins — Then Made It BETTER",
+      "channel": "Elliot Harrow",
+      "views": 158751,
+      "upload_date": "1mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=BnIKrcU2yOQ"
+     },
+     {
+      "video_id": "EnwI4U8WQRk",
+      "title": "China Built a Cummins Killer — And It Uses Less Fuel",
+      "channel": "Gritty Industry",
+      "views": 9292,
+      "upload_date": "2026-09-02",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=EnwI4U8WQRk"
+     },
+     {
+      "video_id": "f5Wzvyd7lPk",
+      "title": "The ENTIRE History of Peterbilt",
+      "channel": "Heavymatic",
+      "views": 501000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=f5Wzvyd7lPk"
+     }
+    ],
+    "own_channel_evidence": "EnwI4U8WQRk 9,292 views / 6.73% CTR.",
+    "news_hooks": [
+     "Cummins 50-year China partnership (People's Daily, May 2026)",
+     "DCEC B-series 5.9 L long blocks on export sites/eBay",
+     "Locally made Cummins engine to hit market 2027 (Jamestown NY)"
+    ]
+   },
+   "packaging": {
+    "title_main": "The Cummins 5.9 Built America's Pickups. China Now Builds More of Them Than Cummins Does.",
+    "title_alternatives": [
+     "The Engine That Made Cummins — and the Chinese Factory That Makes It Now",
+     "Dongfeng Cummins: How a Licensed Copy of the 12-Valve Became the World's Most-Built Diesel"
+    ],
+    "thumbnail_direction": "Photoreal 12-valve Cummins block, red \"CUMMINS\" vs red \"东风康明斯\" badge, text \"WHO BUILDS IT NOW?\" or declarative \"MADE IN WUHAN\" (TH-02/TH-03).",
+    "opening_hook": "\"The 12-valve Cummins is the most loved diesel in America. The factory that builds the most of them is in Wuhan, and it has Cummins' permission.\"",
+    "storytelling_approach": "1989 Dodge Ram deal → why the 12-valve is legendary → 1995 Dongfeng JV → volumes today → the grey-market blocks → what it means for the next Cummins. 18 min."
+   },
+   "production": {
+    "footage_availability": "Cummins archival/press, DCEC corporate films, Dodge Ram archival (fair-use stills), engine stock, eBay/listing screenshots",
+    "footage_sources": [
+     "https://en.people.cn/n3/2026/0522/c90000-20459262.html",
+     "https://www.enginelabs.com/news/super-rare-cummins-engine-from-china-features-12v-and-cr-features",
+     "https://www.youtube.com/@heavymaticyt"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "keep \"copy\" claims accurate (licensed JV, not theft)"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 16,
+     "outlier_evidence_15": 13,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 9,
+     "freshness_10": 6,
+     "feasibility_10": 9,
+     "retention_potential_5": 5,
+     "monetisation_5": 5
+    },
+    "total": 86,
+    "tier": "highest_priority",
+    "confidence": "high",
+    "rationale": "Demand 16: engine histories 300K–1.4M + Harrow 158K. Outlier 13. Relevance 14: engines/trucks, Cummins is GI-proven. Competition 9: Heavymatic lacks the China angle, Harrow lacks accuracy. Packaging 9. Freshness 6. Feasibility 9. Retention 5: history narrative. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=9TPfQWHGajU",
+     "https://www.youtube.com/watch?v=BnIKrcU2yOQ",
+     "https://en.people.cn/n3/2026/0522/c90000-20459262.html"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-003",
+   "cluster": "3 Price-gap economics",
+   "topic": "Why a Chinese mini excavator costs $4,000: the full cost stack vs a $36,000 Kubota",
+   "why_interesting": "The single most-watched *explainer* topic in the segment (321K + 229K on a 10.8K-sub owner channel) has no faceless documentary owner; the 55+ buyer audience wants the economics, not the hype.",
+   "evidence": {
+    "audience_demand": "JEFFSCAVATOR 321K/229K; HappilyEverHanks $535 excavator 2.4M; Frengen \"what it REALLY costs to import\" 446K; HAXMAN Walmart excavator 3.1M.",
+    "comparable_videos": [
+     {
+      "video_id": "lm4UVGU6qBY",
+      "title": "How a $4,000 Chinese Excavator Changed an Entire Industry",
+      "channel": "JEFFSCAVATOR",
+      "views": 321690,
+      "upload_date": "3mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=lm4UVGU6qBY"
+     },
+     {
+      "video_id": "s8ZxURYGaUo",
+      "title": "The Real Reason China Can Sell a $4,000 Excavator",
+      "channel": "JEFFSCAVATOR",
+      "views": 229734,
+      "upload_date": "2mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=s8ZxURYGaUo"
+     },
+     {
+      "video_id": "gW8foxXtMNo",
+      "title": "You Can Buy a $535 Mini Excavator from China...",
+      "channel": "HappilyEverHanks",
+      "views": 2392211,
+      "upload_date": "3mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=gW8foxXtMNo"
+     },
+     {
+      "video_id": "Rt6rWz5mcxw",
+      "title": "What it REALLY costs to import an excavator from China — and what you actually get",
+      "channel": "Frengen Engineering",
+      "views": 446000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=Rt6rWz5mcxw"
+     },
+     {
+      "video_id": "cMbFhF3q-LM",
+      "title": "I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)",
+      "channel": "HAXMAN",
+      "views": 3101589,
+      "upload_date": "4mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=cMbFhF3q-LM"
+     }
+    ],
+    "own_channel_evidence": "GI has not covered mini excavators; its $-led CAT title (157K) shows price works for this audience.",
+    "news_hooks": [
+     "US tariff stack on Chinese construction equipment (Section 301 + 15%); UK anti-dumping 18.8–40%",
+     "Chinese OEM excavator exports +33% H1 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "How China Sells a $4,000 Excavator — the Real Cost Breakdown vs a $36,000 Kubota",
+    "title_alternatives": [
+     "The $4,000 Chinese Excavator: Where the Money Goes (and Where It Doesn't)",
+     "A Mini Excavator for the Price of a Lawnmower — Here Is How It's Possible"
+    ],
+    "thumbnail_direction": "Crate on a US driveway with a mini excavator half-visible, \"$4,000\" large, small \"vs $36,000\" (TH-05/TH-04).",
+    "opening_hook": "\"Four thousand dollars. That is the delivered price of a working excavator from China. A Kubota that does the same job is thirty-six thousand. This is where the thirty-two thousand goes.\"",
+    "storytelling_approach": "Cost stack (steel, engine, labour, no dealer margin) → shipping and tariffs → what you give up (parts, warranty, resale) → auction data → verdict. 15 min."
+   },
+   "production": {
+    "footage_availability": "OEM factory films (Rippa-type OEMs, Frengen's factory visit as reference), stock, owner footage citations, auction listings (screens)",
+    "footage_sources": [
+     "https://www.youtube.com/@Jeffscavator",
+     "https://www.youtube.com/watch?v=uzPrIa75Ga4",
+     "https://www.ustariffrates.com/import/construction-equipment/from/china"
+    ],
+    "difficulty": "low",
+    "competition_level": "medium",
+    "risks": [
+     "owner channels dominate on-camera; faceless must add real cost data",
+     "tariff figures must be dated"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 18,
+     "outlier_evidence_15": 14,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 7,
+     "packaging_potential_10": 9,
+     "freshness_10": 7,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 4
+    },
+    "total": 85,
+    "tier": "highest_priority",
+    "confidence": "high",
+    "rationale": "Demand 18: multiple 100K–3M comparables. Outlier 14: 321K on 10.8K subs. Relevance 13: compact rather than heavy, same audience. Competition 7: strong on-camera owners. Packaging 9. Freshness 7. Feasibility 9. Retention 4. Monetisation 4 (hobby buyers, slightly lower RPM)."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=lm4UVGU6qBY",
+     "https://www.youtube.com/watch?v=gW8foxXtMNo",
+     "https://www.youtube.com/watch?v=Rt6rWz5mcxw"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-012",
+   "cluster": "4 Brand history + China epilogue",
+   "topic": "How Caterpillar lost the excavator crown to SANY in 2020 — and why CAT is still bigger than ever (Q3 2026: +17%)",
+   "why_interesting": "Heavymatic's CAT history did 1.4M; Hank Mercer's \"CAT's China problem\" 79K; the twist (CAT lost excavator volume yet posted record results) is a contrarian, accurate story that respects the CAT-loyal audience.",
+   "evidence": {
+    "audience_demand": "Heavymatic CAT history 1.4M; Hank Mercer 79K; Heavymatic XCMG vs CAT/Komatsu 93K; GI 157K.",
+    "comparable_videos": [
+     {
+      "video_id": "46_EC6teOqg",
+      "title": "The Entire History of Caterpillar Inc.",
+      "channel": "Heavymatic",
+      "views": 1400000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=46_EC6teOqg"
+     },
+     {
+      "video_id": "gwFr9ACo8O8",
+      "title": "Caterpillar’s China Problem: It’s Worse Than You Think!",
+      "channel": "Hank Mercer",
+      "views": 79892,
+      "upload_date": "2mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=gwFr9ACo8O8"
+     },
+     {
+      "video_id": "r-b7kJc5GAA",
+      "title": "XCMG: China’s Answer to Caterpillar and Komatsu",
+      "channel": "Heavymatic",
+      "views": 93670,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=r-b7kJc5GAA"
+     },
+     {
+      "video_id": "2jTOpL00puc",
+      "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
+      "channel": "Gritty Industry",
+      "views": 157100,
+      "upload_date": "2026-08-06",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=2jTOpL00puc"
+     }
+    ],
+    "own_channel_evidence": "2jTOpL00puc 157K; Z_miulWocjg (\"This Video Will Change the Way You See Caterpillar Forever\") 755 — vague framing failed.",
+    "news_hooks": [
+     "Yellow Table 2026: CAT #1 $37.5B, XCMG #3, SANY #6",
+     "SANY led global excavator units 2020 (Off-Highway Research)",
+     "CAT Q3 2026 sales +17%, record backlog"
+    ]
+   },
+   "packaging": {
+    "title_main": "SANY Took the Excavator Crown From Caterpillar in 2020. CAT Just Had Its Best Quarter Ever. Here Is Why.",
+    "title_alternatives": [
+     "How Caterpillar Lost Excavators to China — and Won Anyway",
+     "Caterpillar vs SANY: the Real Scoreboard (2020–2026)"
+    ],
+    "thumbnail_direction": "Yellow CAT 395 and red SANY side by side, scoreboard overlay \"2020: SANY / 2026: CAT $37.5B\" (TH-07/TH-04).",
+    "opening_hook": "\"In 2020 a company most Americans had never heard of sold more excavators than Caterpillar. Six years later Caterpillar reported its best quarter in history. Both things are true.\"",
+    "storytelling_approach": "CAT history → China's rise (SANY/XCMG) → 2020 crossover → where CAT retreated (China) and where it won (mining, energy, data-centre gensets) → what the next decade looks like. 18 min."
+   },
+   "production": {
+    "footage_availability": "CAT press/investor material, SANY Group films, Yellow Table data screens, stock",
+    "footage_sources": [
+     "https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html",
+     "https://www.equipmentworld.com/market-pulse/article/15827092/worlds-largest-construction-equipment-manufacturers-in-2025"
+    ],
+    "difficulty": "low",
+    "competition_level": "medium",
+    "risks": [
+     "must get the Yellow Table and 2020 excavator claims right"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 15,
+     "outlier_evidence_15": 12,
+     "relevance_15": 15,
+     "competitive_opportunity_10": 7,
+     "packaging_potential_10": 9,
+     "freshness_10": 8,
+     "feasibility_10": 9,
+     "retention_potential_5": 5,
+     "monetisation_5": 5
+    },
+    "total": 85,
+    "tier": "highest_priority",
+    "confidence": "high",
+    "rationale": "Demand 15. Outlier 12. Relevance 15. Competition 7: Heavymatic/Mercer adjacent. Packaging 9. Freshness 8: Q3 2026. Feasibility 9. Retention 5. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html",
+     "https://www.youtube.com/watch?v=46_EC6teOqg"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-030",
+   "cluster": "2 Made/sold in America",
+   "topic": "Americans are buying $5,000 Chinese excavators by the thousand — the import wave documented (faceless version of the crate videos)",
+   "why_interesting": "The single largest demand pool in the niche (Frengen 5.6M, HAXMAN 3.1M, HappilyEverHanks 2.4M, Laura Farms 1.7M in Nov 2026) has no faceless documentary; GI can own the *phenomenon* story.",
+   "evidence": {
+    "audience_demand": "Frengen 5.6M/2.9M; HAXMAN 3.1M; HappilyEverHanks 2.4M; Laura Farms 1.7M; Mike festiva 1.4M.",
+    "comparable_videos": [
+     {
+      "video_id": "mJ8kgZoNGjg",
+      "title": "I Bought a Mini Excavator From China and THIS Arrived!",
+      "channel": "Frengen Engineering",
+      "views": 5613929,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=mJ8kgZoNGjg"
+     },
+     {
+      "video_id": "cMbFhF3q-LM",
+      "title": "I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)",
+      "channel": "HAXMAN",
+      "views": 3101589,
+      "upload_date": "4mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=cMbFhF3q-LM"
+     },
+     {
+      "video_id": "gW8foxXtMNo",
+      "title": "You Can Buy a $535 Mini Excavator from China...",
+      "channel": "HappilyEverHanks",
+      "views": 2392211,
+      "upload_date": "3mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=gW8foxXtMNo"
+     },
+     {
+      "video_id": "e98yVF7nFUQ",
+      "title": "I Bought A MINI Tractor From China And THIS Arrived",
+      "channel": "Laura Farms",
+      "views": 1687269,
+      "upload_date": "3w ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=e98yVF7nFUQ"
+     },
+     {
+      "video_id": "Z_yJ6gCdSPQ",
+      "title": "Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator",
+      "channel": "Mike festiva",
+      "views": 1447015,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=Z_yJ6gCdSPQ"
+     }
+    ],
+    "own_channel_evidence": "None; GI has not covered compact imports.",
+    "news_hooks": [
+     "Laura Farms Chinese mini tractor video 1.7M (Nov 2026) = wave still rising"
+    ]
+   },
+   "packaging": {
+    "title_main": "Thousands of Americans Are Buying $5,000 Chinese Excavators. Here Is What Actually Arrives.",
+    "title_alternatives": [
+     "The Chinese Mini Excavator Wave: What's in the Crate, What Breaks, Who Profits",
+     "How a $5,000 Excavator From Alibaba Became America's Most Bought Machine"
+    ],
+    "thumbnail_direction": "Wooden crate on a US driveway, mini excavator half out, no person, \"WHAT ARRIVES\" (TH-05/TH-03).",
+    "opening_hook": "\"Every week hundreds of wooden crates land at American ports with the same stencil: a small excavator. This is what is inside, who sends it, and what happens next.\"",
+    "storytelling_approach": "Scale of the wave (import data, owner-channel citations) → the OEM towns (Shandong) → what arrives (OEM factory footage) → first-year reports → tariffs → verdict. 17 min."
+   },
+   "production": {
+    "footage_availability": "OEM factory films, owner-channel citations (stills/attribution), port stock, marketplace screens",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=mJ8kgZoNGjg",
+     "https://www.youtube.com/watch?v=uzPrIa75Ga4"
+    ],
+    "difficulty": "medium",
+    "competition_level": "medium",
+    "risks": [
+     "owner channels own the first-person format; faceless must bring data"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 19,
+     "outlier_evidence_15": 14,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 7,
+     "packaging_potential_10": 9,
+     "freshness_10": 8,
+     "feasibility_10": 7,
+     "retention_potential_5": 4,
+     "monetisation_5": 4
+    },
+    "total": 85,
+    "tier": "highest_priority",
+    "confidence": "high",
+    "rationale": "Demand 19: largest demand pool. Outlier 14. Relevance 13. Competition 7. Packaging 9. Freshness 8. Feasibility 7. Retention 4. Monetisation 4."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=mJ8kgZoNGjg",
+     "https://www.youtube.com/watch?v=e98yVF7nFUQ"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-002",
+   "cluster": "2 Made/sold in America",
+   "topic": "Inside SANY America: the Georgia plant that has built Chinese excavators for US buyers for 20 years",
+   "why_interesting": "\"Already in America\" was GI's highest-CTR framing (8.4–8.7%); a 2-minute dealer clip of this plant drew 183K; SANY America's 20th anniversary (2026) gives a factual hook with no politics.",
+   "evidence": {
+    "audience_demand": "Newman Tractor SANY GA plant 183K; GI \"Just Landed in America\" CTRs 8.4–8.7%; inside_factory pattern median 28K / 40 videos ≥100K.",
+    "comparable_videos": [
+     {
+      "video_id": "voZlxbFT0mc",
+      "title": "Inside one of the USAs LARGEST Excavator Factories - SANY, GA",
+      "channel": "Newman Tractor",
+      "views": 183000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=voZlxbFT0mc"
+     },
+     {
+      "video_id": "cGVCTBYi8RI",
+      "title": "China Just Built a School Bus Killer - And It's Already in America",
+      "channel": "Gritty Industry",
+      "views": 30490,
+      "upload_date": "2026-09-16",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=cGVCTBYi8RI"
+     },
+     {
+      "video_id": "MEhjNrhgEKo",
+      "title": "China Built a Peterbilt Killer — And It Just Landed in America",
+      "channel": "Gritty Industry",
+      "views": 7480,
+      "upload_date": "2026-09-14",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=MEhjNrhgEKo"
+     },
+     {
+      "video_id": "3WgBhrafeFU",
+      "title": "Inside China's Excavator Factory — Building Machines That Challenge Caterpillar",
+      "channel": "Gritty Industry",
+      "views": 7592,
+      "upload_date": "2026-10-11",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=3WgBhrafeFU"
+     }
+    ],
+    "own_channel_evidence": "cGVCTBYi8RI 30,490 / 8.4% CTR; MEhjNrhgEKo 7,480 / 8.71% CTR; 3WgBhrafeFU 7,592 (inside-factory, best Oct video).",
+    "news_hooks": [
+     "SANY America 20th anniversary, ConExpo Mar 2026: new excavators, CPO programme late 2026",
+     "Peachtree City 230-acre campus"
+    ]
+   },
+   "packaging": {
+    "title_main": "Inside the Georgia Plant Where China's SANY Builds Excavators for America",
+    "title_alternatives": [
+     "SANY Has Built Excavators in Georgia for 20 Years — Here Is What That Plant Actually Does",
+     "The Chinese Excavator Factory in Peachtree City, Georgia (Full Process)"
+    ],
+    "thumbnail_direction": "Photoreal red SANY excavator on a US plant floor, US flag on the wall, \"BUILT IN GEORGIA\" (TH-02/TH-03/TH-09 badge).",
+    "opening_hook": "\"Forty miles south of Atlanta there is a 230-acre campus with a Chinese name on the gate. It has been there since 2006.\"",
+    "storytelling_approach": "History (2006 campus) → what is assembled vs imported → dealer network → CPO programme → what it means for CAT's home turf. 15 min."
+   },
+   "production": {
+    "footage_availability": "SANY America press photos/videos, dealer tour (Newman, permission), SANY Group films, Georgia aerials (stock)",
+    "footage_sources": [
+     "https://www.sanyamerica.com/2026/03/03/20-years/",
+     "https://www.youtube.com/watch?v=voZlxbFT0mc"
+    ],
+    "difficulty": "medium",
+    "competition_level": "low",
+    "risks": [
+     "plant-interior footage limited to press/dealer material",
+     "avoid implying US-made if assembly scope is unclear"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 15,
+     "outlier_evidence_15": 11,
+     "relevance_15": 15,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 9,
+     "freshness_10": 8,
+     "feasibility_10": 7,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 83,
+    "tier": "highest_priority",
+    "confidence": "high",
+    "rationale": "Demand 15: inside-factory + America hook proven on GI and dealer clip. Outlier 11: 183K on a 27K-sub dealer. Relevance 15. Competition 9: unowned. Packaging 9. Freshness 8: 2026 anniversary + CPO news. Feasibility 7: interior footage thin. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.sanyamerica.com/2026/03/03/20-years/",
+     "https://www.youtube.com/watch?v=voZlxbFT0mc"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-005",
+   "cluster": "5 Natural experiments",
+   "topic": "Brazil let Chinese tractors in: two years later, 67% of its tractor imports are Chinese — what happened to Deere, Case and the farmers",
+   "why_interesting": "Elliot Harrow's \"This country let Chinese trucks in with zero tariffs — here's what happened\" (101K on 2.5K subs) is the proven case-study structure; Brazil is the biggest live example for tractors (Deere/Case/New Holland all build there).",
+   "evidence": {
+    "audience_demand": "Elliot Harrow country case studies 101K and 21K; GI John Deere Killer 40.9K; China Next $15,000 tractor vs Deere 235K; Jack Callahan tractor listicles 317K.",
+    "comparable_videos": [
+     {
+      "video_id": "OTHhX774TBc",
+      "title": "This Country Let Chinese Trucks In With ZERO Tariffs — Here's What Happened",
+      "channel": "Elliot Harrow",
+      "views": 101000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=OTHhX774TBc"
+     },
+     {
+      "video_id": "TmIQXYpGfRo",
+      "title": "This Country Traded Volvo for Chinese Trucks — 4 Years Later, Here's What Happened",
+      "channel": "Elliot Harrow",
+      "views": 21982,
+      "upload_date": "2w ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=TmIQXYpGfRo"
+     },
+     {
+      "video_id": "Ic5shpd1wEE",
+      "title": "China Built a John Deere Killer — One Rolls Out Every 4 Minutes",
+      "channel": "Gritty Industry",
+      "views": 40906,
+      "upload_date": "2026-08-16",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=Ic5shpd1wEE"
+     },
+     {
+      "video_id": "eM3SygETyyg",
+      "title": "China's $15,000 Smart Tractor Just Destroyed John Deere's Monopoly",
+      "channel": "China Next",
+      "views": 235713,
+      "upload_date": "2mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=eM3SygETyyg"
+     },
+     {
+      "video_id": "P4__lwSWE4E",
+      "title": "6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last",
+      "channel": "Jack Callahan",
+      "views": 317000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=P4__lwSWE4E"
+     }
+    ],
+    "own_channel_evidence": "Ic5shpd1wEE 40,906 / 7.17% CTR; 3sASRqQW53I (\"Why Chinese Tractors Are So Much Cheaper\") 911 / 2.14% CTR — farmer-portrait thumbnail, no machine.",
+    "news_hooks": [
+     "Brazil: Chinese tractors 30–40% cheaper; 67% of tractor imports Jan–Jun 2026 from China (Money Times, Aug 2026)",
+     "Deere forecasts NA ag market −15–20% in 2026; rehiring 300+ in 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "Brazil Let Chinese Tractors In. Two Years Later, Here Is What Happened to John Deere.",
+    "title_alternatives": [
+     "This Country Replaced John Deere With Chinese Tractors — Here Is the Result",
+     "67% of Brazil's Tractor Imports Are Now Chinese — What It Did to Deere, Case and Farmers"
+    ],
+    "thumbnail_direction": "Green Deere tractor and a red Chinese tractor on Brazilian soil, \"67%\" large; small Brazil flag (TH-01/TH-04).",
+    "opening_hook": "\"In 2024 Brazil opened the door. By mid-2026, two out of every three imported tractors were Chinese. This is what it did to the farmers who bought them and the dealers who didn't.\"",
+    "storytelling_approach": "Set-up (Deere/Case/NH all build in Brazil) → the price gap → who bought → reliability/parts reports → Deere's response → the lesson for US farmers under tariffs. 17 min."
+   },
+   "production": {
+    "footage_availability": "YTO/Lovol/Zoomlion Brazil launch films, Agrishow footage, Deere Brazil press, Brazilian ag news stills",
+    "footage_sources": [
+     "https://www.moneytimes.com.br/tratores-chineses-ate-40-mais-baratos-elevam-pressao-sobre-industria-nacional-de-maquinas-agricolas-pads/",
+     "https://comprerural.com/gigante-chinesa-dos-tratores-entra-pesado-no-agro-brasileiro-e-mira-r-500-milhoes-em-vendas-em-2026/"
+    ],
+    "difficulty": "medium",
+    "competition_level": "low",
+    "risks": [
+     "Portuguese sources; verify import-share figure against ABIMAQ/ANFAVEA data",
+     "avoid implying US dealer availability"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 15,
+     "outlier_evidence_15": 12,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 9,
+     "freshness_10": 8,
+     "feasibility_10": 7,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 83,
+    "tier": "highest_priority",
+    "confidence": "medium",
+    "rationale": "Demand 15: tractor-vs-Deere proven on GI and peers. Outlier 12. Relevance 14. Competition 9: unowned. Packaging 9. Freshness 8: Aug 2026 data. Feasibility 7: Brazil-specific footage thinner. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=OTHhX774TBc",
+     "https://www.moneytimes.com.br/tratores-chineses-ate-40-mais-baratos-elevam-pressao-sobre-industria-nacional-de-maquinas-agricolas-pads/"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-032",
+   "cluster": "3 Price-gap economics",
+   "topic": "Why a Chinese 50-ton excavator costs $75,000 to build — the cost stack (steel, labour, Kawasaki pumps, Cummins engines) vs CAT's",
+   "why_interesting": "Direct follow-up to the 157K video: the audience asked (370 comments) where the price gap comes from; GI's description already led with the two prices.",
+   "evidence": {
+    "audience_demand": "GI 157K; JEFFSCAVATOR \"real reason\" 229K.",
+    "comparable_videos": [
+     {
+      "video_id": "2jTOpL00puc",
+      "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
+      "channel": "Gritty Industry",
+      "views": 157100,
+      "upload_date": "2026-08-06",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=2jTOpL00puc"
+     },
+     {
+      "video_id": "s8ZxURYGaUo",
+      "title": "The Real Reason China Can Sell a $4,000 Excavator",
+      "channel": "JEFFSCAVATOR",
+      "views": 229734,
+      "upload_date": "2mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=s8ZxURYGaUo"
+     }
+    ],
+    "own_channel_evidence": "2jTOpL00puc 157,100; 370 comments.",
+    "news_hooks": [
+     "Chinese OEM price hikes May 2026 (costs rising)"
+    ]
+   },
+   "packaging": {
+    "title_main": "Where the Other $65,000 Goes: Why a SANY Costs $75K and a CAT Costs $140K",
+    "title_alternatives": [
+     "The Cost Stack of a Chinese Excavator vs an American One",
+     "$75,000 vs $140,000: the Real Bill of Materials"
+    ],
+    "thumbnail_direction": "Exploded-view excavator with cost labels, \"$75K vs $140K\" (TH-04).",
+    "opening_hook": "\"Same steel, same Kawasaki pump, often the same Cummins engine. So where does the other sixty-five thousand dollars go?\"",
+    "storytelling_approach": "BOM walkthrough → labour/scale → dealer margin and support → R&D/warranty → tariffs → what the buyer actually pays over 10 years. 15 min."
+   },
+   "production": {
+    "footage_availability": "SANY/CAT films, supplier footage (Kawasaki/Cummins), stock",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=2jTOpL00puc"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "cost estimates must be labelled as estimates"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 15,
+     "outlier_evidence_15": 12,
+     "relevance_15": 15,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 9,
+     "freshness_10": 6,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 83,
+    "tier": "highest_priority",
+    "confidence": "high",
+    "rationale": "Demand 15: direct sequel to the 157K. Outlier 12. Relevance 15. Competition 8. Packaging 9. Freshness 6. Feasibility 9. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=2jTOpL00puc",
+     "https://www.youtube.com/watch?v=s8ZxURYGaUo"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-006",
+   "cluster": "8 Electric mining transition",
+   "topic": "Fortescue ordered up to 200 Chinese 240-ton electric haul trucks: inside the XCMG machines replacing Caterpillar and Komatsu diesels in the Pilbara",
+   "why_interesting": "The biggest live Chinese-vs-Western mining story of 2026 with a US/AU audience (AU is GI's #3 country) and manufacturer footage; mining deep dives carry 461K–1.9M for peers.",
+   "evidence": {
+    "audience_demand": "BuildWitt 210-tonne truck 1.9M; Earthmovers Media PC9000 461K, draglines 636K; GI's own mining-truck videos 1,354 and 479 (packaging failed: \"0 DRIVERS\" text, no rival).",
+    "comparable_videos": [
+     {
+      "video_id": "mTtAl5uINtU",
+      "title": "The 210 Tonne Truck Driving 24/7/365 Across Australia",
+      "channel": "BuildWitt",
+      "views": 1900000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=mTtAl5uINtU"
+     },
+     {
+      "video_id": "o_CmpQJCvus",
+      "title": "Inside the PC9000 - Komatsu's Largest Mining Shovel Ever",
+      "channel": "Earthmovers Media",
+      "views": 461012,
+      "upload_date": "8mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=o_CmpQJCvus"
+     },
+     {
+      "video_id": "qHRkfSo3Skg",
+      "title": "How Draglines Work (Inside One of the World's Largest Machines)",
+      "channel": "Earthmovers Media",
+      "views": 636761,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=qHRkfSo3Skg"
+     },
+     {
+      "video_id": "Xss7aMVLFIU",
+      "title": "Inside China's Mining Truck Factory — Building 400-Ton Giants to Take On Caterpillar",
+      "channel": "Gritty Industry",
+      "views": 1354,
+      "upload_date": "2026-10-18",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=Xss7aMVLFIU"
+     },
+     {
+      "video_id": "hLziKN3tpWM",
+      "title": "100 Driverless Mining Trucks Have Run for a Year — Here’s What Happened",
+      "channel": "Gritty Industry",
+      "views": 479,
+      "upload_date": "2026-09-26",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=hLziKN3tpWM"
+     }
+    ],
+    "own_channel_evidence": "Xss7aMVLFIU 1,354 / 4.05% CTR; hLziKN3tpWM 479 / 2.0% CTR — the topic has not yet been packaged with a rival or a number on GI.",
+    "news_hooks": [
+     "Fortescue/XCMG 150–200 × 240-t battery trucks, deliveries 2028–30; first prototypes + world's biggest electric loader shipped 2026",
+     "Electric wheel loaders/dozers/graders sailed for the Pilbara Oct 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "Fortescue Is Replacing Its Caterpillar Fleet With 200 Chinese Electric Trucks — Here Is the Machine",
+    "title_alternatives": [
+     "The 240-Ton Chinese Electric Truck Australia's Biggest Miner Chose Over CAT and Komatsu",
+     "Inside the XCMG Electric Haul Truck That Won a $400 Million Mining Order"
+    ],
+    "thumbnail_direction": "Photoreal XCMG electric haul truck with a hi-vis worker beside the tyre, small CAT 793 in the background, \"200 TRUCKS. ZERO DIESEL.\" (TH-06/TH-03).",
+    "opening_hook": "\"Australia's third-biggest iron-ore miner runs more than 300 haul trucks. By 2030 it wants every one of them electric, and up to 200 of the replacements will be Chinese.\"",
+    "storytelling_approach": "Fortescue's Real Zero target → why CAT/Komatsu could not deliver in time → the XCMG truck (battery, charging, prototypes 2026) → Liebherr's share → what it signals for US mines. 18 min."
+   },
+   "production": {
+    "footage_availability": "XCMG Group films, Fortescue media (press videos), The Driven/IM-Mining stills, Pilbara stock aerials",
+    "footage_sources": [
+     "https://thedriven.io/2026/02/04/fortescue-to-take-delivery-of-first-massive-battery-electric-trucks-from-china-supplier/",
+     "https://electrek.co/2026/02/13/xcmg-unveils-worlds-biggest-all-electric-wheel-loader/",
+     "https://www.youtube.com/@XCMGgroup"
+    ],
+    "difficulty": "medium",
+    "competition_level": "low",
+    "risks": [
+     "GI's mining-truck videos underperformed; packaging must carry CAT reference and a number",
+     "figures differ between sources (150–200 vs up to half of 300–400)"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 14,
+     "outlier_evidence_15": 12,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 8,
+     "freshness_10": 9,
+     "feasibility_10": 7,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 82,
+    "tier": "highest_priority",
+    "confidence": "medium",
+    "rationale": "Demand 14: mining deep dives strong for peers, unproven on GI. Outlier 12. Relevance 14. Competition 9. Packaging 8. Freshness 9: 2026 deliveries. Feasibility 7. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://thedriven.io/2026/02/04/fortescue-to-take-delivery-of-first-massive-battery-electric-trucks-from-china-supplier/",
+     "https://www.youtube.com/watch?v=mTtAl5uINtU"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-015",
+   "cluster": "4 Brand history + China epilogue",
+   "topic": "The W900 never lost — so why is Kenworth killing it, and what is the Chinese road-train truck coming for its market?",
+   "why_interesting": "Heavymatic's Kenworth/Ford trucking stories (75K, 6.4K) and Elliot Harrow's \"660HP road train coming for Kenworth\" (74K) show truck-brand history + China threat works for the Peterbilt/Kenworth audience that gave GI an 8.7% CTR.",
+   "evidence": {
+    "audience_demand": "Elliot Harrow 74K/68K/22K; Heavymatic Peterbilt 501K; GI Peterbilt Killer 7.5K / 8.71% CTR.",
+    "comparable_videos": [
+     {
+      "video_id": "Lo1G026i0Wg",
+      "title": "China's 660HP Road Train Truck Is Coming for Kenworth",
+      "channel": "Elliot Harrow",
+      "views": 74000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=Lo1G026i0Wg"
+     },
+     {
+      "video_id": "f5Wzvyd7lPk",
+      "title": "The ENTIRE History of Peterbilt",
+      "channel": "Heavymatic",
+      "views": 501000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=f5Wzvyd7lPk"
+     },
+     {
+      "video_id": "MEhjNrhgEKo",
+      "title": "China Built a Peterbilt Killer — And It Just Landed in America",
+      "channel": "Gritty Industry",
+      "views": 7480,
+      "upload_date": "2026-09-14",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=MEhjNrhgEKo"
+     },
+     {
+      "video_id": "Mw-RYibF0wA",
+      "title": "China's INSANE 840HP Super Truck — More Power Than Any Peterbilt",
+      "channel": "Elliot Harrow",
+      "views": 68010,
+      "upload_date": "1mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=Mw-RYibF0wA"
+     }
+    ],
+    "own_channel_evidence": "MEhjNrhgEKo 8.71% CTR (highest on channel).",
+    "news_hooks": [
+     "Section 232 truck tariffs (25%, Nov 2025); PACCAR drops surcharges 2026",
+     "Windrose R700 US deliveries despite 70–100% tariffs"
+    ]
+   },
+   "packaging": {
+    "title_main": "Kenworth Is Retiring the W900. China's 660-HP Road-Train Truck Wants Its Buyers.",
+    "title_alternatives": [
+     "The End of the W900 — and the Chinese Truck Built for the Same Job",
+     "Why Kenworth Killed Its Most Loved Truck (and Who Is Waiting)"
+    ],
+    "thumbnail_direction": "Classic W900 long-nose vs a Chinese road-train tractor, \"W900: RETIRED\" (TH-07/TH-03).",
+    "opening_hook": "\"The W900 has been in production since 1961. Kenworth is ending it. In Australia a Chinese 660-horsepower road-train truck is already hauling the loads it was built for.\"",
+    "storytelling_approach": "W900 history → why it ends (emissions/aero) → the Chinese heavy-haul trucks (Sinotruk/Shacman/FAW in AU/Africa) → US tariff wall → verdict. 17 min."
+   },
+   "production": {
+    "footage_availability": "Kenworth/PACCAR press, Heavymatic-style archival stills, Sinotruk/Shacman films, AU road-train footage (stock)",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=AzEcszT8QtY",
+     "https://www.youtube.com/watch?v=Lo1G026i0Wg"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "verify W900 discontinuation details"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 13,
+     "outlier_evidence_15": 11,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 9,
+     "freshness_10": 7,
+     "feasibility_10": 9,
+     "retention_potential_5": 5,
+     "monetisation_5": 5
+    },
+    "total": 81,
+    "tier": "highest_priority",
+    "confidence": "medium",
+    "rationale": "Demand 13. Outlier 11. Relevance 14. Competition 8. Packaging 9. Freshness 7. Feasibility 9. Retention 5. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=Lo1G026i0Wg",
+     "https://www.youtube.com/watch?v=f5Wzvyd7lPk"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-007",
+   "cluster": "9 The catch",
+   "topic": "The catch: what breaks first on a $5,000 Chinese excavator (parts, hydraulics, resale) — a skeptical teardown of the evidence",
+   "why_interesting": "The contrarian angle (Megaprojects \"already failing\" 3.3M; JEFFSCAVATOR \"DON'T buy\" 159K; Dirt Monkey \"Shocking Truth\" 365K) differentiates GI from the \"China wins\" chorus and is the policy-safe, credibility-building direction for a 45+ audience.",
+   "evidence": {
+    "audience_demand": "Megaprojects 3.3M; JEFFSCAVATOR 159K; Dirt Monkey 365K and 707K (\"2 years later\"); Mike festiva long-term 66K/1.4M; China's Biggest Machines \"$1,500 Chevy 350 — then comes the catch\" 83K.",
+    "comparable_videos": [
+     {
+      "video_id": "nRLqld_jD_g",
+      "title": "3D-Printed Houses Are Already Failing",
+      "channel": "Megaprojects",
+      "views": 3389863,
+      "upload_date": "4mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=nRLqld_jD_g"
+     },
+     {
+      "video_id": "-klljnlqcRA",
+      "title": "DON’T Buy a Chinese Mini Excavator Until You Watch This!",
+      "channel": "JEFFSCAVATOR",
+      "views": 159000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=-klljnlqcRA"
+     },
+     {
+      "video_id": "cQqBk1sFkFI",
+      "title": "The Shocking Truth Behind Chinese Equipment",
+      "channel": "Stanley \"Dirt Monkey\" Genadek",
+      "views": 365318,
+      "upload_date": "4mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=cQqBk1sFkFI"
+     },
+     {
+      "video_id": "JC466BFW4ZY",
+      "title": "The Cheap Chinese Loader-2 years later...",
+      "channel": "Stanley \"Dirt Monkey\" Genadek",
+      "views": 707398,
+      "upload_date": "6y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=JC466BFW4ZY"
+     },
+     {
+      "video_id": "_HY_yCBh1Vs",
+      "title": "China Is Building Brand-New Chevy 350 V8 Engines for $1,500. Then Comes the Catch",
+      "channel": "China's Biggest Machines",
+      "views": 83000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=_HY_yCBh1Vs"
+     }
+    ],
+    "own_channel_evidence": "None yet; GI has never published a skeptical verdict.",
+    "news_hooks": [
+     "Chinese equipment auction prices dropping (JEFFSCAVATOR Nov 2026)",
+     "XCMG Canada dealer fraud case Nov 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "The Catch With $5,000 Chinese Excavators — What Owners Report After 2 Years",
+    "title_alternatives": [
+     "Cheap Chinese Excavators: The Problems Owners Found After 200 Hours",
+     "Before You Buy a Chinese Mini Excavator: the 2-Year Evidence"
+    ],
+    "thumbnail_direction": "Mini excavator with a cracked/leaking component circled, \"THE CATCH\" declarative (TH-03).",
+    "opening_hook": "\"Everybody shows the crate arriving. Almost nobody shows year two. We went through 40 owner reports to find out what actually fails.\"",
+    "storytelling_approach": "Aggregate owner-reported failures (cite channels) → parts availability → hydraulics/engines → resale/auction data → what the price really buys → honest verdict. 16 min."
+   },
+   "production": {
+    "footage_availability": "owner-channel citations (with permission/fair-use stills), auction data screens, OEM footage, stock",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=-klljnlqcRA",
+     "https://www.youtube.com/watch?v=JC466BFW4ZY",
+     "https://www.youtube.com/watch?v=P2l1UGCTOFg"
+    ],
+    "difficulty": "low",
+    "competition_level": "medium",
+    "risks": [
+     "must not fabricate failure rates; cite each report",
+     "owner channels may object to clip use — use stills and attribution"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 15,
+     "outlier_evidence_15": 12,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 9,
+     "freshness_10": 7,
+     "feasibility_10": 8,
+     "retention_potential_5": 4,
+     "monetisation_5": 4
+    },
+    "total": 80,
+    "tier": "highest_priority",
+    "confidence": "medium",
+    "rationale": "Demand 15. Outlier 12. Relevance 13. Competition 8: owners cover it on camera; no faceless synthesis. Packaging 9. Freshness 7. Feasibility 8. Retention 4. Monetisation 4."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=nRLqld_jD_g",
+     "https://www.youtube.com/watch?v=-klljnlqcRA",
+     "https://www.youtube.com/watch?v=cQqBk1sFkFI"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-025",
+   "cluster": "2 Made/sold in America",
+   "topic": "Windrose: the Chinese electric semi that paid a 70% tariff to deliver in Texas — and is refurbishing a California plant to dodge it",
+   "why_interesting": "Elliot Harrow's \"Diesel Killer just arrived in Texas\" (102K) is literally this story; GI's Peterbilt/Mack titles had 6.6–8.7% CTRs; the California plant (Jul 2026) is a fresh \"built in America\" twist.",
+   "evidence": {
+    "audience_demand": "Elliot Harrow 102K/47K; GI Peterbilt Killer 7.5K / 8.71% CTR; WheelFactor trucks 249K.",
+    "comparable_videos": [
+     {
+      "video_id": "BKr3E9hjUOc",
+      "title": "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
+      "channel": "Elliot Harrow",
+      "views": 102213,
+      "upload_date": "1mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=BKr3E9hjUOc"
+     },
+     {
+      "video_id": "MEhjNrhgEKo",
+      "title": "China Built a Peterbilt Killer — And It Just Landed in America",
+      "channel": "Gritty Industry",
+      "views": 7480,
+      "upload_date": "2026-09-14",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=MEhjNrhgEKo"
+     },
+     {
+      "video_id": "KMoHe5Ib9TI",
+      "title": "TOP 5 Chinese Trucks Just Broke the Truck Industry (Ford Should Be Worried)",
+      "channel": "WheelFactor",
+      "views": 249073,
+      "upload_date": "11mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=KMoHe5Ib9TI"
+     }
+    ],
+    "own_channel_evidence": "MEhjNrhgEKo 8.71% CTR; J-gy681zfJA 6.59%.",
+    "news_hooks": [
+     "Windrose R700 first US delivery (Texas, via Xos); 2,000 trucks planned 2026; California plant refurb due July; $285K price with 100% duty baked in"
+    ]
+   },
+   "packaging": {
+    "title_main": "A Chinese Electric Semi Just Delivered in Texas Despite a 100% Tariff — Here Is How",
+    "title_alternatives": [
+     "Windrose Paid the Tariff and Shipped Anyway: the Chinese Semi Now Running in Texas",
+     "The $285,000 Chinese Truck That Beat the Tariff Wall"
+    ],
+    "thumbnail_direction": "Windrose R700 cab on a Texas highway, Peterbilt in the mirror, \"100% TARIFF. STILL HERE.\" (TH-01/TH-03).",
+    "opening_hook": "\"The tariff on a Chinese heavy truck is one hundred percent. One company paid it, shipped a truck to a Texas logistics firm, and is now rebuilding a California plant so it never has to pay it again.\"",
+    "storytelling_approach": "Windrose → the R700 vs Tesla Semi/Peterbilt 579EV → the tariff math → the California plant → who buys → verdict. 15 min."
+   },
+   "production": {
+    "footage_availability": "Windrose press films, Xos, Automotive World/KrAsia stills, stock",
+    "footage_sources": [
+     "https://www.automotiveworld.com/news/chinas-windrose-breaks-into-us-electric-heavy-truck-segment/",
+     "https://kr-asia.com/chinese-electric-truck-maker-windrose-rolls-into-us-through-trump-fog/"
+    ],
+    "difficulty": "low",
+    "competition_level": "medium",
+    "risks": [
+     "Harrow covered it; differentiate with the plant and tariff math"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 13,
+     "outlier_evidence_15": 11,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 7,
+     "packaging_potential_10": 9,
+     "freshness_10": 8,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 80,
+    "tier": "highest_priority",
+    "confidence": "medium",
+    "rationale": "Demand 13. Outlier 11. Relevance 14. Competition 7: Harrow. Packaging 9. Freshness 8. Feasibility 9. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=BKr3E9hjUOc",
+     "https://www.automotiveworld.com/news/chinas-windrose-breaks-into-us-electric-heavy-truck-segment/"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-016",
+   "cluster": "2 Made/sold in America",
+   "topic": "The Chinese electric school bus built in Lancaster, California: inside RIDE (BYD) and the fight with Blue Bird",
+   "why_interesting": "GI's School Bus Killer was its 4th-best video (30.5K, 8.4% CTR) — a sequel with the factory and the US politics of subsidies is the natural follow-up.",
+   "evidence": {
+    "audience_demand": "GI cGVCTBYi8RI 30,490; BYD factory docs (Tech In Check 368K).",
+    "comparable_videos": [
+     {
+      "video_id": "cGVCTBYi8RI",
+      "title": "China Just Built a School Bus Killer - And It's Already in America",
+      "channel": "Gritty Industry",
+      "views": 30490,
+      "upload_date": "2026-09-16",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=cGVCTBYi8RI"
+     },
+     {
+      "video_id": "b5Y2hqk8Gf0",
+      "title": null,
+      "channel": null,
+      "views": null,
+      "upload_date": null,
+      "evidence_quality": "unresolved",
+      "url": "https://www.youtube.com/watch?v=b5Y2hqk8Gf0"
+     }
+    ],
+    "own_channel_evidence": "cGVCTBYi8RI 30,490 / 8.4% CTR.",
+    "news_hooks": [
+     "BYD US bus arm rebranded RIDE; Lancaster CA plant; California DGS contract; lawmakers call BYD/CRRC subsidised threats"
+    ]
+   },
+   "packaging": {
+    "title_main": "The Chinese School Bus Factory in California — and Why Blue Bird Wants It Gone",
+    "title_alternatives": [
+     "Inside RIDE: BYD's California Plant Building Electric School Buses for US Districts",
+     "A Chinese Company Builds School Buses in California. Congress Is Not Happy."
+    ],
+    "thumbnail_direction": "Yellow electric school bus on a California plant floor, \"BUILT IN CALIFORNIA\" (TH-01/TH-03).",
+    "opening_hook": "\"Every yellow school bus looks the same. Some of them, in California, are built by a Chinese company in a 450,000-square-foot plant the state helped pay for.\"",
+    "storytelling_approach": "Lancaster plant → the buses (Type A/C/D) → district contracts → Blue Bird/Lion/Thomas response → the subsidy fight → verdict. 15 min."
+   },
+   "production": {
+    "footage_availability": "RIDE/BYD NA press videos, School Bus Fleet stills, district footage, stock",
+    "footage_sources": [
+     "https://www.schoolbusfleet.com/10178121/california-school-district-partners-with-byd-for-electric-buses",
+     "https://www.freightwaves.com/news/lawmakers-slam-china-controlled-truck-maker-byd-as-threat-to-u-s"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "keep politics secondary to the machine and the plant"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 13,
+     "outlier_evidence_15": 10,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 9,
+     "freshness_10": 7,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 79,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 13: own 30K comparable. Outlier 10. Relevance 13. Competition 9. Packaging 9. Freshness 7. Feasibility 9. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=cGVCTBYi8RI",
+     "https://www.schoolbusfleet.com/10178121/california-school-district-partners-with-byd-for-electric-buses"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-008",
+   "cluster": "2 Made/sold in America",
+   "topic": "LiuGong just launched electric loaders and excavators in America from Katy, Texas — the lineup, the dealers, the prices",
+   "why_interesting": "Fresh (Jul 2026) and literally \"already here\"; GI's electric-excavator-in-America title had a 6.55% CTR; nobody has documented LiuGong North America.",
+   "evidence": {
+    "audience_demand": "GI 0lwaxsGlmJQ 4,094 / 6.55% CTR; SaskDutch LiuGong demo 53K; Electrek coverage; LiuGong NA official clips 6.5K.",
+    "comparable_videos": [
+     {
+      "video_id": "0lwaxsGlmJQ",
+      "title": "China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run",
+      "channel": "Gritty Industry",
+      "views": 4094,
+      "upload_date": "2026-09-23",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=0lwaxsGlmJQ"
+     },
+     {
+      "video_id": "lJPAVYAKZSs",
+      "title": "Demoing New LiuGong 848T Wheel Loader!",
+      "channel": "SaskDutch Kid",
+      "views": 53173,
+      "upload_date": "9mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=lJPAVYAKZSs"
+     },
+     {
+      "video_id": "d8gAofrJBjg",
+      "title": "Electric vs Diesel large LiuGong 922F excavators go head to head",
+      "channel": "Content With Media",
+      "views": 3995,
+      "upload_date": "2y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=d8gAofrJBjg"
+     }
+    ],
+    "own_channel_evidence": "0lwaxsGlmJQ 4,094 / 6.55% CTR (Sept 2026).",
+    "news_hooks": [
+     "LiuGong NA electric lineup: 856HE, 820TE, 924FE, reach stacker (Jul 2026); 60,000+ electric machines globally",
+     "ConExpo 2026 dealer conference"
+    ]
+   },
+   "packaging": {
+    "title_main": "A Chinese Company Is Now Selling Electric Loaders From Texas — Inside LiuGong North America",
+    "title_alternatives": [
+     "LiuGong's Electric Lineup Just Landed in Texas: 856HE vs the CAT 966",
+     "The Chinese Loader Company Headquartered in Katy, Texas"
+    ],
+    "thumbnail_direction": "Photoreal green/yellow LiuGong 856HE on a Texas lot with a dealer sign, \"KATY, TEXAS\" (TH-02/TH-03).",
+    "opening_hook": "\"Twenty-five miles west of Houston, a Chinese loader company has just started selling machines with no diesel engine at all.\"",
+    "storytelling_approach": "History (Katy since 2008) → the electric lineup → vs CAT 966/Deere 644 → dealer map → early customers (waste industry) → the tariff math. 15 min."
+   },
+   "production": {
+    "footage_availability": "LiuGong NA/Global films, Electrek/Construction Equipment stills, dealer videos, stock",
+    "footage_sources": [
+     "https://electrek.co/2026/07/18/liugong-brings-electric-heavy-equipment-options-to-north-america-video/",
+     "https://www.constructionequipment.com/earthmoving/article/55391124/liugong-electric-machines",
+     "https://www.youtube.com/@LiuGongNA"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "LiuGong NA is small (0.2–1% share) — avoid overstating"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 12,
+     "outlier_evidence_15": 8,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 8,
+     "freshness_10": 9,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 78,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 12: moderate comparables. Outlier 8. Relevance 14. Competition 9. Packaging 8. Freshness 9. Feasibility 9: manufacturer footage abundant. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://electrek.co/2026/07/18/liugong-brings-electric-heavy-equipment-options-to-north-america-video/",
+     "https://www.youtube.com/watch?v=lJPAVYAKZSs"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-010",
+   "cluster": "7 Simple machines",
+   "topic": "The tractor with no computer: why farmers are hunting mechanical diesels — and the Chinese factories still building them",
+   "why_interesting": "Roy Harwick's no-computer tractor video (165K on 1,060 subs) and Jack Callahan's \"old tractors nobody wants\" (317K) reveal a right-to-repair grievance; Chinese simple tractors are the only new ones that fit it.",
+   "evidence": {
+    "audience_demand": "Roy Harwick 165K; Jack Callahan 317K/73K; Farm Iron Report 17K on 124 subs; GI Deere Killer 40.9K.",
+    "comparable_videos": [
+     {
+      "video_id": "Ym2eba3XD9Y",
+      "title": "CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM INDUSTRY!",
+      "channel": "Roy Harwick",
+      "views": 165000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=Ym2eba3XD9Y"
+     },
+     {
+      "video_id": "P4__lwSWE4E",
+      "title": "6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last",
+      "channel": "Jack Callahan",
+      "views": 317000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=P4__lwSWE4E"
+     },
+     {
+      "video_id": "OfIxPGjOvz8",
+      "title": "The Tractor John Deere Doesn't Want You to Have — No Computer, Just Cummins Power",
+      "channel": "Farm Iron Report",
+      "views": 17000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=OfIxPGjOvz8"
+     },
+     {
+      "video_id": "Ic5shpd1wEE",
+      "title": "China Built a John Deere Killer — One Rolls Out Every 4 Minutes",
+      "channel": "Gritty Industry",
+      "views": 40906,
+      "upload_date": "2026-08-16",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=Ic5shpd1wEE"
+     }
+    ],
+    "own_channel_evidence": "Ic5shpd1wEE 40,906 (Deere framing works on GI).",
+    "news_hooks": [
+     "Deere right-to-repair litigation (ongoing)",
+     "Chinese ag-machinery exports +28.9% Q1 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "Farmers Want a Tractor With No Computer. China Still Builds One.",
+    "title_alternatives": [
+     "The No-DEF, No-Screen Tractor Farmers Are Begging For — and Who Still Makes It",
+     "Why a $25,000 Chinese Tractor Has Become the \"Old John Deere\" Farmers Miss"
+    ],
+    "thumbnail_direction": "Green Deere cab full of screens vs a bare red Chinese tractor cab, \"NO COMPUTER\" (TH-01/TH-03).",
+    "opening_hook": "\"The most requested tractor in America does not exist in any Deere or Case showroom. It has no DEF tank, no screen and no software lock. It is built in Shandong.\"",
+    "storytelling_approach": "Grievance (repair locks, DEF) → what farmers actually ask for → which Chinese makers build mechanical diesels (YTO/Lovol/Jinma) → availability/dealers reality → the catch (support, parts) → verdict. 16 min."
+   },
+   "production": {
+    "footage_availability": "YTO/Lovol/Jinma films, Deere archival, right-to-repair news stills, stock farm footage",
+    "footage_sources": [
+     "https://www.globalsources.com/knowledge/top-10-chinese-tractor-brands",
+     "https://www.youtube.com/watch?v=Ym2eba3XD9Y"
+    ],
+    "difficulty": "medium",
+    "competition_level": "low",
+    "risks": [
+     "US availability of Chinese tractors is limited — be explicit",
+     "emissions compliance (Tier 4) caveats"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 13,
+     "outlier_evidence_15": 12,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 9,
+     "freshness_10": 6,
+     "feasibility_10": 7,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 77,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 13. Outlier 12: 165K on 1K subs. Relevance 13. Competition 8. Packaging 9. Freshness 6. Feasibility 7. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=Ym2eba3XD9Y",
+     "https://www.youtube.com/watch?v=P4__lwSWE4E"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-013",
+   "cluster": "1 Showdowns",
+   "topic": "Electric loader showdown: LiuGong 856HE vs CAT 950 GC — hours, charge time, cost per hour",
+   "why_interesting": "Electric construction equipment is a 2026 news cluster with Chinese first-movers; the showdown format converts it from policy to machines.",
+   "evidence": {
+    "audience_demand": "Massive Machina showdowns 55–568K; Content With Media LiuGong electric vs diesel 4K (weak packaging); GI electric excavator 4.1K/6.55% CTR.",
+    "comparable_videos": [
+     {
+      "video_id": "y4qqegwXclc",
+      "title": "MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?",
+      "channel": "Massive Machina",
+      "views": 568000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=y4qqegwXclc"
+     },
+     {
+      "video_id": "d8gAofrJBjg",
+      "title": "Electric vs Diesel large LiuGong 922F excavators go head to head",
+      "channel": "Content With Media",
+      "views": 3995,
+      "upload_date": "2y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=d8gAofrJBjg"
+     },
+     {
+      "video_id": "0lwaxsGlmJQ",
+      "title": "China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run",
+      "channel": "Gritty Industry",
+      "views": 4094,
+      "upload_date": "2026-09-23",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=0lwaxsGlmJQ"
+     }
+    ],
+    "own_channel_evidence": "0lwaxsGlmJQ 6.55% CTR.",
+    "news_hooks": [
+     "LiuGong NA electric lineup Jul 2026",
+     "XCMG world's biggest electric loader (Feb 2026)"
+    ]
+   },
+   "packaging": {
+    "title_main": "The Electric Chinese Loader vs the Diesel CAT: Cost Per Hour, Side by Side",
+    "title_alternatives": [
+     "LiuGong 856HE vs CAT 950: What an Electric Loader Really Costs to Run",
+     "Chinese Electric vs American Diesel — the Loader Numbers"
+    ],
+    "thumbnail_direction": "Split: LiuGong electric loader at a charger vs CAT at a fuel pump, \"$/HOUR\" (TH-07/TH-04).",
+    "opening_hook": "\"Same bucket, same ten-hour shift. One fills up with diesel, one plugs in. Here is what each shift costs.\"",
+    "storytelling_approach": "Spec → energy cost → maintenance → battery life/resale unknowns → fleet cases (waste, ports) → verdict. 15 min."
+   },
+   "production": {
+    "footage_availability": "LiuGong/XCMG films, CAT films, stock",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=d8gAofrJBjg",
+     "https://electrek.co/2026/07/18/liugong-brings-electric-heavy-equipment-options-to-north-america-video/"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "cost-per-hour needs stated assumptions"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 11,
+     "outlier_evidence_15": 9,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 8,
+     "freshness_10": 8,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 77,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 11. Outlier 9. Relevance 14. Competition 9. Packaging 8. Freshness 8. Feasibility 9. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=d8gAofrJBjg"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-018",
+   "cluster": "1 Showdowns",
+   "topic": "Mini excavator showdown: SANY SY35U vs Bobcat E35 vs the $7,000 no-name — same job, three prices",
+   "why_interesting": "Newman Tractor's SANY vs New Holland vs Bobcat (162K) and Rockhill's 6-excavator test (81K) show three-way compact showdowns work; GI's Bobcat Killer (828) failed on packaging (\"BOBCAT'S IN TROUBLE\" text).",
+   "evidence": {
+    "audience_demand": "Newman 162K; Rockhill 81K; Digforge Kubota U17 vs $7,000 (6.4K on 61 subs).",
+    "comparable_videos": [
+     {
+      "video_id": "azD-J7xK-BE",
+      "title": "Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat",
+      "channel": "Newman Tractor",
+      "views": 162441,
+      "upload_date": "3y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=azD-J7xK-BE"
+     },
+     {
+      "video_id": "1tuYJ6zcSzw",
+      "title": "We Tested 6 Excavators for 2 Days — Here is the Winner",
+      "channel": "Rockhill farm ",
+      "views": 81734,
+      "upload_date": "3mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=1tuYJ6zcSzw"
+     },
+     {
+      "video_id": "-9ilQEypkVE",
+      "title": "China Built a Bobcat Killer - And It's Already on American Job Sites",
+      "channel": "Gritty Industry",
+      "views": 828,
+      "upload_date": "2026-10-15",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=-9ilQEypkVE"
+     }
+    ],
+    "own_channel_evidence": "-9ilQEypkVE 828 / 2.67% CTR — subject OK, packaging failed.",
+    "news_hooks": [
+     "Chinese OEM mini-excavator price hikes May 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "SANY vs Bobcat vs a $7,000 No-Name: Three Mini Excavators, One Job, Three Prices",
+    "title_alternatives": [
+     "The $7,000 Chinese Mini Excavator vs the $36,000 Bobcat — What You Actually Get",
+     "Three Mini Excavators Compared: Bobcat, SANY and the Cheapest One on Alibaba"
+    ],
+    "thumbnail_direction": "Three machines in a row small-to-large with price tags \"$7K / $19K / $36K\" (TH-04).",
+    "opening_hook": "\"Three machines that dig the same trench. One costs seven thousand dollars, one nineteen, one thirty-six. By the end you'll know which one you'd buy.\"",
+    "storytelling_approach": "Three-way spec/price → dealer support → owner evidence → resale → verdict per buyer type. 15 min."
+   },
+   "production": {
+    "footage_availability": "SANY/Bobcat films, OEM footage, dealer videos (permission), stock",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=azD-J7xK-BE"
+    ],
+    "difficulty": "low",
+    "competition_level": "medium",
+    "risks": [
+     "GI already failed once on Bobcat — packaging must change"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 14,
+     "outlier_evidence_15": 11,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 7,
+     "packaging_potential_10": 9,
+     "freshness_10": 6,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 4
+    },
+    "total": 77,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 14. Outlier 11. Relevance 13. Competition 7. Packaging 9. Freshness 6. Feasibility 9. Retention 4. Monetisation 4."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=azD-J7xK-BE",
+     "https://www.youtube.com/watch?v=1tuYJ6zcSzw"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-021",
+   "cluster": "4 Brand history + China epilogue",
+   "topic": "Komatsu, the company that fought CAT for 50 years, is now losing its own home market to Chinese excavators",
+   "why_interesting": "Komatsu vs CAT is a classic story (Massive Machina 105K on 5.5K subs) and the China twist is fresh; AU/CA mining audience knows Komatsu.",
+   "evidence": {
+    "audience_demand": "Massive Machina CAT vs Komatsu 105K; Heavymatic XCMG vs CAT/Komatsu 93K; Earthmovers PC9000 461K.",
+    "comparable_videos": [
+     {
+      "video_id": "PKiU4az6fv8",
+      "title": "Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?",
+      "channel": "Massive Machina",
+      "views": 105000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=PKiU4az6fv8"
+     },
+     {
+      "video_id": "r-b7kJc5GAA",
+      "title": "XCMG: China’s Answer to Caterpillar and Komatsu",
+      "channel": "Heavymatic",
+      "views": 93670,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=r-b7kJc5GAA"
+     },
+     {
+      "video_id": "o_CmpQJCvus",
+      "title": "Inside the PC9000 - Komatsu's Largest Mining Shovel Ever",
+      "channel": "Earthmovers Media",
+      "views": 461012,
+      "upload_date": "8mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=o_CmpQJCvus"
+     }
+    ],
+    "own_channel_evidence": "None direct.",
+    "news_hooks": [
+     "Yellow Table 2026: Komatsu #2; Chinese excavator exports +33% H1 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "Komatsu Spent 50 Years Catching Caterpillar. Then China Arrived.",
+    "title_alternatives": [
+     "The Company That Chased CAT Is Now Being Chased — Komatsu vs SANY and XCMG",
+     "How Komatsu Lost Asia's Excavator Market in Ten Years"
+    ],
+    "thumbnail_direction": "Komatsu PC and a red SANY side by side, \"50 YEARS. THEN CHINA.\" (TH-07/TH-03).",
+    "opening_hook": "\"In 1981 Komatsu's internal slogan was two words: Encircle Caterpillar. Forty years later the company being encircled is Komatsu.\"",
+    "storytelling_approach": "Komatsu-CAT rivalry → Komatsu's China joint ventures → the 2010s collapse of Japanese share in China → export battle in Asia/Africa → where Komatsu still wins (mining autonomy). 17 min."
+   },
+   "production": {
+    "footage_availability": "Komatsu press, SANY/XCMG films, Yellow Table screens, stock",
+    "footage_sources": [
+     "https://www.equipmentworld.com/market-pulse/article/15827092/worlds-largest-construction-equipment-manufacturers-in-2025"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "Japanese market data needs sourcing"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 12,
+     "outlier_evidence_15": 10,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 8,
+     "freshness_10": 6,
+     "feasibility_10": 9,
+     "retention_potential_5": 5,
+     "monetisation_5": 5
+    },
+    "total": 77,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 12. Outlier 10. Relevance 14. Competition 8. Packaging 8. Freshness 6. Feasibility 9. Retention 5. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=PKiU4az6fv8",
+     "https://www.youtube.com/watch?v=r-b7kJc5GAA"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-029",
+   "cluster": "1 Showdowns",
+   "topic": "Bulldozer showdown: Shantui SD32 vs Caterpillar D8T — the world's best-selling dozer you've never heard of",
+   "why_interesting": "Massive Machina's dozer showdowns (568K/105K/69K) prove the format; Shantui is the volume leader in dozers; CAT D8 is iconic.",
+   "evidence": {
+    "audience_demand": "Massive Machina 568K/105K/69K; Mighty Builds top 10 bulldozers 2.7M.",
+    "comparable_videos": [
+     {
+      "video_id": "y4qqegwXclc",
+      "title": "MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?",
+      "channel": "Massive Machina",
+      "views": 568000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=y4qqegwXclc"
+     },
+     {
+      "video_id": "-h4Be8bSCDQ",
+      "title": "Cat D8T versus John Deere 1050K | The Results Shock Everyone",
+      "channel": "Massive Machina",
+      "views": 69000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=-h4Be8bSCDQ"
+     },
+     {
+      "video_id": "PKiU4az6fv8",
+      "title": "Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?",
+      "channel": "Massive Machina",
+      "views": 105000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=PKiU4az6fv8"
+     }
+    ],
+    "own_channel_evidence": "None direct; CAT framing proven.",
+    "news_hooks": [
+     "Shantui dozer volumes (Yellow Table)"
+    ]
+   },
+   "packaging": {
+    "title_main": "Shantui vs Caterpillar D8T: the World's Best-Selling Bulldozer Isn't a CAT",
+    "title_alternatives": [
+     "The Chinese Bulldozer That Outsells the CAT D8 — Head to Head",
+     "Shantui SD32 vs CAT D8T: Price, Power, Blade, Verdict"
+    ],
+    "thumbnail_direction": "Yellow CAT D8 vs yellow Shantui, \"BEST-SELLING DOZER?\" (TH-07/TH-03).",
+    "opening_hook": "\"The best-selling bulldozer on Earth is not yellow with a CAT badge. It is yellow with a badge most Americans can't pronounce.\"",
+    "storytelling_approach": "Shantui story → spec vs D8T → price → where each wins → the US question → verdict. 15 min."
+   },
+   "production": {
+    "footage_availability": "Shantui films, CAT films, stock",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=y4qqegwXclc"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "sales-volume claim must be sourced"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 12,
+     "outlier_evidence_15": 11,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 9,
+     "freshness_10": 5,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 77,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 12. Outlier 11. Relevance 14. Competition 8. Packaging 9. Freshness 5. Feasibility 9. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=y4qqegwXclc"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-011",
+   "cluster": "3 Price-gap economics",
+   "topic": "$400,000 vs $2,000,000: how China builds a fire truck in six weeks while US departments wait four years",
+   "why_interesting": "Inside China Business got 293K on this exact subject; GI's version got 124 views with a \"4 YEAR WAIT\" thumbnail and no price — a controlled test of packaging on the same topic.",
+   "evidence": {
+    "audience_demand": "Inside China Business 293K; GI 16inwmDECAI 124.",
+    "comparable_videos": [
+     {
+      "video_id": "78nZ-JJNmzQ",
+      "title": "Chinese factories build fire trucks for $400,000 in six weeks.  In the US it's $2 million in 4 years",
+      "channel": "Inside China Business",
+      "views": 293000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=78nZ-JJNmzQ"
+     },
+     {
+      "video_id": "16inwmDECAI",
+      "title": "America Waits 4 Years for a $1 Million Fire Truck — Here's Who's Behind It ",
+      "channel": "Gritty Industry",
+      "views": 124,
+      "upload_date": "2026-11-14",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=16inwmDECAI"
+     }
+    ],
+    "own_channel_evidence": "16inwmDECAI 124 views / 4.5% CTR / 822 impressions (Nov 14, channel already cold).",
+    "news_hooks": [
+     "US fire-truck backlog/price inflation coverage 2025–26"
+    ]
+   },
+   "packaging": {
+    "title_main": "A Fire Truck Costs $2 Million and Takes 4 Years in America. China Builds One for $400,000 in Six Weeks.",
+    "title_alternatives": [
+     "$400,000 vs $2,000,000: the Fire Truck Price Gap Explained",
+     "Why American Fire Trucks Cost 5× More Than Chinese Ones"
+    ],
+    "thumbnail_direction": "Red American pumper vs red Chinese pumper, \"$400K vs $2M\" (TH-07/TH-04).",
+    "opening_hook": "\"The average American fire department now waits four years for a $2 million truck. In Jiangsu the same class of truck ships in six weeks for $400,000.\"",
+    "storytelling_approach": "Consolidation (REV/Oshkosh) → backlog → the Chinese build (Zoomlion/XCMG fire division) → what's different (chassis, certification) → whether US departments could ever buy one. 15 min."
+   },
+   "production": {
+    "footage_availability": "Zoomlion/XCMG fire-apparatus films, US fire-department news stills, stock",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=78nZ-JJNmzQ"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "re-using a failed GI topic — justify with the ICB comparable and new packaging"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 12,
+     "outlier_evidence_15": 11,
+     "relevance_15": 12,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 9,
+     "freshness_10": 6,
+     "feasibility_10": 8,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 75,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 12: one strong comparable. Outlier 11: 293K. Relevance 12. Competition 8. Packaging 9: price pair. Freshness 6. Feasibility 8. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=78nZ-JJNmzQ"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-026",
+   "cluster": "1 Showdowns",
+   "topic": "Zoomlion's 4,000-ton crane vs Liebherr's LR 13000: who really holds the world lifting record",
+   "why_interesting": "Crane content: Zoomlion's own clip 1.3M; FD Liebherr doc 3M; GI's 14,000-ton crane got 1.4K with \"14,000 TONS\" text and no rival — the showdown fixes the missing contest.",
+   "evidence": {
+    "audience_demand": "Zoomlion 4,000-t 1.3M/394K; FD Liebherr 3M; GI 268nS51TlTk 1,420 / 2.58% CTR.",
+    "comparable_videos": [
+     {
+      "video_id": "5F-uXBzIepA",
+      "title": "🚀Witness ZOOMLION's 4,000-ton giant crane in action!",
+      "channel": "ZOOMLION Mobile Crane",
+      "views": 1278271,
+      "upload_date": "7mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=5F-uXBzIepA"
+     },
+     {
+      "video_id": "RWFHGwjzPXw",
+      "title": "Chinese-Manufactured 4,000-Ton Monster Crane: Conquering the Gobi Desert in One Epic Lift!",
+      "channel": "Zoomlion Global",
+      "views": 394246,
+      "upload_date": "7mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=RWFHGwjzPXw"
+     },
+     {
+      "video_id": "fxm9NCe4anc",
+      "title": "Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering",
+      "channel": "Free Documentary - Engineering",
+      "views": 3040559,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=fxm9NCe4anc"
+     },
+     {
+      "video_id": "268nS51TlTk",
+      "title": "China Just Built a 14,000-Ton Crane — Here's What It Can Actually Lift",
+      "channel": "Gritty Industry",
+      "views": 1420,
+      "upload_date": "2026-10-16",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=268nS51TlTk"
+     }
+    ],
+    "own_channel_evidence": "268nS51TlTk 1,420 / 2.58% CTR.",
+    "news_hooks": [
+     "bauma CHINA 2026 crane launches (XCA4000 successor, Zoomlion)"
+    ]
+   },
+   "packaging": {
+    "title_main": "China's 4,000-Ton Crane vs Germany's Liebherr LR 13000 — Who Can Lift More?",
+    "title_alternatives": [
+     "The Biggest Crane in the World Is Chinese. Or German. It Depends How You Measure.",
+     "Zoomlion vs Liebherr: the World Crane Record Explained"
+    ],
+    "thumbnail_direction": "Two crawler cranes lifting, red vs yellow, \"4,000 T vs 3,000 T\" (TH-07/TH-04).",
+    "opening_hook": "\"Ask a German engineer who builds the strongest crane on Earth and you will get one answer. Ask one in Changsha and you will get another. Both can prove it.\"",
+    "storytelling_approach": "What \"capacity\" means (load moment vs tonnes) → Liebherr LR 13000 → Zoomlion ZCC32000 → the Gobi wind-turbine lift → XCMG XCA4000 → verdict. 15 min."
+   },
+   "production": {
+    "footage_availability": "Zoomlion/XCMG films, Liebherr films, FD stills, stock",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=5F-uXBzIepA",
+     "https://www.youtube.com/watch?v=fxm9NCe4anc"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "GI crane video failed; use the contest framing"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 11,
+     "outlier_evidence_15": 10,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 8,
+     "freshness_10": 7,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 75,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 11. Outlier 10. Relevance 13. Competition 8. Packaging 8. Freshness 7 (bauma). Feasibility 9. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=5F-uXBzIepA",
+     "https://www.youtube.com/watch?v=fxm9NCe4anc"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-014",
+   "cluster": "5 Natural experiments",
+   "topic": "Chile's copper mines ran Chinese electric trucks from Chuquicamata to the port — the trial results",
+   "why_interesting": "A dated 2026 natural experiment with the world's biggest copper mine as the stage; mining audience overlap (AU/CA) is strong.",
+   "evidence": {
+    "audience_demand": "BuildWitt 210-tonne 1.9M; Earthmovers mining 461–636K; Elliot Harrow case studies 101K.",
+    "comparable_videos": [
+     {
+      "video_id": "mTtAl5uINtU",
+      "title": "The 210 Tonne Truck Driving 24/7/365 Across Australia",
+      "channel": "BuildWitt",
+      "views": 1900000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=mTtAl5uINtU"
+     },
+     {
+      "video_id": "qHRkfSo3Skg",
+      "title": "How Draglines Work (Inside One of the World's Largest Machines)",
+      "channel": "Earthmovers Media",
+      "views": 636761,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=qHRkfSo3Skg"
+     },
+     {
+      "video_id": "OTHhX774TBc",
+      "title": "This Country Let Chinese Trucks In With ZERO Tariffs — Here's What Happened",
+      "channel": "Elliot Harrow",
+      "views": 101000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=OTHhX774TBc"
+     }
+    ],
+    "own_channel_evidence": "None; mining topic unproven on GI.",
+    "news_hooks": [
+     "XCMG electric trucks complete trials Chuquicamata→Mejillones (May 2026)"
+    ]
+   },
+   "packaging": {
+    "title_main": "The World's Biggest Copper Mine Tested Chinese Electric Trucks on a 200 km Haul — Here Is What Happened",
+    "title_alternatives": [
+     "Chile Let Chinese Electric Trucks Into Chuquicamata — the Results",
+     "From Chuquicamata to the Port: China's Electric Trucks on Trial"
+    ],
+    "thumbnail_direction": "Electric XCMG truck on the Atacama road with a worker for scale, \"200 KM. NO DIESEL.\" (TH-06/TH-03).",
+    "opening_hook": "\"Chuquicamata is the largest open-pit copper mine on Earth. In May it sent Chinese electric trucks down the mountain to the sea and back.\"",
+    "storytelling_approach": "Mine → the trial → range/charging → Codelco's fleet decisions → CAT/Komatsu position → implications. 15 min."
+   },
+   "production": {
+    "footage_availability": "XCMG films, Codelco media, IM-Mining stills, stock Atacama",
+    "footage_sources": [
+     "https://im-mining.com/2026/05/18/xcmg-electric-trucks-complete-trials-from-chuquicamata-to-mejillones-port/"
+    ],
+    "difficulty": "medium",
+    "competition_level": "low",
+    "risks": [
+     "trial data limited to press releases"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 11,
+     "outlier_evidence_15": 10,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 8,
+     "freshness_10": 8,
+     "feasibility_10": 6,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 74,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 11. Outlier 10. Relevance 13. Competition 9. Packaging 8. Freshness 8. Feasibility 6. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://im-mining.com/2026/05/18/xcmg-electric-trucks-complete-trials-from-chuquicamata-to-mejillones-port/"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-023",
+   "cluster": "6 Dealer lots and auctions",
+   "topic": "12 new combines rotting on dealer lots: the $1 million machines nobody is buying — and the Chinese harvester priced at a third",
+   "why_interesting": "Hank Mercer's 91K proves the overstock exposé; adding the Chinese harvester price point ties it to GI's subject.",
+   "evidence": {
+    "audience_demand": "Hank Mercer 91K and 23K; Jack Callahan 73K; True Machines farm giants 516K.",
+    "comparable_videos": [
+     {
+      "video_id": "Ldqzm6938JI",
+      "title": "12 Brand New Combines Nobody Wants in 2026 — Rotting on Dealer Lots",
+      "channel": "Hank Mercer",
+      "views": 91000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=Ldqzm6938JI"
+     },
+     {
+      "video_id": "P4__lwSWE4E",
+      "title": "6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last",
+      "channel": "Jack Callahan",
+      "views": 317000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=P4__lwSWE4E"
+     }
+    ],
+    "own_channel_evidence": "Ic5shpd1wEE (Deere) 40.9K.",
+    "news_hooks": [
+     "Deere forecasts NA ag equipment −15–20% in 2026",
+     "Chinese ag-machinery exports +28.9% Q1 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "New $1 Million Combines Are Rotting on Dealer Lots. A Chinese One Costs $300,000.",
+    "title_alternatives": [
+     "The Combine Glut: Why Dealers Can't Sell $1M Harvesters (and What China Is Selling Instead)",
+     "Nobody Is Buying the $1,000,000 Combine — Here Is What's on the Lot"
+    ],
+    "thumbnail_direction": "Rows of green combines on a lot with price stickers, one red Chinese combine, \"$1M vs $300K\" (TH-04).",
+    "opening_hook": "\"On one dealer lot in Iowa there are twelve brand-new combines with a combined sticker price of eleven million dollars. None has sold this year.\"",
+    "storytelling_approach": "Inventory data → farm economics 2026 → dealer floorplan pain → the Chinese harvester option (Lovol/World/Zoomlion) and its limits → outlook. 16 min."
+   },
+   "production": {
+    "footage_availability": "dealer-lot stock/aerials, Deere/Case press, Lovol/Zoomlion harvester films, ag-news stills",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=Ldqzm6938JI",
+     "https://www.agweb.com/news/machinery/new-machinery/exclusive-how-john-deere-navigating-ag-downturn-equipment-costs-and-"
+    ],
+    "difficulty": "medium",
+    "competition_level": "low",
+    "risks": [
+     "inventory numbers must be sourced"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 12,
+     "outlier_evidence_15": 10,
+     "relevance_15": 12,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 9,
+     "freshness_10": 8,
+     "feasibility_10": 6,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 74,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 12. Outlier 10. Relevance 12. Competition 8. Packaging 9. Freshness 8. Feasibility 6. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=Ldqzm6938JI"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-024",
+   "cluster": "4 Brand history + China epilogue",
+   "topic": "The Mack Maxidyne story told forward: the Chinese engine makers (Weichai) now building more diesels than Cummins, CAT and Volvo combined",
+   "why_interesting": "Heavymatic's engine story did 317K; Weichai is the biggest diesel maker most Americans have never heard of; GI's Mack Truck Killer got 4.2K/6.59% CTR.",
+   "evidence": {
+    "audience_demand": "Heavymatic Maxidyne 317K; GI Mack Truck Killer 4,168.",
+    "comparable_videos": [
+     {
+      "video_id": "9TPfQWHGajU",
+      "title": "Mack Maxidyne: The Engine That Killed the Twin Stick",
+      "channel": "Heavymatic",
+      "views": 317000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=9TPfQWHGajU"
+     },
+     {
+      "video_id": "J-gy681zfJA",
+      "title": "China Built a Mack Truck Killer — And American Fleets Are Already Buying It",
+      "channel": "Gritty Industry",
+      "views": 4168,
+      "upload_date": "2026-09-24",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=J-gy681zfJA"
+     }
+    ],
+    "own_channel_evidence": "J-gy681zfJA 4,168 / 6.59% CTR.",
+    "news_hooks": [
+     "Weichai Lovol expansion; Chinese engine exports"
+    ]
+   },
+   "packaging": {
+    "title_main": "The Biggest Diesel Engine Maker on Earth Isn't Cummins. It's a Company You've Never Heard Of.",
+    "title_alternatives": [
+     "Weichai: the Chinese Diesel Giant Bigger Than Cummins, CAT and Volvo",
+     "How a Shandong Engine Plant Became the World's Largest Diesel Maker"
+    ],
+    "thumbnail_direction": "Giant Weichai engine on a plant floor beside a Cummins ISX, \"BIGGER THAN CUMMINS\" (TH-02/TH-03).",
+    "opening_hook": "\"Cummins builds about a million engines a year. Weichai builds more than that in the time it takes to say the company's name — and it owns the German firm that builds Cummins' rivals.\"",
+    "storytelling_approach": "Weichai origins → Maxidyne-era Mack to Weichai-era trucks → volumes → ownership of Linde/KION/Deutz stakes → engines in US-bound machines → the catch. 17 min."
+   },
+   "production": {
+    "footage_availability": "Weichai corporate films, Mack archival stills, stock",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=9TPfQWHGajU"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "production-volume claims need sourcing"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 11,
+     "outlier_evidence_15": 9,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 8,
+     "freshness_10": 6,
+     "feasibility_10": 8,
+     "retention_potential_5": 5,
+     "monetisation_5": 5
+    },
+    "total": 74,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 11. Outlier 9. Relevance 13. Competition 9. Packaging 8. Freshness 6. Feasibility 8. Retention 5. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=9TPfQWHGajU"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-020",
+   "cluster": "9 The catch",
+   "topic": "XCMG Canada: a $21 million dealer fraud charge, a CBP tariff-evasion finding — the other side of China's equipment push",
+   "why_interesting": "News-driven (Nov 2026, Global News video ~300K in a month) and contrarian; fits \"the catch\" cluster and the dealer-distrust audience.",
+   "evidence": {
+    "audience_demand": "Global News XCMG video 300K (1 month).",
+    "comparable_videos": [
+     {
+      "video_id": "DtyJjxSiWVg",
+      "title": "China-based heavy equipment company XCMG accused of defrauding Canadian dealers",
+      "channel": "Global News",
+      "views": 300160,
+      "upload_date": "1mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=DtyJjxSiWVg"
+     }
+    ],
+    "own_channel_evidence": "None.",
+    "news_hooks": [
+     "XCMG Canada official charged with fraud, Ontario (Nov 2026); $18–21M dealer dispute",
+     "CBP: XCMG evaded scissor-lift antidumping duties"
+    ]
+   },
+   "packaging": {
+    "title_main": "XCMG Is the World's #3 Equipment Maker. In Canada It Is Facing Fraud Charges.",
+    "title_alternatives": [
+     "The $21 Million Problem Behind China's Biggest Equipment Export Push",
+     "What Happened to the Canadian Dealers Who Signed With XCMG"
+    ],
+    "thumbnail_direction": "XCMG yellow loader behind a court-document overlay, \"FRAUD CHARGE\" (TH-03).",
+    "opening_hook": "\"XCMG just overtook John Deere to become the third-largest equipment maker on Earth. In Ontario, one of its executives has just been charged with fraud.\"",
+    "storytelling_approach": "XCMG's rise (Yellow Table #3) → the Arctic Machinery dispute → the CBP scissor-lift finding → what dealers/buyers should check → verdict. 14 min."
+   },
+   "production": {
+    "footage_availability": "Global News clip (licence), court-document stills, XCMG films, stock",
+    "footage_sources": [
+     "https://globalnews.ca/news/12106044/chinese-xcmg-lawsuit-defrauding-equipment/",
+     "https://www.equipmentworld.com/regulations/article/15838342/us-customs-xcmg-evaded-tariffs-for-imported-scissor-lifts"
+    ],
+    "difficulty": "medium",
+    "competition_level": "low",
+    "risks": [
+     "legal accuracy; allegations vs findings",
+     "news decay — publish within weeks"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 10,
+     "outlier_evidence_15": 9,
+     "relevance_15": 12,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 8,
+     "freshness_10": 10,
+     "feasibility_10": 7,
+     "retention_potential_5": 3,
+     "monetisation_5": 5
+    },
+    "total": 73,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 10. Outlier 9. Relevance 12. Competition 9. Packaging 8. Freshness 10. Feasibility 7. Retention 3. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://globalnews.ca/news/12106044/chinese-xcmg-lawsuit-defrauding-equipment/"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-027",
+   "cluster": "7 Simple machines",
+   "topic": "Why the 12-valve, no-electronics diesel is the most wanted engine in America — and the Chinese factories still casting them",
+   "why_interesting": "Right-to-repair / simplicity grievance applied to engines; pairs with OPP-004 as a two-part series.",
+   "evidence": {
+    "audience_demand": "Elliot Harrow 158K; Roy Harwick 165K; Jack Callahan 317K.",
+    "comparable_videos": [
+     {
+      "video_id": "BnIKrcU2yOQ",
+      "title": "China Copied the Legendary 12-Valve Cummins — Then Made It BETTER",
+      "channel": "Elliot Harrow",
+      "views": 158751,
+      "upload_date": "1mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=BnIKrcU2yOQ"
+     },
+     {
+      "video_id": "Ym2eba3XD9Y",
+      "title": "CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM INDUSTRY!",
+      "channel": "Roy Harwick",
+      "views": 165000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=Ym2eba3XD9Y"
+     },
+     {
+      "video_id": "P4__lwSWE4E",
+      "title": "6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last",
+      "channel": "Jack Callahan",
+      "views": 317000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=P4__lwSWE4E"
+     }
+    ],
+    "own_channel_evidence": "EnwI4U8WQRk 9.3K.",
+    "news_hooks": [
+     "DCEC B-series exports"
+    ]
+   },
+   "packaging": {
+    "title_main": "America's Most Wanted Engine Has No Computer. China Still Builds It New.",
+    "title_alternatives": [
+     "The Mechanical Diesel Is Dead in America — Except at the Factory That Builds It for China",
+     "Why Farmers and Truckers Hunt 12-Valve Diesels (and Where New Ones Come From)"
+    ],
+    "thumbnail_direction": "Bare mechanical injection pump close-up, \"NO COMPUTER\" (TH-02/TH-03).",
+    "opening_hook": "\"A thirty-year-old 12-valve Cummins sells for more than a new one would — if a new one existed in America. In China the line never stopped.\"",
+    "storytelling_approach": "Why mechanical diesels are loved → emissions laws → used-market prices → the Chinese lines → import legality → verdict. 15 min."
+   },
+   "production": {
+    "footage_availability": "engine stock, DCEC films, marketplace screens",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=BnIKrcU2yOQ"
+    ],
+    "difficulty": "low",
+    "competition_level": "medium",
+    "risks": [
+     "legality of importing non-compliant engines — do not promote"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 12,
+     "outlier_evidence_15": 11,
+     "relevance_15": 12,
+     "competitive_opportunity_10": 7,
+     "packaging_potential_10": 8,
+     "freshness_10": 6,
+     "feasibility_10": 8,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 73,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 12. Outlier 11. Relevance 12. Competition 7. Packaging 8. Freshness 6. Feasibility 8. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=BnIKrcU2yOQ"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-009",
+   "cluster": "6 Dealer lots and auctions",
+   "topic": "Unsold Chinese equipment is piling up at US auctions: what the hammer prices say about the $5,000 excavator boom",
+   "why_interesting": "Hank Mercer's dealer-lot exposé (91K on 4.4K subs) and JEFFSCAVATOR's auction report (83K) show the audience follows prices; auctions are a visual, data-rich, under-served subject.",
+   "evidence": {
+    "audience_demand": "Hank Mercer 91K; JEFFSCAVATOR auction 83K; Our Life In Trees auctions 12K.",
+    "comparable_videos": [
+     {
+      "video_id": "Ldqzm6938JI",
+      "title": "12 Brand New Combines Nobody Wants in 2026 — Rotting on Dealer Lots",
+      "channel": "Hank Mercer",
+      "views": 91000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=Ldqzm6938JI"
+     },
+     {
+      "video_id": "P2l1UGCTOFg",
+      "title": "Are Chinese Equipment Prices CRASHING? Auction Results Are In!",
+      "channel": "JEFFSCAVATOR",
+      "views": 83435,
+      "upload_date": "3mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=P2l1UGCTOFg"
+     },
+     {
+      "video_id": "zRJ5Ev4a1aM",
+      "title": "Chinese Equipment Auctions Are Dangerous for Your Wallet!",
+      "channel": "Our Life In Trees",
+      "views": 12000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=zRJ5Ev4a1aM"
+     }
+    ],
+    "own_channel_evidence": "None directly; price-led titles proven.",
+    "news_hooks": [
+     "Chinese equipment prices dropping at auction (Nov 2026 owner reports)"
+    ]
+   },
+   "packaging": {
+    "title_main": "Chinese Excavators Are Flooding US Auctions — Here Is What They Actually Sell For",
+    "title_alternatives": [
+     "The Auction Results for Cheap Chinese Equipment Are In — and They Are Brutal",
+     "What a 2-Year-Old Chinese Mini Excavator Is Worth at Auction"
+    ],
+    "thumbnail_direction": "Rows of small Chinese excavators on an auction lot, hammer-price overlay \"$1,900\" (TH-04).",
+    "opening_hook": "\"Two years ago these machines sold for $7,000 new. Last month one went for $1,900 with 90 hours on it. Here is the whole picture.\"",
+    "storytelling_approach": "Auction data (cite listings) → new vs used spread → why (parts, brand, buyer trust) → compare to Kubota/Bobcat residuals → implication for buyers. 14 min."
+   },
+   "production": {
+    "footage_availability": "auction-site screenshots (fair use), stock lot footage, owner citations",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=P2l1UGCTOFg",
+     "https://www.youtube.com/watch?v=Ldqzm6938JI"
+    ],
+    "difficulty": "medium",
+    "competition_level": "low",
+    "risks": [
+     "requires real auction data; risk of thin evidence"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 12,
+     "outlier_evidence_15": 10,
+     "relevance_15": 12,
+     "competitive_opportunity_10": 9,
+     "packaging_potential_10": 8,
+     "freshness_10": 8,
+     "feasibility_10": 6,
+     "retention_potential_5": 3,
+     "monetisation_5": 4
+    },
+    "total": 72,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 12. Outlier 10. Relevance 12: compact equipment. Competition 9. Packaging 8. Freshness 8. Feasibility 6: data gathering. Retention 3. Monetisation 4."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=Ldqzm6938JI",
+     "https://www.youtube.com/watch?v=P2l1UGCTOFg"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-017",
+   "cluster": "10 Show round-ups",
+   "topic": "bauma CHINA 2026: the 7 machines that matter for American buyers (and the 3 that are theatre)",
+   "why_interesting": "The show ended 27 Nov 2026; manufacturer footage is being published now; a verdict-led round-up beats the generic \"insane machines\" lists (median 7.5K) if filtered for US relevance.",
+   "evidence": {
+    "audience_demand": "Our Life In Trees bauma tour 7.5K; XCMG live 37K; Zoomlion bauma clip 300K (short); Doing Business with China bauma list 7.6K.",
+    "comparable_videos": [
+     {
+      "video_id": "jCsC8OWIEM8",
+      "title": "Momentum keeps rising! ZOOMLION shines at bauma CHINA 2026",
+      "channel": "Zoomlion Global",
+      "views": 300534,
+      "upload_date": "4d ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=jCsC8OWIEM8"
+     }
+    ],
+    "own_channel_evidence": "uRGscccxZRk (\"7 Chinese Electric Trucks That Just Showed Up in Europe\") 4,416 / 5.66% CTR.",
+    "news_hooks": [
+     "bauma CHINA 2026, Shanghai, 23/24–27 Nov: SANY AI agents, Zoomlion 60+ machines, XCMG new generation"
+    ]
+   },
+   "packaging": {
+    "title_main": "bauma CHINA 2026: the 7 Machines That Will Actually Reach American Job Sites",
+    "title_alternatives": [
+     "What China Showed at bauma 2026 That Caterpillar Should Worry About (and What It Shouldn't)",
+     "The 7 Real Machines From bauma CHINA 2026 — Theatre Removed"
+    ],
+    "thumbnail_direction": "One hero machine from the show (Zoomlion 73 m electric pump or SANY robot excavator), small \"bauma 2026\" tag, \"7 THAT MATTER\" (TH-02/TH-03).",
+    "opening_hook": "\"Last week 3,000 companies filled two Shanghai halls with machines. Most of it will never leave China. These seven will.\"",
+    "storytelling_approach": "Pick 7 with US relevance (electric loaders, mini excavators, cranes, autonomous mining) → each with the US competitor → the 3 that are stunts. 14 min."
+   },
+   "production": {
+    "footage_availability": "XCMG/SANY/Zoomlion bauma 2026 films (fresh), press releases",
+    "footage_sources": [
+     "https://bauma-china.com/en/trade-fair/press/press-releases/detail/bauma-china-2026-in-full-swing.html",
+     "https://www.youtube.com/@XCMGgroup",
+     "https://www.youtube.com/@zoomlionglobal706"
+    ],
+    "difficulty": "low",
+    "competition_level": "medium",
+    "risks": [
+     "time-limited; publish within 2–3 weeks",
+     "listicle fatigue risk — use once"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 10,
+     "outlier_evidence_15": 6,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 7,
+     "packaging_potential_10": 8,
+     "freshness_10": 10,
+     "feasibility_10": 10,
+     "retention_potential_5": 3,
+     "monetisation_5": 5
+    },
+    "total": 72,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 10: show titles weak unless filtered. Outlier 6. Relevance 13. Competition 7. Packaging 8. Freshness 10. Feasibility 10. Retention 3. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://bauma-china.com/en/trade-fair/press/press-releases/detail/bauma-china-2026-in-full-swing.html"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-019",
+   "cluster": "8 Electric mining transition",
+   "topic": "100 driverless electric mining trucks have now run for a year at Huaneng Yimin — the numbers (GI's failed topic, repackaged)",
+   "why_interesting": "GI's original got 479 views with a 2.0% CTR; the topic is strong for peers; this is a packaging re-test with a rival and a number.",
+   "evidence": {
+    "audience_demand": "Earthmovers mining 461–636K; BuildWitt 1.9M; GI 479.",
+    "comparable_videos": [
+     {
+      "video_id": "qHRkfSo3Skg",
+      "title": "How Draglines Work (Inside One of the World's Largest Machines)",
+      "channel": "Earthmovers Media",
+      "views": 636761,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=qHRkfSo3Skg"
+     },
+     {
+      "video_id": "mTtAl5uINtU",
+      "title": "The 210 Tonne Truck Driving 24/7/365 Across Australia",
+      "channel": "BuildWitt",
+      "views": 1900000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=mTtAl5uINtU"
+     },
+     {
+      "video_id": "hLziKN3tpWM",
+      "title": "100 Driverless Mining Trucks Have Run for a Year — Here’s What Happened",
+      "channel": "Gritty Industry",
+      "views": 479,
+      "upload_date": "2026-09-26",
+      "evidence_quality": "measured_studio",
+      "url": "https://www.youtube.com/watch?v=hLziKN3tpWM"
+     }
+    ],
+    "own_channel_evidence": "hLziKN3tpWM 479 / 2.0% CTR / \"0 DRIVERS\" thumbnail.",
+    "news_hooks": [
+     "XCMG 100 autonomous electric trucks began operation 2025; 200+ electric dump orders Indonesia May 2026"
+    ]
+   },
+   "packaging": {
+    "title_main": "China Replaced 100 Caterpillar Drivers With Nobody — a Year of Driverless Electric Mining Trucks",
+    "title_alternatives": [
+     "The Mine Where No Truck Has a Driver: 100 Chinese Electric Haulers, One Year In",
+     "What Happened When a Coal Mine Went 100% Driverless and Electric"
+    ],
+    "thumbnail_direction": "Line of identical electric haul trucks with empty cabs, one hi-vis worker, \"NO DRIVERS. 1 YEAR.\" (TH-06/TH-03).",
+    "opening_hook": "\"At Yimin there are a hundred haul trucks and not one driver. They have been running for a year. Here is what the mine says it saved — and what it doesn't say.\"",
+    "storytelling_approach": "Mine → trucks (XCMG XDE electric) → autonomy stack → claimed results → caveats → CAT/Komatsu autonomy comparison → US relevance. 15 min."
+   },
+   "production": {
+    "footage_availability": "XCMG films, Huaneng/press stills, stock",
+    "footage_sources": [
+     "https://www.worktruckonline.com/news/xcmg-delivers-100-all-electric-autonomous-mining-trucks"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "GI already failed this topic; only proceed with new packaging in a later slot"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 11,
+     "outlier_evidence_15": 9,
+     "relevance_15": 13,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 7,
+     "freshness_10": 6,
+     "feasibility_10": 9,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 72,
+    "tier": "strong",
+    "confidence": "low",
+    "rationale": "Demand 11. Outlier 9. Relevance 13. Competition 8. Packaging 7: GI evidence of weak click. Freshness 6. Feasibility 9. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=hLziKN3tpWM",
+     "https://www.worktruckonline.com/news/xcmg-delivers-100-all-electric-autonomous-mining-trucks"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-022",
+   "cluster": "3 Price-gap economics",
+   "topic": "The $1,500 brand-new Chevy 350: China is building small-block V8s — and here is the catch",
+   "why_interesting": "China's Biggest Machines got 83K on 4.6K subs with this; engines are GI-proven (Cummins 9.3K) and the audience is V8 America.",
+   "evidence": {
+    "audience_demand": "China's Biggest Machines 83K; Donut \"We Bought a 2JZ from China\" 2.5M; Elliot Harrow Cummins 158K.",
+    "comparable_videos": [
+     {
+      "video_id": "_HY_yCBh1Vs",
+      "title": "China Is Building Brand-New Chevy 350 V8 Engines for $1,500. Then Comes the Catch",
+      "channel": "China's Biggest Machines",
+      "views": 83000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=_HY_yCBh1Vs"
+     },
+     {
+      "video_id": "BnIKrcU2yOQ",
+      "title": "China Copied the Legendary 12-Valve Cummins — Then Made It BETTER",
+      "channel": "Elliot Harrow",
+      "views": 158751,
+      "upload_date": "1mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=BnIKrcU2yOQ"
+     }
+    ],
+    "own_channel_evidence": "EnwI4U8WQRk 9,292.",
+    "news_hooks": [
+     "Chinese engine clone marketplaces"
+    ]
+   },
+   "packaging": {
+    "title_main": "China Is Selling Brand-New Chevy 350 V8s for $1,500 — Here Is the Catch",
+    "title_alternatives": [
+     "The $1,500 Chinese Small-Block: What You Get and What You Don't",
+     "A New Chevy 350 for $1,500? Inside China's Clone Engine Industry"
+    ],
+    "thumbnail_direction": "Crate V8 with a \"$1,500\" tag beside a GM Performance crate \"$7,000\" (TH-04/TH-05).",
+    "opening_hook": "\"A brand-new small-block Chevy from GM Performance is about seven thousand dollars. From Guangdong it is fifteen hundred — if you can live with the catch.\"",
+    "storytelling_approach": "Clone industry (who, where) → castings/tolerances → legal grey (GM IP, EPA) → buyer reports → verdict. 15 min."
+   },
+   "production": {
+    "footage_availability": "marketplace screenshots, Donut/China's Biggest Machines citations, engine stock, GM archival stills",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=_HY_yCBh1Vs"
+    ],
+    "difficulty": "medium",
+    "competition_level": "medium",
+    "risks": [
+     "verify availability and legality claims; avoid promoting illegal imports"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 12,
+     "outlier_evidence_15": 10,
+     "relevance_15": 12,
+     "competitive_opportunity_10": 7,
+     "packaging_potential_10": 9,
+     "freshness_10": 6,
+     "feasibility_10": 7,
+     "retention_potential_5": 4,
+     "monetisation_5": 5
+    },
+    "total": 72,
+    "tier": "strong",
+    "confidence": "medium",
+    "rationale": "Demand 12. Outlier 10: 83K on 4.6K subs. Relevance 12: engines. Competition 7. Packaging 9. Freshness 6. Feasibility 7. Retention 4. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=_HY_yCBh1Vs"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-031",
+   "cluster": "9 The catch",
+   "topic": "Chinese excavator teardown: what American mechanics found inside a SANY (the engineering, not the hype)",
+   "why_interesting": "Hank Mercer's \"American Engineers Tore Down a Chinese Excavator\" is new (238 views, too young to judge); teardown/rebuild content is proven (Earthmovers D11 rebuild 999K); it is the credibility play.",
+   "evidence": {
+    "audience_demand": "Earthmovers D11 rebuild 999K; Newman Cummins rebuild 268K; Hank Mercer teardown (too new).",
+    "comparable_videos": [
+     {
+      "video_id": "eSr6dNDSci8",
+      "title": "How Caterpillar D11 Bulldozers Are Rebuilt | Start to Finish",
+      "channel": "Earthmovers Media",
+      "views": 999000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=eSr6dNDSci8"
+     },
+     {
+      "video_id": "gwFr9ACo8O8",
+      "title": "Caterpillar’s China Problem: It’s Worse Than You Think!",
+      "channel": "Hank Mercer",
+      "views": 79892,
+      "upload_date": "2mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=gwFr9ACo8O8"
+     }
+    ],
+    "own_channel_evidence": "None.",
+    "news_hooks": [
+     "none required; evergreen"
+    ]
+   },
+   "packaging": {
+    "title_main": "Mechanics Took Apart a Chinese Excavator. Here Is What They Found Inside.",
+    "title_alternatives": [
+     "Inside a SANY: Teardown Verdict From American Mechanics",
+     "What a Chinese Excavator Looks Like With the Covers Off"
+    ],
+    "thumbnail_direction": "Excavator with covers removed, hydraulic pump exposed, \"INSIDE\" (TH-02/TH-03).",
+    "opening_hook": "\"Everyone argues about Chinese excavators. Almost nobody has shown you the inside of one with the panels off.\"",
+    "storytelling_approach": "Component by component (engine: often Cummins/Isuzu/Yanmar; pumps: Kawasaki/Rexroth vs domestic) → welds/castings → serviceability → verdict. 16 min."
+   },
+   "production": {
+    "footage_availability": "dealer/owner teardown footage (permission), OEM cutaways, stock",
+    "footage_sources": [
+     "https://www.youtube.com/watch?v=eSr6dNDSci8"
+    ],
+    "difficulty": "high",
+    "competition_level": "low",
+    "risks": [
+     "footage access is the constraint"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 12,
+     "outlier_evidence_15": 11,
+     "relevance_15": 14,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 8,
+     "freshness_10": 5,
+     "feasibility_10": 4,
+     "retention_potential_5": 5,
+     "monetisation_5": 5
+    },
+    "total": 72,
+    "tier": "strong",
+    "confidence": "low",
+    "rationale": "Demand 12. Outlier 11. Relevance 14. Competition 8. Packaging 8. Freshness 5. Feasibility 4: footage. Retention 5. Monetisation 5."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.youtube.com/watch?v=eSr6dNDSci8"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  },
+  {
+   "opportunity_id": "OPP-028",
+   "cluster": "5 Natural experiments",
+   "topic": "Indonesia ordered 200 Chinese electric dump trucks at one expo — the coal-mine fleet that shows where diesel haulage ends",
+   "why_interesting": "Dated 2026 order; fits electric-mining cluster with a different geography; moderate evidence.",
+   "evidence": {
+    "audience_demand": "BuildWitt 1.9M; Earthmovers 461K.",
+    "comparable_videos": [
+     {
+      "video_id": "mTtAl5uINtU",
+      "title": "The 210 Tonne Truck Driving 24/7/365 Across Australia",
+      "channel": "BuildWitt",
+      "views": 1900000,
+      "upload_date": null,
+      "evidence_quality": "approximate_listing",
+      "url": "https://www.youtube.com/watch?v=mTtAl5uINtU"
+     },
+     {
+      "video_id": "o_CmpQJCvus",
+      "title": "Inside the PC9000 - Komatsu's Largest Mining Shovel Ever",
+      "channel": "Earthmovers Media",
+      "views": 461012,
+      "upload_date": "8mo ago",
+      "evidence_quality": "approximate_public",
+      "url": "https://www.youtube.com/watch?v=o_CmpQJCvus"
+     }
+    ],
+    "own_channel_evidence": "None.",
+    "news_hooks": [
+     "XCMG 200+ electric dump truck orders, Indonesia Coal & Energy Expo (May 2026)"
+    ]
+   },
+   "packaging": {
+    "title_main": "Indonesia Just Bought 200 Chinese Electric Dump Trucks for Its Coal Mines — Here Is the Machine",
+    "title_alternatives": [
+     "The Electric Dump Truck Indonesia Chose Over Diesel — 200 at Once",
+     "China's Electric Mining Trucks Are Winning Southeast Asia"
+    ],
+    "thumbnail_direction": "Electric dump truck in a coal pit, \"200 ORDERED\" (TH-06/TH-04).",
+    "opening_hook": "\"At a trade show in Jakarta one company took orders for two hundred electric dump trucks in three days.\"",
+    "storytelling_approach": "Order → the truck → economics in coal haulage → Western competitors → implications. 14 min."
+   },
+   "production": {
+    "footage_availability": "XCMG films, expo stills, stock",
+    "footage_sources": [
+     "https://www.chinatrucks.org/news/2026/0528/article_11525.html"
+    ],
+    "difficulty": "low",
+    "competition_level": "low",
+    "risks": [
+     "smaller story; Indonesia less resonant for US audience"
+    ]
+   },
+   "scoring": {
+    "components": {
+     "audience_demand_20": 9,
+     "outlier_evidence_15": 8,
+     "relevance_15": 12,
+     "competitive_opportunity_10": 8,
+     "packaging_potential_10": 7,
+     "freshness_10": 7,
+     "feasibility_10": 9,
+     "retention_potential_5": 3,
+     "monetisation_5": 4
+    },
+    "total": 67,
+    "tier": "strong",
+    "confidence": "low",
+    "rationale": "Demand 9. Outlier 8. Relevance 12. Competition 8. Packaging 7. Freshness 7. Feasibility 9. Retention 3. Monetisation 4."
+   },
+   "research": {
+    "created_at": "2026-11-29",
+    "source_urls": [
+     "https://www.chinatrucks.org/news/2026/0528/article_11525.html"
+    ],
+    "_note": "scores are analyst judgement constrained by the rubric; not a probability of views"
+   }
+  }
+ ]
+}

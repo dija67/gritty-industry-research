@@ -1,0 +1,1433 @@
+{
+ "_schema": "title_patterns v1",
+ "generated_at": "2026-11-29T20:13:22Z",
+ "method": "Regex-tagged titles (scripts/mine_title_patterns.py) over 1,694 recent long-form niche videos (search sweep, approximate public views) and the exact-view video database; own-channel medians from Studio export. Medians are descriptive, not causal.",
+ "headline_findings": [
+  "Structures ranked by recent niche median: i_bought_from_china 86K > china_built_impossible 55K > listicle 46K > worlds_biggest 34K > inside_factory 28K > china_shocks_america 18K > how_china_built 7.4K > x_killer_rival 6.5K > why_china 4.5K > named_us_brand 3.8K > dollar_price 3.2K > cheaper_half 2.9K > question_title 2.6K.",
+  "Gritty Industry's own top performers combined three low-median ingredients (killer, brand, price) and still broke out because of the brand recognition of its specific audience — the effect is audience-conditional, not niche-wide.",
+  "Question-mark titles are the weakest structure in the niche; declarative titles with one number dominate the high-floor channels (Inside China Business, Heavymatic, BuildWitt).",
+  "Phrase burnout within 3–6 uses is the norm for small faceless channels; rotation is required."
+ ],
+ "patterns": [
+  {
+   "pattern_id": "TP-fails_idiots",
+   "pattern_name": "fails_idiots",
+   "regex": "\\b(fails?|idiots?|dangerous|crash|crashes)\\b",
+   "curiosity_mechanism": "disaster/schadenfreude",
+   "topic_category": "schadenfreude",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 33,
+     "median_views": 460330,
+     "p75_views": 1496272.5,
+     "ge_100k": 23,
+     "ge_1m": 13
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 36,
+     "median_views": 540736.0,
+     "p75_views": 1756975.0,
+     "ge_100k": 26,
+     "ge_1m": 16
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [
+    {
+     "title": "100 Most Dangerous And Most Powerful Machines | Ingenious Tools And Equipment EVER BUILT",
+     "views_approx": 9109326,
+     "channel": "Mighty Builds"
+    },
+    {
+     "title": "Dangerous Idiots Fastest Truck & Heavy Equipment Fails | Extreme Oversized Truck Transport #10",
+     "views_approx": 5587238,
+     "channel": " Titan Tech"
+    },
+    {
+     "title": "Dangerous Idiots Fastest Truck & Heavy Equipment Fails | Extreme Oversized Truck Transport #7",
+     "views_approx": 5190054,
+     "channel": " Titan Tech"
+    },
+    {
+     "title": "Extreme Dangerous Transport Skill Operations Oversize Truck | Biggest Heavy Equipment Machines  #23",
+     "views_approx": 4524506,
+     "channel": "Eagle Z"
+    },
+    {
+     "title": "We Found PAW PATROL and BLAZE Monster Trucks Abandoned After SHOCKING Crash!",
+     "views_approx": 3210569,
+     "channel": "SLAV's ADVENTURES"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Highest medians in the sweep (460K).",
+    "weaknesses": "Wrong format (compilation), policy-adjacent, off-brand.",
+    "saturation": "very high",
+    "adaptation_for_gritty_industry": "Do not use."
+   }
+  },
+  {
+   "pattern_id": "TP-satisfying_process",
+   "pattern_name": "satisfying_process",
+   "regex": "\\b(satisfying|amazing process|manufacturing process|mass production|production process|how it's made|how its made)\\b",
+   "curiosity_mechanism": "ambient process watching",
+   "topic_category": "ambient process",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 121,
+     "median_views": 141069,
+     "p75_views": 724554.5,
+     "ge_100k": 71,
+     "ge_1m": 24
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 141,
+     "median_views": 222497,
+     "p75_views": 1271683.0,
+     "ge_100k": 90,
+     "ge_1m": 39
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [
+    {
+     "title": "China's Top 5 Manufacturing and Mass Production Videos | by @miracleprocess",
+     "views_approx": 14637857,
+     "channel": "Quantum Makers"
+    },
+    {
+     "title": "How Crayons are Made | How It's Made",
+     "views_approx": 12220372,
+     "channel": "Discovery UK"
+    },
+    {
+     "title": "Most Satisfying Industrial Manufacturing Processes with Modern Machinery.",
+     "views_approx": 10751687,
+     "channel": "미스터 프로세스 Mr.Process "
+    },
+    {
+     "title": "Most Satisfying Factory Machines and Ingenious Tools | Extreme Industrial Technology",
+     "views_approx": 10531275,
+     "channel": "Modern Tech"
+    },
+    {
+     "title": "Top 6 Viewed Amazing Manufacturing Factory Videos | How It's Made",
+     "views_approx": 9771553,
+     "channel": "How To Make Things"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Median 141K; huge watch time.",
+    "weaknesses": "Not a narrated documentary; compilations collapsing on newest uploads.",
+    "saturation": "very high",
+    "adaptation_for_gritty_industry": "Borrow 30–60 s process sequences inside narrated videos; do not make process videos."
+   }
+  },
+  {
+   "pattern_id": "TP-i_bought_from_china",
+   "pattern_name": "i_bought_from_china",
+   "regex": "\\bI (bought|ordered|imported|got)\\b.*\\b(china|chinese)\\b|\\bfrom china\\b.*\\b(arrived|this arrived)\\b",
+   "curiosity_mechanism": "first-person purchase reveal; outcome withheld",
+   "topic_category": "purchase reveal",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 14,
+     "median_views": 85822.0,
+     "p75_views": 686802.0,
+     "ge_100k": 7,
+     "ge_1m": 3
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 16,
+     "median_views": 85822.0,
+     "p75_views": 1353780.0,
+     "ge_100k": 8,
+     "ge_1m": 4
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [
+    {
+     "title": "I Bought a Mini Excavator From China and THIS Arrived!",
+     "views_approx": 5613929,
+     "channel": "Frengen Engineering"
+    },
+    {
+     "title": "I bought a container full of Chinese electric construction equipment!",
+     "views_approx": 3266324,
+     "channel": "EbikeSchool.com"
+    },
+    {
+     "title": "I Bought 20 Tons of Mini Excavators from China, and THIS Arrived!",
+     "views_approx": 2883849,
+     "channel": "Frengen Engineering"
+    },
+    {
+     "title": "I Bought A MINI Tractor From China And THIS Arrived",
+     "views_approx": 1687269,
+     "channel": "Laura Farms"
+    },
+    {
+     "title": "I imported tractors from China!",
+     "views_approx": 353313,
+     "channel": "Tom's Brook Farm"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Top median of any pattern (86K) with 3+ videos over 1M; strongest curiosity gap in the niche (what arrived?).",
+    "weaknesses": "Requires a first-person buyer; faceless channels can only document the phenomenon.",
+    "saturation": "medium (many clones, still working for new entrants e.g. Laura Farms 1.7M in Nov 2026)",
+    "adaptation_for_gritty_industry": "Document the wave: \"Americans Are Buying $5,000 Chinese Excavators — Here Is What Actually Arrives\" using owner-footage citations and OEM footage."
+   }
+  },
+  {
+   "pattern_id": "TP-china_built_impossible",
+   "pattern_name": "china_built_impossible",
+   "regex": "\\bchina (built|is building|just built)\\b.*\\b(impossible|nobody|no one|can't believe|said was)\\b",
+   "curiosity_mechanism": "achievement framed as defying belief",
+   "topic_category": "megaproject / engineering feat",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 32,
+     "median_views": 54732.0,
+     "p75_views": 591246.5,
+     "ge_100k": 14,
+     "ge_1m": 5
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 32,
+     "median_views": 54732.0,
+     "p75_views": 591246.5,
+     "ge_100k": 14,
+     "ge_1m": 5
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 1,
+     "median_views": 427
+    }
+   },
+   "example_titles": [
+    {
+     "title": "China Built 400 Apartment Buildings on an Island — Nobody Lives Here",
+     "views_approx": 2431404,
+     "channel": "CN Walking"
+    },
+    {
+     "title": "How China Built an Impossible Bridge Above the Clouds",
+     "views_approx": 1730330,
+     "channel": "NextGen Manufacturing"
+    },
+    {
+     "title": "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+     "views_approx": 1268586,
+     "channel": "Hidden World Docs"
+    },
+    {
+     "title": "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+     "views_approx": 1006022,
+     "channel": "NextGen Manufacturing"
+    },
+    {
+     "title": "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+     "views_approx": 1004984,
+     "channel": "Military Factory"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Highest-median narrative structure in the niche; built-in curiosity (how was the impossible done) with no villain needed.",
+    "weaknesses": "Owned by megaproject channels; Gritty Industry's crane/bridge-builder attempts (427–1,420 views) show its audience wants machines, not structures.",
+    "saturation": "high for bridges/tunnels; low for machines",
+    "adaptation_for_gritty_industry": "Apply to a machine, not a structure: \"How China Built the Impossible 1,500-ton Excavator CAT Said Couldn't Exist\"."
+   }
+  },
+  {
+   "pattern_id": "TP-already_here_landed",
+   "pattern_name": "already_here_landed",
+   "regex": "\\b(already (here|in america|arrived)|just (landed|arrived|showed up)|is coming|coming to)\\b",
+   "curiosity_mechanism": "imminence",
+   "topic_category": "imminence",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 8,
+     "median_views": 46000.5,
+     "p75_views": 96415.75,
+     "ge_100k": 2,
+     "ge_1m": 0
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 8,
+     "median_views": 46000.5,
+     "p75_views": 96415.75,
+     "ge_100k": 2,
+     "ge_1m": 0
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 5,
+     "median_views": 4856
+    }
+   },
+   "example_titles": [
+    {
+     "title": "TOP 5 Most INSANE Chinese PICKUPS Coming to SHOCK the World!",
+     "views_approx": 461545,
+     "channel": "WheelFactor"
+    },
+    {
+     "title": "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
+     "views_approx": 102213,
+     "channel": "Elliot Harrow"
+    },
+    {
+     "title": "TOP 10 Most INSANE Chinese PICKUPS Coming to SHOCK the World!",
+     "views_approx": 79024,
+     "channel": "WheelFactor"
+    },
+    {
+     "title": "5 Most RELIABLE Chinese Pickup Trucks Coming to SHOCK the World!",
+     "views_approx": 77555,
+     "channel": "WheelFactor"
+    },
+    {
+     "title": "China's Trucks Just Landed in Europe — America Is Next",
+     "views_approx": 14446,
+     "channel": "Highway Iron"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Gritty Industry's highest CTRs (8.4–8.7%) were \"Already in America / Just Landed in America\".",
+    "weaknesses": "Small sample niche-wide (8); must be literally true.",
+    "saturation": "low",
+    "adaptation_for_gritty_industry": "Use for the \"made/sold in America\" cluster with the real location (Georgia, Texas, Lancaster CA)."
+   }
+  },
+  {
+   "pattern_id": "TP-listicle_top_n",
+   "pattern_name": "listicle_top_n",
+   "regex": "^(top\\s?\\d+|\\d+ (most|biggest|largest|insane|incredible|amazing|chinese|machines))\\b|\\b\\d+ (most|biggest|largest|machines|factories)\\b",
+   "curiosity_mechanism": "countdown format",
+   "topic_category": "countdown",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 87,
+     "median_views": 45614,
+     "p75_views": 160709.0,
+     "ge_100k": 30,
+     "ge_1m": 7
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 106,
+     "median_views": 73475.0,
+     "p75_views": 461654.75,
+     "ge_100k": 46,
+     "ge_1m": 20
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 1,
+     "median_views": 4416
+    }
+   },
+   "example_titles": [
+    {
+     "title": "Top 6 Viewed Amazing Manufacturing Factory Videos | How It's Made",
+     "views_approx": 9771553,
+     "channel": "How To Make Things"
+    },
+    {
+     "title": "100 Most Dangerous And Most Powerful Machines | Ingenious Tools And Equipment EVER BUILT",
+     "views_approx": 9109326,
+     "channel": "Mighty Builds"
+    },
+    {
+     "title": "10 Biggest Megaprojects in The World",
+     "views_approx": 8912590,
+     "channel": "Underworld"
+    },
+    {
+     "title": "Top 10 Incredible Mass Production And Manufacturing Process Videos",
+     "views_approx": 5021765,
+     "channel": "Random Things"
+    },
+    {
+     "title": "TOP 5 Most Powerful Liquid to Fantastic Manufacturing And Mass Production Process Videos",
+     "views_approx": 3002205,
+     "channel": "Discovery Skills"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Median 46K recent; reliable for machine audiences (True Machines, Extreme Machines, WheelFactor).",
+    "weaknesses": "Low loyalty; burns out when repeated (Tech Vibe, Mighty Builds recent 1–11K); YouTube's inauthentic-content policy risk if formulaic.",
+    "saturation": "high",
+    "adaptation_for_gritty_industry": "Use sparingly with a verdict (\"7 Chinese Machines Now Sold by US Dealers — and the 3 to Avoid\")."
+   }
+  },
+  {
+   "pattern_id": "TP-worlds_biggest",
+   "pattern_name": "worlds_biggest",
+   "regex": "\\b(world's|worlds|world’s) (biggest|largest|most powerful|deepest|longest|tallest|first)\\b|\\bbiggest .* (in the world|ever built|of mankind)\\b",
+   "curiosity_mechanism": "superlative scale",
+   "topic_category": "superlative scale",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 98,
+     "median_views": 33682.5,
+     "p75_views": 215982.5,
+     "ge_100k": 35,
+     "ge_1m": 7
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 121,
+     "median_views": 66375,
+     "p75_views": 673468.5,
+     "ge_100k": 56,
+     "ge_1m": 22
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 1,
+     "median_views": 7046
+    }
+   },
+   "example_titles": [
+    {
+     "title": "World's Largest Land Vehicles",
+     "views_approx": 18342818,
+     "channel": "Supercar Blondie"
+    },
+    {
+     "title": "How The World's Largest Paper Company Makes 1/3 of Cardboard Boxes In America | World Wide Waste",
+     "views_approx": 12251415,
+     "channel": "Business Insider"
+    },
+    {
+     "title": "10 Biggest Megaprojects in The World",
+     "views_approx": 8912590,
+     "channel": "Underworld"
+    },
+    {
+     "title": "Inside Factory Producing World's Largest European Aircraft",
+     "views_approx": 4782557,
+     "channel": "FRAME"
+    },
+    {
+     "title": "The World's Biggest Mining Excavators: Top 5 Giants in Action! #Excavators #MiningMachines",
+     "views_approx": 4020403,
+     "channel": "Mighty Builds"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "High median (34K recent / 66K all-time), 22 videos over 1M; instant mobile comprehension.",
+    "weaknesses": "Must be true and specific; vague \"biggest\" is spam-adjacent. Gritty Industry's 14,000-ton crane (1,420 views, 2.58% CTR) shows scale alone did not click for its audience.",
+    "saturation": "high for compilations; medium for single-machine docs",
+    "adaptation_for_gritty_industry": "Attach to a brand contest: \"The World's Biggest Electric Loader Isn't a CAT\"."
+   }
+  },
+  {
+   "pattern_id": "TP-inside_factory",
+   "pattern_name": "inside_factory",
+   "regex": "\\binside\\b.*\\b(factory|factories|plant|megafactory|mega factory|facility)\\b",
+   "curiosity_mechanism": "access to hidden place",
+   "topic_category": "factory access",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 108,
+     "median_views": 28158.5,
+     "p75_views": 223009.0,
+     "ge_100k": 40,
+     "ge_1m": 9
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 112,
+     "median_views": 33107.0,
+     "p75_views": 239129.25,
+     "ge_100k": 43,
+     "ge_1m": 11
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 3,
+     "median_views": 1354
+    }
+   },
+   "example_titles": [
+    {
+     "title": "Inside the Chinese Factory The Fascinating Mass Production Journey of Gasoline Powered Chainsaws",
+     "views_approx": 8237920,
+     "channel": "Miracle Process"
+    },
+    {
+     "title": "Inside Apple's iPhone Factory In China",
+     "views_approx": 7153479,
+     "channel": "VISION"
+    },
+    {
+     "title": "Inside OpenAI's Stargate Megafactory with Sam Altman | The Circuit",
+     "views_approx": 6805286,
+     "channel": "Bloomberg Originals"
+    },
+    {
+     "title": "Caterpillar Manufacturing: Inside the Factories Building Behemoths | FD Engineering",
+     "views_approx": 6065164,
+     "channel": "Free Documentary - Engineering"
+    },
+    {
+     "title": "Inside Micron Taiwan’s Semiconductor Factory | Taiwan’s Mega Factories EP1",
+     "views_approx": 5021181,
+     "channel": "TaiwanPlus Docs"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Evergreen access promise; works for brands (Caterpillar Manufacturing 6M) and for China (Miracle Process); Gritty Industry's best October video used it (7.6K).",
+    "weaknesses": "Depends on real interior footage; generic \"inside China's X factory\" without a hook is crowded.",
+    "saturation": "medium",
+    "adaptation_for_gritty_industry": "Pair with a US reference: \"Inside the Georgia Plant Where SANY Builds Excavators for America\"."
+   }
+  },
+  {
+   "pattern_id": "TP-china_built_x",
+   "pattern_name": "china_built_x",
+   "regex": "^china (built|just built|has built|is building)\\b",
+   "curiosity_mechanism": "China as builder; object is the curiosity",
+   "topic_category": null,
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 78,
+     "median_views": 21306.0,
+     "p75_views": 177776.5,
+     "ge_100k": 23,
+     "ge_1m": 2
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 78,
+     "median_views": 21306.0,
+     "p75_views": 177776.5,
+     "ge_100k": 23,
+     "ge_1m": 2
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 17,
+     "median_views": 4665
+    }
+   },
+   "example_titles": [
+    {
+     "title": "China Built 400 Apartment Buildings on an Island — Nobody Lives Here",
+     "views_approx": 2431404,
+     "channel": "CN Walking"
+    },
+    {
+     "title": "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+     "views_approx": 1268586,
+     "channel": "Hidden World Docs"
+    },
+    {
+     "title": "China built a city inside a mountain that defies logic EP. 3",
+     "views_approx": 904552,
+     "channel": "Steven Ndukwu"
+    },
+    {
+     "title": "China Built a Highway That Disappears Into the Sea Even Americans Can't Believe It's Real",
+     "views_approx": 613775,
+     "channel": "Hidden World Docs"
+    },
+    {
+     "title": "China Built an Impossible Luxury Hotel 88 Metres Underground! Here's How",
+     "views_approx": 599275,
+     "channel": "FactZaara"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": null,
+    "weaknesses": null,
+    "saturation": null,
+    "adaptation_for_gritty_industry": null
+   }
+  },
+  {
+   "pattern_id": "TP-china_shocks_america",
+   "pattern_name": "china_shocks_america",
+   "regex": "\\b(shock|shocks|shocked|stunned|terrify|terrified|scared|panic|cooked|doesn't know what's coming|america is)\\b",
+   "curiosity_mechanism": "emotional nationalism trigger",
+   "topic_category": "nationalist emotion",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 50,
+     "median_views": 17884.0,
+     "p75_views": 117392.0,
+     "ge_100k": 13,
+     "ge_1m": 6
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 52,
+     "median_views": 17884.0,
+     "p75_views": 119680.0,
+     "ge_100k": 14,
+     "ge_1m": 7
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 1,
+     "median_views": 808
+    }
+   },
+   "example_titles": [
+    {
+     "title": "China SHOCKS America: Humanoid Robots, Smart Cities, and Supercars! 🇨🇳",
+     "views_approx": 55739908,
+     "channel": "Joe HaTTab"
+    },
+    {
+     "title": "China SHOCKS America AGAIN: AI Robots, Smart Factories & Supercars! 🇨🇳",
+     "views_approx": 10644603,
+     "channel": "Joe HaTTab"
+    },
+    {
+     "title": "China Just Shocked the World With What They’re Building!",
+     "views_approx": 4764555,
+     "channel": "DeCode"
+    },
+    {
+     "title": "I Run a US Factory. What I Just Saw in China Should Terrify You.",
+     "views_approx": 2441776,
+     "channel": "David Heacock"
+    },
+    {
+     "title": "Swiss Engineers Shocked China - Mobile Bridge - Asphalt Construction Without Stopping Traffic",
+     "views_approx": 1966832,
+     "channel": "AKLA GELEN"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Median 18K; 6 videos over 1M for established channels (Joe HaTTab, Living in China).",
+    "weaknesses": "Burnt on small faceless channels (Machine Eye, Hidden World Docs, Technology Future newest uploads <300); clickbait signal to a 45+ audience.",
+    "saturation": "very high",
+    "adaptation_for_gritty_industry": "Avoid the words shock/shocked/terrify; express the stake as a number or a verdict instead."
+   }
+  },
+  {
+   "pattern_id": "TP-year_later_review",
+   "pattern_name": "year_later_review",
+   "regex": "\\b(\\d+ (years?|months?|hours?) later|long[- ]term|review|worth (it|buying|the gamble))\\b",
+   "curiosity_mechanism": "verdict after use",
+   "topic_category": "verdict after time",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 36,
+     "median_views": 16095.5,
+     "p75_views": 67150.25,
+     "ge_100k": 6,
+     "ge_1m": 1
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 41,
+     "median_views": 19574,
+     "p75_views": 98604.0,
+     "ge_100k": 10,
+     "ge_1m": 2
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [
+    {
+     "title": "My Chinese Electric Mini-Truck 18 Months Later: Did It RUST OUT?",
+     "views_approx": 1634368,
+     "channel": "EbikeSchool.com"
+    },
+    {
+     "title": "Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator",
+     "views_approx": 1447015,
+     "channel": "Mike festiva"
+    },
+    {
+     "title": "BYD Shark 6 DETAILED review (inc. 0-100, off-road & hoist): This is a BARGAIN",
+     "views_approx": 792973,
+     "channel": "CarExpert"
+    },
+    {
+     "title": "The Cheap Chinese Loader-2 years later...",
+     "views_approx": 707398,
+     "channel": "Stanley \"Dirt Monkey\" Genadek"
+    },
+    {
+     "title": "800+ Hour Chinese Mini Excavator Review",
+     "views_approx": 623190,
+     "channel": "NexGen Landscapes"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Case-study credibility; Elliot Harrow \"4 Years Later\" 21K on 2.5K subs; EbikeSchool \"5 Years\" 754K.",
+    "weaknesses": "Needs real outcome data.",
+    "saturation": "low",
+    "adaptation_for_gritty_industry": "\"Brazil Let Chinese Tractors In — 3 Years Later, Here Is What Happened\"."
+   }
+  },
+  {
+   "pattern_id": "TP-america_cant_cant_believe",
+   "pattern_name": "america_cant_cant_believe",
+   "regex": "\\b(america|americans|the west|us engineers)\\b.*\\b(can't|cannot|couldn't|refuse|won't|don't)\\b",
+   "curiosity_mechanism": "West-vs-China comparison with implied failure",
+   "topic_category": "West-vs-China disbelief",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 18,
+     "median_views": 12944.0,
+     "p75_views": 68654.25,
+     "ge_100k": 4,
+     "ge_1m": 1
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 18,
+     "median_views": 12944.0,
+     "p75_views": 68654.25,
+     "ge_100k": 4,
+     "ge_1m": 1
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [
+    {
+     "title": "China Built an Underwater Tunnel So Insane Even Americans Can't Believe It's Real",
+     "views_approx": 1268586,
+     "channel": "Hidden World Docs"
+    },
+    {
+     "title": "China Built a Highway That Disappears Into the Sea Even Americans Can't Believe It's Real",
+     "views_approx": 613775,
+     "channel": "Hidden World Docs"
+    },
+    {
+     "title": "China Built the World's Best Ideas So Big Even Americans Can't Believe It",
+     "views_approx": 523872,
+     "channel": "Hidden World Docs"
+    },
+    {
+     "title": "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
+     "views_approx": 102213,
+     "channel": "Elliot Harrow"
+    },
+    {
+     "title": "China Built a Bridge in a Sea Engineers Said Was Impossible — Even Americans Can't Believe It",
+     "views_approx": 57468,
+     "channel": "Hidden World Docs"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "One 1M video.",
+    "weaknesses": "Burnt on Hidden World Docs (newest 128–285).",
+    "saturation": "very high",
+    "adaptation_for_gritty_industry": "Avoid."
+   }
+  },
+  {
+   "pattern_id": "TP-number_scale",
+   "pattern_name": "number_scale",
+   "regex": "\\b\\d[\\d,\\.]*\\s*(ton|tons|tonne|hp|horsepower|billion|million|meters|metres|km|miles|feet|ft)\\b",
+   "curiosity_mechanism": "concrete number",
+   "topic_category": "concrete number",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 88,
+     "median_views": 10473.5,
+     "p75_views": 66250.25,
+     "ge_100k": 19,
+     "ge_1m": 3
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 95,
+     "median_views": 12777,
+     "p75_views": 111864.0,
+     "ge_100k": 24,
+     "ge_1m": 8
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 2,
+     "median_views": 1573.5
+    }
+   },
+   "example_titles": [
+    {
+     "title": "Construction of 350km/h High-Speed Railway with SL900/32 Bridge Girder Erection Machine",
+     "views_approx": 7641249,
+     "channel": "PhyXs Vision"
+    },
+    {
+     "title": "Mega Diesel Engines - How To Build A 13,600 HP Engine | Full Documentary",
+     "views_approx": 7180961,
+     "channel": "WELT Documentary"
+    },
+    {
+     "title": "Inside Tesla's $5 billion Gigafactory",
+     "views_approx": 5741937,
+     "channel": "VISION"
+    },
+    {
+     "title": "BIGGEST EXCAVATOR IN THE WORLD! 4000 HP & 800 TONS -  LIEBHERR R 9800",
+     "views_approx": 3287921,
+     "channel": "Bauforum24"
+    },
+    {
+     "title": "I Bought 20 Tons of Mini Excavators from China, and THIS Arrived!",
+     "views_approx": 2883849,
+     "channel": "Frengen Engineering"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Specificity; the top-5 own videos all carried a number or place in the subtitle.",
+    "weaknesses": "Numbers alone (1,500-ton, 14,000-ton) did not rescue weak subjects on the channel.",
+    "saturation": "n/a (ingredient)",
+    "adaptation_for_gritty_industry": "Always one number, placed after the dash: cost, hours, tons, years."
+   }
+  },
+  {
+   "pattern_id": "TP-could_replace_end_of",
+   "pattern_name": "could_replace_end_of",
+   "regex": "\\b(could replace|will replace|replacing|end of|is done|is over|obsolete|useless)\\b",
+   "curiosity_mechanism": "obsolescence threat",
+   "topic_category": "obsolescence",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 13,
+     "median_views": 8651,
+     "p75_views": 349260.5,
+     "ge_100k": 4,
+     "ge_1m": 2
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 13,
+     "median_views": 8651,
+     "p75_views": 349260.5,
+     "ge_100k": 4,
+     "ge_1m": 2
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 1,
+     "median_views": 1462
+    }
+   },
+   "example_titles": [
+    {
+     "title": "China's New TV Technology Could Replace Traditional TVs Forever",
+     "views_approx": 1588893,
+     "channel": "Prime Insights"
+    },
+    {
+     "title": "The World’s Biggest Land Vehicle Will Soon Be Useless",
+     "views_approx": 1018995,
+     "channel": "Triston Smith"
+    },
+    {
+     "title": "China's New TV Technology Could Make Traditional Televisions Obsolete",
+     "views_approx": 520028,
+     "channel": "The China Reporter"
+    },
+    {
+     "title": "End of the SUMMER Back to the Grind! | How It's Made | Science Channel",
+     "views_approx": 178493,
+     "channel": "Science Channel"
+    },
+    {
+     "title": "China's New Invention That Could Make Wood Obsolete",
+     "views_approx": 83599,
+     "channel": "davidhh brown"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "p75 349K; The China Reporter/Prime Insights 500K–1.5M.",
+    "weaknesses": "Consumer-tech audience; \"Will Change X Forever\" burnt (Technology Future newest 160–230).",
+    "saturation": "high",
+    "adaptation_for_gritty_industry": "Only with a dated, factual event (\"Fortescue Ordered 200 Chinese Trucks to Replace Its Diesel Fleet\")."
+   }
+  },
+  {
+   "pattern_id": "TP-bauma_show",
+   "pattern_name": "bauma_show",
+   "regex": "\\bbauma|conexpo|expo\\b",
+   "curiosity_mechanism": "trade show",
+   "topic_category": "trade show",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 18,
+     "median_views": 7509.0,
+     "p75_views": 37376.5,
+     "ge_100k": 1,
+     "ge_1m": 0
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 18,
+     "median_views": 7509.0,
+     "p75_views": 37376.5,
+     "ge_100k": 1,
+     "ge_1m": 0
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [
+    {
+     "title": "China CNC Machine And Tool Expo 2026 Walkthrough | +100 Suppliers and Factory Newest Products",
+     "views_approx": 117899,
+     "channel": "China Expo And Sourcing with Abed"
+    },
+    {
+     "title": "China’s Mind-Blowing Robot Expo! Humanoid Robots, Robot Dogs & Future Tech",
+     "views_approx": 99292,
+     "channel": "Technology in China"
+    },
+    {
+     "title": "Join XCMG live from Shanghai at bauma CHINA 2026",
+     "views_approx": 54696,
+     "channel": "XCMGGroup"
+    },
+    {
+     "title": "Inside China's MASSIVE Machines Expo | BAUMA 2026 Shanghai",
+     "views_approx": 38218,
+     "channel": "Barrett"
+    },
+    {
+     "title": "Join XCMG live from Shanghai at bauma CHINA 2026",
+     "views_approx": 37096,
+     "channel": "XCMGGroup"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Timely; manufacturer footage abundant.",
+    "weaknesses": "Median 7.5K; show titles do not travel.",
+    "saturation": "n/a",
+    "adaptation_for_gritty_industry": "Use the show as footage, not as the title."
+   }
+  },
+  {
+   "pattern_id": "TP-secret_truth_real_reason",
+   "pattern_name": "secret_truth_real_reason",
+   "regex": "\\b(secret|truth|real reason|dark side|what they don't|nobody talks|hidden)\\b",
+   "curiosity_mechanism": "revelation promise",
+   "topic_category": "revelation",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 33,
+     "median_views": 7506,
+     "p75_views": 48762.5,
+     "ge_100k": 6,
+     "ge_1m": 1
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 33,
+     "median_views": 7506,
+     "p75_views": 48762.5,
+     "ge_100k": 6,
+     "ge_1m": 1
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [
+    {
+     "title": "The Dark Side of China’s Perfect Cars",
+     "views_approx": 21237214,
+     "channel": "Mrwhosetheboss"
+    },
+    {
+     "title": "I went to 7 Chinese factories in 7 days to see the truth",
+     "views_approx": 493697,
+     "channel": "EbikeSchool.com"
+    },
+    {
+     "title": "The Shocking Truth Behind Chinese Equipment",
+     "views_approx": 365318,
+     "channel": "Stanley \"Dirt Monkey\" Genadek"
+    },
+    {
+     "title": "18 Secret Machines from China Almost Nobody Is Using to Make Money (Huge Opportunity)",
+     "views_approx": 292954,
+     "channel": "Garage Profits"
+    },
+    {
+     "title": "The Real Reason China Can Sell a $4,000 Excavator",
+     "views_approx": 229734,
+     "channel": "JEFFSCAVATOR"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Works for owner-review channels (JEFFSCAVATOR \"Real Reason\" 229K; Dirt Monkey \"Shocking Truth\" 365K).",
+    "weaknesses": "Niche median 7.5K; generic without a specific claim.",
+    "saturation": "medium",
+    "adaptation_for_gritty_industry": "\"The Real Reason a Chinese Excavator Costs $4,000\" with the reason previewed in the thumbnail."
+   }
+  },
+  {
+   "pattern_id": "TP-how_china_built",
+   "pattern_name": "how_china_built",
+   "regex": "^how china (built|builds|is building|makes|became)",
+   "curiosity_mechanism": "process/explanation promise",
+   "topic_category": "process explanation",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 40,
+     "median_views": 7372.5,
+     "p75_views": 176893.75,
+     "ge_100k": 12,
+     "ge_1m": 4
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 41,
+     "median_views": 10133,
+     "p75_views": 207422.5,
+     "ge_100k": 13,
+     "ge_1m": 5
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [
+    {
+     "title": "How China Became So Powerful",
+     "views_approx": 5220181,
+     "channel": "Johnny Harris"
+    },
+    {
+     "title": "How China Built an Impossible Bridge Above the Clouds",
+     "views_approx": 1730330,
+     "channel": "NextGen Manufacturing"
+    },
+    {
+     "title": "How China Built the World’s Biggest Train Station on Top of a Mountain",
+     "views_approx": 1142253,
+     "channel": "NextGen Manufacturing"
+    },
+    {
+     "title": "How China Built the Impossible Underwater Hotel that Goes 88 Metres Underground",
+     "views_approx": 1006022,
+     "channel": "NextGen Manufacturing"
+    },
+    {
+     "title": "How China Built an Impossible Highway Along Vertical Cliffs (Full Process)",
+     "views_approx": 1004984,
+     "channel": "Military Factory"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "p75 177K; \"How\" promises an answer and suits 15–20 min narration.",
+    "weaknesses": "Median 7.4K — generic \"how China builds X\" is crowded.",
+    "saturation": "medium",
+    "adaptation_for_gritty_industry": "\"How China Builds a $75,000 Excavator That CAT Sells for $140,000\"."
+   }
+  },
+  {
+   "pattern_id": "TP-x_killer_rival",
+   "pattern_name": "x_killer_rival",
+   "regex": "\\bkiller\\b|\\brival\\b|\\bputs .* out of business\\b|\\bout of business\\b",
+   "curiosity_mechanism": "direct threat to named incumbent",
+   "topic_category": "threat framing",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 47,
+     "median_views": 6483,
+     "p75_views": 47863.0,
+     "ge_100k": 6,
+     "ge_1m": 1
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 48,
+     "median_views": 7401.5,
+     "p75_views": 54852.25,
+     "ge_100k": 7,
+     "ge_1m": 1
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 12,
+     "median_views": 6168.0
+    }
+   },
+   "example_titles": [
+    {
+     "title": "This will be the TRACTOR that puts John Deere OUT OF BUSINESS!",
+     "views_approx": 1536470,
+     "channel": "Tractor Ready"
+    },
+    {
+     "title": "Kiralık Katil Hitman  Contract Killer   1998   Türkçe Dublajlı Film   Aksiyon Filmi   JET Lİ FİLMİ",
+     "views_approx": 997386,
+     "channel": "Film Şimdi!"
+    },
+    {
+     "title": "I Tried Getting EVERY Forsaken Killer Skin in 24 Hours...",
+     "views_approx": 906486,
+     "channel": "Lampsie"
+    },
+    {
+     "title": "Silent Diesel Killer…Diesel Exhaust Gas Temperature (EGT)! #diesel #egt #dieselengine",
+     "views_approx": 330765,
+     "channel": "Freedom Worx"
+    },
+    {
+     "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
+     "views_approx": 157237,
+     "channel": "Gritty Industry"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Produced Gritty Industry's four biggest videos (30–157K) when the rival was iconic.",
+    "weaknesses": "Niche-wide median 6.5K, 6/47 over 100K; decayed on-channel to 315–828 views; cloned by Elliot Harrow, Digforge, Scale & Steel; policy-risk if mass-produced.",
+    "saturation": "very high",
+    "adaptation_for_gritty_industry": "Retire the literal word. Keep the mechanism via showdown (\"vs\"), history (\"the engine that…\"), or verdict (\"the catch\")."
+   }
+  },
+  {
+   "pattern_id": "TP-why_china",
+   "pattern_name": "why_china",
+   "regex": "^why china\\b|^why (chinese|is china)\\b",
+   "curiosity_mechanism": "causal explanation promise",
+   "topic_category": "causal explanation",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 18,
+     "median_views": 4468.0,
+     "p75_views": 221620.75,
+     "ge_100k": 5,
+     "ge_1m": 1
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 19,
+     "median_views": 4667,
+     "p75_views": 312238.0,
+     "ge_100k": 6,
+     "ge_1m": 2
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 1,
+     "median_views": 911
+    }
+   },
+   "example_titles": [
+    {
+     "title": "Why Chinese Manufacturing Wins",
+     "views_approx": 6294411,
+     "channel": "Wendover Productions"
+    },
+    {
+     "title": "Why China Generates Too Much Power",
+     "views_approx": 1301337,
+     "channel": "Bloomberg Originals"
+    },
+    {
+     "title": "Why China Is Building the World’s First $2 Trillion Megacity",
+     "views_approx": 911760,
+     "channel": "Bloomberg Originals"
+    },
+    {
+     "title": "Why China’s Manufacturing Dominance Is Unbreakable 🇨🇳",
+     "views_approx": 518261,
+     "channel": "FactoPiaX"
+    },
+    {
+     "title": "Why China's manufacturing economy is dominating — Arthur Kroeber",
+     "views_approx": 312238,
+     "channel": "Dwarkesh Patel"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "p75 222K; strong for economics stories.",
+    "weaknesses": "Median 4.5K; Gritty Industry's \"Why Chinese Tractors Are So Much Cheaper\" got 911 views at 2.14% CTR — the thumbnail (farmer portrait) carried no machine.",
+    "saturation": "medium",
+    "adaptation_for_gritty_industry": "Pair \"Why\" with a price and a brand: \"Why a $75K SANY Does the Job of a $140K CAT\"."
+   }
+  },
+  {
+   "pattern_id": "TP-named_us_brand",
+   "pattern_name": "named_us_brand",
+   "regex": "\\b(caterpillar|\\bcat\\b|john deere|deere|cummins|peterbilt|kenworth|mack|freightliner|bobcat|ford|tesla|boeing|gm\\b|chevy|harley)\\b",
+   "curiosity_mechanism": "incumbent brand recognition",
+   "topic_category": "incumbent recognition",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 193,
+     "median_views": 3755,
+     "p75_views": 58544.5,
+     "ge_100k": 31,
+     "ge_1m": 9
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 214,
+     "median_views": 6183.5,
+     "p75_views": 85358.5,
+     "ge_100k": 49,
+     "ge_1m": 21
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 12,
+     "median_views": 4512.0
+    }
+   },
+   "example_titles": [
+    {
+     "title": "Caterpillar Song - Kids Songs and Nursery Rhymes - Songs for Toddlers - Ms Rachel Songs on YouTube",
+     "views_approx": 28699242,
+     "channel": "Ms Rachel - Toddler Learning Videos"
+    },
+    {
+     "title": "Finally...Our Tractor Is Modified 😍 | हमारे John Deere का New Look",
+     "views_approx": 7606113,
+     "channel": "MR. INDIAN HACKER"
+    },
+    {
+     "title": "Caterpillar Manufacturing: Inside the Factories Building Behemoths | FD Engineering",
+     "views_approx": 6065164,
+     "channel": "Free Documentary - Engineering"
+    },
+    {
+     "title": "Inside Tesla's $5 billion Gigafactory",
+     "views_approx": 5741937,
+     "channel": "VISION"
+    },
+    {
+     "title": "Amazing Caterpillar 6015B Excavator Loading Caterpillar 775E Dumpers -Sotiriadis Mining Works",
+     "views_approx": 4127894,
+     "channel": "Mega Machines Channel"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "On Gritty Industry, a named rival brand = 8× median views (4,665 vs 566) and 4× impressions; audience recognises CAT/Deere/Cummins/Peterbilt on sight.",
+    "weaknesses": "Across the niche the median is low (3.8K) because brand names appear in thousands of raw-footage titles; the effect is conditional on a story.",
+    "saturation": "n/a (ingredient, not a structure)",
+    "adaptation_for_gritty_industry": "Keep the brand in title and thumbnail; change the verb: compare, rebuild, history, verdict — not \"killer\"."
+   }
+  },
+  {
+   "pattern_id": "TP-dollar_price",
+   "pattern_name": "dollar_price",
+   "regex": "\\$\\s?\\d[\\d,\\.]*\\s*(k|m|billion|million)?\\b",
+   "curiosity_mechanism": "price anchor",
+   "topic_category": "price anchor",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 88,
+     "median_views": 3156.5,
+     "p75_views": 46014.5,
+     "ge_100k": 14,
+     "ge_1m": 2
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 90,
+     "median_views": 3448.0,
+     "p75_views": 50012.0,
+     "ge_100k": 16,
+     "ge_1m": 3
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 3,
+     "median_views": 315
+    }
+   },
+   "example_titles": [
+    {
+     "title": "Inside Tesla's $5 billion Gigafactory",
+     "views_approx": 5741937,
+     "channel": "VISION"
+    },
+    {
+     "title": "You Can Buy a $535 Mini Excavator from China...",
+     "views_approx": 2392211,
+     "channel": "HappilyEverHanks"
+    },
+    {
+     "title": "Inside China’s Controversial $167 Billion Mega-Dam",
+     "views_approx": 2269181,
+     "channel": "Bloomberg Originals"
+    },
+    {
+     "title": "Why China Is Building the World’s First $2 Trillion Megacity",
+     "views_approx": 911760,
+     "channel": "Bloomberg Originals"
+    },
+    {
+     "title": "What 5 Years Did to My $2,000 Chinese Electric Truck",
+     "views_approx": 754297,
+     "channel": "EbikeSchool.com"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Owner-channel proof: $4,000 excavator (JEFFSCAVATOR 321K), $400K fire truck (ICB 293K), $535 excavator (2.4M).",
+    "weaknesses": "Niche median 3.2K because price appears in many listing-style titles.",
+    "saturation": "low for documentary use",
+    "adaptation_for_gritty_industry": "Lead with the price when the gap is the story."
+   }
+  },
+  {
+   "pattern_id": "TP-cheaper_half_price",
+   "pattern_name": "cheaper_half_price",
+   "regex": "\\b(cheaper|half (as much|the price)|costs? (half|less)|\\d+% (less|cheaper))\\b",
+   "curiosity_mechanism": "price-gap curiosity",
+   "topic_category": "price gap",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 11,
+     "median_views": 2928,
+     "p75_views": 11354.0,
+     "ge_100k": 2,
+     "ge_1m": 1
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 11,
+     "median_views": 2928,
+     "p75_views": 11354.0,
+     "ge_100k": 2,
+     "ge_1m": 1
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": {
+     "n": 4,
+     "median_views": 2502.5
+    }
+   },
+   "example_titles": [
+    {
+     "title": "I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)",
+     "views_approx": 3101589,
+     "channel": "HAXMAN"
+    },
+    {
+     "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
+     "views_approx": 157237,
+     "channel": "Gritty Industry"
+    },
+    {
+     "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
+     "views_approx": 11354,
+     "channel": "Tech In Check"
+    },
+    {
+     "title": "China Built a Caterpillar Rival — And It Costs Half as Much",
+     "views_approx": 9132,
+     "channel": "Digforge"
+    },
+    {
+     "title": "China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run",
+     "views_approx": 4098,
+     "channel": "Gritty Industry"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Gritty Industry's 157K title used \"Costs Half as Much\".",
+    "weaknesses": "Niche median 2.9K; copied verbatim by Digforge (9.1K).",
+    "saturation": "medium",
+    "adaptation_for_gritty_industry": "Use the actual two prices instead of \"half\"."
+   }
+  },
+  {
+   "pattern_id": "TP-question_title",
+   "pattern_name": "question_title",
+   "regex": "\\?\\s*$",
+   "curiosity_mechanism": "open question",
+   "topic_category": "open question",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": {
+     "n": 76,
+     "median_views": 2635.0,
+     "p75_views": 57805.75,
+     "ge_100k": 12,
+     "ge_1m": 0
+    },
+    "search_sweep_all_time_approx_views": {
+     "n": 81,
+     "median_views": 2810,
+     "p75_views": 66948.5,
+     "ge_100k": 16,
+     "ge_1m": 3
+    },
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [
+    {
+     "title": "My Chinese Electric Mini-Truck 18 Months Later: Did It RUST OUT?",
+     "views_approx": 1634368,
+     "channel": "EbikeSchool.com"
+    },
+    {
+     "title": "Cummins Or Duramax! Which One Is Better?",
+     "views_approx": 1318231,
+     "channel": "Truck Master"
+    },
+    {
+     "title": "Is the Chinese-Built BYD Shark BETTER Than the All-American Tesla Cybertruck & Rivian R1T?",
+     "views_approx": 1107753,
+     "channel": "TFLEV"
+    },
+    {
+     "title": "How China Built the World’s Largest Underwater Tunnel in 110 Days?",
+     "views_approx": 474685,
+     "channel": "SkyBuilds"
+    },
+    {
+     "title": "Testing a REAL Solid-State Battery - Finally Here?",
+     "views_approx": 430780,
+     "channel": "Two Bit da Vinci"
+    }
+   ],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Gritty Industry's thumbnails (not titles) used questions on the top 5.",
+    "weaknesses": "Niche-wide weakest structure: median 2.6K recent, 0 over 1M; TodayMachine's \"How Do They X?\" series collapsed to <600 views.",
+    "saturation": "n/a",
+    "adaptation_for_gritty_industry": "Drop question marks from titles; use them in thumbnails only when the stake is concrete (\"END OF CAT?\")."
+   }
+  },
+  {
+   "pattern_id": "TP-this_machine_that",
+   "pattern_name": "this_machine_that",
+   "regex": "^(this|the) (machine|factory|tractor|truck|excavator|crane)\\b.*\\b(that|can|will|could)\\b",
+   "curiosity_mechanism": "object-led mystery",
+   "topic_category": "object-led mystery",
+   "evidence": {
+    "search_sweep_recent_1y_approx_views": null,
+    "search_sweep_all_time_approx_views": null,
+    "video_database_recent_1y_exact_views": null,
+    "own_channel": null
+   },
+   "example_titles": [],
+   "analysis": {
+    "_source": "analyst judgement 2026-11-29",
+    "strengths": "Clean single-object thumbnails.",
+    "weaknesses": "Low sample.",
+    "saturation": "low",
+    "adaptation_for_gritty_industry": "\"The Machine CAT Dealers Don't Want You to See\"."
+   }
+  }
+ ]
+}

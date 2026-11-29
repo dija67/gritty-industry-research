@@ -1,0 +1,44 @@
+{
+ "video_id": "d17f_5dVW7I",
+ "url": "https://www.youtube.com/watch?v=d17f_5dVW7I",
+ "title": "An exclusive look inside China's humanoid robot mass-production factory in Shanghai",
+ "channel_name": "New China TV",
+ "channel_id": "UCHBDXQDmqnaqIEPdEapEFVQ",
+ "channel_url": "https://www.youtube.com/channel/UCHBDXQDmqnaqIEPdEapEFVQ",
+ "channel_subscribers_at_collection": 4030000,
+ "view_count": 517194,
+ "like_count": 1665,
+ "comment_count": 351,
+ "upload_date": "20251219",
+ "duration_s": 1908,
+ "description": "China's leading robotics company, AgiBot, recently unveiled its 5,000th mass-produced humanoid robot. How are humanoid robots manufactured on a large scale in China? Join Xinhua's Sun Qing for an exclusive visit to AgiBot's sci-fi movie-like factory in Shanghai, where you'll witness the production process of humanoid robots that may shape the future of daily life. (recorded)",
+ "tags": [],
+ "categories": [
+  "Travel & Events"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "Factory tour and testing",
+   "end_time": 1391
+  },
+  {
+   "start_time": 1391,
+   "title": "Mass production impact",
+   "end_time": 1560
+  },
+  {
+   "start_time": 1560,
+   "title": "Future plans and markets",
+   "end_time": 1836
+  },
+  {
+   "start_time": 1836,
+   "title": "Conclusion and summary",
+   "end_time": 1908
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/d17f_5dVW7I/maxresdefault.jpg",
+ "collected_at": "2026-11-29T20:17:48Z",
+ "source": "yt-dlp mweb player client (public)"
+}

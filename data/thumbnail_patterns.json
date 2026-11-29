@@ -1,0 +1,116 @@
+{
+ "_schema": "thumbnail_patterns v1",
+ "generated_at": "2026-11-29T20:13:22Z",
+ "method": "Visual inspection of all 40 own thumbnails (with measured CTR) and the 60 top recent niche thumbnails (research_logs/thumbnail_observations.md); CTRs are own-channel only; competitor CTRs are unknown.",
+ "house_rules_for_gritty_industry": [
+  "One iconic American object whenever the story involves America",
+  "Photoreal single-machine framing as default; split only for showdowns",
+  "2-4 words, declarative preferred; question mark only with a concrete stake",
+  "No politician faces",
+  "No two consecutive uploads with the same layout or colour scheme",
+  "Workers for scale on mining/loader videos",
+  "Number overlays only in contrast pairs"
+ ],
+ "patterns": [
+  {
+   "pattern_id": "TH-01",
+   "name": "Iconic American object + Chinese machine, stake text",
+   "description": "One instantly recognisable US machine (yellow CAT, green Deere, red Peterbilt, yellow school bus) beside the Chinese challenger; 2-4 words naming the stake.",
+   "evidence": "All five Gritty Industry videos over 30K used it; bottom-12 videos lacked an American object. Measured CTR 6.0-8.7% vs 2-4% for abstract thumbnails.",
+   "mobile_readability": "high",
+   "emotional_trigger": "threat to something familiar",
+   "saturation": "high within GI (reused 5× Sept-Oct); medium in niche",
+   "adaptation": "Rotate the composition (single object, over-shoulder, split, top-down); never repeat a layout on consecutive uploads."
+  },
+  {
+   "pattern_id": "TH-02",
+   "name": "Photoreal single machine filling frame, little or no text",
+   "description": "A real photograph or near-photoreal render of one machine, workers for scale, 0-3 words.",
+   "evidence": "Dominant among 1M+ niche videos (Mega Machines CAT 395, FD Engineering, Earthmovers Media D11, Frengen crate). Earthmovers Media median 82K with this style.",
+   "mobile_readability": "high",
+   "emotional_trigger": "awe / scale",
+   "saturation": "low for faceless China-machinery channels",
+   "adaptation": "Primary direction for showdown, deep-dive and factory videos; reduce AI-composite look."
+  },
+  {
+   "pattern_id": "TH-03",
+   "name": "Declarative 2-4 word verdict",
+   "description": "Text states a conclusion (\"IT NEVER RUNS OUT\", \"100% AUTOMATED\", \"THEY SUCK\", \"OVERHYPED\").",
+   "evidence": "Maxinomics 7.4M, WSJ 2.5M, David Heacock 2.4M, Megaprojects 3.3M; question-mark text rare among 1M+ set.",
+   "mobile_readability": "high",
+   "emotional_trigger": "curiosity about the basis for the verdict",
+   "saturation": "low in GI's segment",
+   "adaptation": "\"CAT CAN'T MATCH THIS\", \"BUILT IN GEORGIA\", \"$4,000. REALLY.\""
+  },
+  {
+   "pattern_id": "TH-04",
+   "name": "Price tag / number overlay",
+   "description": "A single large number or price on the machine (\"$4,000\", \"14,000 TONS\", \"25 MIN?\").",
+   "evidence": "JEFFSCAVATOR $4,000 videos 321K/229K; GI's \"25 MIN?\" (4.7K) and \"14,000 TONS\" (1.4K) show numbers need a rival or price context to work on GI.",
+   "mobile_readability": "high",
+   "emotional_trigger": "disbelief at the number",
+   "saturation": "medium",
+   "adaptation": "Use two numbers in contrast ($75K vs $140K) rather than one."
+  },
+  {
+   "pattern_id": "TH-05",
+   "name": "The crate / shipping container reveal",
+   "description": "Wooden crate or container with Chinese shipping marks, machine partly visible.",
+   "evidence": "Frengen 5.6M/2.9M, HAXMAN 3.1M, HappilyEverHanks 2.4M, Laura Farms 1.7M (all with a person); the object alone is a strong cue.",
+   "mobile_readability": "high",
+   "emotional_trigger": "what's inside",
+   "saturation": "high with a person; untested faceless",
+   "adaptation": "Faceless variant for the import-economics cluster: crate on a US driveway, no person."
+  },
+  {
+   "pattern_id": "TH-06",
+   "name": "Human scale (hi-vis worker dwarfed by machine)",
+   "description": "Small worker figure beside tyres/bucket.",
+   "evidence": "FD Engineering, Titan Tech, Eagle Z, Mega Machines (1-6M); Earthmovers PC9000 461K.",
+   "mobile_readability": "high",
+   "emotional_trigger": "awe",
+   "saturation": "medium",
+   "adaptation": "Default scale cue for mining-truck and loader videos."
+  },
+  {
+   "pattern_id": "TH-07",
+   "name": "Split-screen A vs B",
+   "description": "Red Chinese machine vs yellow/green US machine, diagonal split.",
+   "evidence": "GI's house style; Massive Machina showdowns (568K) use side-by-side; uncommon among 1M+ set.",
+   "mobile_readability": "medium (two objects)",
+   "emotional_trigger": "contest",
+   "saturation": "high within GI",
+   "adaptation": "Reserve for explicit showdown videos; otherwise single object."
+  },
+  {
+   "pattern_id": "TH-08",
+   "name": "Politician face (Xi, presidents)",
+   "description": "Portrait of a political leader beside machines.",
+   "evidence": "GI: 5 of bottom 12 thumbnails, 0 of top 12. Niche: works for talking-head/news brands (Joe HaTTab 10M, BBC 3.9M), not for GI's audience.",
+   "mobile_readability": "high",
+   "emotional_trigger": "geopolitics",
+   "saturation": "very high",
+   "adaptation": "Do not use on Gritty Industry."
+  },
+  {
+   "pattern_id": "TH-09",
+   "name": "\"FULL PROCESS\" / \"FULL DOCUMENTARY\" badge",
+   "description": "Corner badge promising completeness.",
+   "evidence": "Military Factory (5.1M, 2.2M), FD Engineering, Nat Geo \"FULL EPISODE\".",
+   "mobile_readability": "high",
+   "emotional_trigger": "value / completeness",
+   "saturation": "low in GI's segment",
+   "adaptation": "Add to factory-tour and rebuild videos."
+  },
+  {
+   "pattern_id": "TH-10",
+   "name": "Flag corner element",
+   "description": "Small Chinese (and/or US) flag in a corner.",
+   "evidence": "Present on most GI thumbnails and on CarInspector 7.2M, DeCode 4.8M; neutral-to-positive; not a differentiator.",
+   "mobile_readability": "n/a",
+   "emotional_trigger": "origin framing",
+   "saturation": "high",
+   "adaptation": "Keep small; never the main element."
+  }
+ ]
+}
