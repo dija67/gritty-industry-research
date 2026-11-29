@@ -5,10 +5,12 @@
    "session_id": "2026-11-29-stage1",
    "date": "2026-11-29",
    "stages_completed": [
-    "STAGE 1: environment inspection and input inventory"
+    "STAGE 1-13 first pass complete (2026-11-29)"
    ],
    "stages_pending": [
-    "STAGE 2 through STAGE 13"
+    "second-pass metadata for 950 queued videos",
+    "transcript-based structure analysis when owner supplies transcripts",
+    "day-45 and day-90 refresh"
    ],
    "inputs_received": [
     "Content_2026-07-20_2026-11-27_Gritty_Industry.zip"
@@ -27,8 +29,20 @@
     "watch_page_browser_playback",
     "youtube_data_api"
    ],
-   "notes": "Paused for owner approval before full research. See research_logs/environment_readiness_report.md"
+   "notes": "First pass complete. Video DB is weighted to high-view videos (selection prioritised search-surfaced high-view videos and channel tops), so DB-level pattern medians are survivorship-biased; use search-sweep medians for structure comparisons and the DB for comparables/outliers.",
+   "collections": {
+    "search_pages": 218,
+    "search_videos": 2098,
+    "search_channels": 1279,
+    "channel_listings": 79,
+    "competitor_db_channels": 78,
+    "video_db_exact": 500,
+    "video_selection_total": 1450,
+    "reverse_engineered": 90,
+    "reverse_engineered_in_depth": 57,
+    "opportunities": 32
+   }
   }
  ],
- "generated_at": "2026-11-29T20:30:00Z"
+ "generated_at": "2026-11-29T23:30:00Z"
 }

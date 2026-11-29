@@ -1,6 +1,6 @@
 {
  "_schema": "video_reverse_engineering v1",
- "generated_at": "2026-11-29T20:57:25Z",
+ "generated_at": "2026-11-29T21:02:56Z",
  "count": 90,
  "note": "inspection_level states exactly what was examined; no video was watched end-to-end; transcripts pending (research_logs/limitations.md)",
  "videos": [
@@ -250,15 +250,15 @@
    "thumbnail_file": "data/raw/thumbnails/5iFsRHIfTUQ.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Humanoid robots \"shocking the world\".",
+    "title_psychology": "Shock template.",
+    "thumbnail_psychology": "Xi with robots, flag.",
+    "structure_notes": "29 min listicle of ten robots.",
+    "repeatability": "18× median.",
+    "relevance_to_gritty_industry": "Low.",
+    "cluster": "consumer_obsolescence"
    }
   },
   {
@@ -298,15 +298,15 @@
    "thumbnail_file": "data/raw/thumbnails/31DGbn2w7zo.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "TV tech could make TVs obsolete.",
+    "title_psychology": "\"Could Make X Obsolete\" obsolescence promise.",
+    "thumbnail_psychology": "\"END OF TV?\" + Xi + transparent screen (two near-identical thumbnails on two channels).",
+    "structure_notes": "Chapters: printed OLED → evaporation → masks → TCL bet → Japan's failure → scaling: technology explainer.",
+    "repeatability": "107× median; the same title on Prime Insights did 1.5M days later — a copied title can work when the audience matches.",
+    "relevance_to_gritty_industry": "Low subject relevance; evidence that consumer-tech audience ≠ GI audience.",
+    "cluster": "consumer_obsolescence"
    }
   },
   {
@@ -349,15 +349,15 @@
    "thumbnail_file": "data/raw/thumbnails/y7GFrNHSZ4E.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Scale + impossibility (undersea tunnel) + an outsider (Americans) refusing to believe it: curiosity is \"is it real?\"",
+    "title_psychology": "\"China Built [X] So Insane Even Americans Can't Believe It's Real\" — superlative + disbelief + nationality; no number.",
+    "thumbnail_psychology": "Underwater tunnel with a bullet train inside, small Chinese flag, no text; photoreal render fills frame.",
+    "structure_notes": "Chapters: feat → delta challenges → bridge becomes tunnel → artificial islands → standards → human scale. Classic chronological build narrative. Narration not inspected.",
+    "repeatability": "One-off-ish: phrase worked 5× on this channel (256K–1.2M) then died (<300 on the three newest). Not repeatable beyond ~5 uses.",
+    "relevance_to_gritty_industry": "Format cousin; GI audience is machine-first, so the structure transfers only to a machine subject.",
+    "cluster": "megaproject_disbelief"
    }
   },
   {
@@ -419,15 +419,15 @@
    "thumbnail_file": "data/raw/thumbnails/lxDNrvxNWe8.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Excavator meets snake — animal-shock bait.",
+    "title_psychology": "\"WOW!!\" + animal + machine.",
+    "thumbnail_psychology": "Giant cobra beside Kobelco — fabricated-looking image.",
+    "structure_notes": "71 min raw footage.",
+    "repeatability": "1,739× median: pure thumbnail bait.",
+    "relevance_to_gritty_industry": "None; policy risk example.",
+    "cluster": "raw_footage"
    }
   },
   {
@@ -464,15 +464,15 @@
    "thumbnail_file": "data/raw/thumbnails/X75zy6j-p4w.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Hotel 88 m underground in a quarry — paradox of place.",
+    "title_psychology": "How + impossible + specific number (88 metres).",
+    "thumbnail_psychology": "Underwater render with \"UNDERWATER HOTEL\" badge and arrow.",
+    "structure_notes": "Chapters: how do you build in a hole → cliff stitching → concrete 88 m down → leaning frame → atrium → suites: problem-solution ladder.",
+    "repeatability": "Repeatable; 5.6× channel median at 1M.",
+    "relevance_to_gritty_industry": "Low subject relevance; structure (problem-solution ladder) transferable.",
+    "cluster": "how_built_impossible"
    }
   },
   {
@@ -511,15 +511,15 @@
    "thumbnail_file": "data/raw/thumbnails/xmoce97yH88.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Heavy equipment fails.",
+    "title_psychology": "\"Idiots with Fast Trucks\" series.",
+    "thumbnail_psychology": "Woman with shotgun beside crashed truck — drama.",
+    "structure_notes": "Compilation chapters.",
+    "repeatability": "108× median; series.",
+    "relevance_to_gritty_industry": "None (do not use).",
+    "cluster": "fails"
    }
   },
   {
@@ -556,15 +556,15 @@
    "thumbnail_file": "data/raw/thumbnails/OojAbcSArJU.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "A bridge above the clouds — concrete image + impossibility.",
+    "title_psychology": "\"How China Built an Impossible Bridge Above the Clouds\": How + impossible + vivid image; no number in title (number in first line of description: 565 m).",
+    "thumbnail_psychology": "Photoreal bridge in clouds with vehicles, no text (TH-02).",
+    "structure_notes": "Chapters: impossible → site → foundations → cables → deck → testing: engineering-build chronology; description leads with the stat.",
+    "repeatability": "Highly repeatable on this channel (70 videos, median 178K) across countries; cooling on newest uploads (1.4–16K).",
+    "relevance_to_gritty_industry": "Strongest narrative grammar in the niche; adapt to machines (\"How China Built the Impossible 1,500-ton Excavator CAT Said Couldn't Exist\").",
+    "cluster": "how_built_impossible"
    }
   },
   {
@@ -604,15 +604,15 @@
    "thumbnail_file": "data/raw/thumbnails/iVjEOVhxE1Q.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Biggest industrial machines ever built.",
+    "title_psychology": "Superlative + \"MUST-SEE\".",
+    "thumbnail_psychology": "Giant yellow mining truck with workers for scale, no text (TH-06).",
+    "structure_notes": "Chapters: Kress haulers → Komatsu D575A → CAT 797F → Belaz 75710 → Hitachi EX8000: brand-model countdown.",
+    "repeatability": "50× median; channel's newest 1.9–11K: listicle fatigue.",
+    "relevance_to_gritty_industry": "HIGH for thumbnail style; countdown structure usable once.",
+    "cluster": "superlative_machines"
    }
   },
   {
@@ -652,15 +652,15 @@
    "thumbnail_file": "data/raw/thumbnails/-0j6EVvAzHg.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Highway that \"disappears into the sea\" — spatial paradox.",
+    "title_psychology": "Same disbelief template as above.",
+    "thumbnail_psychology": "Aerial of bridge-to-tunnel with island, no text.",
+    "structure_notes": "Chapters mirror #9 (crossing → unsolvable → delta → precedent → islands → tunnel). Same skeleton re-used.",
+    "repeatability": "Second use of the template (614K) — confirms the template, not the subject, drove views; decay followed.",
+    "relevance_to_gritty_industry": "Low direct relevance; evidence for rotation rule.",
+    "cluster": "megaproject_disbelief"
    }
   },
   {
@@ -692,15 +692,15 @@
    "thumbnail_file": "data/raw/thumbnails/TVEPni8WJOg.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Giant electric motor factory — ambient process.",
+    "title_psychology": "Inside + giant.",
+    "thumbnail_psychology": "Rotor/stator line, no text.",
+    "structure_notes": "Chapters: highlights → stamping/coil → machining/assembly: process only, minimal narration.",
+    "repeatability": "8.2× median; GI's own electric-motor video (914 views) covered the same factory type with narration and an abstract thumbnail.",
+    "relevance_to_gritty_industry": "Medium: same subject, opposite outcome — process footage wins over narration for this topic.",
+    "cluster": "inside_factory_process"
    }
   },
   {
@@ -769,15 +769,15 @@
    "thumbnail_file": "data/raw/thumbnails/_HuxxJmgwl0.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Highway along vertical cliffs \"(Full Process)\".",
+    "title_psychology": "How + impossible + \"(Full Process)\" badge.",
+    "thumbnail_psychology": "Cliff road photoreal, no text.",
+    "structure_notes": "Description opens with a contrast (\"flat land is difficult… cliffs seem impossible\"). Narration not inspected.",
+    "repeatability": "Repeatable on Military Factory (median 24K) until it switched to 65-min compilations (174–2.9K).",
+    "relevance_to_gritty_industry": "Badge \"(Full Process)\" transferable to factory/rebuild videos.",
+    "cluster": "how_built_impossible"
    }
   },
   {
@@ -827,15 +827,15 @@
    "thumbnail_file": "data/raw/thumbnails/uzPrIa75Ga4.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Inside one of China's largest mini-excavator factories.",
+    "title_psychology": "Inside + superlative + \"How They Do It\".",
+    "thumbnail_psychology": "Host + Chinese host with excavators, \"FULL FACTORY TOUR!\" + flags.",
+    "structure_notes": "Chapters: how I ended up here → travel → surprise → cutting → fabrication → giga factory: journey + process.",
+    "repeatability": "30× median.",
+    "relevance_to_gritty_industry": "HIGH: OEM factory footage exists and performs; faceless factory doc is feasible with OEM footage.",
+    "cluster": "inside_factory"
    }
   },
   {
@@ -915,15 +915,15 @@
    "thumbnail_file": "data/raw/thumbnails/4JLHUHkOC5s.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Musk's \"impossible chip factory\" on a dead coal plant.",
+    "title_psychology": "Celebrity + impossible + superlative.",
+    "thumbnail_psychology": "Elon face + red factory render + \"TSMC IS TERRIFIED?\" — question + fear text.",
+    "structure_notes": "Chapters: vision → demolition → piles → steel → cleanroom → power plant.",
+    "repeatability": "Celebrity-driven variant; 933K on 176K subs.",
+    "relevance_to_gritty_industry": "Low (not GI subject); shows the channel's structure works beyond China.",
+    "cluster": "how_built_impossible"
    }
   },
   {
@@ -949,15 +949,15 @@
    "thumbnail_file": "data/raw/thumbnails/vyrp03YGrdA.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "\"China's mega machines are redefining engineering\" — generalist curiosity.",
+    "title_psychology": "Declarative superlative; no number.",
+    "thumbnail_psychology": "Urdu-text thumbnail with Xi laughing + mining machine (channel serves a South-Asian audience).",
+    "structure_notes": "11 min; description = title; narration not inspected.",
+    "repeatability": "One-off within a generalist channel (39.6× median).",
+    "relevance_to_gritty_industry": "Low; confirms non-US audience for Xi-face thumbnails.",
+    "cluster": "mega_machines_shock"
    }
   },
   {
@@ -1031,15 +1031,15 @@
    "thumbnail_file": "data/raw/thumbnails/mJ8kgZoNGjg.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "\"I bought a mini excavator from China and THIS arrived\" — outcome withheld.",
+    "title_psychology": "First-person + \"THIS arrived\" cliff-hanger.",
+    "thumbnail_psychology": "Person beside crate, \"IT FINALLY ARRIVED!\" speech bubble (TH-05).",
+    "structure_notes": "Chapters: big day → requirements → unboxing → engine start → first test → bucket: unboxing chronology.",
+    "repeatability": "140× median; sequel 72×; third 9×: diminishing but still strong.",
+    "relevance_to_gritty_industry": "HIGH as demand evidence; not replicable faceless.",
+    "cluster": "purchase_reveal"
    }
   },
   {
@@ -1081,15 +1081,15 @@
    "thumbnail_file": "data/raw/thumbnails/YSyyHL2WQlI.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "\"Took the world's best ideas and built them bigger\" — national-scale one-upmanship.",
+    "title_psychology": "Disbelief template, third use.",
+    "thumbnail_psychology": "Collage of megastructures, flag.",
+    "structure_notes": "Chapters: philosophy of scale → HSR → records → skyscrapers → ports → solar: a listicle in documentary clothing.",
+    "repeatability": "Third use (524K); subsequent uses collapsed.",
+    "relevance_to_gritty_industry": "Low.",
+    "cluster": "megaproject_disbelief"
    }
   },
   {
@@ -1124,15 +1124,15 @@
    "thumbnail_file": "data/raw/thumbnails/RIk2X0GPnqI.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Chainsaw mass production.",
+    "title_psychology": "Inside + \"fascinating journey\".",
+    "thumbnail_psychology": "Worker assembling chainsaws, no text.",
+    "structure_notes": "Process chapters only.",
+    "repeatability": "48× median; 8.2M.",
+    "relevance_to_gritty_industry": "Low (consumer product).",
+    "cluster": "inside_factory_process"
    }
   },
   {
@@ -1170,15 +1170,15 @@
    "thumbnail_file": "data/raw/thumbnails/nRLqld_jD_g.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "3D-printed houses \"already failing\" — contrarian to hype.",
+    "title_psychology": "Declarative negative verdict.",
+    "thumbnail_psychology": "Host face + grey printed house, \"THEY SUCK\".",
+    "structure_notes": "Chapters: promise → how it works → hurdles → risks → bureaucracy → Cairo IL project: hype → reality → case.",
+    "repeatability": "11× median on a 1.6M channel.",
+    "relevance_to_gritty_industry": "HIGH for angle: skeptical verdicts differentiate (OPP-007/020).",
+    "cluster": "contrarian_verdict"
    }
   },
   {
@@ -1219,15 +1219,15 @@
    "thumbnail_file": "data/raw/thumbnails/6I6D3TT5Vmk.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Caterpillar factories \"building behemoths\".",
+    "title_psychology": "Brand + \"Inside the Factories\" + evocative noun.",
+    "thumbnail_psychology": "797 truck tyre install, \"FULL DOCUMENTARY\" badge (TH-09).",
+    "structure_notes": "Chapters: dump truck → foundry → frame → robotic welding → tyres → engine: process chronology.",
+    "repeatability": "42.7× median; evergreen (2024).",
+    "relevance_to_gritty_industry": "HIGH: CAT factory demand; badge and photoreal style.",
+    "cluster": "inside_factory"
    }
   },
   {
@@ -1271,15 +1271,15 @@
    "thumbnail_file": "data/raw/thumbnails/xTr39yYKFu0.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Largest container ship ever built.",
+    "title_psychology": "Superlative + \"Mega Projects\".",
+    "thumbnail_psychology": "Aerial of hull blocks, \"FULL DOCUMENTARY\".",
+    "structure_notes": "Chapters: overview → challenge → shipyard → block assembly → structure → LNG.",
+    "repeatability": "33× median.",
+    "relevance_to_gritty_industry": "Low (ships underperformed on GI).",
+    "cluster": "inside_factory"
    }
   },
   {
@@ -1321,15 +1321,15 @@
    "thumbnail_file": "data/raw/thumbnails/QERQMVpLHuI.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "20 tons of excavators arrive (sequel).",
+    "title_psychology": "Sequel + \"seriously impressive\".",
+    "thumbnail_psychology": "Host with Maersk container.",
+    "structure_notes": "Chapters: delivery → container struggle → unloading → bad plan → cake → first delivery.",
+    "repeatability": "9× median.",
+    "relevance_to_gritty_industry": "Demand evidence only.",
+    "cluster": "purchase_reveal"
    }
   },
   {
@@ -1416,15 +1416,15 @@
    "thumbnail_file": "data/raw/thumbnails/eM3SygETyyg.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "$15,000 tractor vs Deere's monopoly; right-to-repair anger supplies the emotion.",
+    "title_psychology": "$ price + \"Just Destroyed [Brand]'s Monopoly\" — brand threat with a number.",
+    "thumbnail_psychology": "Blue Lovol tractor, \"CHINA'S JOHN DEERE KILLER?\" — note: thumbnail uses GI's exact \"Killer?\" phrase.",
+    "structure_notes": "Chapters are a story spine: $404,000 trap (Iowa cornfield) → $12 sensor → permission fees → lawsuit → the Weifang factory → the $15,000 alternative. Grievance first, machine second.",
+    "repeatability": "348× channel median then collapse (newest 8–331): one-off within the channel.",
+    "relevance_to_gritty_industry": "HIGH: proves the Deere grievance + Chinese alternative story and its structure; also proves the template dies after the hit.",
+    "cluster": "brand_threat"
    }
   },
   {
@@ -1513,15 +1513,15 @@
    "thumbnail_file": "data/raw/thumbnails/fxm9NCe4anc.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Liebherr largest mobile cranes.",
+    "title_psychology": "Inside + brand + superlative.",
+    "thumbnail_psychology": "Crane on plant floor, \"FULL DOCUMENTARY\".",
+    "structure_notes": "Chapters: crane → production → specs → chassis → suspension → power pack.",
+    "repeatability": "21× median.",
+    "relevance_to_gritty_industry": "Medium: crane showdown comparable (OPP-026).",
+    "cluster": "inside_factory"
    }
   },
   {
@@ -1549,15 +1549,15 @@
    "thumbnail_file": "data/raw/thumbnails/JIPXsvWPcGI.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "What 5 years did to a $2,000 Chinese truck.",
+    "title_psychology": "Time + price.",
+    "thumbnail_psychology": "Host with white truck, \"$2,000 / FIVE YEARS LATER\".",
+    "structure_notes": "Description is a book plug; narration not inspected.",
+    "repeatability": "8.8× median.",
+    "relevance_to_gritty_industry": "Medium: time-verdict thumbnail device.",
+    "cluster": "long_term_review"
    }
   },
   {
@@ -1586,15 +1586,15 @@
    "thumbnail_file": "data/raw/thumbnails/s8ZxURYGaUo.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "\"The real reason\" China can sell a $4,000 excavator.",
+    "title_psychology": "Revelation + price.",
+    "thumbnail_psychology": "Host + row of orange excavators, \"HOW DOES CHINA DO IT? $4,000 EXCAVATOR / WHY NOT INDIA OR MEXICO?\" — question-heavy but with a price.",
+    "structure_notes": "10 min; description poses the logistics paradox (build, ship, deliver, still $4K).",
+    "repeatability": "54.7× median.",
+    "relevance_to_gritty_industry": "HIGH.",
+    "cluster": "price_economics"
    }
   },
   {
@@ -1629,15 +1629,15 @@
    "thumbnail_file": "data/raw/thumbnails/cyh2UimDWjw.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Buildings \"printed like Lego\" and stacked in 28 hours — speed paradox.",
+    "title_psychology": "Vivid metaphor + concrete number (28 hours).",
+    "thumbnail_psychology": "Split DAY 1 / DAY 2 photoreal — before/after.",
+    "structure_notes": "Chapters: revolution → origins (Broad Group) → modular → speed → safety → 3D printing: company story.",
+    "repeatability": "Repeatable on Snap Shift (median 39K).",
+    "relevance_to_gritty_industry": "Medium: the before/after split is a reusable thumbnail device for build-speed stories.",
+    "cluster": "china_industry_shock"
    }
   },
   {
@@ -1676,15 +1676,15 @@
    "thumbnail_file": "data/raw/thumbnails/XVywvmCp4Ng.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "World's largest building with a beach inside — superlative + absurd detail.",
+    "title_psychology": "Superlative + twist after dash.",
+    "thumbnail_psychology": "Aerial of the building, \"WORLD'S LARGEST BUILDING\".",
+    "structure_notes": "Chapters: building → dimensions → water park → Chengdu → construction → controversy.",
+    "repeatability": "Repeatable; 12.9× median.",
+    "relevance_to_gritty_industry": "Low.",
+    "cluster": "china_industry_shock"
    }
   },
   {
@@ -1718,15 +1718,15 @@
    "thumbnail_file": "data/raw/thumbnails/u0WD6ApD7fI.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "70 most expensive heavy equipment machines.",
+    "title_psychology": "Number + superlative compilation.",
+    "thumbnail_psychology": "Yellow walking excavator with workers.",
+    "structure_notes": "Chapters: generic.",
+    "repeatability": "23× median; channel newest 1.6–4.3K.",
+    "relevance_to_gritty_industry": "Thumbnail style only.",
+    "cluster": "compilation"
    }
   },
   {
@@ -1766,15 +1766,15 @@
    "thumbnail_file": "data/raw/thumbnails/F9e5RlfHfbw.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "World's biggest train station on a mountain in 38 months.",
+    "title_psychology": "Superlative + impossible location; number in description.",
+    "thumbnail_psychology": "Aerial station on a cliff with red arrow.",
+    "structure_notes": "Chapters: overview → excavation → foundation → frame → columns → roof: build chronology.",
+    "repeatability": "Repeatable (6.4× median).",
+    "relevance_to_gritty_industry": "Low.",
+    "cluster": "how_built_impossible"
    }
   },
   {
@@ -1802,15 +1802,15 @@
    "thumbnail_file": "data/raw/thumbnails/lm4UVGU6qBY.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "$4,000 excavator changed an industry — price as the whole story.",
+    "title_psychology": "$ price + \"Changed an Entire Industry\".",
+    "thumbnail_psychology": "Host pointing at green mini excavator, \"$4,000 CHANGED EVERYTHING\" with arrow.",
+    "structure_notes": "8 min; description opens with the $30–60K name-brand contrast. Narration not inspected.",
+    "repeatability": "76.6× median; sibling video (real reason) 54.7×: repeatable topic on this channel.",
+    "relevance_to_gritty_industry": "HIGH: OPP-003/030 comparable; faceless version must add data.",
+    "cluster": "price_economics"
    }
   },
   {
@@ -1888,15 +1888,15 @@
    "thumbnail_file": "data/raw/thumbnails/BXLGV0Sj0n8.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "\"Something better than oil\" (magnets) — mystery object.",
+    "title_psychology": "Withheld noun = curiosity gap.",
+    "thumbnail_psychology": "Host holding two magnets, \"IT NEVER RUNS OUT\".",
+    "structure_notes": "Chapters: why China controls magnets → how a motor works → the magnet → dirt vs processing → selling America's magnet company → separation: explainer with a reveal.",
+    "repeatability": "7.4M; channel-level outlier unknown (no listing).",
+    "relevance_to_gritty_industry": "Medium: mystery-noun title device; magnets/motors adjacent to electric machinery.",
+    "cluster": "economics_explainer"
    }
   },
   {
@@ -1922,15 +1922,15 @@
    "thumbnail_file": "data/raw/thumbnails/ZW2sv8qJAzE.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "5 gigantic Chinese machines (Spanish).",
+    "title_psychology": "Superlative list.",
+    "thumbnail_psychology": "Red giant helicopter-carrier render, flag — fantastical.",
+    "structure_notes": "Description: each built for a job no tool existed for.",
+    "repeatability": "2.6M (Spanish-language).",
+    "relevance_to_gritty_industry": "Relevant to the owner's Spanish channel; shows superlative lists travel in Spanish.",
+    "cluster": "superlative_machines_es"
    }
   },
   {
@@ -1958,15 +1958,15 @@
    "thumbnail_file": "data/raw/thumbnails/BnIKrcU2yOQ.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "\"Copied the legendary Cummins — then made it better\": sacrilege + superiority claim.",
+    "title_psychology": "Brand + \"copied\" + \"BETTER\" — provocation.",
+    "thumbnail_psychology": "Black 12-valve vs orange Chinese engine split, \"THE 'FAKE' IS BETTER\" — declarative provocation (no question mark).",
+    "structure_notes": "Description is hashtags only; narration not inspected.",
+    "repeatability": "19× median; 5 similar hits in 2 months on a 2.5K channel — repeatable short-term; accuracy risk.",
+    "relevance_to_gritty_industry": "HIGH: closest peer; GI should do the accurate version (OPP-004).",
+    "cluster": "brand_threat"
    }
   },
   {
@@ -2116,15 +2116,15 @@
    "thumbnail_file": "data/raw/thumbnails/bVxwCGai5nM.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "3D house-printing machine \"could put millions out of work\".",
+    "title_psychology": "Machine + job-loss threat.",
+    "thumbnail_psychology": "Printer gantry over curved walls, no text.",
+    "structure_notes": "Chapters: intro → concrete revolution → giant → walls → formula → skeleton.",
+    "repeatability": "28× median.",
+    "relevance_to_gritty_industry": "Medium: job-threat framing variant.",
+    "cluster": "china_industry_shock"
    }
   },
   {
@@ -2163,15 +2163,15 @@
    "thumbnail_file": "data/raw/thumbnails/Z_yJ6gCdSPQ.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "1 year / 50 hours review — verdict after time.",
+    "title_psychology": "Duration + hours + brand/model.",
+    "thumbnail_psychology": "Yellow mini excavator, \"Worth it or is it Junk?\" — question that names the stake.",
+    "structure_notes": "Chapters: intro → pros → cons → land clearing → gravel → weeding: review structure.",
+    "repeatability": "18× median.",
+    "relevance_to_gritty_industry": "Medium: verdict structure for OPP-007.",
+    "cluster": "long_term_review"
    }
   },
   {
@@ -2199,15 +2199,15 @@
    "thumbnail_file": "data/raw/thumbnails/niuYHMegWdU.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "SANY grader building a 30 km road.",
+    "title_psychology": "Brand + task + number.",
+    "thumbnail_psychology": "Yellow SANY grader spreading gravel, no text.",
+    "structure_notes": "Raw footage.",
+    "repeatability": "865K.",
+    "relevance_to_gritty_industry": "SANY brand footage draws even raw.",
+    "cluster": "raw_footage"
    }
   },
   {
@@ -2245,15 +2245,15 @@
    "thumbnail_file": "data/raw/thumbnails/Dz-vUGHWUtM.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "(see above)",
+    "title_psychology": "",
+    "thumbnail_psychology": "",
+    "structure_notes": "",
+    "repeatability": "",
+    "relevance_to_gritty_industry": "",
+    "cluster": "business_import"
    }
   },
   {
@@ -2288,15 +2288,15 @@
    "thumbnail_file": "data/raw/thumbnails/7gKCVbalcT4.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "New railway construction method \"shocking everyone\".",
+    "title_psychology": "Shock template + specific method.",
+    "thumbnail_psychology": "Orange track-laying machine with worker + \"FACTORY BUILT\" (declarative).",
+    "structure_notes": "Chapters: nine-hour rebuild → ballast → permafrost → beam placers → live junctions → monitoring: six concrete feats.",
+    "repeatability": "14× median on a 4.6K channel.",
+    "relevance_to_gritty_industry": "Medium: machine-centred rail story; declarative thumbnail.",
+    "cluster": "china_industry_shock"
    }
   },
   {
@@ -2322,15 +2322,15 @@
    "thumbnail_file": "data/raw/thumbnails/JVFhi5nQRNM.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Musk Terafab \"inside is impossible\".",
+    "title_psychology": "$ + celebrity + impossible.",
+    "thumbnail_psychology": "Aerial render, \"ELON'S BIGGEST BET!\".",
+    "structure_notes": "Description = title.",
+    "repeatability": "24.5× median.",
+    "relevance_to_gritty_industry": "Low.",
+    "cluster": "celebrity_megaproject"
    }
   },
   {
@@ -2403,15 +2403,15 @@
    "thumbnail_file": "data/raw/thumbnails/CSgPYcwYD-w.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "BYD megafactory — \"a car every 30 seconds\".",
+    "title_psychology": "Inside + superlative (\"most advanced\").",
+    "thumbnail_psychology": "Aerial of plant + Xi.",
+    "structure_notes": "Chapters: phenomenon → batteries → automation → AI → vertical integration → blade battery: company explainer.",
+    "repeatability": "98× median (channel median 3.7K): a true outlier on a GI-format channel.",
+    "relevance_to_gritty_industry": "Medium: inside-factory with a number works even for a low-floor channel.",
+    "cluster": "inside_factory"
    }
   },
   {
@@ -2449,15 +2449,15 @@
    "thumbnail_file": "data/raw/thumbnails/wjL7r4NglPA.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "$167B dam tripling Three Gorges.",
+    "title_psychology": "$ figure + \"triples\" comparison.",
+    "thumbnail_psychology": "Map graphic India/China with \"$167B DAMS\" — rare map thumbnail at 783K.",
+    "structure_notes": "Chapters: overview → logistics → diversion → tunnelling → cascade → powerhouse.",
+    "repeatability": "Repeatable within channel.",
+    "relevance_to_gritty_industry": "Low; note that a map thumbnail can work when the stake is geopolitical.",
+    "cluster": "how_built_impossible"
    }
   },
   {
@@ -2485,15 +2485,15 @@
    "thumbnail_file": "data/raw/thumbnails/gW8foxXtMNo.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "$535 mini excavator — absurd price.",
+    "title_psychology": "$ price + ellipsis cliff-hanger.",
+    "thumbnail_psychology": "Person beside crate on driveway, \"Cheaper than a Chainsaw\".",
+    "structure_notes": "Description credits HAXMAN/Ambition Strikes; narration not inspected.",
+    "repeatability": "2.4M on a lifestyle channel; purchase-reveal travels across niches.",
+    "relevance_to_gritty_industry": "Demand evidence; \"cheaper than a chainsaw\" is a reusable price-anchor phrase.",
+    "cluster": "purchase_reveal"
    }
   },
   {
@@ -2607,15 +2607,15 @@
    "thumbnail_file": "data/raw/thumbnails/fqe39Dx-rQ0.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "US factory owner: \"what I saw in China should terrify you\".",
+    "title_psychology": "First-person authority + fear.",
+    "thumbnail_psychology": "Red China map with chart, \"OVERHYPED\" (contrarian text on a shock title — note the mismatch).",
+    "structure_notes": "Chapters: intro → 30-s TLDR → we forgot how to make stuff → speed → ecosystems → cost of building in America: argument structure, 9 min.",
+    "repeatability": "One-off on a business channel (2.4M).",
+    "relevance_to_gritty_industry": "Medium: proves the \"speed/ecosystem\" argument resonates; first-person authority not replicable.",
+    "cluster": "china_factory_shock"
    }
   },
   {
@@ -2689,15 +2689,15 @@
    "thumbnail_file": "data/raw/thumbnails/BKr3E9hjUOc.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "Windrose electric semi in Texas; \"America can't stop it\".",
+    "title_psychology": "Brand-less threat (\"Diesel Killer\") + place (Texas) + inevitability.",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Chapters: arrival → Denton giants (Peterbilt) → tension → startup controversy → economics → challenges. News-story spine.",
+    "repeatability": "12.5× median.",
+    "relevance_to_gritty_industry": "HIGH: OPP-025 comparable.",
+    "cluster": "brand_threat"
    }
   },
   {
@@ -2725,15 +2725,15 @@
    "thumbnail_file": "data/raw/thumbnails/thUFT5hazjA.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "CAT 395 loading overburden — raw brand-model footage.",
+    "title_psychology": "Brand + model + place.",
+    "thumbnail_psychology": "Photoreal CAT in pit, no text (TH-02).",
+    "structure_notes": "No narration (footage); description one line.",
+    "repeatability": "123× median; the CAT audience is huge.",
+    "relevance_to_gritty_industry": "Thumbnail/subject evidence: CAT model numbers draw.",
+    "cluster": "machine_at_work"
    }
   },
   {
@@ -2765,15 +2765,15 @@
    "thumbnail_file": "data/raw/thumbnails/yx6-7xglSl0.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "Gasoline generators mass-produced.",
+    "title_psychology": "\"Full Production!\" + super factory.",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Process chapters.",
+    "repeatability": "6.5× median.",
+    "relevance_to_gritty_industry": "Low.",
+    "cluster": "inside_factory_process"
    }
   },
   {
@@ -2912,15 +2912,15 @@
    "thumbnail_file": "data/raw/thumbnails/IA0WNomK0v8.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "FAW heavy trucks manufacturing.",
+    "title_psychology": "\"Amazing Heavy Trucks Factory\".",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Process; \"factory since 1954\".",
+    "repeatability": "1.5M.",
+    "relevance_to_gritty_industry": "Medium: Chinese truck factory footage demand.",
+    "cluster": "inside_factory_process"
    }
   },
   {
@@ -2996,15 +2996,15 @@
    "thumbnail_file": "data/raw/thumbnails/CEEqp5QQQ4s.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "Machines that built the World Trade Center — history through machines.",
+    "title_psychology": "\"The Machines That Built [icon] (years)\".",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Chapters: 8 machines from Australia → Radio Row → slurry wall → steel → kangaroo cranes → topping out: history narrative with machines as characters.",
+    "repeatability": "1.05M.",
+    "relevance_to_gritty_industry": "HIGH: machine-centred history structure (OPP-004/012/015).",
+    "cluster": "machine_history"
    }
   },
   {
@@ -3181,15 +3181,15 @@
    "thumbnail_file": "data/raw/thumbnails/PECmQSMIfMM.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "5 Chinese pickups \"coming to shock the world\"; description says \"terrifying for American brands\".",
+    "title_psychology": "TOP 5 + INSANE + SHOCK.",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Chapters: intro → Jack Hunter EV → GWM → GAC → Geely → BYD Shark: brand countdown.",
+    "repeatability": "21× median; channel's newest 4–10K.",
+    "relevance_to_gritty_industry": "Medium: pickup audience overlaps; style burnt.",
+    "cluster": "vehicle_listicle"
    }
   },
   {
@@ -3232,15 +3232,15 @@
    "thumbnail_file": "data/raw/thumbnails/qHRkfSo3Skg.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "How draglines work — access to a giant machine.",
+    "title_psychology": "\"How X Work (Inside One of the World's Largest Machines)\".",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Chapters: intro → mine history → engineering dept → dragline working → power → dozers: site-visit documentary.",
+    "repeatability": "7.8× median on a 40K channel with median 82K.",
+    "relevance_to_gritty_industry": "HIGH: single-machine deep-dive format.",
+    "cluster": "machine_deep_dive"
    }
   },
   {
@@ -3357,15 +3357,15 @@
    "thumbnail_file": "data/raw/thumbnails/ECyDBJChP3k.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "Affordable SUVs made in China — full production.",
+    "title_psychology": "\"FULL Production Process\".",
+    "thumbnail_psychology": "Photoreal paint-shop line, small flag.",
+    "structure_notes": "Process chronology (stamping → welding → paint → assembly).",
+    "repeatability": "3.4M.",
+    "relevance_to_gritty_industry": "Low (cars).",
+    "cluster": "inside_factory_process"
    }
   },
   {
@@ -3430,15 +3430,15 @@
    "thumbnail_file": "data/raw/thumbnails/XEzN74PoNkI.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "Ship propeller manufacturing.",
+    "title_psychology": "Amazing process.",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Process.",
+    "repeatability": "1.8M.",
+    "relevance_to_gritty_industry": "None.",
+    "cluster": "process"
    }
   },
   {
@@ -3500,15 +3500,15 @@
    "thumbnail_file": "data/raw/thumbnails/9LcGy6tEKtA.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "Shantui SD90, world's largest Chinese bulldozer (Spanish).",
+    "title_psychology": "Superlative + brand + question.",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Description leads with specs (106 t, Cummins 30.5 L, 708 kW).",
+    "repeatability": "352K.",
+    "relevance_to_gritty_industry": "Spanish-channel relevant; Shantui showdown comparable (OPP-029).",
+    "cluster": "superlative_machines_es"
    }
   },
   {
@@ -3634,15 +3634,15 @@
    "thumbnail_file": "data/raw/thumbnails/GhIJs4zbH0o.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
+    "_source": "analyst judgement 2026-11-29",
     "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "topic_psychology": "OpenAI Stargate with Sam Altman.",
+    "title_psychology": "Access + celebrity.",
+    "thumbnail_psychology": "Two hosts + site aerial, \"OpenAI Megafactory\".",
+    "structure_notes": "Chapters: intro → tour → race → vision → Son → Crusoe.",
+    "repeatability": "16.8× median (Bloomberg).",
+    "relevance_to_gritty_industry": "Low.",
+    "cluster": "inside_factory"
    }
   },
   {
@@ -3678,15 +3678,15 @@
    "thumbnail_file": "data/raw/thumbnails/o3wYuJMA_Vk.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "Australian farmer imports tractors from China.",
+    "title_psychology": "First-person import.",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Chapters: pick-up → unboxing → extraction → checking → cost → drive.",
+    "repeatability": "353K; AU audience (GI's #3 country).",
+    "relevance_to_gritty_industry": "Demand evidence for Chinese tractors in AU.",
+    "cluster": "purchase_reveal"
    }
   },
   {
@@ -3760,15 +3760,15 @@
    "thumbnail_file": "data/raw/thumbnails/TLxwHv88J8U.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "400 apartment buildings on an island, nobody lives there — mystery.",
+    "title_psychology": "Number + paradox (\"nobody lives here\").",
+    "thumbnail_psychology": "(not in sheets)",
+    "structure_notes": "Chapters: island → ghost city walk → residential zone → $160B → $50/month room → island life: walking tour.",
+    "repeatability": "2.4M; channel unknown.",
+    "relevance_to_gritty_industry": "Low (not machines).",
+    "cluster": "ghost_city_walk"
    }
   },
   {
@@ -3794,15 +3794,15 @@
    "thumbnail_file": "data/raw/thumbnails/PeWaJM1vADM.jpg",
    "transcript_available": false,
    "analysis": {
-    "_source": "not_yet_analysed",
-    "inspection_level": "description_and_thumbnail",
-    "topic_psychology": null,
-    "title_psychology": null,
-    "thumbnail_psychology": null,
-    "structure_notes": "narration not inspected (no transcript)",
-    "repeatability": null,
-    "relevance_to_gritty_industry": null,
-    "cluster": null
+    "_source": "analyst judgement 2026-11-29",
+    "inspection_level": "title_and_thumbnail_only",
+    "topic_psychology": "Huajiang Grand Canyon bridge.",
+    "title_psychology": "\"Inside China's Impossible [X] – How Engineers Built…\" variant.",
+    "thumbnail_psychology": "Bridge render.",
+    "structure_notes": "Not inspected beyond description.",
+    "repeatability": "8.9× median.",
+    "relevance_to_gritty_industry": "Low.",
+    "cluster": "how_built_impossible"
    }
   }
  ]

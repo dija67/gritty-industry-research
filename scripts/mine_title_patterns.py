@@ -52,12 +52,13 @@ def run(videos,label,recent_only=False):
                   'examples':[ (r['title'],r['views'],r.get('channel')) for r in sorted([r for r in rows if r['views'] and n in r['tags']],key=lambda r:-r['views'])[:5]]}
         print(f"{n:30}{len(vs):>5}{statistics.median(vs):>10,.0f}{q:>10,.0f}{stats[n]['ge_100k']:>8}{stats[n]['ge_1m']:>6}  {mech}")
     return stats
-agg=json.load(open(os.path.join(ROOT,'data','raw','search_aggregate.json')))
-vids=[{'title':v['title'],'views':v.get('view_count_approx'),'age_days':v.get('age_days'),'duration_s':v.get('duration_s'),'channel':v.get('channel_name'),'tags':tag(v['title'])} for v in agg['videos'].values()]
-out={'search_recent_1y':run(vids,'search sweep, uploaded <=365d (approx views)',True),'search_all':run(vids,'search sweep, all ages (approx views)')}
-p=os.path.join(ROOT,'data','video_database.json')
-if os.path.exists(p):
-    db=json.load(open(p))
-    dv=[{'title':v['title'],'views':v['performance']['views'],'age_days':v['performance']['age_days'],'duration_s':v['performance']['duration_s'],'channel':v['channel_name'],'tags':tag(v['title'])} for v in db['videos']]
-    out['video_db_recent_1y']=run(dv,'video database, uploaded <=365d (exact views)',True)
-json.dump({'patterns':[{'name':n,'regex':rx,'mechanism':m} for n,rx,m in PATTERNS],'stats':out},open(os.path.join(ROOT,'data','raw','title_pattern_stats.json'),'w'),indent=1,ensure_ascii=False)
+if __name__=='__main__':
+    agg=json.load(open(os.path.join(ROOT,'data','raw','search_aggregate.json')))
+    vids=[{'title':v['title'],'views':v.get('view_count_approx'),'age_days':v.get('age_days'),'duration_s':v.get('duration_s'),'channel':v.get('channel_name'),'tags':tag(v['title'])} for v in agg['videos'].values()]
+    out={'search_recent_1y':run(vids,'search sweep, uploaded <=365d (approx views)',True),'search_all':run(vids,'search sweep, all ages (approx views)')}
+    p=os.path.join(ROOT,'data','video_database.json')
+    if os.path.exists(p):
+        db=json.load(open(p))
+        dv=[{'title':v['title'],'views':v['performance']['views'],'age_days':v['performance']['age_days'],'duration_s':v['performance']['duration_s'],'channel':v['channel_name'],'tags':tag(v['title'])} for v in db['videos']]
+        out['video_db_recent_1y']=run(dv,'video database, uploaded <=365d (exact views)',True)
+    json.dump({'patterns':[{'name':n,'regex':rx,'mechanism':m} for n,rx,m in PATTERNS],'stats':out},open(os.path.join(ROOT,'data','raw','title_pattern_stats.json'),'w'),indent=1,ensure_ascii=False)
