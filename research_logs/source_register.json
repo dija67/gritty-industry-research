@@ -1,0 +1,33 @@
+{
+  "_schema": "research_logs/source_register.json v1 — every external source consulted; entries are appended, never rewritten",
+  "sources": [
+    {
+      "source_id": "SRC-0001",
+      "type": "owner_supplied_analytics",
+      "title": "YouTube Studio Content export, Gritty Industry, 2026-07-20 to 2026-11-27",
+      "location": "input/analytics/Content_2026-07-20_2026-11-27/",
+      "sha256_file": "input/analytics/CHECKSUMS.sha256",
+      "received": "2026-11-29",
+      "evidence_quality": "measured (first-party analytics)",
+      "notes": "Content tab only; Chart data covers top 5 videos; several per-video columns empty"
+    },
+    {
+      "source_id": "SRC-0002",
+      "type": "public_youtube_channel_listing",
+      "title": "Gritty Industry public videos tab",
+      "url": "https://www.youtube.com/@bizupscaling/videos",
+      "collected": "2026-11-29",
+      "location": "data/raw/own_channel_public_listing_2026-11-29.json",
+      "evidence_quality": "measured (public, rounded view counts above 10K)"
+    },
+    {
+      "source_id": "SRC-0003",
+      "type": "public_youtube_video_metadata",
+      "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
+      "url": "https://www.youtube.com/watch?v=2jTOpL00puc",
+      "collected": "2026-11-29",
+      "location": "data/raw/sample_video_metadata_2jTOpL00puc_2026-11-29.json",
+      "evidence_quality": "measured (exact public counts)"
+    }
+  ]
+}
