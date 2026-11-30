@@ -3,7 +3,7 @@
 *Worker revision of v1, 2026-11-30. All [NEEDS SOURCE] slots are filled or cut. Sources for every line are in `SCRIPT_V2_SOURCES.md`. The tokens remain until the dealer quotes are in: {SANY_NEW}, {CAT_NEW}, {GAP}, {SANY_USED_3YR}, {CAT_USED_3YR}, {GAP_MONTHS} (= GAP ÷ 6,750, rounded). Lines changed from v1 are marked ▲ in the sources file.*
 
 
-## Chapter 1 — Two machines, one job (0:00–0:35)
+## Chapter 1 — Two machines, one job (0:00)
 
 The SANY S-Y two-fifteen-C lists at about {SANY_NEW}. The Cat three-twenty, its direct rival, lists at about {CAT_NEW}.
 
@@ -16,7 +16,7 @@ By the end of this video you will know where the other {GAP} goes, and whether i
 So who actually buys a twenty-ton excavator, and what do they expect for that money?
 
 
-## Chapter 2 — Who buys a 20-ton excavator (0:35–3:00)
+## Chapter 2 — Who buys a 20-ton excavator (~0:32)
 
 If you have stood on a highway job, a housing site or a pipeline right-of-way in America, you have stood next to a twenty-ton excavator.
 
@@ -59,7 +59,7 @@ If side-by-side numbers like these are why you watch, subscribing is how you get
 So what does {SANY_NEW} actually buy you, row by row, next to the machine everyone already knows?
 
 
-## Chapter 3 — The numbers (3:00–9:00)
+## Chapter 3 — The numbers (~2:50)
 
 Here is the card. SANY on the left, Cat on the right. One row at a time.
 
@@ -160,7 +160,7 @@ So that is the sheet. On the work itself, the two machines are within a few perc
 So if the sheet says they are this close, why is one of them about {GAP} cheaper?
 
 
-## Chapter 4 — The catch (9:00–12:30)
+## Chapter 4 — The catch (~9:15)
 
 Here is the part the brochure leaves out.
 
@@ -198,7 +198,7 @@ SANY, for sixty months on select models, or a cash rebate instead. Ask which mod
 
 Run both quotes as a monthly payment, not just as a price.
 
-Then technology, and this is a clear one. The Cat three-twenty comes with Cat Grade with 2D as standard, from the factory. 3D is a factory option.
+Then technology, and this is a clear one. The Cat three-twenty comes with Cat Grade with two-D as standard, from the factory. Three-D is a factory option.
 
 SANY lists no factory grade control on this machine. You can add a system through a SANY dealer afterwards, at extra cost.
 
@@ -221,7 +221,7 @@ One rental yard lists a twenty-ton excavator, a Cat three-twenty or similar, at 
 Which leaves the bigger question. If the machine is this close, and the gap is mostly dealers and resale, how did a company from Changsha build a machine this close in the first place?
 
 
-## Chapter 5 — How SANY got here (12:30–16:00)
+## Chapter 5 — How SANY got here (~14:05)
 
 The short version runs through one purchase, one year and two balance sheets.
 
@@ -272,7 +272,7 @@ But the gap on screen today is not promised to be the gap next year.
 So with all of it on the table, the sheet, the warranty, the dealers and the resale, which one do you buy?
 
 
-## Chapter 6 — Verdict (16:00–17:30)
+## Chapter 6 — Verdict (~17:10, ends ~18:50)
 
 It depends on which of three buyers you are.
 
