@@ -18,7 +18,10 @@ def dur_med(vs):
     ds=[v['duration_s'] for v in vs if v.get('duration_s')]
     return statistics.median(ds) if ds else None
 out=[]
+exp=os.path.join(ROOT,'data','raw','excluded_channels.json')
+excluded={e['channel_name'] for e in json.load(open(exp))['channels']} if os.path.exists(exp) else set()
 for cid,c in idx.items():
+    if c.get('channel_name') in excluded or c.get('name') in excluded: continue
     L=listings.get(cid); 
     if not L: continue
     vids=[v for v in L['videos'] if v.get('view_count') is not None]

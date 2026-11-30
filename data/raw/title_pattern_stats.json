@@ -1964,10 +1964,10 @@
     ]
    },
    "inside_factory": {
-    "n": 54,
-    "median_views": 138916.0,
-    "p75_views": 521881.0,
-    "ge_100k": 33,
+    "n": 52,
+    "median_views": 144856.5,
+    "p75_views": 531255.0,
+    "ge_100k": 32,
     "ge_1m": 6,
     "mechanism": "access to hidden place",
     "regex": "\\binside\\b.*\\b(factory|factories|plant|megafactory|mega factory|facility)\\b",
@@ -2036,24 +2036,14 @@
     ]
    },
    "named_us_brand": {
-    "n": 103,
+    "n": 93,
     "median_views": 61439,
-    "p75_views": 158794.0,
-    "ge_100k": 32,
-    "ge_1m": 5,
+    "p75_views": 158018.0,
+    "ge_100k": 28,
+    "ge_1m": 3,
     "mechanism": "incumbent brand recognition",
     "regex": "\\b(caterpillar|\\bcat\\b|john deere|deere|cummins|peterbilt|kenworth|mack|freightliner|bobcat|ford|tesla|boeing|gm\\b|chevy|harley)\\b",
     "examples": [
-     [
-      "Caterpillar Song - Kids Songs and Nursery Rhymes - Songs for Toddlers - Ms Rachel Songs on YouTube",
-      28700800,
-      "Ms Rachel - Toddler Learning Videos"
-     ],
-     [
-      "Finally...Our Tractor Is Modified 😍 | हमारे John Deere का New Look",
-      7606173,
-      "MR. INDIAN HACKER"
-     ],
      [
       "Epic 1,500KM Caterpillar 777C Heavy Haul | Three Days by Land & Sea - Sotiriadis/Labrianidis 4K",
       1966949,
@@ -2068,14 +2058,24 @@
       "Our FIRST Look Inside the NEW 2026 6.7L Cummins… What Did They Change?!",
       1112909,
       "Dave's Auto Center"
+     ],
+     [
+      "How Caterpillar D11 Bulldozers Are Rebuilt | Start to Finish",
+      999931,
+      "Earthmovers Media"
+     ],
+     [
+      "Inside Caterpillar’s Mega Factories: Manufacturing a Monster",
+      912142,
+      "Pure Engine"
      ]
     ]
    },
    "china_shocks_america": {
-    "n": 27,
-    "median_views": 191447,
-    "p75_views": 572131.0,
-    "ge_100k": 18,
+    "n": 25,
+    "median_views": 185885,
+    "p75_views": 551284.5,
+    "ge_100k": 16,
     "ge_1m": 4,
     "mechanism": "emotional nationalism trigger",
     "regex": "\\b(shock|shocks|shocked|stunned|terrify|terrified|scared|panic|cooked|doesn't know what's coming|america is)\\b",
@@ -2144,9 +2144,9 @@
     ]
    },
    "worlds_biggest": {
-    "n": 46,
-    "median_views": 136543.5,
-    "p75_views": 748210.5,
+    "n": 44,
+    "median_views": 151848.0,
+    "p75_views": 760003.5,
     "ge_100k": 28,
     "ge_1m": 7,
     "mechanism": "superlative scale",
@@ -2180,10 +2180,10 @@
     ]
    },
    "number_scale": {
-    "n": 61,
+    "n": 59,
     "median_views": 143260,
-    "p75_views": 609282.0,
-    "ge_100k": 33,
+    "p75_views": 618921.0,
+    "ge_100k": 32,
     "ge_1m": 11,
     "mechanism": "concrete number",
     "regex": "\\b\\d[\\d,\\.]*\\s*(ton|tons|tonne|hp|horsepower|billion|million|meters|metres|km|miles|feet|ft)\\b",
@@ -2216,10 +2216,10 @@
     ]
    },
    "dollar_price": {
-    "n": 58,
-    "median_views": 81354.0,
-    "p75_views": 328970.0,
-    "ge_100k": 28,
+    "n": 57,
+    "median_views": 78541,
+    "p75_views": 321560.0,
+    "ge_100k": 27,
     "ge_1m": 4,
     "mechanism": "price anchor",
     "regex": "\\$\\s?\\d[\\d,\\.]*\\s*(k|m|billion|million)?\\b",
@@ -2288,9 +2288,9 @@
     ]
    },
    "listicle_top_n": {
-    "n": 61,
-    "median_views": 99265,
-    "p75_views": 338315.0,
+    "n": 60,
+    "median_views": 100656.0,
+    "p75_views": 366404.5,
     "ge_100k": 30,
     "ge_1m": 7,
     "mechanism": "countdown format",
@@ -2324,10 +2324,10 @@
     ]
    },
    "satisfying_process": {
-    "n": 83,
-    "median_views": 178495,
-    "p75_views": 790069.0,
-    "ge_100k": 57,
+    "n": 78,
+    "median_views": 174247.5,
+    "p75_views": 828602.5,
+    "ge_100k": 53,
     "ge_1m": 16,
     "mechanism": "ambient process watching",
     "regex": "\\b(satisfying|amazing process|manufacturing process|mass production|production process|how it's made|how its made)\\b",
@@ -2360,19 +2360,14 @@
     ]
    },
    "fails_idiots": {
-    "n": 31,
-    "median_views": 793099,
-    "p75_views": 1373092.0,
-    "ge_100k": 22,
-    "ge_1m": 12,
+    "n": 25,
+    "median_views": 376958,
+    "p75_views": 1303106.5,
+    "ge_100k": 16,
+    "ge_1m": 8,
     "mechanism": "disaster/schadenfreude",
     "regex": "\\b(fails?|idiots?|dangerous|crash|crashes)\\b",
     "examples": [
-     [
-      "We Found PAW PATROL and BLAZE Monster Trucks Abandoned After SHOCKING Crash!",
-      3210693,
-      "SLAV's ADVENTURES"
-     ],
      [
       "Idiots with Fast Trucks: Heavy Equipment Fails | Extreme Oversized Truck Transport #25",
       2057713,
@@ -2384,23 +2379,28 @@
       "Industrial Nexus"
      ],
      [
-      "We Found BLAZE Truck Abandoned After SHOCKING Crash! Monster Machines in DANGER!",
-      1802859,
-      "SLAV's ADVENTURES"
-     ],
-     [
       "Icy Road Madness Caught On Camera - Winter Crash #1",
       1769683,
+      "Industrial Nexus"
+     ],
+     [
+      "How China Built a $50M Glass Bridge 1,500ft Above the Ground – The Dangerous Wonder (Full Process)",
+      1474441,
+      "Military Factory"
+     ],
+     [
+      "Idiots with Fast Trucks: Heavy Equipment Fails | Extreme Oversized Truck Transport #6",
+      1374848,
       "Industrial Nexus"
      ]
     ]
    },
    "secret_truth_real_reason": {
-    "n": 13,
+    "n": 11,
     "median_views": 128044,
-    "p75_views": 429496.5,
-    "ge_100k": 7,
-    "ge_1m": 2,
+    "p75_views": 365318.0,
+    "ge_100k": 6,
+    "ge_1m": 1,
     "mechanism": "revelation promise",
     "regex": "\\b(secret|truth|real reason|dark side|what they don't|nobody talks|hidden)\\b",
     "examples": [
@@ -2408,11 +2408,6 @@
       "The Dark Side of China’s Perfect Cars",
       21246438,
       "Mrwhosetheboss"
-     ],
-     [
-      "How Petrol Is Made: The Hidden Journey from Crude Oil to Your Car",
-      1094563,
-      "History Expoxed"
      ],
      [
       "I went to 7 Chinese factories in 7 days to see the truth",
@@ -2428,6 +2423,11 @@
       "18 Secret Machines from China Almost Nobody Is Using to Make Money (Huge Opportunity)",
       292962,
       "Garage Profits"
+     ],
+     [
+      "The Real Reason China Can Sell a $4,000 Excavator",
+      229743,
+      "JEFFSCAVATOR"
      ]
     ]
    },
@@ -2468,10 +2468,10 @@
     ]
    },
    "question_title": {
-    "n": 40,
-    "median_views": 56090.5,
-    "p75_views": 202786.75,
-    "ge_100k": 14,
+    "n": 32,
+    "median_views": 45009.5,
+    "p75_views": 201677.25,
+    "ge_100k": 11,
     "ge_1m": 0,
     "mechanism": "open question",
     "regex": "\\?\\s*$",
@@ -2487,27 +2487,27 @@
       "Money & Macro"
      ],
      [
-      "2 Years, 2 Chinese Mini Excavators: Was it a Huge Mistake?",
-      355603,
-      "Mike festiva"
-     ],
-     [
-      "El Bulldozer Chino Más Grande Del Mundo. ¿De Qué Es Capaz Este Monstruo?",
-      351649,
-      "Mastodonte"
-     ],
-     [
       "China Built A Fake London… What’s Inside?",
       320263,
       "Nahana"
+     ],
+     [
+      "I just Saw the FIRST Solid State Battery - It Finally Happened?",
+      303740,
+      "Two Bit da Vinci"
+     ],
+     [
+      "Is Snowy 2.0 the Worst Megaproject in Australia's History?",
+      288672,
+      "Megaprojects"
      ]
     ]
    },
    "could_replace_end_of": {
-    "n": 15,
-    "median_views": 178495,
-    "p75_views": 520083.0,
-    "ge_100k": 8,
+    "n": 14,
+    "median_views": 135773.0,
+    "p75_views": 533273.75,
+    "ge_100k": 7,
     "ge_1m": 1,
     "mechanism": "obsolescence threat",
     "regex": "\\b(could replace|will replace|replacing|end of|is done|is over|obsolete|useless)\\b",
@@ -2540,19 +2540,14 @@
     ]
    },
    "year_later_review": {
-    "n": 18,
-    "median_views": 41426.0,
-    "p75_views": 68628.5,
-    "ge_100k": 2,
+    "n": 14,
+    "median_views": 34395.0,
+    "p75_views": 62522.75,
+    "ge_100k": 1,
     "ge_1m": 0,
     "mechanism": "verdict after use",
     "regex": "\\b(\\d+ (years?|months?|hours?) later|long[- ]term|review|worth (it|buying|the gamble))\\b",
     "examples": [
-     [
-      "Better Than Name Brand? Rhinoceros RH18 Mini Excavator Test & Review",
-      355311,
-      "Mike festiva"
-     ],
      [
       "Finally! A Robot Lawn Mower Worth buying",
       310685,
@@ -2569,9 +2564,14 @@
       "Machinery Nation"
      ],
      [
-      "Long Term Review, Are Chinese Excavators Worth the Gamble?",
-      67534,
-      "Mike festiva"
+      "I Drove The MOST Powerful Bakkie in South Africa | BYD Shark 6 Review",
+      59393,
+      "Car TorqueX 🇿🇦 "
+     ],
+     [
+      "China-Radlader Hoflader HZM810 | Nach 3 Jahren | Erfahrungsbericht | Review | Update| Selbst&Ständig",
+      47305,
+      "Selbst&Ständig"
      ]
     ]
    },

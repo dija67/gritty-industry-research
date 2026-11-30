@@ -7,7 +7,7 @@ Selection rules (transparent):
   per competitor channel: top TOP_N by views + RECENT_N most recent (listing order) ; plus any search-surfaced video <=365d old with >=MIN_SEARCH_VIEWS views
   relevance: title must match NICHE regex OR channel kind in CORE_KINDS; off-niche (food, cosmetics, etc.) excluded by OFFNICHE regex
 """
-import json, os, sys, re, glob, csv, datetime, time
+import collections, json, os, sys, re, glob, csv, datetime, time
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT,'scripts'))
 TOP_N, RECENT_N, MIN_SEARCH_VIEWS = 7, 4, 30000
@@ -58,12 +58,15 @@ def collect():
 def assemble():
     sel={s['video_id']:s for s in json.load(open(os.path.join(ROOT,'data','raw','video_selection.json')))}
     idx=json.load(open(os.path.join(ROOT,'data','raw','channel_listings_index.json')))
-    today=datetime.date(2026,11,29); rows=[]
+    exp=os.path.join(ROOT,'data','raw','excluded_channels.json')
+    excluded={c['channel_name']:c['reason'] for c in json.load(open(exp))['channels']} if os.path.exists(exp) else {}
+    today=datetime.date(2026,11,29); rows=[]; dropped=collections.Counter()
     for vid,s in sel.items():
         p=os.path.join(ROOT,'data','raw','cache','video',f"{vid}_*.json"); fs=glob.glob(p)
         if not fs: continue
         m=json.load(open(fs[0]))
         ud=m.get('upload_date'); age=(today-datetime.date(int(ud[:4]),int(ud[4:6]),int(ud[6:]))).days if ud else None
+        if m['channel_name'] in excluded: dropped[excluded[m['channel_name']]]+=1; continue
         ch=idx.get(m.get('channel_id'),{})
         rows.append({'video_id':vid,'url':m['url'],'title':m['title'],'channel_name':m['channel_name'],'channel_id':m['channel_id'],'channel_url':m.get('channel_url'),
           'channel_kind':ch.get('kind','search_only'),
@@ -81,5 +84,5 @@ def assemble():
         w=csv.writer(f); w.writerow(['video_id','url','title','channel','kind','views','likes','comments','upload_date','age_days','duration_s','subs','channel_median','views_per_day','like_rate_1k'])
         for r in rows:
             p=r['performance']; w.writerow([r['video_id'],r['url'],r['title'],r['channel_name'],r['channel_kind'],p['views'],p['likes'],p['comments'],p['upload_date'],p['age_days'],p['duration_s'],p['channel_subscribers_at_collection'],p['channel_median_views_listing'],p['views_per_day'],p['like_rate_per_1k']])
-    print('assembled',len(rows),'videos')
+    print('assembled',len(rows),'videos; excluded',sum(dropped.values()),dict(dropped))
 if __name__=='__main__': {'select':select,'collect':collect,'assemble':assemble}[sys.argv[1]]()

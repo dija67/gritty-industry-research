@@ -1,0 +1,139 @@
+{
+ "_schema": "excluded_channels v1",
+ "decided_by": "owner, 2026-11-30 (\"if they are not in line with what you are doing, remove them\")",
+ "rule": "Videos from these channels are dropped at assemble time from data/video_database.json and everything built from it. Raw cache files are kept. A channel is excluded when its content is children's/toy content, is not narrated in English, is a licensed broadcast catalogue, or is general-interest/personal-vlog content outside the faceless industrial-documentary niche.",
+ "channels": [
+  {
+   "channel_name": "ENDEVR",
+   "reason": "broadcast_catalogue_licensed_films"
+  },
+  {
+   "channel_name": "Free Documentary - Engineering",
+   "reason": "broadcast_catalogue_licensed_films"
+  },
+  {
+   "channel_name": "Java Discover | Free Global Documentaries & Clips",
+   "reason": "broadcast_catalogue_licensed_films"
+  },
+  {
+   "channel_name": "National Geographic",
+   "reason": "broadcast_catalogue_licensed_films"
+  },
+  {
+   "channel_name": "WELT Documentary",
+   "reason": "broadcast_catalogue_licensed_films"
+  },
+  {
+   "channel_name": "Ann Find All",
+   "reason": "children_toy_content"
+  },
+  {
+   "channel_name": "Blaze and the Monster Machines",
+   "reason": "children_toy_content"
+  },
+  {
+   "channel_name": "John Deere Kids",
+   "reason": "children_toy_content"
+  },
+  {
+   "channel_name": "MYLTIMYLT",
+   "reason": "children_toy_content"
+  },
+  {
+   "channel_name": "Ms Rachel - Toddler Learning Videos",
+   "reason": "children_toy_content"
+  },
+  {
+   "channel_name": "Musical Chip",
+   "reason": "children_toy_content"
+  },
+  {
+   "channel_name": "Nick Jr. en Español",
+   "reason": "children_toy_content"
+  },
+  {
+   "channel_name": "SLAV's ADVENTURES",
+   "reason": "children_toy_content"
+  },
+  {
+   "channel_name": "Tom Tom Tom",
+   "reason": "children_toy_content"
+  },
+  {
+   "channel_name": "Andresito",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "Camiones En La Vía",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "Dentro del Mecanismo",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "FD Engineering Español",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "Joe HaTTab",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "MR. INDIAN HACKER",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "Mastodonte",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "Prodigios de Ingeniería",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "TecnoAtlas",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "ВБК-АГРО",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "Тот самый Горин | Русский инженер",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "寰宇新聞 頻道",
+   "reason": "non_english_narration"
+  },
+  {
+   "channel_name": "Cyrus Janssen",
+   "reason": "off_niche_general_interest_or_personal_vlog"
+  },
+  {
+   "channel_name": "History Expoxed",
+   "reason": "off_niche_general_interest_or_personal_vlog"
+  },
+  {
+   "channel_name": "Killercrock88",
+   "reason": "off_niche_general_interest_or_personal_vlog"
+  },
+  {
+   "channel_name": "Lifeder",
+   "reason": "off_niche_general_interest_or_personal_vlog"
+  },
+  {
+   "channel_name": "Mike festiva",
+   "reason": "off_niche_general_interest_or_personal_vlog"
+  },
+  {
+   "channel_name": "Science Channel",
+   "reason": "off_niche_general_interest_or_personal_vlog"
+  },
+  {
+   "channel_name": "Top Fives",
+   "reason": "off_niche_general_interest_or_personal_vlog"
+  }
+ ]
+}

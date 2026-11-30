@@ -1,6 +1,6 @@
 {
  "_schema": "content_opportunities v1",
- "generated_at": "2026-11-30T06:27:32Z",
+ "generated_at": "2026-11-30T07:19:49Z",
  "count": 32,
  "scoring_rubric": {
   "audience_demand_20": "comparable videos with public view counts, weighted to recent (<=1y) and to channels of similar size",
@@ -504,9 +504,9 @@
       "video_id": "Z_yJ6gCdSPQ",
       "title": "Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator",
       "channel": "Mike festiva",
-      "views": 1447024,
-      "upload_date": "2025-01-10",
-      "evidence_quality": "measured_exact",
+      "views": 1447015,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
       "url": "https://www.youtube.com/watch?v=Z_yJ6gCdSPQ"
      }
     ],
@@ -2071,9 +2071,9 @@
       "video_id": "fxm9NCe4anc",
       "title": "Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering",
       "channel": "Free Documentary - Engineering",
-      "views": 3040619,
-      "upload_date": "2024-12-22",
-      "evidence_quality": "measured_exact",
+      "views": 3040559,
+      "upload_date": "1y ago",
+      "evidence_quality": "approximate_public",
       "url": "https://www.youtube.com/watch?v=fxm9NCe4anc"
      },
      {

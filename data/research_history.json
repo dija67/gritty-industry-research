@@ -46,10 +46,10 @@
    "session_id": "2026-11-30-second-pass",
    "date": "2026-11-30",
    "stages_completed": [
-    "Second-pass metadata collection: all 1,450 selected videos measured exactly (0 errors); outliers, title/thumbnail patterns, reverse-engineering skeleton (120), opportunities and reports rebuilt; validation passed"
+    "Second-pass metadata collection: all 1,450 selected videos measured exactly (0 errors); outliers, title/thumbnail patterns, reverse-engineering skeleton (120), opportunities and reports rebuilt; validation passed",
+    "Owner-approved exclusion of 33 out-of-niche channels (182 videos: children's/toy, non-English, broadcast catalogues, general-interest/personal vlogs) via data/raw/excluded_channels.json; Spanish-language finds parked in data/raw/spanish_channel_leads.json for the Spanish channel; competitor DB 78 -> 67, video DB 1,450 -> 1,268, flagged outliers 827 -> 710; opportunity scores and comparables unchanged"
    ],
    "stages_pending": [
-    "noise exclusion from video DB pending owner approval (kids-cartoon channel, general documentary channels, non-English videos surfaced by search)",
     "transcript-based structure analysis when owner supplies transcripts",
     "re-score backlog with real CTR/impressions after video 1 upload test",
     "day-45 and day-90 refresh"
@@ -69,20 +69,21 @@
     "watch_page_browser_playback",
     "youtube_data_api"
    ],
-   "notes": "Opportunity totals unchanged (6/18/8 tiers, OPP-001 still 88): component scores are analyst-assigned from evidence and the new comparables confirmed rather than contradicted them; every comparable is now measured_exact instead of approximate. Outlier DB grew 500 -> 1,450 (827 flagged; <100K tier 31 -> 582 because the second pass covered the long tail). New strong signals: Heavymatic 'Cummins vs. Detroit Diesel' 313K (x4.4 median, supports OPP-004 and showdown cluster); Military Factory Japan undersea tunnel 5.1M (x214 median); EbikeSchool 'container of Chinese electric construction equipment' 3.27M and Our Life In Trees 'cheapest mini excavator' 757K (support OPP-003/030, but both are on-camera creators). Contamination: 9 'Blaze and the Monster Machines' cartoon videos, WELT/Free Documentary catalogue videos and ~3 Spanish/Chinese-language videos entered via search and inflate the 1M+ tier; they are not valid comparables.",
+   "notes": "Opportunity totals unchanged (6/18/8 tiers, OPP-001 still 88): component scores are analyst-assigned from evidence and the new comparables confirmed rather than contradicted them; every comparable that sits in the video DB is now measured_exact (own videos stay measured_studio; 6 comparables outside the DB stay approximate_public). Outlier DB grew 500 -> 1,450 (827 flagged; <100K tier 31 -> 582 because the second pass covered the long tail). New strong signals: Heavymatic 'Cummins vs. Detroit Diesel' 313K (x4.4 median, supports OPP-004 and showdown cluster); Military Factory Japan undersea tunnel 5.1M (x214 median); EbikeSchool 'container of Chinese electric construction equipment' 3.27M and Our Life In Trees 'cheapest mini excavator' 757K (support OPP-003/030, but both are on-camera creators). Contamination: 9 'Blaze and the Monster Machines' cartoon videos, WELT/Free Documentary catalogue videos and ~3 Spanish/Chinese-language videos entered via search and inflate the 1M+ tier; they are not valid comparables.",
    "collections": {
     "search_pages": 218,
     "search_videos": 2098,
     "search_channels": 1279,
     "channel_listings": 79,
-    "competitor_db_channels": 78,
-    "video_db_exact": 1450,
+    "competitor_db_channels": 67,
+    "video_db_exact": 1268,
     "video_selection_total": 1450,
     "reverse_engineered": 120,
-    "reverse_engineered_in_depth": 58,
-    "opportunities": 32
+    "reverse_engineered_in_depth": 55,
+    "opportunities": 32,
+    "videos_excluded": 182
    }
   }
  ],
- "generated_at": "2026-11-30T06:31:15Z"
+ "generated_at": "2026-11-30T07:20:21Z"
 }

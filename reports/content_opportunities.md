@@ -1,6 +1,6 @@
 # Content Opportunities — Gritty Industry
 
-**Generated:** 2026-11-30T06:27:32Z from `data/content_opportunities.json` (32 opportunities). Scores follow the 100-point rubric in that file; they are analyst judgement constrained by evidence, not view predictions. Tiers: {'highest_priority': 6, 'strong': 18, 'experimental': 8}.
+**Generated:** 2026-11-30T07:19:49Z from `data/content_opportunities.json` (32 opportunities). Scores follow the 100-point rubric in that file; they are analyst judgement constrained by evidence, not view predictions. Tiers: {'highest_priority': 6, 'strong': 18, 'experimental': 8}.
 
 ## Ranked backlog
 
@@ -27,7 +27,7 @@
 | 19 | OPP-021 | 68 | strong | 4 Brand history + China epilogue | Komatsu Spent 50 Years Catching Caterpillar. Then China Arrived. | Earthmovers Media — 461,082 | low |
 | 20 | OPP-029 | 68 | strong | 1 Showdowns | Shantui vs Caterpillar D8T: the World's Best-Selling Bulldozer Isn't a CAT | Massive Machina — 568,236 | low |
 | 21 | OPP-023 | 67 | strong | 6 Dealer lots and auctions | New $1 Million Combines Are Rotting on Dealer Lots. A Chinese One Costs $300,000. | Jack Callahan — 318,179 | medium |
-| 22 | OPP-026 | 67 | strong | 1 Showdowns | China's 4,000-Ton Crane vs Germany's Liebherr LR 13000 — Who Can Lift More? | Free Documentary - Eng — 3,040,619 | low |
+| 22 | OPP-026 | 67 | strong | 1 Showdowns | China's 4,000-Ton Crane vs Germany's Liebherr LR 13000 — Who Can Lift More? | Free Documentary - Eng — 3,040,559 | low |
 | 23 | OPP-014 | 65 | strong | 5 Natural experiments | The World's Biggest Copper Mine Tested Chinese Electric Trucks on a 200 km Haul — Here Is What Happened | BuildWitt — 1,932,850 | medium |
 | 24 | OPP-031 | 65 | strong | 9 The catch | Mechanics Took Apart a Chinese Excavator. Here Is What They Found Inside. | Earthmovers Media — 999,931 | high |
 | 25 | OPP-009 | 64 | experimental | 6 Dealer lots and auctions | Chinese Excavators Are Flooding US Auctions — Here Is What They Actually Sell For | Hank Mercer — 91,768 | medium |
@@ -209,7 +209,7 @@
 - [I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)](https://www.youtube.com/watch?v=cMbFhF3q-LM) — HAXMAN — 3,101,628 views (measured_exact)
 - [You Can Buy a $535 Mini Excavator from China...](https://www.youtube.com/watch?v=gW8foxXtMNo) — HappilyEverHanks — 2,392,604 views (measured_exact)
 - [I Bought A MINI Tractor From China And THIS Arrived](https://www.youtube.com/watch?v=e98yVF7nFUQ) — Laura Farms — 1,687,543 views (measured_exact)
-- [Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator](https://www.youtube.com/watch?v=Z_yJ6gCdSPQ) — Mike festiva — 1,447,024 views (measured_exact)
+- [Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator](https://www.youtube.com/watch?v=Z_yJ6gCdSPQ) — Mike festiva — 1,447,015 views (approximate_public)
 
 **Own-channel evidence:** None; GI has not covered compact imports.
 
@@ -843,7 +843,7 @@
 
 - [🚀Witness ZOOMLION's 4,000-ton giant crane in action!](https://www.youtube.com/watch?v=5F-uXBzIepA) — ZOOMLION Mobile Crane — 1,278,279 views (measured_exact)
 - [Chinese-Manufactured 4,000-Ton Monster Crane: Conquering the Gobi Desert in One Epic Lift!](https://www.youtube.com/watch?v=RWFHGwjzPXw) — Zoomlion Global — 394,301 views (measured_exact)
-- [Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering](https://www.youtube.com/watch?v=fxm9NCe4anc) — Free Documentary - Engineering — 3,040,619 views (measured_exact)
+- [Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering](https://www.youtube.com/watch?v=fxm9NCe4anc) — Free Documentary - Engineering — 3,040,559 views (approximate_public)
 - [China Just Built a 14,000-Ton Crane — Here's What It Can Actually Lift](https://www.youtube.com/watch?v=268nS51TlTk) — Gritty Industry — 1,420 views (measured_studio)
 
 **Own-channel evidence:** 268nS51TlTk 1,420 / 2.58% CTR.

@@ -1,7 +1,7 @@
 {
  "_schema": "competitor_database v1",
- "generated_at": "2026-11-29T20:07:54Z",
- "count": 78,
+ "generated_at": "2026-11-30T07:19:48Z",
+ "count": 67,
  "channels": [
   {
    "channel_id": "UCVBICP0SNaKk8iuWIyNSpWw",
@@ -17,7 +17,7 @@
     "typical_duration_s": 949.5,
     "recent10_median_views": 50000.0,
     "outlier_rate_3x": 0.271,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.36,
     "search_surfaced_videos": 7,
     "collected_at": "2026-11-29T20:01:02Z",
     "description": "🏗️ NextGen Manufacturing ⚙️🌍\n\nWe deconstruct the world's greatest megaprojects — step by step, bolt by bolt. Every project. Every problem. Every solution.\n\n🏢 Buildings\n🌉 Bridges \n🏝️ Islands \n✈️ Airports\n🚄 Railways \n🏭 Factories\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n🎬 CUSTOM ENGINEERING FILMS (NEXTGEN LENS)\n\nNeed a photorealistic step-by-step film for your facility, hardware launch, or project bid? We produce films for i"
@@ -158,7 +158,7 @@
     "typical_duration_s": 1152.5,
     "recent10_median_views": 62000.0,
     "outlier_rate_3x": 0.275,
-    "uploads_per_week_est": 0.06,
+    "uploads_per_week_est": 0.09,
     "search_surfaced_videos": 4,
     "collected_at": "2026-11-29T20:01:29Z",
     "description": "Hi, I’m Ove Frengen, from Norway \n\nEngineering, machines and questionable ideas from Norway.\n\nI build, break, fix and overengineer things , from CNC machines and laser welders to excavators, boats and completely unnecessary projects.\n\nOne Chinese mini excavator somehow turned into millions of views, and eventually into an actual machinery company.\n\nfrengenengineering.com\nfrengenmaskin.no\nhttps://w"
@@ -298,7 +298,7 @@
     "typical_duration_s": 1121,
     "recent10_median_views": 15500.0,
     "outlier_rate_3x": 0.366,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.4,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:04:16Z",
     "description": "Military Factory is a documentary-style YouTube channel exploring how modern military equipment is built inside massive, high-security defense factories around the world. \nFrom main battle tanks and armored vehicles to missiles, drones, radar systems, and heavy military machinery, each video reveals the industrial processes, automated production lines, and large-scale manufacturing systems behind "
@@ -437,7 +437,7 @@
     "typical_duration_s": 1529,
     "recent10_median_views": 6600.0,
     "outlier_rate_3x": 0.143,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.11,
     "search_surfaced_videos": 2,
     "collected_at": "2026-11-29T20:04:12Z",
     "description": "Heavymatic creates educational mini-documentaries exploring the history and impact of heavy machinery companies, from industrial giants to engineering breakthroughs.\n\nFor business or copyright inquiries, contact us at contact@heavymatic.com\n"
@@ -579,7 +579,7 @@
     "typical_duration_s": 1924.0,
     "recent10_median_views": 329.5,
     "outlier_rate_3x": 0.306,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.46,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:02:58Z",
     "description": "Welcome to Hidden World Docs — The Archive of the Unseen. 🌍✨\n\nWe travel to the ends of the Earth to bring you stories that history forgot and the world often overlooks. \nFrom the most remote, isolated tribes 🏹 to the \"impossible\" megaprojects 🏗️ and natural wonders 🏔️ that defy explanation, we deep-dive into the secrets of our planet.\n\nWhat you’ll find here: \n🎬 Cinematic Documentaries: High-qualit"
@@ -718,7 +718,7 @@
     "typical_duration_s": 1056.0,
     "recent10_median_views": 44000,
     "outlier_rate_3x": 0.214,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.15,
     "search_surfaced_videos": 4,
     "collected_at": "2026-11-29T20:02:09Z",
     "description": "If there is dirt or heavy equipment involved, we will be there! Join Mack as he travels across the country documenting mining, construction, equipment, and great stories of contractors/companies who mine natural resources and build the world around us.\n"
@@ -859,7 +859,7 @@
     "typical_duration_s": 1523.5,
     "recent10_median_views": 10950.0,
     "outlier_rate_3x": 0.223,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.68,
     "search_surfaced_videos": 10,
     "collected_at": "2026-11-29T20:00:33Z",
     "description": "Your go-to source for up-to-date news from around the world. Get the latest headlines, breaking stories, and key updates across politics, technology, business, and more—delivered clearly and without the noise."
@@ -1000,7 +1000,7 @@
     "typical_duration_s": 711.0,
     "recent10_median_views": 1400.0,
     "outlier_rate_3x": 0.344,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.14,
     "search_surfaced_videos": 2,
     "collected_at": "2026-11-29T20:04:58Z",
     "description": "Welcome to Massive Machina – your front-row seat to the most mind-blowing machines on Earth! 💥\n\nIf you're obsessed with towering cranes, earth-crushing excavators, mega mining trucks, and dangerous industrial beasts that defy imagination.\n\nWe bring you:\n🔧 Epic machine breakdowns\n🚧 Insane real-world footage\n📊 Crazy facts & behind-the-scenes tech\n🌍 Engineering marvels from around the globe\n\nFrom und"
@@ -1140,7 +1140,7 @@
     "typical_duration_s": 1360.0,
     "recent10_median_views": 1550.0,
     "outlier_rate_3x": 0.242,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.29,
     "search_surfaced_videos": 35,
     "collected_at": "2026-11-29T19:56:35Z",
     "description": "China has rapidly evolved into a global powerhouse of technology, engineering, and innovation. This channel explores the most ambitious Chinese megaprojects ever built—massive bridges, futuristic transport, record-breaking skyscrapers, and world-shaping infrastructure.\nTold by engineers, for engineers, every video delivers a deep technical dive into China’s engineering marvels, the technology behi"
@@ -1282,7 +1282,7 @@
     "typical_duration_s": 498.0,
     "recent10_median_views": 143500.0,
     "outlier_rate_3x": 0.027,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.16,
     "search_surfaced_videos": 4,
     "collected_at": "2026-11-29T20:04:01Z",
     "description": "Key insights and strategies for global business owners and managers, from inside the world's factory and supply chains.\n\nWe live and work in Mainland China, and travel extensively throughout the country to find the highest-quality products at competitive prices, for markets abroad.\n\nDuring many of our videos, we are saying a quiet prayer for the peace of the world, and that our content is helpful "
@@ -1422,7 +1422,7 @@
     "typical_duration_s": 979,
     "recent10_median_views": 4600.0,
     "outlier_rate_3x": 0.228,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.18,
     "search_surfaced_videos": 8,
     "collected_at": "2026-11-29T20:00:55Z",
     "description": "About Jeffscavator\nWelcome to the channel! I’m Jeff, and I’m dedicated to sharing the reality of owning and operating mini excavators. From my H15R mods and Derette 450 projects to yard drainage, patios, and stone retaining walls, I’m here to show you the real work—no fluff.\n\nTransparency & Review Policy\nTrust is everything. Most gear you see is bought with my own money. If a company sends a produ"
@@ -1563,7 +1563,7 @@
     "typical_duration_s": 1650.5,
     "recent10_median_views": 1750.0,
     "outlier_rate_3x": 0.224,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.14,
     "search_surfaced_videos": 3,
     "collected_at": "2026-11-29T20:03:46Z",
     "description": "\n"
@@ -1703,7 +1703,7 @@
     "typical_duration_s": 1522,
     "recent10_median_views": 954,
     "outlier_rate_3x": 0.243,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 3.67,
     "search_surfaced_videos": 3,
     "collected_at": "2026-11-29T20:03:01Z",
     "description": ""
@@ -1843,7 +1843,7 @@
     "typical_duration_s": 1383.0,
     "recent10_median_views": 8300.0,
     "outlier_rate_3x": 0.308,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.57,
     "search_surfaced_videos": 20,
     "collected_at": "2026-11-29T19:56:41Z",
     "description": ""
@@ -1986,7 +1986,7 @@
     "typical_duration_s": 1461.0,
     "recent10_median_views": 436.5,
     "outlier_rate_3x": 0.288,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.04,
     "search_surfaced_videos": 3,
     "collected_at": "2026-11-29T20:01:57Z",
     "description": ""
@@ -2129,7 +2129,7 @@
     "typical_duration_s": 1092,
     "recent10_median_views": 94000.0,
     "outlier_rate_3x": 0.31,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.14,
     "search_surfaced_videos": 16,
     "collected_at": "2026-11-29T19:56:38Z",
     "description": "Miracle Process\n\nExplore diverse factories to quench your curiosity about China's manufacturing processes.\n\n商务合作请联系邮箱📧：jianpingleo@gmail.com ，微信：Jhf20050112\n\n\n"
@@ -2269,7 +2269,7 @@
     "typical_duration_s": 789,
     "recent10_median_views": 8900.0,
     "outlier_rate_3x": 0.361,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.05,
     "search_surfaced_videos": 8,
     "collected_at": "2026-11-29T20:00:29Z",
     "description": "Welcome to Machine Eye! Here you will find the best content about Mega Projects, Construction, Machine, and much more!\n\nSubscribe To My Channel, Enjoy!"
@@ -2410,7 +2410,7 @@
     "typical_duration_s": 609,
     "recent10_median_views": 285000.0,
     "outlier_rate_3x": 0.247,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.04,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:01:23Z",
     "description": "Come learn about electric bicycles, lithium batteries and all sorts of other related projects! I post a lot of different types of videos including how to's and informational videos, as well as more information in article form on my website www.EbikeSchool.com. You can also check out my ebook at www.UltimateEbikeEbook.com or my best-selling ebike and lithium battery building books on Amazon at http"
@@ -2550,7 +2550,7 @@
     "typical_duration_s": 966.0,
     "recent10_median_views": 6600.0,
     "outlier_rate_3x": 0.313,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.3,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:02:52Z",
     "description": "Welcome to Mandarin Tech — the future of innovation.\n\nWe explore China’s most advanced technologies, humanoid robots, future factories, and megaprojects transforming global industry.\n\nFrom automation to artificial intelligence, discover how China’s rise is redefining the future of engineering and manufacturing.\n\nSubscribe now for daily documentaries about cutting-edge technology, robotics and mega"
@@ -2690,7 +2690,7 @@
     "typical_duration_s": 792,
     "recent10_median_views": 381000,
     "outlier_rate_3x": 0.251,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.08,
     "search_surfaced_videos": 9,
     "collected_at": "2026-11-29T20:00:38Z",
     "description": "If you wonder how the modern world works, you're in the right place!\n\nHow does dam construction work? Where does steel come from? And what giant machines and people are involved along the way?\n\nWhat's the point? First, everyone should appreciate this unknown world that keeps their lives moving 24/7. Second, it offers a phenomenal career for those willing to work hard and seeking purpose.\n\nWhat is "
@@ -2831,7 +2831,7 @@
     "typical_duration_s": 1376,
     "recent10_median_views": 310500.0,
     "outlier_rate_3x": 0.09,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.14,
     "search_surfaced_videos": 4,
     "collected_at": "2026-11-29T20:05:09Z",
     "description": "Megaprojects is a program all about humanity's greatest achievements. \n\nWith Simon Whistler."
@@ -2971,7 +2971,7 @@
     "typical_duration_s": 1109.0,
     "recent10_median_views": 44000.0,
     "outlier_rate_3x": 0.223,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.26,
     "search_surfaced_videos": 8,
     "collected_at": "2026-11-29T20:01:27Z",
     "description": "Welcome everyone to the FRAME YouTube channel.\n\nWhen business meets engineering, FRAME is your new source of information.\n\nDesigning, Prototyping, building, or even destroying, our daily life is surrounded by processes of all kinds, each more interesting than the next.\n\nBut have you ever wondered what's behind all of this?\n\nIn our videos, you will find:\n\n-Explanation and infographics of how things"
@@ -3111,7 +3111,7 @@
     "typical_duration_s": 1082,
     "recent10_median_views": 12000.0,
     "outlier_rate_3x": 0.218,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.16,
     "search_surfaced_videos": 8,
     "collected_at": "2026-11-29T20:02:07Z",
     "description": "Exploring the world of affordable machinery, weird equipment, mini skid steers, mini excavators, kei trucks, auctions, land projects, and real-world testing from a regular guy’s perspective.  \n\nI buy it, test it, break it, fix it, and figure out whether it’s actually worth owning. From Chinese mini machines to hidden industry trends, this channel follows the changing world of compact equipment and"
@@ -3252,7 +3252,7 @@
     "typical_duration_s": 1505,
     "recent10_median_views": 20000.0,
     "outlier_rate_3x": 0.295,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.47,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:02:23Z",
     "description": "Prime Insights explores the breakthroughs, technologies, mega projects, and global developments that are reshaping our world. From cutting-edge engineering and space exploration to next-generation vehicles and geopolitical shifts, we uncover the stories behind the headlines and reveal why they matter.\n\nJoin us as we dive into the innovations, ambitions, and strategic moves driving the future. Whet"
@@ -3392,7 +3392,7 @@
     "typical_duration_s": 724,
     "recent10_median_views": 12500.0,
     "outlier_rate_3x": 0.314,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.05,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:03:31Z",
     "description": "Welcome to the ultimate YouTube channel for those who are fascinated by the world of civil engineering, construction, architecture, skyscrapers, and more! We're your go-to source for epic and mind-blowing content that will leave you on the edge of your seat.\n\nOur team of experts brings you the latest news, trends, and insights about the built environment. From engineering feats to architectural ma"
@@ -3532,7 +3532,7 @@
     "typical_duration_s": 1089,
     "recent10_median_views": 9600,
     "outlier_rate_3x": 0.29,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.29,
     "search_surfaced_videos": 10,
     "collected_at": "2026-11-29T19:57:26Z",
     "description": "Welcome to WheelFactor — your trusted source for in-depth insights into the future of the global automotive industry.\n\nWe focus on emerging trends, futuristic vehicles, and groundbreaking technologies, with a special spotlight on Chinese electric vehicles (EVs), luxury sedans, and affordable city cars entering the U.S. and European markets.\n\nOur content includes:\n\t•\tComprehensive car reviews of up"
@@ -3673,7 +3673,7 @@
     "typical_duration_s": 2083.5,
     "recent10_median_views": 935.5,
     "outlier_rate_3x": 0.217,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.22,
     "search_surfaced_videos": 11,
     "collected_at": "2026-11-29T20:00:25Z",
     "description": "Subscribe to the channel to see more great videos: https://bit.ly/3aDXZlr\nSincerely thank!"
@@ -3814,7 +3814,7 @@
     "typical_duration_s": 1430.0,
     "recent10_median_views": 123500.0,
     "outlier_rate_3x": 0.321,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.92,
     "search_surfaced_videos": 3,
     "collected_at": "2026-11-29T20:04:50Z",
     "description": "The China Reporter explores the remarkable transformation of China into one of the world's leading forces in technology, manufacturing, infrastructure, and innovation. From groundbreaking scientific achievements and next-generation transportation to colossal construction projects and cutting-edge industrial advancements, every video uncovers the ideas and engineering driving China's rapid rise."
@@ -3954,7 +3954,7 @@
     "typical_duration_s": 203,
     "recent10_median_views": 2350.0,
     "outlier_rate_3x": 0.299,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.02,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:04:38Z",
     "description": "With over 40 years in the construction equipment sales, rental and service industry Newman Tractor continues to treat every customer like family. With locations in Northern Kentucky and Central Florida, we're able to ship heavy equipment anywhere across the U.S. and the world. Our commitment to our customer’s success in the construction industry is paramount, and because of this commitment, we hav"
@@ -4093,7 +4093,7 @@
     "typical_duration_s": 1254.0,
     "recent10_median_views": 5400.0,
     "outlier_rate_3x": 0.22,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.27,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:02:42Z",
     "description": "Welcome to True Machines , the ultimate destination for tractor enthusiasts, history buffs, and fans of mighty farm machines! \n\nWe explore the rarest, biggest, smallest, and craziest tractors ever built — from forgotten vintage machines and powerful diesel beasts to quirky American classics and dangerous features that vanished into history. Whether you're a collector, farmer, or just love incredib"
@@ -4233,7 +4233,7 @@
     "typical_duration_s": 1002.5,
     "recent10_median_views": 379.5,
     "outlier_rate_3x": 0.222,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.82,
     "search_surfaced_videos": 3,
     "collected_at": "2026-11-29T20:03:38Z",
     "description": "China Next is a documentary-style channel exploring the future of Chinese technology, infrastructure, megaprojects, and industrial innovation. From groundbreaking inventions and next-generation cities to massive transportation networks, advanced manufacturing, artificial intelligence, and revolutionary energy systems, we break down how China is transforming industries and shaping the world of tomo"
@@ -4373,7 +4373,7 @@
     "typical_duration_s": 800.0,
     "recent10_median_views": 3350.0,
     "outlier_rate_3x": 0.188,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.15,
     "search_surfaced_videos": 16,
     "collected_at": "2026-11-29T19:57:21Z",
     "description": "Welcome to Beast Machines World!\n\nStep into the thrilling world of heavy mining equipment and industrial giants. From legendary brands like Caterpillar and Komatsu to massive Belaz trucks, we showcase the most powerful machines, both new and old, in action.\n\nOur videos don’t just celebrate engineering marvels—they also highlight dangerous situations and potential hazards in the mining and industri"
@@ -4515,7 +4515,7 @@
     "typical_duration_s": 1100,
     "recent10_median_views": 4000.0,
     "outlier_rate_3x": 0.16,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 2.14,
     "search_surfaced_videos": 4,
     "collected_at": "2026-11-29T20:04:40Z",
     "description": ""
@@ -4640,144 +4640,6 @@
    }
   },
   {
-   "channel_id": "UC-SuHonAEkrikvs2oj7LLXg",
-   "channel_name": "Lifeder",
-   "channel_url": "https://www.youtube.com/@lifederhello",
-   "kind": "creator",
-   "measured": {
-    "subscribers": 746000,
-    "videos_listed": 63,
-    "median_views": 1100000,
-    "max_views": 30000000,
-    "top10_mean": 13900000,
-    "typical_duration_s": 4881,
-    "recent10_median_views": 1900000.0,
-    "outlier_rate_3x": 0.349,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 3,
-    "collected_at": "2026-11-29T20:01:37Z",
-    "description": "Discover. Explore. Reveal.\n\n\n"
-   },
-   "strongest_videos": [
-    {
-     "video_id": "ovQ3tJsZ1RU",
-     "title": "UNREAL PLANET | Places That Don't Seem Real",
-     "views": 30000000,
-     "duration_s": 9748,
-     "url": "https://www.youtube.com/watch?v=ovQ3tJsZ1RU"
-    },
-    {
-     "video_id": "7wLhJ7q7By4",
-     "title": "CHINESE MEGASTRUCTURES | Wonders of Engineering",
-     "views": 19000000,
-     "duration_s": 8215,
-     "url": "https://www.youtube.com/watch?v=7wLhJ7q7By4"
-    },
-    {
-     "video_id": "BgWjgGbYxyk",
-     "title": "LOST CITIES | Discovered places of lost civilizations",
-     "views": 19000000,
-     "duration_s": 11049,
-     "url": "https://www.youtube.com/watch?v=BgWjgGbYxyk"
-    },
-    {
-     "video_id": "ExJf59ankJo",
-     "title": "BEAUTIFUL PLANET | The most beautiful places on Earth",
-     "views": 17000000,
-     "duration_s": 13470,
-     "url": "https://www.youtube.com/watch?v=ExJf59ankJo"
-    },
-    {
-     "video_id": "e0gzOU6O-jI",
-     "title": "CHINESE FUTURISTIC ENGINEERING: The most amazing wonders",
-     "views": 11000000,
-     "duration_s": 4224,
-     "url": "https://www.youtube.com/watch?v=e0gzOU6O-jI"
-    },
-    {
-     "video_id": "9WKuJ-Z-Pr4",
-     "title": "ANCIENT MYSTERIES | Unexplained Archaeological Places",
-     "views": 9700000,
-     "duration_s": 11800,
-     "url": "https://www.youtube.com/watch?v=9WKuJ-Z-Pr4"
-    },
-    {
-     "video_id": "kxxm3Gi8Xyk",
-     "title": "THIS IS LIFE IN ICELAND: The strangest country in the world?",
-     "views": 9200000,
-     "duration_s": 1268,
-     "url": "https://www.youtube.com/watch?v=kxxm3Gi8Xyk"
-    },
-    {
-     "video_id": "OiUr-1yNEaI",
-     "title": "UNKNOWN CHINA | Natural Wonders and Megaprojects",
-     "views": 8700000,
-     "duration_s": 7727,
-     "url": "https://www.youtube.com/watch?v=OiUr-1yNEaI"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "sJWoyYrT6Kw",
-     "title": "CHINESE TECHNOLOGIES | Wonders of the Future",
-     "views": 1600000,
-     "url": "https://www.youtube.com/watch?v=sJWoyYrT6Kw"
-    },
-    {
-     "video_id": "7wLhJ7q7By4",
-     "title": "CHINESE MEGASTRUCTURES | Wonders of Engineering",
-     "views": 19000000,
-     "url": "https://www.youtube.com/watch?v=7wLhJ7q7By4"
-    },
-    {
-     "video_id": "BbFCnmrLwKE",
-     "title": "CHINA | Cities That Don’t Seem Real (Documentary)",
-     "views": 2200000,
-     "url": "https://www.youtube.com/watch?v=BbFCnmrLwKE"
-    },
-    {
-     "video_id": "U-R67q3GSac",
-     "title": "ABANDONED VILLAGES | Places Frozen in Time",
-     "views": 685000,
-     "url": "https://www.youtube.com/watch?v=U-R67q3GSac"
-    },
-    {
-     "video_id": "dxszYbVWS7w",
-     "title": "GERMANY: The Most Fascinating Country in Europe",
-     "views": 1100000,
-     "url": "https://www.youtube.com/watch?v=dxszYbVWS7w"
-    },
-    {
-     "video_id": "Wa33NXQaLbE",
-     "title": "HIDDEN GEMS | Unknown Wonders of the Planet",
-     "views": 287000,
-     "url": "https://www.youtube.com/watch?v=Wa33NXQaLbE"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "Long-form documentary compilations (Spanish-origin, English dubs)",
-    "content_formats": [
-     "2-4 h compilations"
-    ],
-    "title_patterns": [
-     "CHINESE MEGASTRUCTURES | Wonders of Engineering"
-    ],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": null,
-    "relevance_to_gritty_industry": "Not a peer; shows 19M for a 2h Chinese megastructures compilation — compilation/sleep-viewing demand.",
-    "study_priority": "C",
-    "notes": null
-   },
-   "research": {
-    "collected_at": "2026-11-29T20:01:37Z",
-    "source_urls": [
-     "https://www.youtube.com/@lifederhello/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
    "channel_id": "UChsi2AQGsYevEsAjHsmVsMQ",
    "channel_name": "SatisFactory Process",
    "channel_url": "https://www.youtube.com/@satisfactoryprocess",
@@ -4791,7 +4653,7 @@
     "typical_duration_s": 794,
     "recent10_median_views": 192000,
     "outlier_rate_3x": 0.296,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.08,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:01:17Z",
     "description": "Exploring diverse factories to satisfy your curiosity about the manufacturing processes in China. \n商务合作请联系邮箱。\n\n📧 Contact: satisfactoryprocess@gmail.com\n\n🎥Copyright(C) 2026. SatisFactory Process. All rights reserved.\n\n"
@@ -4927,7 +4789,7 @@
     "typical_duration_s": 999,
     "recent10_median_views": 5750.0,
     "outlier_rate_3x": 0.227,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.06,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:02:21Z",
     "description": "Welcome to Mighty Builds, the home of incredible one man builds, off-grid cabins, shipping container homes, woodland hideouts, wilderness shelters, and full start to finish building transformations. Here, we follow amazing projects where he builds from scratch, often alone in the wild, turning raw timber, recycled materials, containers, and rough land into something truly livable.\n\nFrom remote cab"
@@ -5066,7 +4928,7 @@
     "typical_duration_s": 2687.5,
     "recent10_median_views": 4000.0,
     "outlier_rate_3x": 0.248,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.09,
     "search_surfaced_videos": 15,
     "collected_at": "2026-11-29T19:56:56Z",
     "description": "Welcome to YouCanDo TV,\nWe believe You Can Do it if you are really determined!\nYouCanDo TV wishes to bring good and interesting videos about machine operation, production process, skills in labor to provide knowledge and encourage all of you to have more motivation and knowledge to perform your dream.\nLet's subscribe to the channel to watch more great videos.\n"
@@ -5193,146 +5055,6 @@
    }
   },
   {
-   "channel_id": "UCKFjNynYRgDfnSIXzELPqTA",
-   "channel_name": "Free Documentary - Engineering",
-   "channel_url": "https://www.youtube.com/@FD_Engineering",
-   "kind": "creator",
-   "measured": {
-    "subscribers": 574000,
-    "videos_listed": 223,
-    "median_views": 142000,
-    "max_views": 7000000,
-    "top10_mean": 3550000,
-    "typical_duration_s": 2976,
-    "recent10_median_views": 125000.0,
-    "outlier_rate_3x": 0.283,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 19,
-    "collected_at": "2026-11-29T19:56:48Z",
-    "description": "“Engineering: the branch of science and technology concerned with the design, building and use of engines, machines and structures.” So says the Webster definition. Our newest Free Documentary family member Free Documentary - Engineering is all about engineering - and bringing our community the best documentaries on engineering. \n\nQuintus Studios GmbH\nGerrit Kemming\nAkazienstraße 28\n10823 Berlin\nh"
-   },
-   "strongest_videos": [
-    {
-     "video_id": "XKndrP5zT-c",
-     "title": "Extreme Constructions | Complete Series | All Episodes | FD Engineering",
-     "views": 7000000,
-     "duration_s": 11929,
-     "url": "https://www.youtube.com/watch?v=XKndrP5zT-c"
-    },
-    {
-     "video_id": "6I6D3TT5Vmk",
-     "title": "Caterpillar Manufacturing: Inside the Factories Building Behemoths | FD Engineering",
-     "views": 6000000,
-     "duration_s": 2992,
-     "url": "https://www.youtube.com/watch?v=6I6D3TT5Vmk"
-    },
-    {
-     "video_id": "xTr39yYKFu0",
-     "title": "Construction of the Largest Container Ship Ever Built | Mega Projects | FD Engineering",
-     "views": 4600000,
-     "duration_s": 2996,
-     "url": "https://www.youtube.com/watch?v=xTr39yYKFu0"
-    },
-    {
-     "video_id": "PiVsNiymsNg",
-     "title": "World’s Strongest Ships: Titanic Forces of the Sea | Complete Series | FD Engineering",
-     "views": 3500000,
-     "duration_s": 11334,
-     "url": "https://www.youtube.com/watch?v=PiVsNiymsNg"
-    },
-    {
-     "video_id": "fxm9NCe4anc",
-     "title": "Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering",
-     "views": 3000000,
-     "duration_s": 3152,
-     "url": "https://www.youtube.com/watch?v=fxm9NCe4anc"
-    },
-    {
-     "video_id": "iLj8ttLqfEI",
-     "title": "Genius Inventions: Technical Marvels That Will Shape Tomorrow | Full Series | FD Engineering",
-     "views": 2800000,
-     "duration_s": 8525,
-     "url": "https://www.youtube.com/watch?v=iLj8ttLqfEI"
-    },
-    {
-     "video_id": "0bbvJixWtuQ",
-     "title": "German Giants: Mega Engine Manufacturing | FD Engineering",
-     "views": 2600000,
-     "duration_s": 2944,
-     "url": "https://www.youtube.com/watch?v=0bbvJixWtuQ"
-    },
-    {
-     "video_id": "6762NW44JA8",
-     "title": "The Castle Builders: Construction in the Middle Ages | Complete Series | FD Engineering",
-     "views": 2200000,
-     "duration_s": 8590,
-     "url": "https://www.youtube.com/watch?v=6762NW44JA8"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "ca94Xo3_28Y",
-     "title": "Bigger Than an A380, Lighter Than Air: Building a Modern Zeppelin | FD Engineering",
-     "views": 17000,
-     "url": "https://www.youtube.com/watch?v=ca94Xo3_28Y"
-    },
-    {
-     "video_id": "UlItZPARac4",
-     "title": "8,000 Cars, 13 Decks | MV Thermopylae: Inside a Monster Cargo Ship | FD Engineering",
-     "views": 113000,
-     "url": "https://www.youtube.com/watch?v=UlItZPARac4"
-    },
-    {
-     "video_id": "84_-XEhbQlk",
-     "title": "Bringing a WWII Legend Back to Life: Inside the Spitfire Factory | Complete Series | FD Engineering",
-     "views": 20000,
-     "url": "https://www.youtube.com/watch?v=84_-XEhbQlk"
-    },
-    {
-     "video_id": "2IAs8Hq9778",
-     "title": "Genius Inventions: The Wildest Solutions to the World's Biggest Problems | FD Engineering",
-     "views": 36000,
-     "url": "https://www.youtube.com/watch?v=2IAs8Hq9778"
-    },
-    {
-     "video_id": "v1yo4Oekhuw",
-     "title": "Building Germany's Armored Beast | Lynx KF41: Inside the Rheinmetall Factory | FD Engineering",
-     "views": 290000,
-     "url": "https://www.youtube.com/watch?v=v1yo4Oekhuw"
-    },
-    {
-     "video_id": "tGkZyrdfnyc",
-     "title": "Inside Bentley's Continental GT Factory: Built for Speed, Crafted for Luxury | FD Engineering",
-     "views": 142000,
-     "url": "https://www.youtube.com/watch?v=tGkZyrdfnyc"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "Broadcast engineering documentaries (Free Documentary)",
-    "content_formats": [
-     "50 min TV documentaries",
-     "full series compilations 3h+"
-    ],
-    "title_patterns": [
-     "[Brand] Manufacturing: Inside the Factories Building Behemoths",
-     "Construction of the Largest [thing] Ever Built"
-    ],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": "recent 17K-113K",
-    "relevance_to_gritty_industry": "Not a peer (TV library) but the 6M \"Caterpillar Manufacturing\" doc shows CAT factory content has mass demand; evergreen titles use brand + superlative, no question marks.",
-    "study_priority": "C",
-    "notes": null
-   },
-   "research": {
-    "collected_at": "2026-11-29T19:56:48Z",
-    "source_urls": [
-     "https://www.youtube.com/@FD_Engineering/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
    "channel_id": "UCUMZ7gohGI9HcU9VNsr2FJQ",
    "channel_name": "Bloomberg Originals",
    "channel_url": "https://www.youtube.com/@business",
@@ -5346,7 +5068,7 @@
     "typical_duration_s": 876,
     "recent10_median_views": 606500.0,
     "outlier_rate_3x": 0.121,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.09,
     "search_surfaced_videos": 7,
     "collected_at": "2026-11-29T20:01:15Z",
     "description": "Bloomberg Originals offers bold takes for curious minds on today’s biggest topics. Hosted by experts covering stories you haven’t seen and viewpoints you haven’t heard, you’ll discover cinematic, data-led shows that investigate the intersection of business and culture. Exploring every angle of climate change, technology, finance, sports and beyond, Bloomberg Originals is business as you’ve never s"
@@ -5472,143 +5194,6 @@
    }
   },
   {
-   "channel_id": "UCrfYdC32yGmrJ7y4Pc-RJUA",
-   "channel_name": "Mike festiva",
-   "channel_url": "https://www.youtube.com/@Mikefestiva",
-   "kind": "creator",
-   "measured": {
-    "subscribers": 310000,
-    "videos_listed": 235,
-    "median_views": 80000,
-    "max_views": 3400000,
-    "top10_mean": 1503100,
-    "typical_duration_s": 985,
-    "recent10_median_views": 68500.0,
-    "outlier_rate_3x": 0.209,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 6,
-    "collected_at": "2026-11-29T20:02:29Z",
-    "description": "My channel Mike Festiva I cover a wide range of topics like Japanese Kei trucks, Chinese excavators, skid steers, motorcycles and a lot of metal fabrication and welding."
-   },
-   "strongest_videos": [
-    {
-     "video_id": "0enRXbhzW6U",
-     "title": "Learning how to TIG weld made easy",
-     "views": 3400000,
-     "duration_s": 1270,
-     "url": "https://www.youtube.com/watch?v=0enRXbhzW6U"
-    },
-    {
-     "video_id": "KB3OZUVSNZc",
-     "title": "Buying a JDM Suzuki Carry 4x4 Kei mini truck",
-     "views": 2800000,
-     "duration_s": 1568,
-     "url": "https://www.youtube.com/watch?v=KB3OZUVSNZc"
-    },
-    {
-     "video_id": "Z_yJ6gCdSPQ",
-     "title": "Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator",
-     "views": 1400000,
-     "duration_s": 1178,
-     "url": "https://www.youtube.com/watch?v=Z_yJ6gCdSPQ"
-    },
-    {
-     "video_id": "_WylABpczww",
-     "title": "Gasless Flux Core Welding Tips, Make Better Cleaner Welds",
-     "views": 1300000,
-     "duration_s": 1016,
-     "url": "https://www.youtube.com/watch?v=_WylABpczww"
-    },
-    {
-     "video_id": "QtvuTMZZhpU",
-     "title": "Suzuki Carry JDM 4x4 Kei Truck Part 2",
-     "views": 1200000,
-     "duration_s": 1292,
-     "url": "https://www.youtube.com/watch?v=QtvuTMZZhpU"
-    },
-    {
-     "video_id": "PQ48NXZpZoM",
-     "title": "Predator 212cc engine swap mini bike motorcycle",
-     "views": 1200000,
-     "duration_s": 876,
-     "url": "https://www.youtube.com/watch?v=PQ48NXZpZoM"
-    },
-    {
-     "video_id": "Y8haFYmOCzQ",
-     "title": "Kei truck 4x4 campers [ Winter car Camping ] stormy winter trip",
-     "views": 1100000,
-     "duration_s": 1428,
-     "url": "https://www.youtube.com/watch?v=Y8haFYmOCzQ"
-    },
-    {
-     "video_id": "ofKtq8d0i8I",
-     "title": "[Fall car camping] light Kei truck 4x4 trip with mini bikes",
-     "views": 1000000,
-     "duration_s": 1317,
-     "url": "https://www.youtube.com/watch?v=ofKtq8d0i8I"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "zwJXKbIeShQ",
-     "title": "Rhinoceros RH18 Mini Excavator: The Ultimate Landowner Machine?",
-     "views": 26000,
-     "url": "https://www.youtube.com/watch?v=zwJXKbIeShQ"
-    },
-    {
-     "video_id": "6tfjCd-Bh-4",
-     "title": "Long Term Review, Are Chinese Excavators Worth the Gamble?",
-     "views": 66000,
-     "url": "https://www.youtube.com/watch?v=6tfjCd-Bh-4"
-    },
-    {
-     "video_id": "2-mK1T1uLxw",
-     "title": "Turning Raw Land into a Tiny House Site with Mini Equipment",
-     "views": 143000,
-     "url": "https://www.youtube.com/watch?v=2-mK1T1uLxw"
-    },
-    {
-     "video_id": "HsQuxPIQWOM",
-     "title": "Better Than Name Brand? Rhinoceros RH18 Mini Excavator Test & Review",
-     "views": 355000,
-     "url": "https://www.youtube.com/watch?v=HsQuxPIQWOM"
-    },
-    {
-     "video_id": "f3BHixVrJZM",
-     "title": "Clearing Overgrown Land with the Most Useful Mini Excavator Attachment",
-     "views": 106000,
-     "url": "https://www.youtube.com/watch?v=f3BHixVrJZM"
-    },
-    {
-     "video_id": "JrT99IHy6yA",
-     "title": "Chinese Skid Steer & Home Built Dump Truck Fantastic DUO",
-     "views": 70000,
-     "url": "https://www.youtube.com/watch?v=JrT99IHy6yA"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "Rural DIY / Chinese mini excavator owner (on camera)",
-    "content_formats": [],
-    "title_patterns": [
-     "Chinese mini Excavator 1 Year 50 Hour Review",
-     "Long Term Review, Are Chinese Excavators Worth the Gamble?"
-    ],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": "recent 26K-143K",
-    "relevance_to_gritty_industry": "Owner-review channel; topic evidence for Chinese mini excavator long-term reliability questions (1.4M, 66K). Not faceless-replicable.",
-    "study_priority": "C",
-    "notes": null
-   },
-   "research": {
-    "collected_at": "2026-11-29T20:02:29Z",
-    "source_urls": [
-     "https://www.youtube.com/@Mikefestiva/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
    "channel_id": "UCajWeHDISlTHXksiQjiqMpQ",
    "channel_name": "Tech Vibe",
    "channel_url": "https://www.youtube.com/@TechVibe8",
@@ -5622,7 +5207,7 @@
     "typical_duration_s": 2560.5,
     "recent10_median_views": 3550.0,
     "outlier_rate_3x": 0.333,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.12,
     "search_surfaced_videos": 4,
     "collected_at": "2026-11-29T20:05:15Z",
     "description": "Welcome to Tech Vibe!\nDiscover the world of cutting-edge technology in the heavy machinery and industrial equipment sector. From the most powerful trucks and trailers to the largest heavy machinery, our channel takes you on a journey through the incredible engineering achievements that move the world. Watch as we showcase powerful trucks, bulldozers, excavators, and much more heavy machinery in ac"
@@ -5756,7 +5341,7 @@
     "typical_duration_s": 1241.0,
     "recent10_median_views": 85500.0,
     "outlier_rate_3x": 0.22,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.09,
     "search_surfaced_videos": 4,
     "collected_at": "2026-11-29T20:04:31Z",
     "description": "Life long Contractor sharing cool tools, equipment and jobs. Join in & God bless!"
@@ -5893,7 +5478,7 @@
     "typical_duration_s": 609.5,
     "recent10_median_views": 24500.0,
     "outlier_rate_3x": 0.163,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.79,
     "search_surfaced_videos": 14,
     "collected_at": "2026-11-29T20:00:10Z",
     "description": "Welcome to Mega Machines Channel — real heavy machinery and construction equipment in action!\n\nFor more than 11 years and 6000 videos, we have traveled thousands of kilometers documenting excavators, bulldozers, wheel loaders, mining machines, dump trucks, heavy transports and some of the world's most impressive equipment working in real conditions.\n\nMega Machines Channel has also received interna"
@@ -6020,144 +5605,6 @@
    }
   },
   {
-   "channel_id": "UCi2Rig0sn4pxPzVDuvixVgw",
-   "channel_name": "Andresito",
-   "channel_url": "https://www.youtube.com/@Andresito1",
-   "kind": "creator",
-   "measured": {
-    "subscribers": 288000,
-    "videos_listed": 300,
-    "median_views": 42000.0,
-    "max_views": 1500000,
-    "top10_mean": 1002200,
-    "typical_duration_s": 1195.0,
-    "recent10_median_views": 7250.0,
-    "outlier_rate_3x": 0.29,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 5,
-    "collected_at": "2026-11-29T20:02:47Z",
-    "description": "Bienvenido! Acá no defendemos ninguna marca, así que siéntate a escuchar la verdad sobre el mundo automotriz. \nsoy andrés salgado, y me encanta youtube, sobre todo entretener.\nSoy una persona real detrás del canal, saludos!\n\n"
-   },
-   "strongest_videos": [
-    {
-     "video_id": "CYb7b_a1NKc",
-     "title": "CHINA ATTACKS FORD BY COPYING ITS SUCCESSFUL PICKUP, THE NEW BYD SHARK",
-     "views": 1500000,
-     "duration_s": 1261,
-     "url": "https://www.youtube.com/watch?v=CYb7b_a1NKc"
-    },
-    {
-     "video_id": "YOXligQ0UOE",
-     "title": "The \"TRUMP PLAN\" to make FORD a WORLD LEADER",
-     "views": 1400000,
-     "duration_s": 1346,
-     "url": "https://www.youtube.com/watch?v=YOXligQ0UOE"
-    },
-    {
-     "video_id": "mSCSqn_isPA",
-     "title": "CHINESE HOMES ARE HERE: RIDICULOUS housing prices",
-     "views": 1000000,
-     "duration_s": 867,
-     "url": "https://www.youtube.com/watch?v=mSCSqn_isPA"
-    },
-    {
-     "video_id": "ypG-jzqbYeA",
-     "title": "TRUPER, MEXICAN tools that are competing with China",
-     "views": 1000000,
-     "duration_s": 1371,
-     "url": "https://www.youtube.com/watch?v=ypG-jzqbYeA"
-    },
-    {
-     "video_id": "Z9nJUdHkaoA",
-     "title": "Toyota VA POR CHINA, nueva CAMIONETA JAPONESA ULTRA ECONÓMICA",
-     "views": 1000000,
-     "duration_s": 961,
-     "url": "https://www.youtube.com/watch?v=Z9nJUdHkaoA"
-    },
-    {
-     "video_id": "rTKzDkv-IYk",
-     "title": "BYD presenta \"EL OJO DE DIOS\" y TESLA no lo puede CREER",
-     "views": 1000000,
-     "duration_s": 1031,
-     "url": "https://www.youtube.com/watch?v=rTKzDkv-IYk"
-    },
-    {
-     "video_id": "2Pxi5Y4--zM",
-     "title": "CHINA TOMA LAS FÁBRICAS ABANDONADAS EN RUSIA, y lleva sus PROPIAS MARCAS",
-     "views": 792000,
-     "duration_s": 1023,
-     "url": "https://www.youtube.com/watch?v=2Pxi5Y4--zM"
-    },
-    {
-     "video_id": "NCjhdGqmsIM",
-     "title": "The CHINESE TOOL BRAND that EVERYONE IS CHOOSING",
-     "views": 779000,
-     "duration_s": 1494,
-     "url": "https://www.youtube.com/watch?v=NCjhdGqmsIM"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "-am_9I2fk_w",
-     "title": "URGENT: ARGENTINE MECHANIC accuses FORD of BEING SCAMMERS",
-     "views": 92,
-     "url": "https://www.youtube.com/watch?v=-am_9I2fk_w"
-    },
-    {
-     "video_id": "UKdbWJkhvWY",
-     "title": "HUAWEI HAD ENOUGH and tells GOOGLE GOODBYE FOREVER TO ITS FACE",
-     "views": 5300,
-     "url": "https://www.youtube.com/watch?v=UKdbWJkhvWY"
-    },
-    {
-     "video_id": "GEBnPL46uCE",
-     "title": "1125",
-     "views": 5900,
-     "url": "https://www.youtube.com/watch?v=GEBnPL46uCE"
-    },
-    {
-     "video_id": "g_Hm6-Bin08",
-     "title": "The LIE behind \"AMERICAN-MADE\" tools (Milwaukee, Ryobi, DeWalt, and Skil)",
-     "views": 8400,
-     "url": "https://www.youtube.com/watch?v=g_Hm6-Bin08"
-    },
-    {
-     "video_id": "Xt7xG6uAUD4",
-     "title": "CHINA, RUSSIA AND THE USA: THE SECRETS OF THE MEETING OF THE CENTURY",
-     "views": 1100,
-     "url": "https://www.youtube.com/watch?v=Xt7xG6uAUD4"
-    },
-    {
-     "video_id": "L5sGEgIEYkQ",
-     "title": "John Deere BLOCKS and FORBIDS REPAIRS to YOUR TRACTOR",
-     "views": 6100,
-     "url": "https://www.youtube.com/watch?v=L5sGEgIEYkQ"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "Spanish-language China-vs-West auto/industry commentary",
-    "content_formats": [
-     "14-23 min"
-    ],
-    "title_patterns": [
-     "CHINA ATTACKS FORD BY COPYING ITS SUCCESSFUL PICKUP, THE NEW BYD SHARK"
-    ],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": null,
-    "relevance_to_gritty_industry": "Spanish channel (288K subs, median 42K, 1.5M on BYD Shark vs Ford). Not a peer for the English channel; bookmark for the owner's Spanish channel project.",
-    "study_priority": "C",
-    "notes": "relevant to the separate Spanish-channel project"
-   },
-   "research": {
-    "collected_at": "2026-11-29T20:02:47Z",
-    "source_urls": [
-     "https://www.youtube.com/@Andresito1/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
    "channel_id": "UCV6w8pSWbN9opla0sJ1dLNQ",
    "channel_name": "Technology Future",
    "channel_url": "https://www.youtube.com/@TechnologyFutureOfficial",
@@ -6171,7 +5618,7 @@
     "typical_duration_s": 648.0,
     "recent10_median_views": 186.0,
     "outlier_rate_3x": 0.386,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.21,
     "search_surfaced_videos": 3,
     "collected_at": "2026-11-29T20:04:08Z",
     "description": "Technology Future breaks down the real machines, robots, AI systems, vehicles, and megaprojects shaping tomorrow.\n\nWe cover future technology, humanoid robots, AI-powered machines, autonomous vehicles, advanced transportation, construction machines, drones, energy breakthroughs, smart cities, and extreme engineering from around the world.\n\nOur goal is simple: show what is real, what is hype, and w"
@@ -6308,7 +5755,7 @@
     "typical_duration_s": 3034.0,
     "recent10_median_views": 10500.0,
     "outlier_rate_3x": 0.297,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.25,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:03:13Z",
     "description": "Welcome to Agriculture Insight – your gateway to the world of high-tech farming!\nJoin us as we explore the fascinating world of Agriculture Insight, large-scale farming, livestock production, and the behind-the-scenes processes in food factories. From the farm to the making of your favorite goodies, we've got it all covered! Discover the latest agricultural technologies, innovative processing tech"
@@ -6433,143 +5880,6 @@
    }
   },
   {
-   "channel_id": "UCciXljcZYvU0c1ZESyZ47RA",
-   "channel_name": "History Expoxed",
-   "channel_url": "https://www.youtube.com/@historyexpoxed",
-   "kind": "extra",
-   "measured": {
-    "subscribers": 122000,
-    "videos_listed": 182,
-    "median_views": 21500.0,
-    "max_views": 1200000,
-    "top10_mean": 910500,
-    "typical_duration_s": 565.0,
-    "recent10_median_views": 46000.0,
-    "outlier_rate_3x": 0.33,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 1,
-    "collected_at": "2026-11-29T20:03:55Z",
-    "description": "👉This is the official youtube channel of History Expoxed.\n🌟 Dive into the captivating world of history with \"History Expoxed\"! From the grandeur of Islamic empires to the drama of historical events, we bring the past to life with compelling documentaries and dramatic retellings. Join us on a journey through time and discover the stories that shaped our world. Subscribe now for a historical adventu"
-   },
-   "strongest_videos": [
-    {
-     "video_id": "Osekmcc1_VY",
-     "title": "World’s Most Dangerous Cities — One Wrong Step Changes Everything",
-     "views": 1200000,
-     "duration_s": 680,
-     "url": "https://www.youtube.com/watch?v=Osekmcc1_VY"
-    },
-    {
-     "video_id": "BYTvmMAJnIQ",
-     "title": "Mystery of The Tomb of Prophet Yusuf | Hazrat Yusuf As Mazar | (Joseph's) Grave",
-     "views": 1200000,
-     "duration_s": 619,
-     "url": "https://www.youtube.com/watch?v=BYTvmMAJnIQ"
-    },
-    {
-     "video_id": "07Z8wCOMt1I",
-     "title": "Built Under the Sea: The World’s Most Dangerous Tunnels",
-     "views": 1100000,
-     "duration_s": 615,
-     "url": "https://www.youtube.com/watch?v=07Z8wCOMt1I"
-    },
-    {
-     "video_id": "sSLS2Czq4t4",
-     "title": "How Petrol Is Made: The Hidden Journey from Crude Oil to Your Car",
-     "views": 1000000,
-     "duration_s": 744,
-     "url": "https://www.youtube.com/watch?v=sSLS2Czq4t4"
-    },
-    {
-     "video_id": "bNJD5KtDPM8",
-     "title": "Most Dangerous Tribes on Earth – Inside Congo Forest’s Last Stone Age World",
-     "views": 884000,
-     "duration_s": 561,
-     "url": "https://www.youtube.com/watch?v=bNJD5KtDPM8"
-    },
-    {
-     "video_id": "vyrp03YGrdA",
-     "title": "China’s Mega Machines Are Redefining Modern Engineering",
-     "views": 851000,
-     "duration_s": 653,
-     "url": "https://www.youtube.com/watch?v=vyrp03YGrdA"
-    },
-    {
-     "video_id": "31gpPq9_clk",
-     "title": "Zina Ki Ibtida Kaise Hui? | Dunya Ka Pehla Zina | Quranic Story & Islamic History",
-     "views": 798000,
-     "duration_s": 565,
-     "url": "https://www.youtube.com/watch?v=31gpPq9_clk"
-    },
-    {
-     "video_id": "Wb4SDeiNEmc",
-     "title": "Qayamat se Pehle Akhri Ramzan | Last Ramadan Before Judgement Day | Qayamat Ki Nishaniyan",
-     "views": 789000,
-     "duration_s": 659,
-     "url": "https://www.youtube.com/watch?v=Wb4SDeiNEmc"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "YHauqAuehLo",
-     "title": "The World's Heaviest Train! How Do They Stop It?",
-     "views": 14000,
-     "url": "https://www.youtube.com/watch?v=YHauqAuehLo"
-    },
-    {
-     "video_id": "wT466mq6Mos",
-     "title": "How Sand Is Turned Into Glass: The Hidden Factory Process",
-     "views": 9400,
-     "url": "https://www.youtube.com/watch?v=wT466mq6Mos"
-    },
-    {
-     "video_id": "qsns62zCIYY",
-     "title": "How Fresh Milk is Turned Into Powder in Seconds?",
-     "views": 44000,
-     "url": "https://www.youtube.com/watch?v=qsns62zCIYY"
-    },
-    {
-     "video_id": "GisnXO4rjvQ",
-     "title": "How Sunlight Was First Turned Into Electricity | History of Solar Panels",
-     "views": 22000,
-     "url": "https://www.youtube.com/watch?v=GisnXO4rjvQ"
-    },
-    {
-     "video_id": "TRxhYIO69ys",
-     "title": "How One Ordinary Man Built a Tractor That Changed Farming Forever",
-     "views": 79000,
-     "url": "https://www.youtube.com/watch?v=TRxhYIO69ys"
-    },
-    {
-     "video_id": "X7H5BI_0OkI",
-     "title": "China’s New Material Could Replace Plastic Bags",
-     "views": 13000,
-     "url": "https://www.youtube.com/watch?v=X7H5BI_0OkI"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "General curiosity documentaries (faceless, 9-12 min)",
-    "content_formats": [],
-    "title_patterns": [
-     "Built Under the Sea: The World's Most Dangerous Tunnels",
-     "How Petrol Is Made: The Hidden Journey…"
-    ],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": null,
-    "relevance_to_gritty_industry": "Generalist (122K subs, median 21K); its 852K \"China's Mega Machines Are Redefining Modern Engineering\" is a one-off within a mixed catalogue. Recent 9-44K.",
-    "study_priority": "C",
-    "notes": null
-   },
-   "research": {
-    "collected_at": "2026-11-29T20:03:55Z",
-    "source_urls": [
-     "https://www.youtube.com/@historyexpoxed/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
    "channel_id": "UCu3sMiMpV_GhyyKtEjLOi2w",
    "channel_name": "Engineering & Machines",
    "channel_url": "https://www.youtube.com/@EngineeringMachines",
@@ -6583,7 +5893,7 @@
     "typical_duration_s": 956,
     "recent10_median_views": 502.5,
     "outlier_rate_3x": 0.228,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.12,
     "search_surfaced_videos": 2,
     "collected_at": "2026-11-29T20:05:04Z",
     "description": "Welcome to \"Engineering and Machines\", the YouTube channel for engineering and machine technology enthusiasts! ⚙️✨\n\nHere we explore the fascinating world of applied engineering and the machines that power industries, from industrial robots and construction machinery to precision tools and advanced manufacturing equipment. Through clear and dynamic videos, we show you how these incredible creations"
@@ -6719,7 +6029,7 @@
     "typical_duration_s": 948.0,
     "recent10_median_views": 19500.0,
     "outlier_rate_3x": 0.181,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.21,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:04:35Z",
     "description": "At Rock Hill Farm we upload new videos Daily, about running equipment and working outdoors.   avantlink: #1604981\nWe also do paid work and take the audience on jobs with us.\n\nThanks for watching and please subscribe:  https://youtube.com/c/Rockhillfarmandhomes\n\nFollow on Facebook at\n\nhttps://www.facebook.com/Rock-Hill-Farm-102050688356056/\n\nYou can also support us by subscribing to one of our othe"
@@ -6856,7 +6166,7 @@
     "typical_duration_s": 5734.5,
     "recent10_median_views": 3950.0,
     "outlier_rate_3x": 0.226,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.54,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:02:36Z",
     "description": " Welcome to UNSEEN EARTH — a cinematic documentary channel exploring the world’s most hidden places, dangerous roads, extreme bridges, impossible railways, futuristic megaprojects, and unbelievable wonders that few people have ever seen.\nFrom deadly mountain routes and massive engineering marvels to secret locations, future cities, and mysterious landscapes — every video takes you deep into the mo"
@@ -6995,7 +6305,7 @@
     "typical_duration_s": 1331,
     "recent10_median_views": 675.0,
     "outlier_rate_3x": 0.255,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.84,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:03:41Z",
     "description": "Farm equipment news and investigations for people who actually run the machines. Farm Iron Report covers tractors, combines and heavy equipment: John Deere, Case IH, New Holland, Fendt, Kubota and the Chinese brands moving in fast, like Zoomlion and Lovol. We dig into prices, dealers, right to repair, durability and the numbers behind every big announcement, so you know what's real before you buy."
@@ -7131,7 +6441,7 @@
     "typical_duration_s": 1443.5,
     "recent10_median_views": 403.5,
     "outlier_rate_3x": 0.312,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.75,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:03:05Z",
     "description": "Digforge tells the story of the Chinese machines that are quietly showing up on job sites everywhere: excavators, loaders, dozers, cranes, tractors and the equipment that builds everything else. How they're made, what they cost, how they hold up and how they compare with the names contractors already trust.\n\nNo hype and no fanboy talk. Just the specs, the history and what really happens after the "
@@ -7257,140 +6567,6 @@
    }
   },
   {
-   "channel_id": "UCmWZB57dUwFfj847-4y63JA",
-   "channel_name": "Blaze and the Monster Machines",
-   "channel_url": "https://www.youtube.com/@blazeandthemonstermachines",
-   "kind": "creator",
-   "measured": {
-    "subscribers": 7300000,
-    "videos_listed": 1957,
-    "median_views": 986000,
-    "max_views": 106000000,
-    "top10_mean": 61400000,
-    "typical_duration_s": 1160,
-    "recent10_median_views": 75000.0,
-    "outlier_rate_3x": 0.253,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 15,
-    "collected_at": "2026-11-29T19:57:19Z",
-    "description": "Welcome to the official Blaze and the Monster Machines YouTube channel!\n\nJoin Blaze, the world’s most amazing monster truck, and his driver, AJ, on their Axel City adventures! \n\nWhenever there’s trouble, Blaze is the truck everyone turns to for help because he can do things no other truck can! He’s the fastest truck in town, using his Blazing Speed to zoom into action, win the race, or save the da"
-   },
-   "strongest_videos": [
-    {
-     "video_id": "Gzb0OGuFIIc",
-     "title": "The Driving Force (FULL EPISODE) | Blaze and the Monster Machines",
-     "views": 106000000,
-     "duration_s": 1256,
-     "url": "https://www.youtube.com/watch?v=Gzb0OGuFIIc"
-    },
-    {
-     "video_id": "W0G3qZbwmq8",
-     "title": "Story Time: Super Blaze vs. Wrecking Robots!| Blaze and the Monster Machines",
-     "views": 65000000,
-     "duration_s": 345,
-     "url": "https://www.youtube.com/watch?v=W0G3qZbwmq8"
-    },
-    {
-     "video_id": "EurjOOin3h0",
-     "title": "Blaze and His Friends Turn into Strong Robots! | Blaze and the Monster Machines",
-     "views": 62000000,
-     "duration_s": 308,
-     "url": "https://www.youtube.com/watch?v=EurjOOin3h0"
-    },
-    {
-     "video_id": "riifawDcLdc",
-     "title": "Blaze Digs Through Cotton Candy! | Blaze And The Monster Machines",
-     "views": 61000000,
-     "duration_s": 287,
-     "url": "https://www.youtube.com/watch?v=riifawDcLdc"
-    },
-    {
-     "video_id": "pzplSEmVsZ0",
-     "title": "Clases con Blaze 📚 | Blaze and the Monster Machines",
-     "views": 60000000,
-     "duration_s": 1469,
-     "url": "https://www.youtube.com/watch?v=pzplSEmVsZ0"
-    },
-    {
-     "video_id": "IAGVJR2D13s",
-     "title": "Gabby's Mechanic Missions! w/ Blaze & AJ #2 | Games For Kids | Blaze and the Monster Machines",
-     "views": 57000000,
-     "duration_s": 642,
-     "url": "https://www.youtube.com/watch?v=IAGVJR2D13s"
-    },
-    {
-     "video_id": "QGL_t-mSBks",
-     "title": "Deep Sea Grand Prix | Blaze and the Monster Machines",
-     "views": 56000000,
-     "duration_s": 1389,
-     "url": "https://www.youtube.com/watch?v=QGL_t-mSBks"
-    },
-    {
-     "video_id": "jof0xu0hgY8",
-     "title": "Momentos de carrera | Blaze and the Monster Machines",
-     "views": 52000000,
-     "duration_s": 1253,
-     "url": "https://www.youtube.com/watch?v=jof0xu0hgY8"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "jbJISIfPUj8",
-     "title": "4 HOURS of Blazing Fast Winter Races ❄️🔥 ft. Crusher! | Blaze and the Monster Machines",
-     "views": 8200,
-     "url": "https://www.youtube.com/watch?v=jbJISIfPUj8"
-    },
-    {
-     "video_id": "JWB3NHgOjI4",
-     "title": "Shadowtrix STEALS Sprocket's Fixing Skills! 🛠️ | Holodeck Rescues #19 | Star Trek: Scouts",
-     "views": 3500,
-     "url": "https://www.youtube.com/watch?v=JWB3NHgOjI4"
-    },
-    {
-     "video_id": "XnMk9PzaCoM",
-     "title": "Blaze & Star Trek Scouts Coolest Gadgets and Rescue Missions! #2 🚗🖖 | Blaze and the Monster Machines",
-     "views": 62000,
-     "url": "https://www.youtube.com/watch?v=XnMk9PzaCoM"
-    },
-    {
-     "video_id": "KghwIQcXcOc",
-     "title": "Blaze & Zeg Dinosaur Action-Packed Rescues! 🦖 60 Minute Compilation | Blaze and the Monster Machines",
-     "views": 100000,
-     "url": "https://www.youtube.com/watch?v=KghwIQcXcOc"
-    },
-    {
-     "video_id": "-jtHp231oMg",
-     "title": "1 Hour of Blaze's FOOD Missions, Rescues, & Transformations! 🍕 | Blaze and the Monster Machines",
-     "views": 336000,
-     "url": "https://www.youtube.com/watch?v=-jtHp231oMg"
-    },
-    {
-     "video_id": "ZddWKZg4D5Y",
-     "title": "Blaze and Kid's Coolest Lassos & Gadgets Moments! #3 | Kid Cowboy | Blaze and the Monster Machine",
-     "views": 29000,
-     "url": "https://www.youtube.com/watch?v=ZddWKZg4D5Y"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "Children's animation",
-    "content_formats": [],
-    "title_patterns": [],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": null,
-    "relevance_to_gritty_industry": "IRRELEVANT (kids' cartoon; surfaced by the word \"machines\"). Exclude from all analysis.",
-    "study_priority": "D",
-    "notes": "false positive"
-   },
-   "research": {
-    "collected_at": "2026-11-29T19:57:19Z",
-    "source_urls": [
-     "https://www.youtube.com/@blazeandthemonstermachines/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
    "channel_id": "UCdUqdov4C4WBk5mD-m1DAqw",
    "channel_name": "D.Machinery",
    "channel_url": "https://www.youtube.com/@DMachinery",
@@ -7404,7 +6580,7 @@
     "typical_duration_s": 681.5,
     "recent10_median_views": 1900000.0,
     "outlier_rate_3x": 0.278,
-    "uploads_per_week_est": 0.13,
+    "uploads_per_week_est": 0.04,
     "search_surfaced_videos": 7,
     "collected_at": "2026-11-29T20:01:33Z",
     "description": "D Machine, Inc. excels at new challenges and works hard at making it work for you!\n\nFor any inquiries, please see the details below to visit our official site.\n#dmachinery #machine #crusher #shredded #factory \n"
@@ -7538,7 +6714,7 @@
     "typical_duration_s": 1792.5,
     "recent10_median_views": 130000.0,
     "outlier_rate_3x": 0.302,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.06,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:02:16Z",
     "description": "In blessed in that through my work♡I get the opportunity to meet some Extraordinary individuals \nSome Are More Mindful Of Their Abilities Than Others ,i ve Had the Delight Of the People  Who have Some Great and Unique  Skills. \nOver the Span of Their lifetime they thought was going to help them Get Through their World to Earn Their Livelihood...\n\n\n PLEASE SUBSCRIBE MY MY CHANNEL AMAZING TECHNOLOGY"
@@ -7659,144 +6835,6 @@
    }
   },
   {
-   "channel_id": "UCBAeFXaLV1ZqKqc-Uf3pKaA",
-   "channel_name": "WELT Documentary",
-   "channel_url": "https://www.youtube.com/@WELTDocumentary",
-   "kind": "creator",
-   "measured": {
-    "subscribers": 1270000,
-    "videos_listed": 300,
-    "median_views": 63500.0,
-    "max_views": 20000000,
-    "top10_mean": 11090000,
-    "typical_duration_s": 2899.0,
-    "recent10_median_views": 15000.0,
-    "outlier_rate_3x": 0.381,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 6,
-    "collected_at": "2026-11-29T20:03:27Z",
-    "description": "We are proud to present our best and high-class documentaries directly to you on YouTube. WELT Documentary gives you deep information beyond the headlines. The WELT Group is part of the german Mediahouse Axel Springer SE and our reporters, storytellers and well-known filmmakers provides  a insight-view of german engineering skills, craftsmenship, security forces and lifestile to you. Come and get "
-   },
-   "strongest_videos": [
-    {
-     "video_id": "fQEwECzZL_s",
-     "title": "DEEP SEA FISHING - Hard Work On The High Seas | Full Documentary",
-     "views": 20000000,
-     "duration_s": 5895,
-     "url": "https://www.youtube.com/watch?v=fQEwECzZL_s"
-    },
-    {
-     "video_id": "RHvh2ly1-18",
-     "title": "THE PACIFIC WAR - Japan versus the US | Full Documentary",
-     "views": 17000000,
-     "duration_s": 2981,
-     "url": "https://www.youtube.com/watch?v=RHvh2ly1-18"
-    },
-    {
-     "video_id": "3WSHYP-CYmc",
-     "title": "RUSSIA'S ALCATRAZ - The toughest prison on Fire Island | Full Documentary",
-     "views": 15000000,
-     "duration_s": 3020,
-     "url": "https://www.youtube.com/watch?v=3WSHYP-CYmc"
-    },
-    {
-     "video_id": "ihfjEFGdZdc",
-     "title": "Bugatti Chiron - Inside the Factory | Full Documentary",
-     "views": 12000000,
-     "duration_s": 2945,
-     "url": "https://www.youtube.com/watch?v=ihfjEFGdZdc"
-    },
-    {
-     "video_id": "nwvxVFb6Rzc",
-     "title": "GERMAN TANKS - Technology, Development & History | Full Documentary",
-     "views": 9700000,
-     "duration_s": 3043,
-     "url": "https://www.youtube.com/watch?v=nwvxVFb6Rzc"
-    },
-    {
-     "video_id": "gaG8FhYf_rc",
-     "title": "CRUISE SHIP Harmony Of The Seas - Leisure fun on the high seas | Full Documentary",
-     "views": 8800000,
-     "duration_s": 2980,
-     "url": "https://www.youtube.com/watch?v=gaG8FhYf_rc"
-    },
-    {
-     "video_id": "TWLyRQbvr6o",
-     "title": "THE SECRETS OF LUXURY SEDANS: How S-Class, Maybach and EQS are made | WELT Documentary",
-     "views": 8300000,
-     "duration_s": 3030,
-     "url": "https://www.youtube.com/watch?v=TWLyRQbvr6o"
-    },
-    {
-     "video_id": "cI3cEeFCMVU",
-     "title": "On A FISHING EXPEDITION - Germany's Biggest Deep-Sea Trawler | Full Documentary",
-     "views": 7200000,
-     "duration_s": 5782,
-     "url": "https://www.youtube.com/watch?v=cI3cEeFCMVU"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "AA1cC8yomZk",
-     "title": "World's Biggest Theater Stage: How a Spectacular Show Comes to Life at Friedrichstadt-Palast",
-     "views": 4500,
-     "url": "https://www.youtube.com/watch?v=AA1cC8yomZk"
-    },
-    {
-     "video_id": "gi1ivBzadTs",
-     "title": "Inside the World’s Biggest Stage | Friedrichstadt-Palast Secrets! | WELT Documentary",
-     "views": 8300,
-     "url": "https://www.youtube.com/watch?v=gi1ivBzadTs"
-    },
-    {
-     "video_id": "mZkpSpvOeNE",
-     "title": "SPACETIME TO SLEEP: Sail through the infinite Sea of Stars | Season 7 I WELT HD Documentary",
-     "views": 12000,
-     "url": "https://www.youtube.com/watch?v=mZkpSpvOeNE"
-    },
-    {
-     "video_id": "8DkmlhGKlqQ",
-     "title": "NATO TIGER MEET: How European Tornado Crews Train for Combat | Full Documentary",
-     "views": 22000,
-     "url": "https://www.youtube.com/watch?v=8DkmlhGKlqQ"
-    },
-    {
-     "video_id": "xrE1R3d6MMU",
-     "title": "SPACETIME TO SLEEP: Fly through Space and Time with Intergalactic Knowledge | Season 6 I WELT HD",
-     "views": 11000,
-     "url": "https://www.youtube.com/watch?v=xrE1R3d6MMU"
-    },
-    {
-     "video_id": "MHpdN-ShQNY",
-     "title": "HOW POWER IS BUILT: Inside the 500,000 Battery Factory Near Berlin | WELT Documentary",
-     "views": 55000,
-     "url": "https://www.youtube.com/watch?v=MHpdN-ShQNY"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "German broadcaster documentaries (English)",
-    "content_formats": [
-     "48-98 min"
-    ],
-    "title_patterns": [
-     "[Brand] - Inside the Factory | Full Documentary"
-    ],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": null,
-    "relevance_to_gritty_industry": "Not a peer; \"Bugatti Chiron - Inside the Factory\" 12M shows factory-doc demand.",
-    "study_priority": "D",
-    "notes": null
-   },
-   "research": {
-    "collected_at": "2026-11-29T20:03:27Z",
-    "source_urls": [
-     "https://www.youtube.com/@WELTDocumentary/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
    "channel_id": "UCNE1dbp51MjNsJHoxw0vxOA",
    "channel_name": "How To Make Things",
    "channel_url": "https://www.youtube.com/@HowToMakeThings96",
@@ -7810,7 +6848,7 @@
     "typical_duration_s": 1380,
     "recent10_median_views": 14500.0,
     "outlier_rate_3x": 0.255,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.09,
     "search_surfaced_videos": 11,
     "collected_at": "2026-11-29T20:00:20Z",
     "description": "Hello everyone! Welcome to our channel! \"How To Make Things\" You will find a new Things To relax your Mind and Soul. \"We present the precious processes around us to you\"\nHere, you can find the most incredible gadgets and inventions, tips and hacks for your projects, the most satisfying machines, and workers who do their jobs so perfectly you won't believe they're real. Be prepared to have your min"
@@ -7948,7 +6986,7 @@
     "typical_duration_s": 1808.0,
     "recent10_median_views": null,
     "outlier_rate_3x": 0.21,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.19,
     "search_surfaced_videos": 10,
     "collected_at": "2026-11-29T20:00:52Z",
     "description": "Welcome to Captain Discovery! \n\nThe premier destination for captivating mini-documentaries focused on the brilliance of smart production lines. In this channel, we explore the dynamic world of food technology and innovation, bringing to light the groundbreaking developments that are reshaping the industry.\n\nWhat sets us apart? Captain Discovery merges captivating narratives with stunning visuals. "
@@ -8069,140 +7107,6 @@
    }
   },
   {
-   "channel_id": "UCvJiYiBUbw4tmpRSZT2r1Hw",
-   "channel_name": "Science Channel",
-   "channel_url": "https://www.youtube.com/@sciencechannel",
-   "kind": "creator",
-   "measured": {
-    "subscribers": 5380000,
-    "videos_listed": 300,
-    "median_views": 39500.0,
-    "max_views": 3700000,
-    "top10_mean": 1698900,
-    "typical_duration_s": 587.5,
-    "recent10_median_views": 144500.0,
-    "outlier_rate_3x": 0.233,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 6,
-    "collected_at": "2026-11-29T20:03:23Z",
-    "description": "Learn about outer space, leading scientific exploration, new technology, earth science basics, & more with science videos & news from Science Channel."
-   },
-   "strongest_videos": [
-    {
-     "video_id": "iqJjTeYv5-M",
-     "title": "Everything You Want to Know About Planets | How the Universe Works | Science Channel",
-     "views": 3700000,
-     "duration_s": 3509,
-     "url": "https://www.youtube.com/watch?v=iqJjTeYv5-M"
-    },
-    {
-     "video_id": "P3gZAO-o74Y",
-     "title": "Russia's Beached War Machine From the Cold War?! | Mysteries of the Abandoned | Science Channel",
-     "views": 2100000,
-     "duration_s": 597,
-     "url": "https://www.youtube.com/watch?v=P3gZAO-o74Y"
-    },
-    {
-     "video_id": "s4-uI7jFq6I",
-     "title": "Searching For Aliens and Our Place in the Universe | How the Universe Works | Science Channel",
-     "views": 2000000,
-     "duration_s": 5126,
-     "url": "https://www.youtube.com/watch?v=s4-uI7jFq6I"
-    },
-    {
-     "video_id": "Mz86UFPMC20",
-     "title": "The Beginning and End of the Universe | How the Universe Works | Science Channel",
-     "views": 1800000,
-     "duration_s": 4190,
-     "url": "https://www.youtube.com/watch?v=Mz86UFPMC20"
-    },
-    {
-     "video_id": "W_LRY_vozfA",
-     "title": "Moon Mysteries | NASA's Unexplained Files | Science Channel",
-     "views": 1700000,
-     "duration_s": 3621,
-     "url": "https://www.youtube.com/watch?v=W_LRY_vozfA"
-    },
-    {
-     "video_id": "n7PSUOk9Nq0",
-     "title": "The Deepest Human-Made Hole on Earth | Mysteries of the Abandoned | Science Channel",
-     "views": 1400000,
-     "duration_s": 617,
-     "url": "https://www.youtube.com/watch?v=n7PSUOk9Nq0"
-    },
-    {
-     "video_id": "EdWgj-9_5lA",
-     "title": "Art Supplies 🎨 How It's Made | Science Channel",
-     "views": 1100000,
-     "duration_s": 3589,
-     "url": "https://www.youtube.com/watch?v=EdWgj-9_5lA"
-    },
-    {
-     "video_id": "KNoJBAxoTk0",
-     "title": "Explore Our Solar System’s Secrets 🪐 How the Universe Works | Science Channel",
-     "views": 1100000,
-     "duration_s": 3838,
-     "url": "https://www.youtube.com/watch?v=KNoJBAxoTk0"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "3mzy41ufN-M",
-     "title": "The Oldest Discoveries from Season 2 🧊🦣 Secrets in the Sand | Science Channel",
-     "views": 12000,
-     "url": "https://www.youtube.com/watch?v=3mzy41ufN-M"
-    },
-    {
-     "video_id": "8pSDE0jEyFY",
-     "title": "How It’s Made: Trick or Treat? Similar-Sounding Things Explained 🎃 Science Channel",
-     "views": 31000,
-     "url": "https://www.youtube.com/watch?v=8pSDE0jEyFY"
-    },
-    {
-     "video_id": "ySDpjzXY7_I",
-     "title": "GIVING THANKS That These Products Were Made! | How it's Made | Science Channel",
-     "views": 138000,
-     "url": "https://www.youtube.com/watch?v=ySDpjzXY7_I"
-    },
-    {
-     "video_id": "toGQCeLOSnc",
-     "title": "The Moon, Jupiter, and The Milky Way | How the Universe Works | Science Channel",
-     "views": 186000,
-     "url": "https://www.youtube.com/watch?v=toGQCeLOSnc"
-    },
-    {
-     "video_id": "WgRe-2jlm_U",
-     "title": "Travel Essentials 🧳 How It's Made | Science Channel",
-     "views": 56000,
-     "url": "https://www.youtube.com/watch?v=WgRe-2jlm_U"
-    },
-    {
-     "video_id": "zXOkvYQAE3o",
-     "title": "BINGE: An Hour of Unexplained Alien Phenomena 🛸 Strange Evidence | Science Channel",
-     "views": 74000,
-     "url": "https://www.youtube.com/watch?v=zXOkvYQAE3o"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "TV network",
-    "content_formats": [],
-    "title_patterns": [],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": null,
-    "relevance_to_gritty_industry": "Not a peer.",
-    "study_priority": "D",
-    "notes": null
-   },
-   "research": {
-    "collected_at": "2026-11-29T20:03:23Z",
-    "source_urls": [
-     "https://www.youtube.com/@sciencechannel/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
    "channel_id": "UCHBDXQDmqnaqIEPdEapEFVQ",
    "channel_name": "New China TV",
    "channel_url": "https://www.youtube.com/@ChinaViewTV",
@@ -8216,7 +7120,7 @@
     "typical_duration_s": 112.0,
     "recent10_median_views": 1300.0,
     "outlier_rate_3x": 0.23,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.38,
     "search_surfaced_videos": 9,
     "collected_at": "2026-11-29T20:00:48Z",
     "description": "We are public media for the public good. \nWe never end our quest for facts and truth.\nObjectivity. Fairness. Balance.\nWe don't pursue corporate interests, nor will we ever yield to the pressure of ideological stigmatization and political bias.\n\nThis is the official YouTube channel of Xinhua News Agency. Find our App on Apple App Store, Google Play Store or directly download at: http://xhtxs.cn/G99"
@@ -8350,7 +7254,7 @@
     "typical_duration_s": 7036.0,
     "recent10_median_views": 10000.0,
     "outlier_rate_3x": 0.23,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.55,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:03:18Z",
     "description": "Welcome to Machines TV – your #1 destination for the most powerful heavy machinery in action! 🚜💪\n\nHere, you’ll see:\nBulldozers, excavators, dump trucks, and wheel loaders working on massive construction projects\nRoad building, land development, and earthmoving machines in action\nIncredible footage of shantui, komatsu, caterpillar, and more dominating worksites\nOur mission is to bring you exciting "
@@ -8471,408 +7375,6 @@
    }
   },
   {
-   "channel_id": "UCxEQsjgRRfGWiJJu_PDygxw",
-   "channel_name": "Cyrus Janssen",
-   "channel_url": "https://www.youtube.com/@CyrusJanssen",
-   "kind": "extra",
-   "measured": {
-    "subscribers": 1060000,
-    "videos_listed": 300,
-    "median_views": 326000,
-    "max_views": 3200000,
-    "top10_mean": 1620000,
-    "typical_duration_s": 905,
-    "recent10_median_views": 290000,
-    "outlier_rate_3x": 0.064,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 1,
-    "collected_at": "2026-11-29T20:05:13Z",
-    "description": "Cyrus Janssen is a geopolitical analyst, investor, speaker, and social media influencer with over 2 million fans across all social media platforms. Born in the United States, Cyrus lived abroad for 15 years in China and Canada and enjoys sharing cultural and geopolitical insights from his travels to over 60+ countries. \n \nBased in Las Vegas, Nevada, Cyrus is the CEO of FastForward Marketing, a soc"
-   },
-   "strongest_videos": [
-    {
-     "video_id": "YV_HsiJg8Io",
-     "title": "US Marine Corps Officer Scott Ritter Reveals TRUTH About Israel War",
-     "views": 3200000,
-     "duration_s": 2539,
-     "url": "https://www.youtube.com/watch?v=YV_HsiJg8Io"
-    },
-    {
-     "video_id": "UIvc4-6O1Wo",
-     "title": "Professor Jeffrey Sachs: The Iran War Will Break America",
-     "views": 2000000,
-     "duration_s": 1815,
-     "url": "https://www.youtube.com/watch?v=UIvc4-6O1Wo"
-    },
-    {
-     "video_id": "6C47uM-Ieyc",
-     "title": "Why Africa Chose China (You Won't Believe What USA Did)",
-     "views": 1800000,
-     "duration_s": 604,
-     "url": "https://www.youtube.com/watch?v=6C47uM-Ieyc"
-    },
-    {
-     "video_id": "-z5tdvtfG1g",
-     "title": "Israel Has a New Enemy (But Not Who You Think)",
-     "views": 1500000,
-     "duration_s": 897,
-     "url": "https://www.youtube.com/watch?v=-z5tdvtfG1g"
-    },
-    {
-     "video_id": "ujEKs94uRTE",
-     "title": "Saudi Arabia Just Shocked the Dollar! Future with BRICS and China",
-     "views": 1400000,
-     "duration_s": 840,
-     "url": "https://www.youtube.com/watch?v=ujEKs94uRTE"
-    },
-    {
-     "video_id": "xQFij3xBpu0",
-     "title": "European Finance Minister Reveals Truth About Ukraine and Future of Europe",
-     "views": 1300000,
-     "duration_s": 1914,
-     "url": "https://www.youtube.com/watch?v=xQFij3xBpu0"
-    },
-    {
-     "video_id": "OC2J-0vlhy8",
-     "title": "China’s New AI Model DeepSeek Just Won the Tech Race...American CEOs in Shock!",
-     "views": 1300000,
-     "duration_s": 944,
-     "url": "https://www.youtube.com/watch?v=OC2J-0vlhy8"
-    },
-    {
-     "video_id": "-7nwmVtEUYo",
-     "title": "I Visited a Chinese Factory...What I Saw Shocked Me!",
-     "views": 1300000,
-     "duration_s": 1150,
-     "url": "https://www.youtube.com/watch?v=-7nwmVtEUYo"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "DojKleM63o8",
-     "title": "Professor Robert Pape: America's Iran War Is Spiraling Out of Control",
-     "views": 265000,
-     "url": "https://www.youtube.com/watch?v=DojKleM63o8"
-    },
-    {
-     "video_id": "mFPLgXl0C7g",
-     "title": "Colonel Douglas Macgregor Reveals How the Iran War Ends!",
-     "views": 337000,
-     "url": "https://www.youtube.com/watch?v=mFPLgXl0C7g"
-    },
-    {
-     "video_id": "S4Z68sca-Sw",
-     "title": "I Went to Shenzhen, China...Now I Understand Why America Is Worried",
-     "views": 334000,
-     "url": "https://www.youtube.com/watch?v=S4Z68sca-Sw"
-    },
-    {
-     "video_id": "2QE2AnoNYow",
-     "title": "I Went Inside Huawei's US Trial....What I Saw Shocked Me!",
-     "views": 722000,
-     "url": "https://www.youtube.com/watch?v=2QE2AnoNYow"
-    },
-    {
-     "video_id": "wRVteCrNpRE",
-     "title": "China Just Broke Anthropic's $2 Trillion AI Dream",
-     "views": 121000,
-     "url": "https://www.youtube.com/watch?v=wRVteCrNpRE"
-    },
-    {
-     "video_id": "0LQuqPjLEmg",
-     "title": "America Banned China From Space — Now 64 Countries Run on China's System Instead",
-     "views": 290000,
-     "url": "https://www.youtube.com/watch?v=0LQuqPjLEmg"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "China geopolitics commentary (on camera)",
-    "content_formats": [],
-    "title_patterns": [],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": null,
-    "relevance_to_gritty_industry": "Not a peer (geopolitics/interviews).",
-    "study_priority": "D",
-    "notes": null
-   },
-   "research": {
-    "collected_at": "2026-11-29T20:05:13Z",
-    "source_urls": [
-     "https://www.youtube.com/@CyrusJanssen/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
-   "channel_id": "UCbAlVnKhbGLK78GsSemQXxw",
-   "channel_name": "Top Fives",
-   "channel_url": "https://www.youtube.com/@topfives",
-   "kind": "creator",
-   "measured": {
-    "subscribers": 3180000,
-    "videos_listed": 300,
-    "median_views": 62000.0,
-    "max_views": 2800000,
-    "top10_mean": 1379200,
-    "typical_duration_s": 2221.5,
-    "recent10_median_views": 47500.0,
-    "outlier_rate_3x": 0.227,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 7,
-    "collected_at": "2026-11-29T20:01:44Z",
-    "description": "Top Fives brings you educational and informative original content every weekday! Our content is produced in studio here in Vancouver by JJO Video Media (in partnership with Disney Maker Studios). Be sure to subscribe so you don't miss a post!\n\nFAQ:\n\nIs your content original? Yes! Our content is produced here at our Vancouver studio. We work with a lot of great people, who produce amazing informati"
-   },
-   "strongest_videos": [
-    {
-     "video_id": "pnDSQt2Dys8",
-     "title": "10 Places Humans SEALED SHUT",
-     "views": 2800000,
-     "duration_s": 1752,
-     "url": "https://www.youtube.com/watch?v=pnDSQt2Dys8"
-    },
-    {
-     "video_id": "QbeVH4um3Ok",
-     "title": "20 SMALLEST HOUSES - people actually live in",
-     "views": 2600000,
-     "duration_s": 2750,
-     "url": "https://www.youtube.com/watch?v=QbeVH4um3Ok"
-    },
-    {
-     "video_id": "ObtZg73rpnI",
-     "title": "20 FACTS About Air Force One",
-     "views": 1900000,
-     "duration_s": 3102,
-     "url": "https://www.youtube.com/watch?v=ObtZg73rpnI"
-    },
-    {
-     "video_id": "CNFnqk5Xnlo",
-     "title": "15 Places on Earth We Still Haven't Fully Explored",
-     "views": 1200000,
-     "duration_s": 2134,
-     "url": "https://www.youtube.com/watch?v=CNFnqk5Xnlo"
-    },
-    {
-     "video_id": "Fb0ey54Ggow",
-     "title": "MOST GUARDED OBJECTS - in the world",
-     "views": 926000,
-     "duration_s": 1828,
-     "url": "https://www.youtube.com/watch?v=Fb0ey54Ggow"
-    },
-    {
-     "video_id": "b_CLPRvkuEA",
-     "title": "10 Castles That Shouldn't Be REAL",
-     "views": 894000,
-     "duration_s": 1662,
-     "url": "https://www.youtube.com/watch?v=b_CLPRvkuEA"
-    },
-    {
-     "video_id": "39sVYA68TJo",
-     "title": "15 FACTS About the Mariana Trench",
-     "views": 870000,
-     "duration_s": 2280,
-     "url": "https://www.youtube.com/watch?v=39sVYA68TJo"
-    },
-    {
-     "video_id": "-GQNgqXxQHo",
-     "title": "15 DARK Secrets in Landmarks",
-     "views": 870000,
-     "duration_s": 2422,
-     "url": "https://www.youtube.com/watch?v=-GQNgqXxQHo"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "p7d8BIX1njk",
-     "title": "15 GIANT SPLITS in the Earth",
-     "views": 62000,
-     "url": "https://www.youtube.com/watch?v=p7d8BIX1njk"
-    },
-    {
-     "video_id": "WrqR5tHQfSc",
-     "title": "10 Buildings With TINY BASES",
-     "views": 24000,
-     "url": "https://www.youtube.com/watch?v=WrqR5tHQfSc"
-    },
-    {
-     "video_id": "c0tZfS0rJOs",
-     "title": "10 GIANT Whirlpools where nothing escapes",
-     "views": 48000,
-     "url": "https://www.youtube.com/watch?v=c0tZfS0rJOs"
-    },
-    {
-     "video_id": "dgDdoQuLgDk",
-     "title": "10 Caves NOBODY SHOULD ENTER",
-     "views": 97000,
-     "url": "https://www.youtube.com/watch?v=dgDdoQuLgDk"
-    },
-    {
-     "video_id": "RXMtr6j0DyI",
-     "title": "15 Houses that are TOO NARROW",
-     "views": 24000,
-     "url": "https://www.youtube.com/watch?v=RXMtr6j0DyI"
-    },
-    {
-     "video_id": "mR_zabKDHcE",
-     "title": "10 Lifeboats That DROP From Ships",
-     "views": 20000,
-     "url": "https://www.youtube.com/watch?v=mR_zabKDHcE"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "General listicles",
-    "content_formats": [],
-    "title_patterns": [],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": null,
-    "relevance_to_gritty_industry": "Not a peer (general top-N).",
-    "study_priority": "D",
-    "notes": null
-   },
-   "research": {
-    "collected_at": "2026-11-29T20:01:44Z",
-    "source_urls": [
-     "https://www.youtube.com/@topfives/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
-   "channel_id": "UCwHwB9y6cs8n1m9SOYoFWpg",
-   "channel_name": "Killercrock88",
-   "channel_url": "https://www.youtube.com/@Killercrock88",
-   "kind": "creator",
-   "measured": {
-    "subscribers": 446000,
-    "videos_listed": 300,
-    "median_views": 13000.0,
-    "max_views": 2400000,
-    "top10_mean": 1372600,
-    "typical_duration_s": 1886.5,
-    "recent10_median_views": 6200.0,
-    "outlier_rate_3x": 0.283,
-    "uploads_per_week_est": null,
-    "search_surfaced_videos": 6,
-    "collected_at": "2026-11-29T20:03:36Z",
-    "description": "Canale dedicato all'agricoltura a 360°,qui troverete video riguardanti mezzi/macchinari agricoli di tutti i tipi. Inoltre scoprirete anche tutto questo mondo sul vostro PC con il simulatore Farming Simulator! Recensioni e presentazioni di Mod Mappe e quant'altro!! ;) ;) \n\n\n"
-   },
-   "strongest_videos": [
-    {
-     "video_id": "SZb_YZ18fuI",
-     "title": "Let's Drive | Fiat 1000 Super DT - Iveco Engine 170 hp - | Mais Silage",
-     "views": 2400000,
-     "duration_s": 2862,
-     "url": "https://www.youtube.com/watch?v=SZb_YZ18fuI"
-    },
-    {
-     "video_id": "F-XCHsKa2MQ",
-     "title": "Cab View | Fiatagri 110-90 + Bossini RBM 80 | Spreading Liquid Manure",
-     "views": 2400000,
-     "duration_s": 2000,
-     "url": "https://www.youtube.com/watch?v=F-XCHsKa2MQ"
-    },
-    {
-     "video_id": "jqey--UCdag",
-     "title": "Cab View | John Deere 7820 + Moro Warrior QRV 16 A | Plowing",
-     "views": 2100000,
-     "duration_s": 4003,
-     "url": "https://www.youtube.com/watch?v=jqey--UCdag"
-    },
-    {
-     "video_id": "VKRCQwP06Zw",
-     "title": "Let's Drive | Fiat 211 R + Zanon TFL 130 | Mulching Grass",
-     "views": 1600000,
-     "duration_s": 1912,
-     "url": "https://www.youtube.com/watch?v=VKRCQwP06Zw"
-    },
-    {
-     "video_id": "CFynhzPemLQ",
-     "title": "Cab View | Scania 143M v8 420 Streamline | EXTREME SOUND",
-     "views": 1300000,
-     "duration_s": 2141,
-     "url": "https://www.youtube.com/watch?v=CFynhzPemLQ"
-    },
-    {
-     "video_id": "iXF1wSpKmwg",
-     "title": "John Deere 8R 410 + Agrisem Cultiplow Platinum HD | S.S. Monastier",
-     "views": 924000,
-     "duration_s": 914,
-     "url": "https://www.youtube.com/watch?v=iXF1wSpKmwg"
-    },
-    {
-     "video_id": "0E8RFuVEekU",
-     "title": "Fiatagri 180-90 Turbo DT + Trivomere De Franceschi | FABRIS",
-     "views": 921000,
-     "duration_s": 895,
-     "url": "https://www.youtube.com/watch?v=0E8RFuVEekU"
-    },
-    {
-     "video_id": "s0roEVTlzy4",
-     "title": "Let's Drive | Fiat 211 R + RO.GA AM 20 | Plowing",
-     "views": 809000,
-     "duration_s": 2807,
-     "url": "https://www.youtube.com/watch?v=s0roEVTlzy4"
-    }
-   ],
-   "most_recent_videos": [
-    {
-     "video_id": "mDOHnLHjTOY",
-     "title": "Farming Simulator 25 | Fendt 832 Vario Gen5 | Stories",
-     "views": 4300,
-     "url": "https://www.youtube.com/watch?v=mDOHnLHjTOY"
-    },
-    {
-     "video_id": "3xhkOtDUQVs",
-     "title": "Farming Simulator 25 | New Holland TX 32 | Stories",
-     "views": 6400,
-     "url": "https://www.youtube.com/watch?v=3xhkOtDUQVs"
-    },
-    {
-     "video_id": "zuM-OcMni5Y",
-     "title": "Farming Simulator 25 | John Deere 7810 | Stories",
-     "views": 7000,
-     "url": "https://www.youtube.com/watch?v=zuM-OcMni5Y"
-    },
-    {
-     "video_id": "aWNuNGWOKR4",
-     "title": "Farming Simulator 25 | Beans & Alpacas Expansion | MAPPA E ALPACA",
-     "views": 4300,
-     "url": "https://www.youtube.com/watch?v=aWNuNGWOKR4"
-    },
-    {
-     "video_id": "aXPtpjAEZ5I",
-     "title": "Farming Simulator 25 | Beans & Alpacas Expansion | BANANE",
-     "views": 4400,
-     "url": "https://www.youtube.com/watch?v=aXPtpjAEZ5I"
-    },
-    {
-     "video_id": "J4xtEy0ls8A",
-     "title": "Farming Simulator 25 | Beans & Alpacas Expansion | CAFFè",
-     "views": 5700,
-     "url": "https://www.youtube.com/watch?v=J4xtEy0ls8A"
-    }
-   ],
-   "analysis": {
-    "_source": "analyst judgement 2026-11-29",
-    "main_category": "Tractor cab-view / farming sim",
-    "content_formats": [],
-    "title_patterns": [],
-    "thumbnail_patterns": null,
-    "recent_growth_evidence": null,
-    "relevance_to_gritty_industry": "Not a peer.",
-    "study_priority": "D",
-    "notes": null
-   },
-   "research": {
-    "collected_at": "2026-11-29T20:03:36Z",
-    "source_urls": [
-     "https://www.youtube.com/@Killercrock88/videos"
-    ],
-    "evidence_quality": "measured_public_listing"
-   }
-  },
-  {
    "channel_id": "UCvXciWjRqDZ_vrFgcqKbuEw",
    "channel_name": "Nextgen Industry",
    "channel_url": "https://www.youtube.com/@nextgen_industry",
@@ -8886,7 +7388,7 @@
     "typical_duration_s": 1305.0,
     "recent10_median_views": 2450.0,
     "outlier_rate_3x": 0.182,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.14,
     "search_surfaced_videos": 9,
     "collected_at": "2026-11-29T20:01:00Z",
     "description": "Welcome to Nextgen Industry. 🏭⚡\n\nStep inside the factories of tomorrow. We bridge the gap between imagination and engineering, using advanced AI simulation to visualize the future of manufacturing. From hyper-efficient mega-structures to microscopic assembly lines, we show you how the world could be built.\n\nExperience the bleeding edge of industrial design through cinematic, high-fidelity concepts"
@@ -9020,7 +7522,7 @@
     "typical_duration_s": 1830,
     "recent10_median_views": 9900.0,
     "outlier_rate_3x": 0.238,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.25,
     "search_surfaced_videos": 10,
     "collected_at": "2026-11-29T20:00:42Z",
     "description": "Welcome to Industrial Nexus, where the raw power of heavy machinery meets nature’s wildest challenges. If you love roaring engines and the excitement of timber cutting, Industrial Nexus puts you right in the middle of the action. We feature the most intense tree cutting fails and unbelievable chainsaw fails, showing operators and machines pushed to their absolute limits.\n\nFrom massive trees fallin"
@@ -9158,7 +7660,7 @@
     "typical_duration_s": 834.0,
     "recent10_median_views": 11050.0,
     "outlier_rate_3x": 0.183,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.3,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:04:48Z",
     "description": "@TeslaCarWorld is a YouTube channel with unique information about cars, electric cars, new technologies, and all of Tesla's big projects. "
@@ -9292,7 +7794,7 @@
     "typical_duration_s": 121.0,
     "recent10_median_views": 1700.0,
     "outlier_rate_3x": 0.24,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 4.28,
     "search_surfaced_videos": 15,
     "collected_at": "2026-11-29T20:00:06Z",
     "description": "BRINGING STORIES TO LIFE, ShanghaiEye is a multi-platform media brand focusing on high-quality videos\n"
@@ -9428,7 +7930,7 @@
     "typical_duration_s": 1316.0,
     "recent10_median_views": 20500.0,
     "outlier_rate_3x": 0.262,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.19,
     "search_surfaced_videos": 3,
     "collected_at": "2026-11-29T20:02:56Z",
     "description": "Welcome to Extreme Machines!\n\nThis is the perfect place for those who are passionate about extreme machines, all-terrain off-road vehicles, and heavy engineering in the planet’s most hostile environments. Here on the channel, you’ll find everything from the largest to the smallest machines, including Snowcats, Trucks, Snowmobiles, Pickups, Military Vehicles, and other incredible 4x4 machines that "
@@ -9562,7 +8064,7 @@
     "typical_duration_s": 1089.5,
     "recent10_median_views": 44000.0,
     "outlier_rate_3x": 0.073,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.27,
     "search_surfaced_videos": 3,
     "collected_at": "2026-11-29T20:04:05Z",
     "description": "This channel brings the audience first-hand news from China and exclusive analysis. \nFor business cooperation, please contact us: business@chinaobserver.co\n\n\n\n"
@@ -9696,7 +8198,7 @@
     "typical_duration_s": 201.5,
     "recent10_median_views": 1850.0,
     "outlier_rate_3x": 0.128,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.62,
     "search_surfaced_videos": 8,
     "collected_at": "2026-11-29T20:01:09Z",
     "description": "China Global Television Network, or CGTN, is an international media organization launched on December 31, 2016. It aims to provide global audiences with accurate and timely news coverage as well as rich audiovisual services, promoting communication and understanding between China and the world, and enhancing cultural exchanges and mutual trust between China and other countries. \n\nHeadquartered in "
@@ -9830,7 +8332,7 @@
     "typical_duration_s": 89.5,
     "recent10_median_views": 9350.0,
     "outlier_rate_3x": 0.09,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.06,
     "search_surfaced_videos": 6,
     "collected_at": "2026-11-29T20:02:34Z",
     "description": "The Global Top 3 Manufacturers of excavator, loader, crane, roller, grader etc, XCMG has always been the leader of China's construction machinery industry."
@@ -9967,7 +8469,7 @@
     "typical_duration_s": 428.5,
     "recent10_median_views": 370.5,
     "outlier_rate_3x": 0.327,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.03,
     "search_surfaced_videos": 9,
     "collected_at": "2026-11-29T20:02:02Z",
     "description": "Maaf mulai sekarang ganti nama Chanel ya.\n\nJangan lupa subscribe channel nya agar tidak ketinggalan video terbaru dari aku ya!\nThanks for visit."
@@ -10101,7 +8603,7 @@
     "typical_duration_s": 252.5,
     "recent10_median_views": 2000.0,
     "outlier_rate_3x": 0.11,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.19,
     "search_surfaced_videos": 4,
     "collected_at": "2026-11-29T20:04:26Z",
     "description": "I travel the world and visit tractor shows and make videos with all the details."
@@ -10235,7 +8737,7 @@
     "typical_duration_s": 5911.0,
     "recent10_median_views": 2150.0,
     "outlier_rate_3x": 0.083,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.41,
     "search_surfaced_videos": 15,
     "collected_at": "2026-11-29T20:00:16Z",
     "description": "Thank For watching My Channel W Machinery \nWe Want To Share Video Construction Equipment , Bulldozer , Motor Grader , Dump Truck Wheel Loader , Roller , Excavator , Dozer Activities. \n\nWe are want to show condition or resolution and activities about construction equipment machinery.\n\n\nThank So Much For Watching , Please Subscribe And Share For More Video.\n#WMachinery\n\n\n"
@@ -10369,7 +8871,7 @@
     "typical_duration_s": 1447,
     "recent10_median_views": 768.0,
     "outlier_rate_3x": 0.241,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.67,
     "search_surfaced_videos": 5,
     "collected_at": "2026-11-29T20:04:18Z",
     "description": "China is quietly rebuilding agriculture from the ground up. Robots that cost a tenth of a John Deere tractor. AI that breeds new crops 400% faster. Farms run by four people instead of forty.\n\nHarvest Engineered breaks down the technology, the companies, and the numbers behind China's agricultural transformation — every robot, every breakthrough, every record harvest, verified against primary sourc"
@@ -10505,7 +9007,7 @@
     "typical_duration_s": 1004,
     "recent10_median_views": 177.5,
     "outlier_rate_3x": 0.303,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 1.22,
     "search_surfaced_videos": 3,
     "collected_at": "2026-11-29T20:04:54Z",
     "description": "Scale & Steel explores the powerful companies, machines, industries and technologies shaping the modern world.\n\nFrom artificial intelligence and energy infrastructure to manufacturing plants, construction equipment, transportation networks and hidden billion-dollar businesses, we uncover how the systems behind everyday life actually work.\n\nThrough compelling, well-researched documentaries, we exam"
@@ -10641,7 +9143,7 @@
     "typical_duration_s": 1800.5,
     "recent10_median_views": 500.5,
     "outlier_rate_3x": 0.235,
-    "uploads_per_week_est": null,
+    "uploads_per_week_est": 0.9,
     "search_surfaced_videos": 4,
     "collected_at": "2026-11-29T20:03:49Z",
     "description": ""
