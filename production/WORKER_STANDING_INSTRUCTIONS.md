@@ -10,3 +10,6 @@ Any worker session producing Gritty Industry videos must follow these. They were
    - a check-the-output list (what must be right on each machine, mobile legibility).
    Never say "add the text yourself" or leave a part of the thumbnail undefined.
    If a number in the thumbnail is still unverified, write the current figure into the prompt and flag it in one line; do not leave a blank.
+3. **Every script comes as two files:**
+   - `SCRIPT_TTS_vX.md`: plain narration only, for Minimax. No headings, cues, tags or brackets (except an unavoidable `[FILL …]` slot). Every number, year, model code and hard name is spelt out as it should be spoken: years as words ("twenty twenty-six", "two thousand six"), money and units in words, "S-Y two-fifteen-C", "Cat three-twenty", "Q S B", "C four point four", "X C M G", "two-D", "Sany" (not SANY), phonetic spellings for foreign names ("Chahng-shah", "Putz-my-ster").
+   - `EDIT_SCRIPT_vX.md`: for the Claude Code editing session, with beat-by-beat on-screen cues, text cards, source tags and sound notes, matched to the TTS file by each beat's opening words.
