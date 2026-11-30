@@ -35,3 +35,6 @@ Stage 2: full audit of Gritty Industry (40 videos: metadata, thumbnails, title t
 | 2026-11-29 23:00 | 5-6 | First-pass metadata complete (500/500, 0 errors) → `data/video_database.json/.csv`, `data/outlier_video_database.json`, `reports/outlier_analysis.md` (generated) | OK |
 | 2026-11-29 23:20 | 7-8 | 90 videos reverse-engineered (57 in depth, thumbnails inspected) → `data/video_reverse_engineering.json`, `reports/winning_video_patterns.md`; pattern DBs rebuilt with exact-view section | OK |
 | 2026-11-29 23:30 | 12-13 | `reports/executive_summary.md`, README, limitations, research history; validation run | **Stages 1-13 first pass complete** |
+| 2026-11-30 04:20 | 5 | Owner approved second pass; collection of remaining 950 queued videos started (`YT_PACE=3`) | in progress |
+| 2026-11-30 06:30 | 5-11 | Second pass complete: 1,450/1,450 exact (0 errors). Rebuilt outliers (827 flagged), pattern DBs, reverse-engineering skeleton (120), opportunities (totals unchanged: 6/18/8), reports; validation passed; pushed | **Second pass complete** |
+| 2026-11-30 06:40 | 6 | Review of second-pass additions: all 32 opportunities' comparables upgraded to `measured_exact`; noise detected (9 kids-cartoon videos, general documentary catalogues, 3 non-English) — exclusion pending owner approval | noted in `data/research_history.json` |

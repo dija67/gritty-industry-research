@@ -1,5 +1,5 @@
 {
- "_schema": "data/research_history.json v1 \u2014 one entry per research session; never delete entries",
+ "_schema": "data/research_history.json v1 — one entry per research session; never delete entries",
  "sessions": [
   {
    "session_id": "2026-11-29-stage1",
@@ -8,7 +8,6 @@
     "STAGE 1-13 first pass complete (2026-11-29)"
    ],
    "stages_pending": [
-    "second-pass metadata for 950 queued videos",
     "transcript-based structure analysis when owner supplies transcripts",
     "day-45 and day-90 refresh"
    ],
@@ -42,7 +41,48 @@
     "reverse_engineered_in_depth": 57,
     "opportunities": 32
    }
+  },
+  {
+   "session_id": "2026-11-30-second-pass",
+   "date": "2026-11-30",
+   "stages_completed": [
+    "Second-pass metadata collection: all 1,450 selected videos measured exactly (0 errors); outliers, title/thumbnail patterns, reverse-engineering skeleton (120), opportunities and reports rebuilt; validation passed"
+   ],
+   "stages_pending": [
+    "noise exclusion from video DB pending owner approval (kids-cartoon channel, general documentary channels, non-English videos surfaced by search)",
+    "transcript-based structure analysis when owner supplies transcripts",
+    "re-score backlog with real CTR/impressions after video 1 upload test",
+    "day-45 and day-90 refresh"
+   ],
+   "inputs_received": [],
+   "capabilities_confirmed": [
+    "youtube_search",
+    "channel_listing",
+    "video_metadata_mweb",
+    "thumbnails",
+    "csv",
+    "json_validation",
+    "headless_browser_channel_pages"
+   ],
+   "capabilities_unavailable": [
+    "transcripts",
+    "watch_page_browser_playback",
+    "youtube_data_api"
+   ],
+   "notes": "Opportunity totals unchanged (6/18/8 tiers, OPP-001 still 88): component scores are analyst-assigned from evidence and the new comparables confirmed rather than contradicted them; every comparable is now measured_exact instead of approximate. Outlier DB grew 500 -> 1,450 (827 flagged; <100K tier 31 -> 582 because the second pass covered the long tail). New strong signals: Heavymatic 'Cummins vs. Detroit Diesel' 313K (x4.4 median, supports OPP-004 and showdown cluster); Military Factory Japan undersea tunnel 5.1M (x214 median); EbikeSchool 'container of Chinese electric construction equipment' 3.27M and Our Life In Trees 'cheapest mini excavator' 757K (support OPP-003/030, but both are on-camera creators). Contamination: 9 'Blaze and the Monster Machines' cartoon videos, WELT/Free Documentary catalogue videos and ~3 Spanish/Chinese-language videos entered via search and inflate the 1M+ tier; they are not valid comparables.",
+   "collections": {
+    "search_pages": 218,
+    "search_videos": 2098,
+    "search_channels": 1279,
+    "channel_listings": 79,
+    "competitor_db_channels": 78,
+    "video_db_exact": 1450,
+    "video_selection_total": 1450,
+    "reverse_engineered": 120,
+    "reverse_engineered_in_depth": 58,
+    "opportunities": 32
+   }
   }
  ],
- "generated_at": "2026-11-29T23:30:00Z"
+ "generated_at": "2026-11-30T06:31:15Z"
 }
