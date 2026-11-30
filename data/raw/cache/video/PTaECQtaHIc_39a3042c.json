@@ -1,0 +1,26 @@
+{
+ "video_id": "PTaECQtaHIc",
+ "url": "https://www.youtube.com/watch?v=PTaECQtaHIc",
+ "title": "China Buried One Cable That Replaced Six And It's Been Running 5 Years",
+ "channel_name": "Technology Future",
+ "channel_id": "UCV6w8pSWbN9opla0sJ1dLNQ",
+ "channel_url": "https://www.youtube.com/channel/UCV6w8pSWbN9opla0sJ1dLNQ",
+ "channel_subscribers_at_collection": 27000,
+ "view_count": 185,
+ "like_count": 5,
+ "comment_count": null,
+ "upload_date": "20261016",
+ "duration_s": 1139,
+ "description": "\ud83d\udcfa Subscribe for four new videos every week on Chinese megaprojects, technology, robotics, and engineering: https://www.youtube.com/@TechnologyFutureOfficial/?sub_confirmation=1\n\n\ud83d\udce9 Business inquiries: admin@fortisventures.biz\n\nSources cited in this video include Xinhua, the Belt and Road Portal, Guinness World Records, NBC News, Smithsonian Magazine, Britannica, Wikipedia, HighestBridges.com, the Allplan engineering database, We Build Value, and Highways Today. All claims independently verified prior to publication.\n\nFootage in this video is used for editorial commentary under fair use. Original footage credited to its respective owners.\n\nUnderneath Xuhui District in Shanghai there is a pipe filled with liquid nitrogen at minus 196 degrees Celsius, and inside it runs 1.2 kilometres of cable with effectively no electrical resistance. It was commissioned in December 2021, reached full load in August 2023, and it has been carrying commercial power on the Shanghai grid ever since. One 35 kilovolt superconducting line does the work of a traditional 220 kilovolt line, replaces four to six conventional cables, and frees up around 70 percent of the duct space it sits in. Almost nobody outside the power industry has heard of it.\n\nThis video explains what is actually inside that pipe. We cover the full specification of the Shanghai cable, 35 kV at a design current of 2,200 amps, built by the Shanghai Electric Cable Research Institute after roughly two decades of work, using around 160 kilometres of superconducting tape to make one kilometre of cable. We break down how that tape is layered and wound, why the ceramic film doing the work is thinner than two micrometres, and how the cryostat around it is essentially a flexible vacuum flask the length of a city block.\n\nWe also cover the two cables almost nobody mentions: China Southern Power Grid's 400 metre, 10 kilovolt, 2,500 amp cable in Futian District, Shenzhen, energised in September 2021 with 28 Gifford-McMahon refrigerators and 100 percent domestically produced key equipment, and the 180 metre low-voltage DC superconducting cable running in Wujiang District, Suzhou since November 2023. Three cables, three grid operators, three different designs.\n\nThen we get honest. Superconductivity was discovered in 1911 and the highest confirmed transition temperature at ordinary pressure has not moved since 1993. It sits at 134 kelvin, which is minus 139 Celsius. We go through why the two most celebrated room-temperature superconductivity claims of recent years, Ranga Dias's hydride papers and LK-99, were retracted and debunked respectively. We look at what happened to the two most publicised Western projects, the 138 kilovolt Holbrook cable on Long Island that suffered refrigeration failures in its first year, and the AmpaCity cable in Essen, Germany, and why neither project's ending appears anywhere on the public record.\n\nAnd we cover the real economics: a superconducting cable including cooling costs around five times as much as a conventional cable of the same rating, and still came out cheaper over 40 years on a modelled 12.9 kilometre UK route, because it avoided the tunnelling, the new substation bays and the transformer upgrades. A superconductor is never cheaper than copper. It is cheaper than digging.\n\nFinally, the reframe. China's actual answer to transmission loss is not superconductors at all. It is the Changji to Guquan line, plus and minus 1,100 kilovolts of direct current running roughly 3,300 kilometres from Xinjiang to Anhui and carrying 12 gigawatts, one of 42 ultra-high-voltage lines now in operation. The superconducting cables are solving a completely different problem, and understanding which problem is the whole point.\n\nIf you follow Chinese infrastructure, grid engineering, energy technology or the industrial race between China and the West, this is the story behind the cable nobody reported.\n\nSubscribe for weekly breakdowns of the machines, grids and megaprojects coming out of China, and tell us in the comments whether you would pay five times as much per metre to avoid digging up the road.\n\n#China #Superconductor #PowerGrid #Shanghai #ChinaTechnology #Engineering #Electricity #Infrastructure #UHV #StateGrid #Energy #FutureTechnology #ChineseTech #Technology #LiquidNitrogen #Innovation #PowerLines #TechnologyFuture",
+ "tags": [
+  "Technology Future",
+  "Future Technology"
+ ],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": null,
+ "thumbnail_url": "https://i.ytimg.com/vi/PTaECQtaHIc/maxresdefault.jpg",
+ "collected_at": "2026-11-30T05:35:19Z",
+ "source": "yt-dlp mweb player client (public)"
+}

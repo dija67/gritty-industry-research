@@ -1,43 +1,43 @@
 # Content Opportunities — Gritty Industry
 
-**Generated:** 2026-11-29T20:21:24Z from `data/content_opportunities.json` (32 opportunities). Scores follow the 100-point rubric in that file; they are analyst judgement constrained by evidence, not view predictions. Tiers: {'highest_priority': 6, 'strong': 18, 'experimental': 8}.
+**Generated:** 2026-11-30T06:27:32Z from `data/content_opportunities.json` (32 opportunities). Scores follow the 100-point rubric in that file; they are analyst judgement constrained by evidence, not view predictions. Tiers: {'highest_priority': 6, 'strong': 18, 'experimental': 8}.
 
 ## Ranked backlog
 
 | Rank | ID | Score | Tier | Cluster | Main title | Best comparable (views) | Difficulty |
 |---|---|---|---|---|---|---|---|
-| 1 | OPP-001 | 88 | highest_priority | 1 Showdowns | SANY vs Caterpillar: We Compared the $75,000 Excavator to the $140,000 One | Massive Machina — 568,000 | low |
-| 2 | OPP-004 | 83 | highest_priority | 4 Brand history + China epilogue | The Cummins 5.9 Built America's Pickups. China Now Builds More of Them Than Cummins Does. | Heavymatic — 1,400,000 | low |
-| 3 | OPP-012 | 82 | highest_priority | 4 Brand history + China epilogue | SANY Took the Excavator Crown From Caterpillar in 2020. CAT Just Had Its Best Quarter Ever. Here Is Why. | Heavymatic — 1,400,000 | low |
-| 4 | OPP-003 | 80 | highest_priority | 3 Price-gap economics | How China Sells a $4,000 Excavator — the Real Cost Breakdown vs a $36,000 Kubota | HAXMAN — 3,101,589 | low |
-| 5 | OPP-030 | 80 | highest_priority | 2 Made/sold in America | Thousands of Americans Are Buying $5,000 Chinese Excavators. Here Is What Actually Arrives. | Frengen Engineering — 5,613,929 | medium |
-| 6 | OPP-032 | 80 | highest_priority | 3 Price-gap economics | Where the Other $65,000 Goes: Why a SANY Costs $75K and a CAT Costs $140K | JEFFSCAVATOR — 229,734 | low |
-| 7 | OPP-002 | 77 | strong | 2 Made/sold in America | Inside the Georgia Plant Where China's SANY Builds Excavators for America | Newman Tractor — 183,000 | medium |
-| 8 | OPP-005 | 76 | strong | 5 Natural experiments | Brazil Let Chinese Tractors In. Two Years Later, Here Is What Happened to John Deere. | Jack Callahan — 317,000 | medium |
-| 9 | OPP-006 | 75 | strong | 8 Electric mining transition | Fortescue Is Replacing Its Caterpillar Fleet With 200 Chinese Electric Trucks — Here Is the Machine | BuildWitt — 1,900,000 | medium |
-| 10 | OPP-015 | 73 | strong | 4 Brand history + China epilogue | Kenworth Is Retiring the W900. China's 660-HP Road-Train Truck Wants Its Buyers. | Heavymatic — 501,000 | low |
-| 11 | OPP-025 | 73 | strong | 2 Made/sold in America | A Chinese Electric Semi Just Delivered in Texas Despite a 100% Tariff — Here Is How | WheelFactor — 249,073 | low |
-| 12 | OPP-007 | 72 | strong | 9 The catch | The Catch With $5,000 Chinese Excavators — What Owners Report After 2 Years | Megaprojects — 3,389,863 | low |
-| 13 | OPP-016 | 72 | strong | 2 Made/sold in America | The Chinese School Bus Factory in California — and Why Blue Bird Wants It Gone | Tech In Check — 368,742 | low |
-| 14 | OPP-008 | 70 | strong | 2 Made/sold in America | A Chinese Company Is Now Selling Electric Loaders From Texas — Inside LiuGong North America | SaskDutch Kid — 53,173 | low |
-| 15 | OPP-018 | 70 | strong | 1 Showdowns | SANY vs Bobcat vs a $7,000 No-Name: Three Mini Excavators, One Job, Three Prices | Newman Tractor — 162,441 | low |
-| 16 | OPP-010 | 69 | strong | 7 Simple machines | Farmers Want a Tractor With No Computer. China Still Builds One. | Jack Callahan — 317,000 | medium |
-| 17 | OPP-011 | 68 | strong | 3 Price-gap economics | A Fire Truck Costs $2 Million and Takes 4 Years in America. China Builds One for $400,000 in Six Weeks. | Inside China Business — 293,000 | low |
-| 18 | OPP-013 | 68 | strong | 1 Showdowns | The Electric Chinese Loader vs the Diesel CAT: Cost Per Hour, Side by Side | Massive Machina — 568,000 | low |
-| 19 | OPP-021 | 68 | strong | 4 Brand history + China epilogue | Komatsu Spent 50 Years Catching Caterpillar. Then China Arrived. | Earthmovers Media — 461,012 | low |
-| 20 | OPP-029 | 68 | strong | 1 Showdowns | Shantui vs Caterpillar D8T: the World's Best-Selling Bulldozer Isn't a CAT | Massive Machina — 568,000 | low |
-| 21 | OPP-023 | 67 | strong | 6 Dealer lots and auctions | New $1 Million Combines Are Rotting on Dealer Lots. A Chinese One Costs $300,000. | Jack Callahan — 317,000 | medium |
-| 22 | OPP-026 | 67 | strong | 1 Showdowns | China's 4,000-Ton Crane vs Germany's Liebherr LR 13000 — Who Can Lift More? | Free Documentary - Eng — 3,040,559 | low |
-| 23 | OPP-014 | 65 | strong | 5 Natural experiments | The World's Biggest Copper Mine Tested Chinese Electric Trucks on a 200 km Haul — Here Is What Happened | BuildWitt — 1,900,000 | medium |
-| 24 | OPP-031 | 65 | strong | 9 The catch | Mechanics Took Apart a Chinese Excavator. Here Is What They Found Inside. | Earthmovers Media — 999,000 | high |
-| 25 | OPP-009 | 64 | experimental | 6 Dealer lots and auctions | Chinese Excavators Are Flooding US Auctions — Here Is What They Actually Sell For | Hank Mercer — 91,000 | medium |
-| 26 | OPP-024 | 64 | experimental | 4 Brand history + China epilogue | The Biggest Diesel Engine Maker on Earth Isn't Cummins. It's a Company You've Never Heard Of. | Heavymatic — 317,000 | low |
-| 27 | OPP-027 | 64 | experimental | 7 Simple machines | America's Most Wanted Engine Has No Computer. China Still Builds It New. | Jack Callahan — 317,000 | low |
-| 28 | OPP-017 | 63 | experimental | 10 Show round-ups | bauma CHINA 2026: the 7 Machines That Will Actually Reach American Job Sites | Zoomlion Global — 300,534 | low |
-| 29 | OPP-020 | 63 | experimental | 9 The catch | XCMG Is the World's #3 Equipment Maker. In Canada It Is Facing Fraud Charges. | Global News — 300,160 | medium |
-| 30 | OPP-019 | 61 | experimental | 8 Electric mining transition | China Replaced 100 Caterpillar Drivers With Nobody — a Year of Driverless Electric Mining Trucks | BuildWitt — 1,900,000 | low |
-| 31 | OPP-022 | 61 | experimental | 3 Price-gap economics | China Is Selling Brand-New Chevy 350 V8s for $1,500 — Here Is the Catch | Elliot Harrow — 158,751 | medium |
-| 32 | OPP-028 | 58 | experimental | 5 Natural experiments | Indonesia Just Bought 200 Chinese Electric Dump Trucks for Its Coal Mines — Here Is the Machine | BuildWitt — 1,900,000 | low |
+| 1 | OPP-001 | 88 | highest_priority | 1 Showdowns | SANY vs Caterpillar: We Compared the $75,000 Excavator to the $140,000 One | Massive Machina — 568,236 | low |
+| 2 | OPP-004 | 83 | highest_priority | 4 Brand history + China epilogue | The Cummins 5.9 Built America's Pickups. China Now Builds More of Them Than Cummins Does. | Heavymatic — 1,447,324 | low |
+| 3 | OPP-012 | 82 | highest_priority | 4 Brand history + China epilogue | SANY Took the Excavator Crown From Caterpillar in 2020. CAT Just Had Its Best Quarter Ever. Here Is Why. | Heavymatic — 1,447,324 | low |
+| 4 | OPP-003 | 80 | highest_priority | 3 Price-gap economics | How China Sells a $4,000 Excavator — the Real Cost Breakdown vs a $36,000 Kubota | HAXMAN — 3,101,628 | low |
+| 5 | OPP-030 | 80 | highest_priority | 2 Made/sold in America | Thousands of Americans Are Buying $5,000 Chinese Excavators. Here Is What Actually Arrives. | Frengen Engineering — 5,613,948 | medium |
+| 6 | OPP-032 | 80 | highest_priority | 3 Price-gap economics | Where the Other $65,000 Goes: Why a SANY Costs $75K and a CAT Costs $140K | JEFFSCAVATOR — 229,743 | low |
+| 7 | OPP-002 | 77 | strong | 2 Made/sold in America | Inside the Georgia Plant Where China's SANY Builds Excavators for America | Newman Tractor — 183,869 | medium |
+| 8 | OPP-005 | 76 | strong | 5 Natural experiments | Brazil Let Chinese Tractors In. Two Years Later, Here Is What Happened to John Deere. | Jack Callahan — 318,179 | medium |
+| 9 | OPP-006 | 75 | strong | 8 Electric mining transition | Fortescue Is Replacing Its Caterpillar Fleet With 200 Chinese Electric Trucks — Here Is the Machine | BuildWitt — 1,932,850 | medium |
+| 10 | OPP-015 | 73 | strong | 4 Brand history + China epilogue | Kenworth Is Retiring the W900. China's 660-HP Road-Train Truck Wants Its Buyers. | Heavymatic — 501,532 | low |
+| 11 | OPP-025 | 73 | strong | 2 Made/sold in America | A Chinese Electric Semi Just Delivered in Texas Despite a 100% Tariff — Here Is How | WheelFactor — 249,076 | low |
+| 12 | OPP-007 | 72 | strong | 9 The catch | The Catch With $5,000 Chinese Excavators — What Owners Report After 2 Years | Megaprojects — 3,389,909 | low |
+| 13 | OPP-016 | 72 | strong | 2 Made/sold in America | The Chinese School Bus Factory in California — and Why Blue Bird Wants It Gone | Tech In Check — 368,775 | low |
+| 14 | OPP-008 | 70 | strong | 2 Made/sold in America | A Chinese Company Is Now Selling Electric Loaders From Texas — Inside LiuGong North America | SaskDutch Kid — 53,195 | low |
+| 15 | OPP-018 | 70 | strong | 1 Showdowns | SANY vs Bobcat vs a $7,000 No-Name: Three Mini Excavators, One Job, Three Prices | Newman Tractor — 162,520 | low |
+| 16 | OPP-010 | 69 | strong | 7 Simple machines | Farmers Want a Tractor With No Computer. China Still Builds One. | Jack Callahan — 318,179 | medium |
+| 17 | OPP-011 | 68 | strong | 3 Price-gap economics | A Fire Truck Costs $2 Million and Takes 4 Years in America. China Builds One for $400,000 in Six Weeks. | Inside China Business — 293,765 | low |
+| 18 | OPP-013 | 68 | strong | 1 Showdowns | The Electric Chinese Loader vs the Diesel CAT: Cost Per Hour, Side by Side | Massive Machina — 568,236 | low |
+| 19 | OPP-021 | 68 | strong | 4 Brand history + China epilogue | Komatsu Spent 50 Years Catching Caterpillar. Then China Arrived. | Earthmovers Media — 461,082 | low |
+| 20 | OPP-029 | 68 | strong | 1 Showdowns | Shantui vs Caterpillar D8T: the World's Best-Selling Bulldozer Isn't a CAT | Massive Machina — 568,236 | low |
+| 21 | OPP-023 | 67 | strong | 6 Dealer lots and auctions | New $1 Million Combines Are Rotting on Dealer Lots. A Chinese One Costs $300,000. | Jack Callahan — 318,179 | medium |
+| 22 | OPP-026 | 67 | strong | 1 Showdowns | China's 4,000-Ton Crane vs Germany's Liebherr LR 13000 — Who Can Lift More? | Free Documentary - Eng — 3,040,619 | low |
+| 23 | OPP-014 | 65 | strong | 5 Natural experiments | The World's Biggest Copper Mine Tested Chinese Electric Trucks on a 200 km Haul — Here Is What Happened | BuildWitt — 1,932,850 | medium |
+| 24 | OPP-031 | 65 | strong | 9 The catch | Mechanics Took Apart a Chinese Excavator. Here Is What They Found Inside. | Earthmovers Media — 999,931 | high |
+| 25 | OPP-009 | 64 | experimental | 6 Dealer lots and auctions | Chinese Excavators Are Flooding US Auctions — Here Is What They Actually Sell For | Hank Mercer — 91,768 | medium |
+| 26 | OPP-024 | 64 | experimental | 4 Brand history + China epilogue | The Biggest Diesel Engine Maker on Earth Isn't Cummins. It's a Company You've Never Heard Of. | Heavymatic — 317,176 | low |
+| 27 | OPP-027 | 64 | experimental | 7 Simple machines | America's Most Wanted Engine Has No Computer. China Still Builds It New. | Jack Callahan — 318,179 | low |
+| 28 | OPP-017 | 63 | experimental | 10 Show round-ups | bauma CHINA 2026: the 7 Machines That Will Actually Reach American Job Sites | Zoomlion Global — 300,572 | low |
+| 29 | OPP-020 | 63 | experimental | 9 The catch | XCMG Is the World's #3 Equipment Maker. In Canada It Is Facing Fraud Charges. | Global News — 300,165 | medium |
+| 30 | OPP-019 | 61 | experimental | 8 Electric mining transition | China Replaced 100 Caterpillar Drivers With Nobody — a Year of Driverless Electric Mining Trucks | BuildWitt — 1,932,850 | low |
+| 31 | OPP-022 | 61 | experimental | 3 Price-gap economics | China Is Selling Brand-New Chevy 350 V8s for $1,500 — Here Is the Catch | Elliot Harrow — 158,794 | medium |
+| 32 | OPP-028 | 58 | experimental | 5 Natural experiments | Indonesia Just Bought 200 Chinese Electric Dump Trucks for Its Coal Mines — Here Is the Machine | BuildWitt — 1,932,850 | low |
 
 ## Opportunity details
 
@@ -50,11 +50,11 @@
 
 **Comparable videos:**
 
-- [MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?](https://www.youtube.com/watch?v=y4qqegwXclc) — Massive Machina — 568,000 views (approximate_listing)
-- [Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?](https://www.youtube.com/watch?v=PKiU4az6fv8) — Massive Machina — 105,000 views (approximate_listing)
-- [Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat](https://www.youtube.com/watch?v=azD-J7xK-BE) — Newman Tractor — 162,441 views (approximate_public)
-- [We Tested 6 Excavators for 2 Days — Here is the Winner](https://www.youtube.com/watch?v=1tuYJ6zcSzw) — Rockhill farm  — 81,734 views (approximate_public)
-- [China Built a Caterpillar Killer — And It Costs Half as Much](https://www.youtube.com/watch?v=2jTOpL00puc) — Gritty Industry — 157,100 views (measured_studio)
+- [MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?](https://www.youtube.com/watch?v=y4qqegwXclc) — Massive Machina — 568,236 views (measured_exact)
+- [Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?](https://www.youtube.com/watch?v=PKiU4az6fv8) — Massive Machina — 105,228 views (measured_exact)
+- [Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat](https://www.youtube.com/watch?v=azD-J7xK-BE) — Newman Tractor — 162,520 views (measured_exact)
+- [We Tested 6 Excavators for 2 Days — Here is the Winner](https://www.youtube.com/watch?v=1tuYJ6zcSzw) — Rockhill farm  — 81,853 views (measured_exact)
+- [China Built a Caterpillar Killer — And It Costs Half as Much](https://www.youtube.com/watch?v=2jTOpL00puc) — Gritty Industry — 157,242 views (measured_exact)
 
 **Own-channel evidence:** 2jTOpL00puc 157,100 views / 6.0% CTR; dMcTEWngyGk ("$200K Excavator Is Destroying CAT") 3,023 — the threat phrasing decayed, the subject did not.
 
@@ -89,11 +89,11 @@
 
 **Comparable videos:**
 
-- [Mack Maxidyne: The Engine That Killed the Twin Stick](https://www.youtube.com/watch?v=9TPfQWHGajU) — Heavymatic — 317,000 views (approximate_listing)
-- [The Entire History of Caterpillar Inc.](https://www.youtube.com/watch?v=46_EC6teOqg) — Heavymatic — 1,400,000 views (approximate_listing)
-- [China Copied the Legendary 12-Valve Cummins — Then Made It BETTER](https://www.youtube.com/watch?v=BnIKrcU2yOQ) — Elliot Harrow — 158,751 views (approximate_public)
+- [Mack Maxidyne: The Engine That Killed the Twin Stick](https://www.youtube.com/watch?v=9TPfQWHGajU) — Heavymatic — 317,176 views (measured_exact)
+- [The Entire History of Caterpillar Inc.](https://www.youtube.com/watch?v=46_EC6teOqg) — Heavymatic — 1,447,324 views (measured_exact)
+- [China Copied the Legendary 12-Valve Cummins — Then Made It BETTER](https://www.youtube.com/watch?v=BnIKrcU2yOQ) — Elliot Harrow — 158,794 views (measured_exact)
 - [China Built a Cummins Killer — And It Uses Less Fuel](https://www.youtube.com/watch?v=EnwI4U8WQRk) — Gritty Industry — 9,292 views (measured_studio)
-- [The ENTIRE History of Peterbilt](https://www.youtube.com/watch?v=f5Wzvyd7lPk) — Heavymatic — 501,000 views (approximate_listing)
+- [The ENTIRE History of Peterbilt](https://www.youtube.com/watch?v=f5Wzvyd7lPk) — Heavymatic — 501,532 views (measured_exact)
 
 **Own-channel evidence:** EnwI4U8WQRk 9,292 views / 6.73% CTR.
 
@@ -128,10 +128,10 @@
 
 **Comparable videos:**
 
-- [The Entire History of Caterpillar Inc.](https://www.youtube.com/watch?v=46_EC6teOqg) — Heavymatic — 1,400,000 views (approximate_listing)
-- [Caterpillar’s China Problem: It’s Worse Than You Think!](https://www.youtube.com/watch?v=gwFr9ACo8O8) — Hank Mercer — 79,892 views (approximate_public)
-- [XCMG: China’s Answer to Caterpillar and Komatsu](https://www.youtube.com/watch?v=r-b7kJc5GAA) — Heavymatic — 93,670 views (approximate_public)
-- [China Built a Caterpillar Killer — And It Costs Half as Much](https://www.youtube.com/watch?v=2jTOpL00puc) — Gritty Industry — 157,100 views (measured_studio)
+- [The Entire History of Caterpillar Inc.](https://www.youtube.com/watch?v=46_EC6teOqg) — Heavymatic — 1,447,324 views (measured_exact)
+- [Caterpillar’s China Problem: It’s Worse Than You Think!](https://www.youtube.com/watch?v=gwFr9ACo8O8) — Hank Mercer — 79,892 views (measured_exact)
+- [XCMG: China’s Answer to Caterpillar and Komatsu](https://www.youtube.com/watch?v=r-b7kJc5GAA) — Heavymatic — 93,675 views (measured_exact)
+- [China Built a Caterpillar Killer — And It Costs Half as Much](https://www.youtube.com/watch?v=2jTOpL00puc) — Gritty Industry — 157,242 views (measured_exact)
 
 **Own-channel evidence:** 2jTOpL00puc 157K; Z_miulWocjg ("This Video Will Change the Way You See Caterpillar Forever") 755 — vague framing failed.
 
@@ -166,11 +166,11 @@
 
 **Comparable videos:**
 
-- [How a $4,000 Chinese Excavator Changed an Entire Industry](https://www.youtube.com/watch?v=lm4UVGU6qBY) — JEFFSCAVATOR — 321,690 views (approximate_public)
-- [The Real Reason China Can Sell a $4,000 Excavator](https://www.youtube.com/watch?v=s8ZxURYGaUo) — JEFFSCAVATOR — 229,734 views (approximate_public)
-- [You Can Buy a $535 Mini Excavator from China...](https://www.youtube.com/watch?v=gW8foxXtMNo) — HappilyEverHanks — 2,392,211 views (approximate_public)
-- [What it REALLY costs to import an excavator from China — and what you actually get](https://www.youtube.com/watch?v=Rt6rWz5mcxw) — Frengen Engineering — 446,000 views (approximate_listing)
-- [I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)](https://www.youtube.com/watch?v=cMbFhF3q-LM) — HAXMAN — 3,101,589 views (approximate_public)
+- [How a $4,000 Chinese Excavator Changed an Entire Industry](https://www.youtube.com/watch?v=lm4UVGU6qBY) — JEFFSCAVATOR — 321,692 views (measured_exact)
+- [The Real Reason China Can Sell a $4,000 Excavator](https://www.youtube.com/watch?v=s8ZxURYGaUo) — JEFFSCAVATOR — 229,743 views (measured_exact)
+- [You Can Buy a $535 Mini Excavator from China...](https://www.youtube.com/watch?v=gW8foxXtMNo) — HappilyEverHanks — 2,392,604 views (measured_exact)
+- [What it REALLY costs to import an excavator from China — and what you actually get](https://www.youtube.com/watch?v=Rt6rWz5mcxw) — Frengen Engineering — 446,087 views (measured_exact)
+- [I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)](https://www.youtube.com/watch?v=cMbFhF3q-LM) — HAXMAN — 3,101,628 views (measured_exact)
 
 **Own-channel evidence:** GI has not covered mini excavators; its $-led CAT title (157K) shows price works for this audience.
 
@@ -205,11 +205,11 @@
 
 **Comparable videos:**
 
-- [I Bought a Mini Excavator From China and THIS Arrived!](https://www.youtube.com/watch?v=mJ8kgZoNGjg) — Frengen Engineering — 5,613,929 views (approximate_public)
-- [I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)](https://www.youtube.com/watch?v=cMbFhF3q-LM) — HAXMAN — 3,101,589 views (approximate_public)
-- [You Can Buy a $535 Mini Excavator from China...](https://www.youtube.com/watch?v=gW8foxXtMNo) — HappilyEverHanks — 2,392,211 views (approximate_public)
-- [I Bought A MINI Tractor From China And THIS Arrived](https://www.youtube.com/watch?v=e98yVF7nFUQ) — Laura Farms — 1,687,269 views (approximate_public)
-- [Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator](https://www.youtube.com/watch?v=Z_yJ6gCdSPQ) — Mike festiva — 1,447,015 views (approximate_public)
+- [I Bought a Mini Excavator From China and THIS Arrived!](https://www.youtube.com/watch?v=mJ8kgZoNGjg) — Frengen Engineering — 5,613,948 views (measured_exact)
+- [I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)](https://www.youtube.com/watch?v=cMbFhF3q-LM) — HAXMAN — 3,101,628 views (measured_exact)
+- [You Can Buy a $535 Mini Excavator from China...](https://www.youtube.com/watch?v=gW8foxXtMNo) — HappilyEverHanks — 2,392,604 views (measured_exact)
+- [I Bought A MINI Tractor From China And THIS Arrived](https://www.youtube.com/watch?v=e98yVF7nFUQ) — Laura Farms — 1,687,543 views (measured_exact)
+- [Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator](https://www.youtube.com/watch?v=Z_yJ6gCdSPQ) — Mike festiva — 1,447,024 views (measured_exact)
 
 **Own-channel evidence:** None; GI has not covered compact imports.
 
@@ -244,8 +244,8 @@
 
 **Comparable videos:**
 
-- [China Built a Caterpillar Killer — And It Costs Half as Much](https://www.youtube.com/watch?v=2jTOpL00puc) — Gritty Industry — 157,100 views (measured_studio)
-- [The Real Reason China Can Sell a $4,000 Excavator](https://www.youtube.com/watch?v=s8ZxURYGaUo) — JEFFSCAVATOR — 229,734 views (approximate_public)
+- [China Built a Caterpillar Killer — And It Costs Half as Much](https://www.youtube.com/watch?v=2jTOpL00puc) — Gritty Industry — 157,242 views (measured_exact)
+- [The Real Reason China Can Sell a $4,000 Excavator](https://www.youtube.com/watch?v=s8ZxURYGaUo) — JEFFSCAVATOR — 229,743 views (measured_exact)
 
 **Own-channel evidence:** 2jTOpL00puc 157,100; 370 comments.
 
@@ -280,7 +280,7 @@
 
 **Comparable videos:**
 
-- [Inside one of the USAs LARGEST Excavator Factories - SANY, GA](https://www.youtube.com/watch?v=voZlxbFT0mc) — Newman Tractor — 183,000 views (approximate_listing)
+- [Inside one of the USAs LARGEST Excavator Factories - SANY, GA](https://www.youtube.com/watch?v=voZlxbFT0mc) — Newman Tractor — 183,869 views (measured_exact)
 - [China Just Built a School Bus Killer - And It's Already in America](https://www.youtube.com/watch?v=cGVCTBYi8RI) — Gritty Industry — 30,490 views (measured_studio)
 - [China Built a Peterbilt Killer — And It Just Landed in America](https://www.youtube.com/watch?v=MEhjNrhgEKo) — Gritty Industry — 7,480 views (measured_studio)
 - [Inside China's Excavator Factory — Building Machines That Challenge Caterpillar](https://www.youtube.com/watch?v=3WgBhrafeFU) — Gritty Industry — 7,592 views (measured_studio)
@@ -318,11 +318,11 @@
 
 **Comparable videos:**
 
-- [This Country Let Chinese Trucks In With ZERO Tariffs — Here's What Happened](https://www.youtube.com/watch?v=OTHhX774TBc) — Elliot Harrow — 101,000 views (approximate_listing)
-- [This Country Traded Volvo for Chinese Trucks — 4 Years Later, Here's What Happened](https://www.youtube.com/watch?v=TmIQXYpGfRo) — Elliot Harrow — 21,982 views (approximate_public)
-- [China Built a John Deere Killer — One Rolls Out Every 4 Minutes](https://www.youtube.com/watch?v=Ic5shpd1wEE) — Gritty Industry — 40,906 views (measured_studio)
-- [China's $15,000 Smart Tractor Just Destroyed John Deere's Monopoly](https://www.youtube.com/watch?v=eM3SygETyyg) — China Next — 235,713 views (approximate_public)
-- [6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last](https://www.youtube.com/watch?v=P4__lwSWE4E) — Jack Callahan — 317,000 views (approximate_listing)
+- [This Country Let Chinese Trucks In With ZERO Tariffs — Here's What Happened](https://www.youtube.com/watch?v=OTHhX774TBc) — Elliot Harrow — 102,001 views (measured_exact)
+- [This Country Traded Volvo for Chinese Trucks — 4 Years Later, Here's What Happened](https://www.youtube.com/watch?v=TmIQXYpGfRo) — Elliot Harrow — 22,190 views (measured_exact)
+- [China Built a John Deere Killer — One Rolls Out Every 4 Minutes](https://www.youtube.com/watch?v=Ic5shpd1wEE) — Gritty Industry — 41,064 views (measured_exact)
+- [China's $15,000 Smart Tractor Just Destroyed John Deere's Monopoly](https://www.youtube.com/watch?v=eM3SygETyyg) — China Next — 235,739 views (measured_exact)
+- [6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last](https://www.youtube.com/watch?v=P4__lwSWE4E) — Jack Callahan — 318,179 views (measured_exact)
 
 **Own-channel evidence:** Ic5shpd1wEE 40,906 / 7.17% CTR; 3sASRqQW53I ("Why Chinese Tractors Are So Much Cheaper") 911 / 2.14% CTR — farmer-portrait thumbnail, no machine.
 
@@ -357,9 +357,9 @@
 
 **Comparable videos:**
 
-- [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,900,000 views (approximate_listing)
-- [Inside the PC9000 - Komatsu's Largest Mining Shovel Ever](https://www.youtube.com/watch?v=o_CmpQJCvus) — Earthmovers Media — 461,012 views (approximate_public)
-- [How Draglines Work (Inside One of the World's Largest Machines)](https://www.youtube.com/watch?v=qHRkfSo3Skg) — Earthmovers Media — 636,761 views (approximate_public)
+- [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,932,850 views (measured_exact)
+- [Inside the PC9000 - Komatsu's Largest Mining Shovel Ever](https://www.youtube.com/watch?v=o_CmpQJCvus) — Earthmovers Media — 461,082 views (measured_exact)
+- [How Draglines Work (Inside One of the World's Largest Machines)](https://www.youtube.com/watch?v=qHRkfSo3Skg) — Earthmovers Media — 636,856 views (measured_exact)
 - [Inside China's Mining Truck Factory — Building 400-Ton Giants to Take On Caterpillar](https://www.youtube.com/watch?v=Xss7aMVLFIU) — Gritty Industry — 1,354 views (measured_studio)
 - [100 Driverless Mining Trucks Have Run for a Year — Here’s What Happened](https://www.youtube.com/watch?v=hLziKN3tpWM) — Gritty Industry — 479 views (measured_studio)
 
@@ -396,10 +396,10 @@
 
 **Comparable videos:**
 
-- [China's 660HP Road Train Truck Is Coming for Kenworth](https://www.youtube.com/watch?v=Lo1G026i0Wg) — Elliot Harrow — 74,000 views (approximate_listing)
-- [The ENTIRE History of Peterbilt](https://www.youtube.com/watch?v=f5Wzvyd7lPk) — Heavymatic — 501,000 views (approximate_listing)
+- [China's 660HP Road Train Truck Is Coming for Kenworth](https://www.youtube.com/watch?v=Lo1G026i0Wg) — Elliot Harrow — 74,376 views (measured_exact)
+- [The ENTIRE History of Peterbilt](https://www.youtube.com/watch?v=f5Wzvyd7lPk) — Heavymatic — 501,532 views (measured_exact)
 - [China Built a Peterbilt Killer — And It Just Landed in America](https://www.youtube.com/watch?v=MEhjNrhgEKo) — Gritty Industry — 7,480 views (measured_studio)
-- [China's INSANE 840HP Super Truck — More Power Than Any Peterbilt](https://www.youtube.com/watch?v=Mw-RYibF0wA) — Elliot Harrow — 68,010 views (approximate_public)
+- [China's INSANE 840HP Super Truck — More Power Than Any Peterbilt](https://www.youtube.com/watch?v=Mw-RYibF0wA) — Elliot Harrow — 68,097 views (measured_exact)
 
 **Own-channel evidence:** MEhjNrhgEKo 8.71% CTR (highest on channel).
 
@@ -434,9 +434,9 @@
 
 **Comparable videos:**
 
-- [China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It](https://www.youtube.com/watch?v=BKr3E9hjUOc) — Elliot Harrow — 102,213 views (approximate_public)
+- [China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It](https://www.youtube.com/watch?v=BKr3E9hjUOc) — Elliot Harrow — 102,249 views (measured_exact)
 - [China Built a Peterbilt Killer — And It Just Landed in America](https://www.youtube.com/watch?v=MEhjNrhgEKo) — Gritty Industry — 7,480 views (measured_studio)
-- [TOP 5 Chinese Trucks Just Broke the Truck Industry (Ford Should Be Worried)](https://www.youtube.com/watch?v=KMoHe5Ib9TI) — WheelFactor — 249,073 views (approximate_public)
+- [TOP 5 Chinese Trucks Just Broke the Truck Industry (Ford Should Be Worried)](https://www.youtube.com/watch?v=KMoHe5Ib9TI) — WheelFactor — 249,076 views (measured_exact)
 
 **Own-channel evidence:** MEhjNrhgEKo 8.71% CTR; J-gy681zfJA 6.59%.
 
@@ -471,11 +471,11 @@
 
 **Comparable videos:**
 
-- [3D-Printed Houses Are Already Failing](https://www.youtube.com/watch?v=nRLqld_jD_g) — Megaprojects — 3,389,863 views (approximate_public)
-- [DON’T Buy a Chinese Mini Excavator Until You Watch This!](https://www.youtube.com/watch?v=-klljnlqcRA) — JEFFSCAVATOR — 159,000 views (approximate_listing)
-- [The Shocking Truth Behind Chinese Equipment](https://www.youtube.com/watch?v=cQqBk1sFkFI) — Stanley "Dirt Monkey" Genadek — 365,318 views (approximate_public)
+- [3D-Printed Houses Are Already Failing](https://www.youtube.com/watch?v=nRLqld_jD_g) — Megaprojects — 3,389,909 views (measured_exact)
+- [DON’T Buy a Chinese Mini Excavator Until You Watch This!](https://www.youtube.com/watch?v=-klljnlqcRA) — JEFFSCAVATOR — 159,735 views (measured_exact)
+- [The Shocking Truth Behind Chinese Equipment](https://www.youtube.com/watch?v=cQqBk1sFkFI) — Stanley "Dirt Monkey" Genadek — 365,318 views (measured_exact)
 - [The Cheap Chinese Loader-2 years later...](https://www.youtube.com/watch?v=JC466BFW4ZY) — Stanley "Dirt Monkey" Genadek — 707,398 views (approximate_public)
-- [China Is Building Brand-New Chevy 350 V8 Engines for $1,500. Then Comes the Catch](https://www.youtube.com/watch?v=_HY_yCBh1Vs) — China's Biggest Machines — 83,000 views (approximate_listing)
+- [China Is Building Brand-New Chevy 350 V8 Engines for $1,500. Then Comes the Catch](https://www.youtube.com/watch?v=_HY_yCBh1Vs) — China's Biggest Machines — 84,167 views (measured_exact)
 
 **Own-channel evidence:** None yet; GI has never published a skeptical verdict.
 
@@ -511,7 +511,7 @@
 **Comparable videos:**
 
 - [China Just Built a School Bus Killer - And It's Already in America](https://www.youtube.com/watch?v=cGVCTBYi8RI) — Gritty Industry — 30,490 views (measured_studio)
-- [Inside BYD’s Megafactory — The World’s Most Advanced Car Factory](https://www.youtube.com/watch?v=CSgPYcwYD-w) — Tech In Check — 368,742 views (approximate_public)
+- [Inside BYD’s Megafactory — The World’s Most Advanced Car Factory](https://www.youtube.com/watch?v=CSgPYcwYD-w) — Tech In Check — 368,775 views (measured_exact)
 
 **Own-channel evidence:** cGVCTBYi8RI 30,490 / 8.4% CTR.
 
@@ -547,7 +547,7 @@
 **Comparable videos:**
 
 - [China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run](https://www.youtube.com/watch?v=0lwaxsGlmJQ) — Gritty Industry — 4,094 views (measured_studio)
-- [Demoing New LiuGong 848T Wheel Loader!](https://www.youtube.com/watch?v=lJPAVYAKZSs) — SaskDutch Kid — 53,173 views (approximate_public)
+- [Demoing New LiuGong 848T Wheel Loader!](https://www.youtube.com/watch?v=lJPAVYAKZSs) — SaskDutch Kid — 53,195 views (measured_exact)
 - [Electric vs Diesel large LiuGong 922F excavators go head to head](https://www.youtube.com/watch?v=d8gAofrJBjg) — Content With Media — 3,995 views (approximate_public)
 
 **Own-channel evidence:** 0lwaxsGlmJQ 4,094 / 6.55% CTR (Sept 2026).
@@ -583,8 +583,8 @@
 
 **Comparable videos:**
 
-- [Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat](https://www.youtube.com/watch?v=azD-J7xK-BE) — Newman Tractor — 162,441 views (approximate_public)
-- [We Tested 6 Excavators for 2 Days — Here is the Winner](https://www.youtube.com/watch?v=1tuYJ6zcSzw) — Rockhill farm  — 81,734 views (approximate_public)
+- [Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat](https://www.youtube.com/watch?v=azD-J7xK-BE) — Newman Tractor — 162,520 views (measured_exact)
+- [We Tested 6 Excavators for 2 Days — Here is the Winner](https://www.youtube.com/watch?v=1tuYJ6zcSzw) — Rockhill farm  — 81,853 views (measured_exact)
 - [China Built a Bobcat Killer - And It's Already on American Job Sites](https://www.youtube.com/watch?v=-9ilQEypkVE) — Gritty Industry — 828 views (measured_studio)
 
 **Own-channel evidence:** -9ilQEypkVE 828 / 2.67% CTR — subject OK, packaging failed.
@@ -620,10 +620,10 @@
 
 **Comparable videos:**
 
-- [CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM IND](https://www.youtube.com/watch?v=Ym2eba3XD9Y) — Roy Harwick — 165,000 views (approximate_listing)
-- [6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last](https://www.youtube.com/watch?v=P4__lwSWE4E) — Jack Callahan — 317,000 views (approximate_listing)
-- [The Tractor John Deere Doesn't Want You to Have — No Computer, Just Cummins Power](https://www.youtube.com/watch?v=OfIxPGjOvz8) — Farm Iron Report — 17,000 views (approximate_listing)
-- [China Built a John Deere Killer — One Rolls Out Every 4 Minutes](https://www.youtube.com/watch?v=Ic5shpd1wEE) — Gritty Industry — 40,906 views (measured_studio)
+- [CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM IND](https://www.youtube.com/watch?v=Ym2eba3XD9Y) — Roy Harwick — 165,671 views (measured_exact)
+- [6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last](https://www.youtube.com/watch?v=P4__lwSWE4E) — Jack Callahan — 318,179 views (measured_exact)
+- [The Tractor John Deere Doesn't Want You to Have — No Computer, Just Cummins Power](https://www.youtube.com/watch?v=OfIxPGjOvz8) — Farm Iron Report — 19,247 views (measured_exact)
+- [China Built a John Deere Killer — One Rolls Out Every 4 Minutes](https://www.youtube.com/watch?v=Ic5shpd1wEE) — Gritty Industry — 41,064 views (measured_exact)
 
 **Own-channel evidence:** Ic5shpd1wEE 40,906 (Deere framing works on GI).
 
@@ -658,7 +658,7 @@
 
 **Comparable videos:**
 
-- [Chinese factories build fire trucks for $400,000 in six weeks.  In the US it's $2 million ](https://www.youtube.com/watch?v=78nZ-JJNmzQ) — Inside China Business — 293,000 views (approximate_listing)
+- [Chinese factories build fire trucks for $400,000 in six weeks.  In the US it's $2 million ](https://www.youtube.com/watch?v=78nZ-JJNmzQ) — Inside China Business — 293,765 views (measured_exact)
 - [America Waits 4 Years for a $1 Million Fire Truck — Here's Who's Behind It ](https://www.youtube.com/watch?v=16inwmDECAI) — Gritty Industry — 124 views (measured_studio)
 
 **Own-channel evidence:** 16inwmDECAI 124 views / 4.5% CTR / 822 impressions (Nov 14, channel already cold).
@@ -694,7 +694,7 @@
 
 **Comparable videos:**
 
-- [MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?](https://www.youtube.com/watch?v=y4qqegwXclc) — Massive Machina — 568,000 views (approximate_listing)
+- [MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?](https://www.youtube.com/watch?v=y4qqegwXclc) — Massive Machina — 568,236 views (measured_exact)
 - [Electric vs Diesel large LiuGong 922F excavators go head to head](https://www.youtube.com/watch?v=d8gAofrJBjg) — Content With Media — 3,995 views (approximate_public)
 - [China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run](https://www.youtube.com/watch?v=0lwaxsGlmJQ) — Gritty Industry — 4,094 views (measured_studio)
 
@@ -731,9 +731,9 @@
 
 **Comparable videos:**
 
-- [Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?](https://www.youtube.com/watch?v=PKiU4az6fv8) — Massive Machina — 105,000 views (approximate_listing)
-- [XCMG: China’s Answer to Caterpillar and Komatsu](https://www.youtube.com/watch?v=r-b7kJc5GAA) — Heavymatic — 93,670 views (approximate_public)
-- [Inside the PC9000 - Komatsu's Largest Mining Shovel Ever](https://www.youtube.com/watch?v=o_CmpQJCvus) — Earthmovers Media — 461,012 views (approximate_public)
+- [Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?](https://www.youtube.com/watch?v=PKiU4az6fv8) — Massive Machina — 105,228 views (measured_exact)
+- [XCMG: China’s Answer to Caterpillar and Komatsu](https://www.youtube.com/watch?v=r-b7kJc5GAA) — Heavymatic — 93,675 views (measured_exact)
+- [Inside the PC9000 - Komatsu's Largest Mining Shovel Ever](https://www.youtube.com/watch?v=o_CmpQJCvus) — Earthmovers Media — 461,082 views (measured_exact)
 
 **Own-channel evidence:** None direct.
 
@@ -768,9 +768,9 @@
 
 **Comparable videos:**
 
-- [MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?](https://www.youtube.com/watch?v=y4qqegwXclc) — Massive Machina — 568,000 views (approximate_listing)
-- [Cat D8T versus John Deere 1050K | The Results Shock Everyone](https://www.youtube.com/watch?v=-h4Be8bSCDQ) — Massive Machina — 69,000 views (approximate_listing)
-- [Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?](https://www.youtube.com/watch?v=PKiU4az6fv8) — Massive Machina — 105,000 views (approximate_listing)
+- [MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?](https://www.youtube.com/watch?v=y4qqegwXclc) — Massive Machina — 568,236 views (measured_exact)
+- [Cat D8T versus John Deere 1050K | The Results Shock Everyone](https://www.youtube.com/watch?v=-h4Be8bSCDQ) — Massive Machina — 69,908 views (measured_exact)
+- [Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?](https://www.youtube.com/watch?v=PKiU4az6fv8) — Massive Machina — 105,228 views (measured_exact)
 
 **Own-channel evidence:** None direct; CAT framing proven.
 
@@ -805,8 +805,8 @@
 
 **Comparable videos:**
 
-- [12 Brand New Combines Nobody Wants in 2026 — Rotting on Dealer Lots](https://www.youtube.com/watch?v=Ldqzm6938JI) — Hank Mercer — 91,000 views (approximate_listing)
-- [6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last](https://www.youtube.com/watch?v=P4__lwSWE4E) — Jack Callahan — 317,000 views (approximate_listing)
+- [12 Brand New Combines Nobody Wants in 2026 — Rotting on Dealer Lots](https://www.youtube.com/watch?v=Ldqzm6938JI) — Hank Mercer — 91,768 views (measured_exact)
+- [6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last](https://www.youtube.com/watch?v=P4__lwSWE4E) — Jack Callahan — 318,179 views (measured_exact)
 
 **Own-channel evidence:** Ic5shpd1wEE (Deere) 40.9K.
 
@@ -841,9 +841,9 @@
 
 **Comparable videos:**
 
-- [🚀Witness ZOOMLION's 4,000-ton giant crane in action!](https://www.youtube.com/watch?v=5F-uXBzIepA) — ZOOMLION Mobile Crane — 1,278,271 views (approximate_public)
-- [Chinese-Manufactured 4,000-Ton Monster Crane: Conquering the Gobi Desert in One Epic Lift!](https://www.youtube.com/watch?v=RWFHGwjzPXw) — Zoomlion Global — 394,246 views (approximate_public)
-- [Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering](https://www.youtube.com/watch?v=fxm9NCe4anc) — Free Documentary - Engineering — 3,040,559 views (approximate_public)
+- [🚀Witness ZOOMLION's 4,000-ton giant crane in action!](https://www.youtube.com/watch?v=5F-uXBzIepA) — ZOOMLION Mobile Crane — 1,278,279 views (measured_exact)
+- [Chinese-Manufactured 4,000-Ton Monster Crane: Conquering the Gobi Desert in One Epic Lift!](https://www.youtube.com/watch?v=RWFHGwjzPXw) — Zoomlion Global — 394,301 views (measured_exact)
+- [Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering](https://www.youtube.com/watch?v=fxm9NCe4anc) — Free Documentary - Engineering — 3,040,619 views (measured_exact)
 - [China Just Built a 14,000-Ton Crane — Here's What It Can Actually Lift](https://www.youtube.com/watch?v=268nS51TlTk) — Gritty Industry — 1,420 views (measured_studio)
 
 **Own-channel evidence:** 268nS51TlTk 1,420 / 2.58% CTR.
@@ -879,9 +879,9 @@
 
 **Comparable videos:**
 
-- [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,900,000 views (approximate_listing)
-- [How Draglines Work (Inside One of the World's Largest Machines)](https://www.youtube.com/watch?v=qHRkfSo3Skg) — Earthmovers Media — 636,761 views (approximate_public)
-- [This Country Let Chinese Trucks In With ZERO Tariffs — Here's What Happened](https://www.youtube.com/watch?v=OTHhX774TBc) — Elliot Harrow — 101,000 views (approximate_listing)
+- [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,932,850 views (measured_exact)
+- [How Draglines Work (Inside One of the World's Largest Machines)](https://www.youtube.com/watch?v=qHRkfSo3Skg) — Earthmovers Media — 636,856 views (measured_exact)
+- [This Country Let Chinese Trucks In With ZERO Tariffs — Here's What Happened](https://www.youtube.com/watch?v=OTHhX774TBc) — Elliot Harrow — 102,001 views (measured_exact)
 
 **Own-channel evidence:** None; mining topic unproven on GI.
 
@@ -916,8 +916,8 @@
 
 **Comparable videos:**
 
-- [How Caterpillar D11 Bulldozers Are Rebuilt | Start to Finish](https://www.youtube.com/watch?v=eSr6dNDSci8) — Earthmovers Media — 999,000 views (approximate_listing)
-- [Caterpillar’s China Problem: It’s Worse Than You Think!](https://www.youtube.com/watch?v=gwFr9ACo8O8) — Hank Mercer — 79,892 views (approximate_public)
+- [How Caterpillar D11 Bulldozers Are Rebuilt | Start to Finish](https://www.youtube.com/watch?v=eSr6dNDSci8) — Earthmovers Media — 999,931 views (measured_exact)
+- [Caterpillar’s China Problem: It’s Worse Than You Think!](https://www.youtube.com/watch?v=gwFr9ACo8O8) — Hank Mercer — 79,892 views (measured_exact)
 
 **Own-channel evidence:** None.
 
@@ -952,9 +952,9 @@
 
 **Comparable videos:**
 
-- [12 Brand New Combines Nobody Wants in 2026 — Rotting on Dealer Lots](https://www.youtube.com/watch?v=Ldqzm6938JI) — Hank Mercer — 91,000 views (approximate_listing)
-- [Are Chinese Equipment Prices CRASHING? Auction Results Are In!](https://www.youtube.com/watch?v=P2l1UGCTOFg) — JEFFSCAVATOR — 83,435 views (approximate_public)
-- [Chinese Equipment Auctions Are Dangerous for Your Wallet!](https://www.youtube.com/watch?v=zRJ5Ev4a1aM) — Our Life In Trees — 12,000 views (approximate_listing)
+- [12 Brand New Combines Nobody Wants in 2026 — Rotting on Dealer Lots](https://www.youtube.com/watch?v=Ldqzm6938JI) — Hank Mercer — 91,768 views (measured_exact)
+- [Are Chinese Equipment Prices CRASHING? Auction Results Are In!](https://www.youtube.com/watch?v=P2l1UGCTOFg) — JEFFSCAVATOR — 83,450 views (measured_exact)
+- [Chinese Equipment Auctions Are Dangerous for Your Wallet!](https://www.youtube.com/watch?v=zRJ5Ev4a1aM) — Our Life In Trees — 12,461 views (measured_exact)
 
 **Own-channel evidence:** None directly; price-led titles proven.
 
@@ -989,7 +989,7 @@
 
 **Comparable videos:**
 
-- [Mack Maxidyne: The Engine That Killed the Twin Stick](https://www.youtube.com/watch?v=9TPfQWHGajU) — Heavymatic — 317,000 views (approximate_listing)
+- [Mack Maxidyne: The Engine That Killed the Twin Stick](https://www.youtube.com/watch?v=9TPfQWHGajU) — Heavymatic — 317,176 views (measured_exact)
 - [China Built a Mack Truck Killer — And American Fleets Are Already Buying It](https://www.youtube.com/watch?v=J-gy681zfJA) — Gritty Industry — 4,168 views (measured_studio)
 
 **Own-channel evidence:** J-gy681zfJA 4,168 / 6.59% CTR.
@@ -1025,9 +1025,9 @@
 
 **Comparable videos:**
 
-- [China Copied the Legendary 12-Valve Cummins — Then Made It BETTER](https://www.youtube.com/watch?v=BnIKrcU2yOQ) — Elliot Harrow — 158,751 views (approximate_public)
-- [CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM IND](https://www.youtube.com/watch?v=Ym2eba3XD9Y) — Roy Harwick — 165,000 views (approximate_listing)
-- [6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last](https://www.youtube.com/watch?v=P4__lwSWE4E) — Jack Callahan — 317,000 views (approximate_listing)
+- [China Copied the Legendary 12-Valve Cummins — Then Made It BETTER](https://www.youtube.com/watch?v=BnIKrcU2yOQ) — Elliot Harrow — 158,794 views (measured_exact)
+- [CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM IND](https://www.youtube.com/watch?v=Ym2eba3XD9Y) — Roy Harwick — 165,671 views (measured_exact)
+- [6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last](https://www.youtube.com/watch?v=P4__lwSWE4E) — Jack Callahan — 318,179 views (measured_exact)
 
 **Own-channel evidence:** EnwI4U8WQRk 9.3K.
 
@@ -1062,7 +1062,7 @@
 
 **Comparable videos:**
 
-- [Momentum keeps rising! ZOOMLION shines at bauma CHINA 2026](https://www.youtube.com/watch?v=jCsC8OWIEM8) — Zoomlion Global — 300,534 views (approximate_public)
+- [Momentum keeps rising! ZOOMLION shines at bauma CHINA 2026](https://www.youtube.com/watch?v=jCsC8OWIEM8) — Zoomlion Global — 300,572 views (measured_exact)
 
 **Own-channel evidence:** uRGscccxZRk ("7 Chinese Electric Trucks That Just Showed Up in Europe") 4,416 / 5.66% CTR.
 
@@ -1097,7 +1097,7 @@
 
 **Comparable videos:**
 
-- [China-based heavy equipment company XCMG accused of defrauding Canadian dealers](https://www.youtube.com/watch?v=DtyJjxSiWVg) — Global News — 300,160 views (approximate_public)
+- [China-based heavy equipment company XCMG accused of defrauding Canadian dealers](https://www.youtube.com/watch?v=DtyJjxSiWVg) — Global News — 300,165 views (measured_exact)
 
 **Own-channel evidence:** None.
 
@@ -1132,8 +1132,8 @@
 
 **Comparable videos:**
 
-- [How Draglines Work (Inside One of the World's Largest Machines)](https://www.youtube.com/watch?v=qHRkfSo3Skg) — Earthmovers Media — 636,761 views (approximate_public)
-- [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,900,000 views (approximate_listing)
+- [How Draglines Work (Inside One of the World's Largest Machines)](https://www.youtube.com/watch?v=qHRkfSo3Skg) — Earthmovers Media — 636,856 views (measured_exact)
+- [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,932,850 views (measured_exact)
 - [100 Driverless Mining Trucks Have Run for a Year — Here’s What Happened](https://www.youtube.com/watch?v=hLziKN3tpWM) — Gritty Industry — 479 views (measured_studio)
 
 **Own-channel evidence:** hLziKN3tpWM 479 / 2.0% CTR / "0 DRIVERS" thumbnail.
@@ -1169,8 +1169,8 @@
 
 **Comparable videos:**
 
-- [China Is Building Brand-New Chevy 350 V8 Engines for $1,500. Then Comes the Catch](https://www.youtube.com/watch?v=_HY_yCBh1Vs) — China's Biggest Machines — 83,000 views (approximate_listing)
-- [China Copied the Legendary 12-Valve Cummins — Then Made It BETTER](https://www.youtube.com/watch?v=BnIKrcU2yOQ) — Elliot Harrow — 158,751 views (approximate_public)
+- [China Is Building Brand-New Chevy 350 V8 Engines for $1,500. Then Comes the Catch](https://www.youtube.com/watch?v=_HY_yCBh1Vs) — China's Biggest Machines — 84,167 views (measured_exact)
+- [China Copied the Legendary 12-Valve Cummins — Then Made It BETTER](https://www.youtube.com/watch?v=BnIKrcU2yOQ) — Elliot Harrow — 158,794 views (measured_exact)
 
 **Own-channel evidence:** EnwI4U8WQRk 9,292.
 
@@ -1205,8 +1205,8 @@
 
 **Comparable videos:**
 
-- [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,900,000 views (approximate_listing)
-- [Inside the PC9000 - Komatsu's Largest Mining Shovel Ever](https://www.youtube.com/watch?v=o_CmpQJCvus) — Earthmovers Media — 461,012 views (approximate_public)
+- [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,932,850 views (measured_exact)
+- [Inside the PC9000 - Komatsu's Largest Mining Shovel Ever](https://www.youtube.com/watch?v=o_CmpQJCvus) — Earthmovers Media — 461,082 views (measured_exact)
 
 **Own-channel evidence:** None.
 

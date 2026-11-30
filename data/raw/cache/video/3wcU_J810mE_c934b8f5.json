@@ -1,0 +1,104 @@
+{
+ "video_id": "3wcU_J810mE",
+ "url": "https://www.youtube.com/watch?v=3wcU_J810mE",
+ "title": "China Just Built What TSMC Feared the MOST",
+ "channel_name": "AI Andrew",
+ "channel_id": "UCMO_YeA-x_7LUXRorCxOZZw",
+ "channel_url": "https://www.youtube.com/channel/UCMO_YeA-x_7LUXRorCxOZZw",
+ "channel_subscribers_at_collection": 7890,
+ "view_count": 42700,
+ "like_count": 1398,
+ "comment_count": 162,
+ "upload_date": "20260725",
+ "duration_s": 1445,
+ "description": "China Just Built What TSMC Feared the MOST\n\nFor more than 60 years, the semiconductor industry followed one simple rule: make transistors smaller, fit more of them onto a chip, and computers become faster, cheaper, and more powerful. That idea became known as Moore\u2019s Law, and it built the modern world.\nBut now, one of the most controversial companies in technology says that era is over.\nIn this documentary, we dive deep into Huawei\u2019s extraordinary claim that it can compete with the world\u2019s most advanced chips without access to ASML\u2019s EUV lithography machines. Instead of shrinking transistors even further, Huawei proposes an entirely different path: LogicFolding and the Tau Scaling Law\u2014a new chip architecture that stacks active logic layers together to dramatically shorten the distance electrical signals must travel.\nWe explain why Moore\u2019s Law is slowing down, why leading-edge semiconductor manufacturing has become one of the most expensive engineering challenges in human history, and why companies like TSMC, Intel, Samsung, Nvidia, Apple, AMD, and Qualcomm are all facing the same physical limits.\nYou\u2019ll learn how modern chips are manufactured, how EUV lithography works, why ASML has become one of the world\u2019s most strategically important companies, and why a single EUV machine costs hundreds of millions of dollars.\nWe also explore Huawei\u2019s decades-long semiconductor strategy, HiSilicon, SMIC, the U.S. export restrictions, the Mate 60 Pro breakthrough, He Tingbo\u2019s historic presentation, China\u2019s race for semiconductor independence, hybrid bonding, 3D chip stacking, transistor density, advanced packaging, wafer-to-wafer bonding, and the engineering challenges surrounding heat, manufacturing yield, and electronic design automation (EDA).\nMost importantly, we separate verified facts from ambitious claims. Which parts of Huawei\u2019s announcement have already been independently demonstrated? Which technologies are already used by companies like AMD and TSMC? And which numbers still await independent verification once Huawei\u2019s next-generation Kirin processor reaches consumers?\nThis is more than a story about one smartphone or one company.\nIt is a story about the global semiconductor race, the future of artificial intelligence, the battle between China and the United States, the limits of modern physics, and the engineering breakthroughs that could define computing for the next generation.\nWhether Huawei has truly found a path beyond Moore\u2019s Law\u2014or whether this becomes one of the biggest engineering promises ever made\u2014will soon be tested not by headlines, but by physics itself.\nIf you enjoy deep technology documentaries covering semiconductors, AI hardware, chip manufacturing, computer engineering, future technology, and the companies shaping the future of computing, make sure to subscribe for more.\n\nThank you for watching: \u2060China Just Built What TSMC Feared the MOST\n\n#chinatech #semiconductors #artificialintelligence     \n__\n\nExploring AI isn\u2019t about having all the answers, it\u2019s about asking better questions. As E.Y. put it, \u201cthe greatest danger is thinking you\u2019ve already understood it.\u201d This channel is where curiosity meets clarity, with updates, insights, and deep dives that keep you ahead of the noise. The future isn\u2019t waiting, why should you?",
+ "tags": [
+  "AI Andrew",
+  "huawei",
+  "tsmc",
+  "moores law",
+  "semiconductor",
+  "chip manufacturing",
+  "asml",
+  "euv lithography",
+  "logicfolding",
+  "tau scaling law",
+  "huawei chips",
+  "hisilicon",
+  "smic",
+  "china chips",
+  "ai chips",
+  "nvidia",
+  "intel",
+  "samsung",
+  "advanced semiconductors",
+  "future technology",
+  "chip war",
+  "semiconductor documentary",
+  "tech documentary",
+  "china technology"
+ ],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The Moore's Law challenge",
+   "end_time": 68
+  },
+  {
+   "start_time": 68,
+   "title": "The end of easy scaling",
+   "end_time": 144
+  },
+  {
+   "start_time": 144,
+   "title": "Sanctions and restrictions",
+   "end_time": 238
+  },
+  {
+   "start_time": 238,
+   "title": "Creative manufacturing",
+   "end_time": 318
+  },
+  {
+   "start_time": 318,
+   "title": "Rethinking compute",
+   "end_time": 442
+  },
+  {
+   "start_time": 442,
+   "title": "Logic folding technology",
+   "end_time": 662
+  },
+  {
+   "start_time": 662,
+   "title": "Debating the metrics",
+   "end_time": 811
+  },
+  {
+   "start_time": 811,
+   "title": "Hybrid bonding advances",
+   "end_time": 1015
+  },
+  {
+   "start_time": 1015,
+   "title": "The heat problem",
+   "end_time": 1123
+  },
+  {
+   "start_time": 1123,
+   "title": "Data center potential",
+   "end_time": 1251
+  },
+  {
+   "start_time": 1251,
+   "title": "The road ahead",
+   "end_time": 1445
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/3wcU_J810mE/maxresdefault.jpg",
+ "collected_at": "2026-11-30T04:55:15Z",
+ "source": "yt-dlp mweb player client (public)"
+}

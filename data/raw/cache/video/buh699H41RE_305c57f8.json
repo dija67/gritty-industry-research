@@ -1,0 +1,67 @@
+{
+ "video_id": "buh699H41RE",
+ "url": "https://www.youtube.com/watch?v=buh699H41RE",
+ "title": "China's Laser Boat Engine Is Not What Everyone Reported",
+ "channel_name": "Technology Future",
+ "channel_id": "UCV6w8pSWbN9opla0sJ1dLNQ",
+ "channel_url": "https://www.youtube.com/channel/UCV6w8pSWbN9opla0sJ1dLNQ",
+ "channel_subscribers_at_collection": 27000,
+ "view_count": 230,
+ "like_count": 6,
+ "comment_count": null,
+ "upload_date": "20261018",
+ "duration_s": 1109,
+ "description": "\ud83d\udcfa Subscribe for four new videos every week on Chinese megaprojects, technology, robotics, and engineering: https://www.youtube.com/@TechnologyFutureOfficial/?sub_confirmation=1\n\n\ud83d\udce9 Business inquiries: admin@fortisventures.biz\n\nSources cited in this video include Xinhua, the Belt and Road Portal, Guinness World Records, NBC News, Smithsonian Magazine, Britannica, Wikipedia, HighestBridges.com, the Allplan engineering database, We Build Value, and Highways Today. All claims independently verified prior to publication.\n\nFootage in this video is used for editorial commentary under fair use. Original footage credited to its respective owners.\n\nSeventy thousand newtons of thrust. Jet engine force from a beam of light, through optical fibres thinner than a human hair, propelling a silent submarine with no propeller and no shaft. That figure has been in a national newspaper, a dozen technology outlets and videos with millions of combined views. It is not in the paper.\n\nWe went and found the paper. Here is the full citation: Yang Ge, Hanyang Li, Hongtao Wang, Xianqi Tang, Gaoqian Zhou and Xulong Yang, \"Performance of Short Micro-Cavity Structure for Underwater Fiber Nanosecond Laser Propulsion,\" Acta Optica Sinica, Volume 44, Issue 6, 2024, article 0614001, DOI 10.3788/AOS231357. Harbin Engineering University, College of Mechanical and Electrical Engineering and College of Physics and Optoelectronic Engineering.\n\nThe thrust figures in it run from about 0.067 newtons to about 0.103 newtons. Roughly the weight of a small apple. The gap between that and the reported number is a factor of around seven hundred thousand.\n\nThis video covers what the Harbin team actually did, which is careful and genuinely interesting work. They modelled five different microcavity geometries at the tip of an optical fibre, no cavity, rectangular, U-shaped, double-tube and a blocking structure, and found that cavity shape alone raises the impulse coupling coefficient from 0.117 dynes per watt to 340 dynes per watt. A thousandfold improvement from getting the shape of a sub-millimetre hole right. It is a numerical simulation. There is no tank test, no bench experiment and no prototype, and the paper never claims otherwise, never uses the word engine and never mentions submarines.\n\nWe then do the arithmetic the coverage skipped. Using the paper's own best coefficient and the press's own two megawatt figure, you get 6,800 newtons, not 70,000. Using the paper's best coefficient with the largest industrial fibre laser money can buy, 125 kilowatts, you get about 425 newtons, which is less thrust than a mid-range outboard motor.\n\nWe also trace exactly how the number travelled, including the detail that the original article never names Harbin Engineering University or the lead author in its body text at all. Both appear only in the page's keyword metadata.\n\nAlong the way we cover why anyone wants to replace the propeller in the first place: the screw propeller patent of 1835, the SS Archimedes in 1838, and the real enemy, cavitation, which is the loudest noise a ship makes and adds 10 to 15 decibels over everything else. We cover Japan's Yamato 1, the magnetohydrodynamic ship Mitsubishi actually built and floated in 1991, which managed eight knots on about 15 percent system efficiency and was demolished in 2016. And we cover the expert objection that ends the argument, from a laser propulsion researcher at McGill University: generating a continuous sheet of collapsing vapour bubbles along your hull manufactures, on purpose, the exact acoustic signature submarine designers spend careers eliminating.\n\nFinally, what China has actually put in the water, which is real and barely covered. The Ningyuan Dian Kun, 127.8 metres, 742 containers, a 19.6 megawatt-hour battery, in commercial service since April 2026. And the Greenwater 01, 50 megawatt-hours expandable to 80, running the Yangtze between Shanghai and Nanjing since May 2024. Both of them have propellers.\n\nIf you follow Chinese technology, marine engineering, submarines or the way science stories get distorted on their way to you, this is the full story behind the number everyone repeated.\n\nSubscribe for weekly breakdowns of Chinese technology with the sources checked, and tell us in the comments where you think that 70,000 newton figure actually came from.\n\n#China #LaserPropulsion #Submarine #HarbinEngineeringUniversity #MarineEngineering #ChinaTechnology #Propeller #Cavitation #FactCheck #Science #Engineering #ChineseTech #Technology #ElectricShips #Debunked #FutureTechnology #Physics #TechnologyFuture",
+ "tags": [
+  "Technology Future",
+  "Future Technology"
+ ],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The 70,000 newton mystery",
+   "end_time": 132
+  },
+  {
+   "start_time": 132,
+   "title": "Why propellers are hard to beat",
+   "end_time": 319
+  },
+  {
+   "start_time": 319,
+   "title": "The failure of Yamato 1",
+   "end_time": 418
+  },
+  {
+   "start_time": 418,
+   "title": "Analyzing the Harbin paper",
+   "end_time": 560
+  },
+  {
+   "start_time": 560,
+   "title": "Debunking the viral stats",
+   "end_time": 734
+  },
+  {
+   "start_time": 734,
+   "title": "How misinformation travels",
+   "end_time": 851
+  },
+  {
+   "start_time": 851,
+   "title": "Critique of the laser concept",
+   "end_time": 968
+  },
+  {
+   "start_time": 968,
+   "title": "The real electric revolution",
+   "end_time": 1109
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/buh699H41RE/maxresdefault.jpg",
+ "collected_at": "2026-11-30T05:35:11Z",
+ "source": "yt-dlp mweb player client (public)"
+}

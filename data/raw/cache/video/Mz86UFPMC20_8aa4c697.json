@@ -1,0 +1,64 @@
+{
+ "video_id": "Mz86UFPMC20",
+ "url": "https://www.youtube.com/watch?v=Mz86UFPMC20",
+ "title": "The Beginning and End of the Universe | How the Universe Works | Science Channel",
+ "channel_name": "Science Channel",
+ "channel_id": "UCvJiYiBUbw4tmpRSZT2r1Hw",
+ "channel_url": "https://www.youtube.com/channel/UCvJiYiBUbw4tmpRSZT2r1Hw",
+ "channel_subscribers_at_collection": 5380000,
+ "view_count": 1827894,
+ "like_count": 9191,
+ "comment_count": 1100,
+ "upload_date": "20250809",
+ "duration_s": 4190,
+ "description": "Watch experts talk about everything from the big bang to the universe's likely extinction in this deep dive into the start and end of life as we know it. \n\nBirth of the Earth - 08:52 - 18:33\nDid the Big Bang Really Happen? - 18:33 - 27:25\nEnd of the Universe - 27:25 - 34:53\nExtinction - 34:53 - 44:17\nForces of Mass Construction - 44:17 - 52:04\nThe First Oceans - 52:04 - 1:02:44\nDawn of Life - 1:02:44 - 1:09:50",
+ "tags": [],
+ "categories": [
+  "Entertainment"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "end_time": 532,
+   "title": "<Untitled Chapter 1>"
+  },
+  {
+   "start_time": 532,
+   "title": "Birth of the Earth.",
+   "end_time": 1113
+  },
+  {
+   "start_time": 1113,
+   "title": "Did the Big Bang Really Happen?.",
+   "end_time": 1645
+  },
+  {
+   "start_time": 1645,
+   "title": "End of the Universe.",
+   "end_time": 2093
+  },
+  {
+   "start_time": 2093,
+   "title": "Extinction.",
+   "end_time": 2657
+  },
+  {
+   "start_time": 2657,
+   "title": "Forces of Mass Construction.",
+   "end_time": 3124
+  },
+  {
+   "start_time": 3124,
+   "title": "The First Oceans.",
+   "end_time": 3764
+  },
+  {
+   "start_time": 3764,
+   "title": "Dawn of Life.",
+   "end_time": 4190
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/Mz86UFPMC20/maxresdefault.jpg",
+ "collected_at": "2026-11-30T05:07:57Z",
+ "source": "yt-dlp mweb player client (public)"
+}

@@ -1,0 +1,77 @@
+{
+ "video_id": "VV-UzXE4Slg",
+ "url": "https://www.youtube.com/watch?v=VV-UzXE4Slg",
+ "title": "China Makes Half the World's Steel And It Just Started Making It Without Coal",
+ "channel_name": "Technology Future",
+ "channel_id": "UCV6w8pSWbN9opla0sJ1dLNQ",
+ "channel_url": "https://www.youtube.com/channel/UCV6w8pSWbN9opla0sJ1dLNQ",
+ "channel_subscribers_at_collection": 27000,
+ "view_count": 182,
+ "like_count": 5,
+ "comment_count": null,
+ "upload_date": "20261020",
+ "duration_s": 1322,
+ "description": "\ud83d\udcfa Subscribe for four new videos every week on Chinese megaprojects, technology, robotics, and engineering: https://www.youtube.com/@TechnologyFutureOfficial/?sub_confirmation=1\n\n\ud83d\udce9 Business inquiries: admin@fortisventures.biz\n\nSources cited in this video include Xinhua, the Belt and Road Portal, Guinness World Records, NBC News, Smithsonian Magazine, Britannica, Wikipedia, HighestBridges.com, the Allplan engineering database, We Build Value, and Highways Today. All claims independently verified prior to publication.\n\nFootage in this video is used for editorial commentary under fair use. Original footage credited to its respective owners.\n\nIron ore is rust. The stuff we mine to make steel is iron that already combined with oxygen hundreds of millions of years ago, and the entire industry exists to tear that oxygen back off. For about a hundred and seventy years the only cheap way to do it has been with carbon, which is why steel accounts for somewhere around seven to eight percent of all human carbon dioxide emissions. In 2025 China produced 960.8 million tonnes of crude steel out of a world total of 1,849.4 million tonnes. That is 51.9 percent, more than every other country on earth combined, and close to six times India in second place. So whatever China does about the coal in its furnaces is not a national story.\n\nIn December 2022 and again in December 2023, two Chinese plants started up that pull the oxygen off iron with hydrogen instead of coke.\n\nThis video breaks down exactly how that works and why hydrogen is far harder than carbon. We go through the thermodynamics step by step, including the detail almost every explanation gets wrong: it is not true that every hydrogen reduction step absorbs heat. Haematite to magnetite releases heat with both reducing agents. The decisive split is the final step, wustite to metallic iron, which absorbs about 19 kilojoules per mole with hydrogen and releases about 13 with carbon monoxide. Hydrogen turns a furnace that heats itself into one that cools itself down.\n\nWe cover both plants in detail. HBIS Group's 600,000 tonne per year Energiron shaft furnace at Xuanhua District, Zhangjiakou in Hebei, with metallisation above 94 percent and a claimed 70 percent carbon dioxide reduction. And Baosteel Zhanjiang's one million tonne per year hydrogen shaft furnace in Guangdong, which completed a 168 hour continuous full-load test on 70 percent hydrogen in September 2024.\n\nThen we get honest about all of it. The hydrogen in both plants comes from coke oven gas and coal gas, which is to say from the coal-based process it is meant to replace. Combined capacity of 1.6 million tonnes against 960.8 million tonnes of output works out at roughly 0.17 percent of Chinese steel. Only 1.7 million tonnes a year of direct reduction capacity with a secure hydrogen supply is under construction in China, against 2.6 million tonnes in Europe.\n\nWe also cover the retrofit nobody talks about, which is worth far more carbon than the hydrogen plants. Baowu's HyCROF at Xinjiang Bayi Iron and Steel cut 85,021 tonnes of carbon dioxide in its first year, lowered carbon per tonne of hot metal by more than 20 percent, cut solid fuel use by more than 30 percent, and raised production capacity by 30 to 40 percent. Baowu's preliminary estimate for rolling it across the group is more than 40 million tonnes a year.\n\nAnd we cover the real bottleneck, which is not hydrogen at all. China's electric arc furnace share was around 10 percent in 2025, against a global average of 29 percent and roughly 72 percent in the United States, and we explain why that is about the age of China's buildings rather than any policy choice.\n\nAlong the way: why a blast furnace needs coke rather than coal for structural reasons, and the cautionary history of Henry Bessemer's 1856 process, which made perfect steel in his own works and brittle metal in everyone else's for more than twenty years because of phosphorus.\n\nOne correction on a figure you have probably seen. Nippon Steel's 43 percent carbon dioxide reduction with hydrogen is real, and it was achieved in a test furnace of 12 cubic metres. A commercial blast furnace is 2,000 to 5,500 cubic metres.\n\nIf you follow Chinese manufacturing, steel, heavy industry, hydrogen or the economics of decarbonisation, this is the full story with the numbers in proportion.\n\nSubscribe for weekly breakdowns of the factories and industries reshaping China, and tell us in the comments whether you would back the hydrogen plant or the retrofit.\n\n#China #Steel #HydrogenSteel #BlastFurnace #Manufacturing #ChinaTechnology #HeavyIndustry #Baowu #HBIS #Hydrogen #Decarbonisation #Engineering #ChineseTech #Industry #Metallurgy #Technology #IronOre #TechnologyFuture",
+ "tags": [
+  "Technology Future",
+  "Future Technology"
+ ],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The chemistry of steel",
+   "end_time": 127
+  },
+  {
+   "start_time": 127,
+   "title": "How blast furnaces work",
+   "end_time": 238
+  },
+  {
+   "start_time": 238,
+   "title": "Thermodynamics of hydrogen",
+   "end_time": 440
+  },
+  {
+   "start_time": 440,
+   "title": "Direct reduction technology",
+   "end_time": 556
+  },
+  {
+   "start_time": 556,
+   "title": "China's hydrogen projects",
+   "end_time": 704
+  },
+  {
+   "start_time": 704,
+   "title": "The retrofit alternative",
+   "end_time": 814
+  },
+  {
+   "start_time": 814,
+   "title": "The scale of the challenge",
+   "end_time": 938
+  },
+  {
+   "start_time": 938,
+   "title": "The scrap steel bottleneck",
+   "end_time": 1031
+  },
+  {
+   "start_time": 1031,
+   "title": "Economic and future outlook",
+   "end_time": 1155
+  },
+  {
+   "start_time": 1155,
+   "title": "The reality of decarbonization",
+   "end_time": 1322
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/VV-UzXE4Slg/maxresdefault.jpg",
+ "collected_at": "2026-11-30T05:35:29Z",
+ "source": "yt-dlp mweb player client (public)"
+}

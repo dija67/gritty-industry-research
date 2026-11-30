@@ -1,0 +1,64 @@
+{
+ "video_id": "yRrKrYrnEEw",
+ "url": "https://www.youtube.com/watch?v=yRrKrYrnEEw",
+ "title": "Xictionary: Healthy China",
+ "channel_name": "New China TV",
+ "channel_id": "UCHBDXQDmqnaqIEPdEapEFVQ",
+ "channel_url": "https://www.youtube.com/channel/UCHBDXQDmqnaqIEPdEapEFVQ",
+ "channel_subscribers_at_collection": 4030000,
+ "view_count": 316024,
+ "like_count": 711,
+ "comment_count": 32,
+ "upload_date": "20261014",
+ "duration_s": 540,
+ "description": "What does it take to build a healthier future for more than 1.4 billion people? \nFrom expanding access to healthcare to promoting healthier lifestyles, discover China's efforts to improve people's health and well-being in our latest #Xictionary.",
+ "tags": [],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The Healthy China strategy",
+   "end_time": 99
+  },
+  {
+   "start_time": 99,
+   "title": "Strategic vision and planning",
+   "end_time": 149
+  },
+  {
+   "start_time": 149,
+   "title": "Preventive healthcare approach",
+   "end_time": 207
+  },
+  {
+   "start_time": 207,
+   "title": "Expanding medical accessibility",
+   "end_time": 275
+  },
+  {
+   "start_time": 275,
+   "title": "Support for vulnerable groups",
+   "end_time": 351
+  },
+  {
+   "start_time": 351,
+   "title": "Promoting fitness for all",
+   "end_time": 409
+  },
+  {
+   "start_time": 409,
+   "title": "Measuring health progress",
+   "end_time": 462
+  },
+  {
+   "start_time": 462,
+   "title": "Leadership and future outlook",
+   "end_time": 540
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/yRrKrYrnEEw/maxresdefault.jpg",
+ "collected_at": "2026-11-30T05:39:30Z",
+ "source": "yt-dlp mweb player client (public)"
+}

@@ -1,0 +1,64 @@
+{
+ "video_id": "ZEH0Vny93s8",
+ "url": "https://www.youtube.com/watch?v=ZEH0Vny93s8",
+ "title": "DO NOT buy that!",
+ "channel_name": "Stanley \"Dirt Monkey\" Genadek",
+ "channel_id": "UCtNIoi7VuApbYOPx-NjcVAA",
+ "channel_url": "https://www.youtube.com/channel/UCtNIoi7VuApbYOPx-NjcVAA",
+ "channel_subscribers_at_collection": 1150000,
+ "view_count": 879742,
+ "like_count": 9009,
+ "comment_count": 795,
+ "upload_date": "20240522",
+ "duration_s": 1271,
+ "description": "What to Buy starting out",
+ "tags": [],
+ "categories": [
+  "Entertainment"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "Skid loader selection",
+   "end_time": 123
+  },
+  {
+   "start_time": 123,
+   "title": "Tires versus tracks",
+   "end_time": 375
+  },
+  {
+   "start_time": 375,
+   "title": "Trailers and attachments",
+   "end_time": 492
+  },
+  {
+   "start_time": 492,
+   "title": "Dump trailers and hauling",
+   "end_time": 634
+  },
+  {
+   "start_time": 634,
+   "title": "Mini excavators",
+   "end_time": 802
+  },
+  {
+   "start_time": 802,
+   "title": "Mini loaders",
+   "end_time": 944
+  },
+  {
+   "start_time": 944,
+   "title": "Truck selection",
+   "end_time": 1038
+  },
+  {
+   "start_time": 1038,
+   "title": "Equipment recap",
+   "end_time": 1271
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/ZEH0Vny93s8/maxresdefault.jpg",
+ "collected_at": "2026-11-30T05:11:01Z",
+ "source": "yt-dlp mweb player client (public)"
+}

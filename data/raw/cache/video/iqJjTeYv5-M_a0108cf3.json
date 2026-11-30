@@ -1,0 +1,59 @@
+{
+ "video_id": "iqJjTeYv5-M",
+ "url": "https://www.youtube.com/watch?v=iqJjTeYv5-M",
+ "title": "Everything You Want to Know About Planets | How the Universe Works | Science Channel",
+ "channel_name": "Science Channel",
+ "channel_id": "UCvJiYiBUbw4tmpRSZT2r1Hw",
+ "channel_url": "https://www.youtube.com/channel/UCvJiYiBUbw4tmpRSZT2r1Hw",
+ "channel_subscribers_at_collection": 5380000,
+ "view_count": 3759491,
+ "like_count": 16559,
+ "comment_count": 645,
+ "upload_date": "20250708",
+ "duration_s": 3509,
+ "description": "From the moon's violent origins to how to build a planet, we take a deep dive into our solar system and the planets within it.\n\nThe Beauty of Juno - 00:00 - 09:05\nThe Red Planet - 09:05 - 17:23\nBuilding a Planet - 17:23 - 25:49\nGalactic Neighborhoods - 25:49- 34:29\nThe Moons Violent Past - 34:29 - 41:44\nInside the Earth - 41:44 - 49:50\nSaturn - 49:50 - 58:29",
+ "tags": [],
+ "categories": [
+  "Entertainment"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The Beauty of Juno.",
+   "end_time": 545
+  },
+  {
+   "start_time": 545,
+   "title": "The Red Planet.",
+   "end_time": 1043
+  },
+  {
+   "start_time": 1043,
+   "title": "Building a Planet.",
+   "end_time": 1549
+  },
+  {
+   "start_time": 1549,
+   "title": "Galactic Neighborhoods.",
+   "end_time": 2069
+  },
+  {
+   "start_time": 2069,
+   "title": "The Moons Violent Past.",
+   "end_time": 2504
+  },
+  {
+   "start_time": 2504,
+   "title": "Inside the Earth.",
+   "end_time": 2990
+  },
+  {
+   "start_time": 2990,
+   "title": "Saturn.58:29",
+   "end_time": 3509
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/iqJjTeYv5-M/maxresdefault.jpg",
+ "collected_at": "2026-11-30T05:05:51Z",
+ "source": "yt-dlp mweb player client (public)"
+}

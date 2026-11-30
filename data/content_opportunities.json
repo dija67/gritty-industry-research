@@ -1,6 +1,6 @@
 {
  "_schema": "content_opportunities v1",
- "generated_at": "2026-11-29T20:21:24Z",
+ "generated_at": "2026-11-30T06:27:32Z",
  "count": 32,
  "scoring_rubric": {
   "audience_demand_20": "comparable videos with public view counts, weighted to recent (<=1y) and to channels of similar size",
@@ -33,45 +33,45 @@
       "video_id": "y4qqegwXclc",
       "title": "MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?",
       "channel": "Massive Machina",
-      "views": 568000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 568236,
+      "upload_date": "2025-08-14",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=y4qqegwXclc"
      },
      {
       "video_id": "PKiU4az6fv8",
       "title": "Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?",
       "channel": "Massive Machina",
-      "views": 105000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 105228,
+      "upload_date": "2025-05-21",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=PKiU4az6fv8"
      },
      {
       "video_id": "azD-J7xK-BE",
       "title": "Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat",
       "channel": "Newman Tractor",
-      "views": 162441,
-      "upload_date": "3y ago",
-      "evidence_quality": "approximate_public",
+      "views": 162520,
+      "upload_date": "2023-11-02",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=azD-J7xK-BE"
      },
      {
       "video_id": "1tuYJ6zcSzw",
       "title": "We Tested 6 Excavators for 2 Days — Here is the Winner",
       "channel": "Rockhill farm ",
-      "views": 81734,
-      "upload_date": "3mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 81853,
+      "upload_date": "2026-08-27",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=1tuYJ6zcSzw"
      },
      {
       "video_id": "2jTOpL00puc",
       "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
       "channel": "Gritty Industry",
-      "views": 157100,
+      "views": 157242,
       "upload_date": "2026-08-06",
-      "evidence_quality": "measured_studio",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=2jTOpL00puc"
      }
     ],
@@ -146,27 +146,27 @@
       "video_id": "9TPfQWHGajU",
       "title": "Mack Maxidyne: The Engine That Killed the Twin Stick",
       "channel": "Heavymatic",
-      "views": 317000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 317176,
+      "upload_date": "2026-02-20",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=9TPfQWHGajU"
      },
      {
       "video_id": "46_EC6teOqg",
       "title": "The Entire History of Caterpillar Inc.",
       "channel": "Heavymatic",
-      "views": 1400000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 1447324,
+      "upload_date": "2024-07-19",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=46_EC6teOqg"
      },
      {
       "video_id": "BnIKrcU2yOQ",
       "title": "China Copied the Legendary 12-Valve Cummins — Then Made It BETTER",
       "channel": "Elliot Harrow",
-      "views": 158751,
-      "upload_date": "1mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 158794,
+      "upload_date": "2026-10-25",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=BnIKrcU2yOQ"
      },
      {
@@ -182,9 +182,9 @@
       "video_id": "f5Wzvyd7lPk",
       "title": "The ENTIRE History of Peterbilt",
       "channel": "Heavymatic",
-      "views": 501000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 501532,
+      "upload_date": "2025-08-23",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=f5Wzvyd7lPk"
      }
     ],
@@ -257,9 +257,9 @@
       "video_id": "46_EC6teOqg",
       "title": "The Entire History of Caterpillar Inc.",
       "channel": "Heavymatic",
-      "views": 1400000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 1447324,
+      "upload_date": "2024-07-19",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=46_EC6teOqg"
      },
      {
@@ -267,26 +267,26 @@
       "title": "Caterpillar’s China Problem: It’s Worse Than You Think!",
       "channel": "Hank Mercer",
       "views": 79892,
-      "upload_date": "2mo ago",
-      "evidence_quality": "approximate_public",
+      "upload_date": "2026-09-16",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=gwFr9ACo8O8"
      },
      {
       "video_id": "r-b7kJc5GAA",
       "title": "XCMG: China’s Answer to Caterpillar and Komatsu",
       "channel": "Heavymatic",
-      "views": 93670,
-      "upload_date": "1y ago",
-      "evidence_quality": "approximate_public",
+      "views": 93675,
+      "upload_date": "2025-01-15",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=r-b7kJc5GAA"
      },
      {
       "video_id": "2jTOpL00puc",
       "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
       "channel": "Gritty Industry",
-      "views": 157100,
+      "views": 157242,
       "upload_date": "2026-08-06",
-      "evidence_quality": "measured_studio",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=2jTOpL00puc"
      }
     ],
@@ -357,45 +357,45 @@
       "video_id": "lm4UVGU6qBY",
       "title": "How a $4,000 Chinese Excavator Changed an Entire Industry",
       "channel": "JEFFSCAVATOR",
-      "views": 321690,
-      "upload_date": "3mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 321692,
+      "upload_date": "2026-08-17",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=lm4UVGU6qBY"
      },
      {
       "video_id": "s8ZxURYGaUo",
       "title": "The Real Reason China Can Sell a $4,000 Excavator",
       "channel": "JEFFSCAVATOR",
-      "views": 229734,
-      "upload_date": "2mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 229743,
+      "upload_date": "2026-09-21",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=s8ZxURYGaUo"
      },
      {
       "video_id": "gW8foxXtMNo",
       "title": "You Can Buy a $535 Mini Excavator from China...",
       "channel": "HappilyEverHanks",
-      "views": 2392211,
-      "upload_date": "3mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 2392604,
+      "upload_date": "2026-08-27",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=gW8foxXtMNo"
      },
      {
       "video_id": "Rt6rWz5mcxw",
       "title": "What it REALLY costs to import an excavator from China — and what you actually get",
       "channel": "Frengen Engineering",
-      "views": 446000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 446087,
+      "upload_date": "2025-11-07",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Rt6rWz5mcxw"
      },
      {
       "video_id": "cMbFhF3q-LM",
       "title": "I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)",
       "channel": "HAXMAN",
-      "views": 3101589,
-      "upload_date": "4mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 3101628,
+      "upload_date": "2026-07-16",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=cMbFhF3q-LM"
      }
     ],
@@ -468,45 +468,45 @@
       "video_id": "mJ8kgZoNGjg",
       "title": "I Bought a Mini Excavator From China and THIS Arrived!",
       "channel": "Frengen Engineering",
-      "views": 5613929,
-      "upload_date": "1y ago",
-      "evidence_quality": "approximate_public",
+      "views": 5613948,
+      "upload_date": "2025-10-24",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=mJ8kgZoNGjg"
      },
      {
       "video_id": "cMbFhF3q-LM",
       "title": "I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)",
       "channel": "HAXMAN",
-      "views": 3101589,
-      "upload_date": "4mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 3101628,
+      "upload_date": "2026-07-16",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=cMbFhF3q-LM"
      },
      {
       "video_id": "gW8foxXtMNo",
       "title": "You Can Buy a $535 Mini Excavator from China...",
       "channel": "HappilyEverHanks",
-      "views": 2392211,
-      "upload_date": "3mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 2392604,
+      "upload_date": "2026-08-27",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=gW8foxXtMNo"
      },
      {
       "video_id": "e98yVF7nFUQ",
       "title": "I Bought A MINI Tractor From China And THIS Arrived",
       "channel": "Laura Farms",
-      "views": 1687269,
-      "upload_date": "3w ago",
-      "evidence_quality": "approximate_public",
+      "views": 1687543,
+      "upload_date": "2026-11-06",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=e98yVF7nFUQ"
      },
      {
       "video_id": "Z_yJ6gCdSPQ",
       "title": "Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator",
       "channel": "Mike festiva",
-      "views": 1447015,
-      "upload_date": "1y ago",
-      "evidence_quality": "approximate_public",
+      "views": 1447024,
+      "upload_date": "2025-01-10",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Z_yJ6gCdSPQ"
      }
     ],
@@ -575,18 +575,18 @@
       "video_id": "2jTOpL00puc",
       "title": "China Built a Caterpillar Killer — And It Costs Half as Much",
       "channel": "Gritty Industry",
-      "views": 157100,
+      "views": 157242,
       "upload_date": "2026-08-06",
-      "evidence_quality": "measured_studio",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=2jTOpL00puc"
      },
      {
       "video_id": "s8ZxURYGaUo",
       "title": "The Real Reason China Can Sell a $4,000 Excavator",
       "channel": "JEFFSCAVATOR",
-      "views": 229734,
-      "upload_date": "2mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 229743,
+      "upload_date": "2026-09-21",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=s8ZxURYGaUo"
      }
     ],
@@ -654,9 +654,9 @@
       "video_id": "voZlxbFT0mc",
       "title": "Inside one of the USAs LARGEST Excavator Factories - SANY, GA",
       "channel": "Newman Tractor",
-      "views": 183000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 183869,
+      "upload_date": "2017-12-19",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=voZlxbFT0mc"
      },
      {
@@ -754,45 +754,45 @@
       "video_id": "OTHhX774TBc",
       "title": "This Country Let Chinese Trucks In With ZERO Tariffs — Here's What Happened",
       "channel": "Elliot Harrow",
-      "views": 101000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 102001,
+      "upload_date": "2026-10-21",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=OTHhX774TBc"
      },
      {
       "video_id": "TmIQXYpGfRo",
       "title": "This Country Traded Volvo for Chinese Trucks — 4 Years Later, Here's What Happened",
       "channel": "Elliot Harrow",
-      "views": 21982,
-      "upload_date": "2w ago",
-      "evidence_quality": "approximate_public",
+      "views": 22190,
+      "upload_date": "2026-11-08",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=TmIQXYpGfRo"
      },
      {
       "video_id": "Ic5shpd1wEE",
       "title": "China Built a John Deere Killer — One Rolls Out Every 4 Minutes",
       "channel": "Gritty Industry",
-      "views": 40906,
+      "views": 41064,
       "upload_date": "2026-08-16",
-      "evidence_quality": "measured_studio",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Ic5shpd1wEE"
      },
      {
       "video_id": "eM3SygETyyg",
       "title": "China's $15,000 Smart Tractor Just Destroyed John Deere's Monopoly",
       "channel": "China Next",
-      "views": 235713,
-      "upload_date": "2mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 235739,
+      "upload_date": "2026-09-29",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=eM3SygETyyg"
      },
      {
       "video_id": "P4__lwSWE4E",
       "title": "6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last",
       "channel": "Jack Callahan",
-      "views": 317000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 318179,
+      "upload_date": "2026-10-20",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=P4__lwSWE4E"
      }
     ],
@@ -863,27 +863,27 @@
       "video_id": "mTtAl5uINtU",
       "title": "The 210 Tonne Truck Driving 24/7/365 Across Australia",
       "channel": "BuildWitt",
-      "views": 1900000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 1932850,
+      "upload_date": "2026-10-24",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=mTtAl5uINtU"
      },
      {
       "video_id": "o_CmpQJCvus",
       "title": "Inside the PC9000 - Komatsu's Largest Mining Shovel Ever",
       "channel": "Earthmovers Media",
-      "views": 461012,
-      "upload_date": "8mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 461082,
+      "upload_date": "2026-03-15",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=o_CmpQJCvus"
      },
      {
       "video_id": "qHRkfSo3Skg",
       "title": "How Draglines Work (Inside One of the World's Largest Machines)",
       "channel": "Earthmovers Media",
-      "views": 636761,
-      "upload_date": "1y ago",
-      "evidence_quality": "approximate_public",
+      "views": 636856,
+      "upload_date": "2025-10-25",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=qHRkfSo3Skg"
      },
      {
@@ -973,18 +973,18 @@
       "video_id": "Lo1G026i0Wg",
       "title": "China's 660HP Road Train Truck Is Coming for Kenworth",
       "channel": "Elliot Harrow",
-      "views": 74000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 74376,
+      "upload_date": "2026-11-01",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Lo1G026i0Wg"
      },
      {
       "video_id": "f5Wzvyd7lPk",
       "title": "The ENTIRE History of Peterbilt",
       "channel": "Heavymatic",
-      "views": 501000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 501532,
+      "upload_date": "2025-08-23",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=f5Wzvyd7lPk"
      },
      {
@@ -1000,9 +1000,9 @@
       "video_id": "Mw-RYibF0wA",
       "title": "China's INSANE 840HP Super Truck — More Power Than Any Peterbilt",
       "channel": "Elliot Harrow",
-      "views": 68010,
-      "upload_date": "1mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 68097,
+      "upload_date": "2026-10-26",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Mw-RYibF0wA"
      }
     ],
@@ -1072,9 +1072,9 @@
       "video_id": "BKr3E9hjUOc",
       "title": "China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It",
       "channel": "Elliot Harrow",
-      "views": 102213,
-      "upload_date": "1mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 102249,
+      "upload_date": "2026-10-26",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=BKr3E9hjUOc"
      },
      {
@@ -1090,9 +1090,9 @@
       "video_id": "KMoHe5Ib9TI",
       "title": "TOP 5 Chinese Trucks Just Broke the Truck Industry (Ford Should Be Worried)",
       "channel": "WheelFactor",
-      "views": 249073,
-      "upload_date": "11mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 249076,
+      "upload_date": "2025-12-17",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=KMoHe5Ib9TI"
      }
     ],
@@ -1161,18 +1161,18 @@
       "video_id": "nRLqld_jD_g",
       "title": "3D-Printed Houses Are Already Failing",
       "channel": "Megaprojects",
-      "views": 3389863,
-      "upload_date": "4mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 3389909,
+      "upload_date": "2026-07-13",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=nRLqld_jD_g"
      },
      {
       "video_id": "-klljnlqcRA",
       "title": "DON’T Buy a Chinese Mini Excavator Until You Watch This!",
       "channel": "JEFFSCAVATOR",
-      "views": 159000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 159735,
+      "upload_date": "2025-08-05",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=-klljnlqcRA"
      },
      {
@@ -1180,8 +1180,8 @@
       "title": "The Shocking Truth Behind Chinese Equipment",
       "channel": "Stanley \"Dirt Monkey\" Genadek",
       "views": 365318,
-      "upload_date": "4mo ago",
-      "evidence_quality": "approximate_public",
+      "upload_date": "2026-07-03",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=cQqBk1sFkFI"
      },
      {
@@ -1197,9 +1197,9 @@
       "video_id": "_HY_yCBh1Vs",
       "title": "China Is Building Brand-New Chevy 350 V8 Engines for $1,500. Then Comes the Catch",
       "channel": "China's Biggest Machines",
-      "views": 83000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 84167,
+      "upload_date": "2026-11-11",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=_HY_yCBh1Vs"
      }
     ],
@@ -1281,9 +1281,9 @@
       "video_id": "CSgPYcwYD-w",
       "title": "Inside BYD’s Megafactory — The World’s Most Advanced Car Factory",
       "channel": "Tech In Check",
-      "views": 368742,
-      "upload_date": "7mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 368775,
+      "upload_date": "2026-04-03",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=CSgPYcwYD-w"
      }
     ],
@@ -1361,9 +1361,9 @@
       "video_id": "lJPAVYAKZSs",
       "title": "Demoing New LiuGong 848T Wheel Loader!",
       "channel": "SaskDutch Kid",
-      "views": 53173,
-      "upload_date": "9mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 53195,
+      "upload_date": "2026-02-24",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=lJPAVYAKZSs"
      },
      {
@@ -1443,18 +1443,18 @@
       "video_id": "azD-J7xK-BE",
       "title": "Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat",
       "channel": "Newman Tractor",
-      "views": 162441,
-      "upload_date": "3y ago",
-      "evidence_quality": "approximate_public",
+      "views": 162520,
+      "upload_date": "2023-11-02",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=azD-J7xK-BE"
      },
      {
       "video_id": "1tuYJ6zcSzw",
       "title": "We Tested 6 Excavators for 2 Days — Here is the Winner",
       "channel": "Rockhill farm ",
-      "views": 81734,
-      "upload_date": "3mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 81853,
+      "upload_date": "2026-08-27",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=1tuYJ6zcSzw"
      },
      {
@@ -1531,36 +1531,36 @@
       "video_id": "Ym2eba3XD9Y",
       "title": "CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM INDUSTRY!",
       "channel": "Roy Harwick",
-      "views": 165000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 165671,
+      "upload_date": "2026-11-07",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Ym2eba3XD9Y"
      },
      {
       "video_id": "P4__lwSWE4E",
       "title": "6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last",
       "channel": "Jack Callahan",
-      "views": 317000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 318179,
+      "upload_date": "2026-10-20",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=P4__lwSWE4E"
      },
      {
       "video_id": "OfIxPGjOvz8",
       "title": "The Tractor John Deere Doesn't Want You to Have — No Computer, Just Cummins Power",
       "channel": "Farm Iron Report",
-      "views": 17000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 19247,
+      "upload_date": "2026-11-19",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=OfIxPGjOvz8"
      },
      {
       "video_id": "Ic5shpd1wEE",
       "title": "China Built a John Deere Killer — One Rolls Out Every 4 Minutes",
       "channel": "Gritty Industry",
-      "views": 40906,
+      "views": 41064,
       "upload_date": "2026-08-16",
-      "evidence_quality": "measured_studio",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Ic5shpd1wEE"
      }
     ],
@@ -1631,9 +1631,9 @@
       "video_id": "78nZ-JJNmzQ",
       "title": "Chinese factories build fire trucks for $400,000 in six weeks.  In the US it's $2 million in 4 years",
       "channel": "Inside China Business",
-      "views": 293000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 293765,
+      "upload_date": "2025-04-19",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=78nZ-JJNmzQ"
      },
      {
@@ -1709,9 +1709,9 @@
       "video_id": "y4qqegwXclc",
       "title": "MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?",
       "channel": "Massive Machina",
-      "views": 568000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 568236,
+      "upload_date": "2025-08-14",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=y4qqegwXclc"
      },
      {
@@ -1798,27 +1798,27 @@
       "video_id": "PKiU4az6fv8",
       "title": "Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?",
       "channel": "Massive Machina",
-      "views": 105000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 105228,
+      "upload_date": "2025-05-21",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=PKiU4az6fv8"
      },
      {
       "video_id": "r-b7kJc5GAA",
       "title": "XCMG: China’s Answer to Caterpillar and Komatsu",
       "channel": "Heavymatic",
-      "views": 93670,
-      "upload_date": "1y ago",
-      "evidence_quality": "approximate_public",
+      "views": 93675,
+      "upload_date": "2025-01-15",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=r-b7kJc5GAA"
      },
      {
       "video_id": "o_CmpQJCvus",
       "title": "Inside the PC9000 - Komatsu's Largest Mining Shovel Ever",
       "channel": "Earthmovers Media",
-      "views": 461012,
-      "upload_date": "8mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 461082,
+      "upload_date": "2026-03-15",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=o_CmpQJCvus"
      }
     ],
@@ -1886,27 +1886,27 @@
       "video_id": "y4qqegwXclc",
       "title": "MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?",
       "channel": "Massive Machina",
-      "views": 568000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 568236,
+      "upload_date": "2025-08-14",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=y4qqegwXclc"
      },
      {
       "video_id": "-h4Be8bSCDQ",
       "title": "Cat D8T versus John Deere 1050K | The Results Shock Everyone",
       "channel": "Massive Machina",
-      "views": 69000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 69908,
+      "upload_date": "2026-02-21",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=-h4Be8bSCDQ"
      },
      {
       "video_id": "PKiU4az6fv8",
       "title": "Caterpillar D11 vs Komatsu D575A Who Is the King of Bulldozers?",
       "channel": "Massive Machina",
-      "views": 105000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 105228,
+      "upload_date": "2025-05-21",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=PKiU4az6fv8"
      }
     ],
@@ -1973,18 +1973,18 @@
       "video_id": "Ldqzm6938JI",
       "title": "12 Brand New Combines Nobody Wants in 2026 — Rotting on Dealer Lots",
       "channel": "Hank Mercer",
-      "views": 91000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 91768,
+      "upload_date": "2026-10-27",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Ldqzm6938JI"
      },
      {
       "video_id": "P4__lwSWE4E",
       "title": "6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last",
       "channel": "Jack Callahan",
-      "views": 317000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 318179,
+      "upload_date": "2026-10-20",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=P4__lwSWE4E"
      }
     ],
@@ -2053,27 +2053,27 @@
       "video_id": "5F-uXBzIepA",
       "title": "🚀Witness ZOOMLION's 4,000-ton giant crane in action!",
       "channel": "ZOOMLION Mobile Crane",
-      "views": 1278271,
-      "upload_date": "7mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 1278279,
+      "upload_date": "2026-04-10",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=5F-uXBzIepA"
      },
      {
       "video_id": "RWFHGwjzPXw",
       "title": "Chinese-Manufactured 4,000-Ton Monster Crane: Conquering the Gobi Desert in One Epic Lift!",
       "channel": "Zoomlion Global",
-      "views": 394246,
-      "upload_date": "7mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 394301,
+      "upload_date": "2026-04-09",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=RWFHGwjzPXw"
      },
      {
       "video_id": "fxm9NCe4anc",
       "title": "Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering",
       "channel": "Free Documentary - Engineering",
-      "views": 3040559,
-      "upload_date": "1y ago",
-      "evidence_quality": "approximate_public",
+      "views": 3040619,
+      "upload_date": "2024-12-22",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=fxm9NCe4anc"
      },
      {
@@ -2151,27 +2151,27 @@
       "video_id": "mTtAl5uINtU",
       "title": "The 210 Tonne Truck Driving 24/7/365 Across Australia",
       "channel": "BuildWitt",
-      "views": 1900000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 1932850,
+      "upload_date": "2026-10-24",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=mTtAl5uINtU"
      },
      {
       "video_id": "qHRkfSo3Skg",
       "title": "How Draglines Work (Inside One of the World's Largest Machines)",
       "channel": "Earthmovers Media",
-      "views": 636761,
-      "upload_date": "1y ago",
-      "evidence_quality": "approximate_public",
+      "views": 636856,
+      "upload_date": "2025-10-25",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=qHRkfSo3Skg"
      },
      {
       "video_id": "OTHhX774TBc",
       "title": "This Country Let Chinese Trucks In With ZERO Tariffs — Here's What Happened",
       "channel": "Elliot Harrow",
-      "views": 101000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 102001,
+      "upload_date": "2026-10-21",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=OTHhX774TBc"
      }
     ],
@@ -2238,9 +2238,9 @@
       "video_id": "eSr6dNDSci8",
       "title": "How Caterpillar D11 Bulldozers Are Rebuilt | Start to Finish",
       "channel": "Earthmovers Media",
-      "views": 999000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 999931,
+      "upload_date": "2026-03-01",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=eSr6dNDSci8"
      },
      {
@@ -2248,8 +2248,8 @@
       "title": "Caterpillar’s China Problem: It’s Worse Than You Think!",
       "channel": "Hank Mercer",
       "views": 79892,
-      "upload_date": "2mo ago",
-      "evidence_quality": "approximate_public",
+      "upload_date": "2026-09-16",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=gwFr9ACo8O8"
      }
     ],
@@ -2316,27 +2316,27 @@
       "video_id": "Ldqzm6938JI",
       "title": "12 Brand New Combines Nobody Wants in 2026 — Rotting on Dealer Lots",
       "channel": "Hank Mercer",
-      "views": 91000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 91768,
+      "upload_date": "2026-10-27",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Ldqzm6938JI"
      },
      {
       "video_id": "P2l1UGCTOFg",
       "title": "Are Chinese Equipment Prices CRASHING? Auction Results Are In!",
       "channel": "JEFFSCAVATOR",
-      "views": 83435,
-      "upload_date": "3mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 83450,
+      "upload_date": "2026-08-20",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=P2l1UGCTOFg"
      },
      {
       "video_id": "zRJ5Ev4a1aM",
       "title": "Chinese Equipment Auctions Are Dangerous for Your Wallet!",
       "channel": "Our Life In Trees",
-      "views": 12000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 12461,
+      "upload_date": "2026-11-24",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=zRJ5Ev4a1aM"
      }
     ],
@@ -2405,9 +2405,9 @@
       "video_id": "9TPfQWHGajU",
       "title": "Mack Maxidyne: The Engine That Killed the Twin Stick",
       "channel": "Heavymatic",
-      "views": 317000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 317176,
+      "upload_date": "2026-02-20",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=9TPfQWHGajU"
      },
      {
@@ -2483,27 +2483,27 @@
       "video_id": "BnIKrcU2yOQ",
       "title": "China Copied the Legendary 12-Valve Cummins — Then Made It BETTER",
       "channel": "Elliot Harrow",
-      "views": 158751,
-      "upload_date": "1mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 158794,
+      "upload_date": "2026-10-25",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=BnIKrcU2yOQ"
      },
      {
       "video_id": "Ym2eba3XD9Y",
       "title": "CANADA JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM INDUSTRY!",
       "channel": "Roy Harwick",
-      "views": 165000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 165671,
+      "upload_date": "2026-11-07",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=Ym2eba3XD9Y"
      },
      {
       "video_id": "P4__lwSWE4E",
       "title": "6 Old Tractors Nobody Wants — But They’re Dirt-Cheap, Simple & Built to Last",
       "channel": "Jack Callahan",
-      "views": 317000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 318179,
+      "upload_date": "2026-10-20",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=P4__lwSWE4E"
      }
     ],
@@ -2570,9 +2570,9 @@
       "video_id": "jCsC8OWIEM8",
       "title": "Momentum keeps rising! ZOOMLION shines at bauma CHINA 2026",
       "channel": "Zoomlion Global",
-      "views": 300534,
-      "upload_date": "4d ago",
-      "evidence_quality": "approximate_public",
+      "views": 300572,
+      "upload_date": "2026-11-25",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=jCsC8OWIEM8"
      }
     ],
@@ -2642,9 +2642,9 @@
       "video_id": "DtyJjxSiWVg",
       "title": "China-based heavy equipment company XCMG accused of defrauding Canadian dealers",
       "channel": "Global News",
-      "views": 300160,
-      "upload_date": "1mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 300165,
+      "upload_date": "2026-10-17",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=DtyJjxSiWVg"
      }
     ],
@@ -2714,18 +2714,18 @@
       "video_id": "qHRkfSo3Skg",
       "title": "How Draglines Work (Inside One of the World's Largest Machines)",
       "channel": "Earthmovers Media",
-      "views": 636761,
-      "upload_date": "1y ago",
-      "evidence_quality": "approximate_public",
+      "views": 636856,
+      "upload_date": "2025-10-25",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=qHRkfSo3Skg"
      },
      {
       "video_id": "mTtAl5uINtU",
       "title": "The 210 Tonne Truck Driving 24/7/365 Across Australia",
       "channel": "BuildWitt",
-      "views": 1900000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 1932850,
+      "upload_date": "2026-10-24",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=mTtAl5uINtU"
      },
      {
@@ -2802,18 +2802,18 @@
       "video_id": "_HY_yCBh1Vs",
       "title": "China Is Building Brand-New Chevy 350 V8 Engines for $1,500. Then Comes the Catch",
       "channel": "China's Biggest Machines",
-      "views": 83000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 84167,
+      "upload_date": "2026-11-11",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=_HY_yCBh1Vs"
      },
      {
       "video_id": "BnIKrcU2yOQ",
       "title": "China Copied the Legendary 12-Valve Cummins — Then Made It BETTER",
       "channel": "Elliot Harrow",
-      "views": 158751,
-      "upload_date": "1mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 158794,
+      "upload_date": "2026-10-25",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=BnIKrcU2yOQ"
      }
     ],
@@ -2880,18 +2880,18 @@
       "video_id": "mTtAl5uINtU",
       "title": "The 210 Tonne Truck Driving 24/7/365 Across Australia",
       "channel": "BuildWitt",
-      "views": 1900000,
-      "upload_date": null,
-      "evidence_quality": "approximate_listing",
+      "views": 1932850,
+      "upload_date": "2026-10-24",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=mTtAl5uINtU"
      },
      {
       "video_id": "o_CmpQJCvus",
       "title": "Inside the PC9000 - Komatsu's Largest Mining Shovel Ever",
       "channel": "Earthmovers Media",
-      "views": 461012,
-      "upload_date": "8mo ago",
-      "evidence_quality": "approximate_public",
+      "views": 461082,
+      "upload_date": "2026-03-15",
+      "evidence_quality": "measured_exact",
       "url": "https://www.youtube.com/watch?v=o_CmpQJCvus"
      }
     ],

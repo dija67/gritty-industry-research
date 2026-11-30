@@ -1,0 +1,94 @@
+{
+ "video_id": "6iHafzjfsVk",
+ "url": "https://www.youtube.com/watch?v=6iHafzjfsVk",
+ "title": "The Open-Source Technology That Could Change Mining, Demonstration on Galena",
+ "channel_name": "Rowow",
+ "channel_id": "UCKLQPOyfOBf6SQQcPzSVMkg",
+ "channel_url": "https://www.youtube.com/channel/UCKLQPOyfOBf6SQQcPzSVMkg",
+ "channel_subscribers_at_collection": 24400,
+ "view_count": 33092,
+ "like_count": 1551,
+ "comment_count": 255,
+ "upload_date": "20260725",
+ "duration_s": 2068,
+ "description": "Salt, water, and electricity, used to pull metals out of ore, e-waste, and mine tailings. This is S.E.M Technology, and the ion exchange membranes that make it work are open hardware.\n\nCan salt and electricity extract metal from galena ore, without relying on a traditional furnace-based mining process?\n\nIn this video, I demonstrate S.E.M Technology (Salt Electro Mining), an open-source electrochemical system designed to extract, concentrate, and refine metals from ore using electricity and salt-derived chemistry.\n\nThis test uses galena ore, a naturally occurring lead-sulfide mineral. The ore is processed through my homemade electrochemical mining unit, where the working solution is regenerated and recycled while dissolved metals are recovered as a concentrated solid product.\n\nYou\u2019ll see:\n\nThe galena ore used for the experiment\nThe homemade S.E.M Technology electrochemical cell\nHow the ore-processing loop operates\nThe recovered cathode material\nThe crystalline metal-rich button produced from the test\nWhat worked, what still needs improvement, and what I plan to test next\n\nS.E.M Technology is being developed as an open-source technology. The goal is not to hide the process behind a proprietary black box. The goal is to let researchers, miners, engineers, universities, and independent builders reproduce it, test it, improve it, and help accelerate its development.\n\nThis is still experimental research. The appearance of a metallic product alone does not establish its purity or complete elemental composition. Proper XRF, ICP, or independent laboratory analysis is required to determine exactly what was recovered.\n\nABOUT THIS CHANNEL\nRowow LLC builds S.E.M Technology (Salt Electro Mining): a closed-loop electrochemical system that leaches, concentrates, and refines metals using salt, water, and a few volts, with the acid and oxidizer regenerated inside the loop instead of being bought by the barrel. The part that makes it affordable is the ion exchange membrane. Ours is made from water softener resin and PVC cement. Materials for a thin cast film cost less than $1 per square foot. The full recipe is published under CERN-OHL-S v2. This channel is the whole build in public, from raw ore to refined metal.\n\nLINKS\nSite: https://rowow.net\nShop, membranes and cells and XRF analysis: https://rowow.net/shop/\nGitHub, membrane recipe and build files and license: https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane\nListen on Spotify: https://open.spotify.com/show/1gMPk06BUxtxhec9sYy1Xc\nDiscord, engineering chat: https://discord.gg/e7CmU2ekky\nSupport the build: https://www.gofundme.com/f/rowow\nPatreon: https://www.patreon.com/c/rowow\nCompanies, labs, and press: info@rowow.net\n\nSTART HERE\nIon Exchange Membrane Builds: https://www.youtube.com/playlist?list=PLJf6BEaK_ZAHuT46U7Lb3NTXnLJFrjAGu\nElectrolysis Cell Tutorials: https://www.youtube.com/playlist?list=PLJf6BEaK_ZAH2nVeW-4XN3zE8WlC5ubeb\nXRF Mining and Analysis: https://www.youtube.com/playlist?list=PLJf6BEaK_ZAHNqEAgiRE4WQ0xgyU3ZCiU\nQ&A and Livestreams: https://www.youtube.com/playlist?list=PLJf6BEaK_ZAELmS1solVr-t8I7BjS-M7n\n\nDisclaimer: educational content covering engineering concepts and test results. Do not attempt without proper equipment, PPE, ventilation, and knowledge of the hazards involved.\n#IonExchangeMembrane #Electrochemistry #CriticalMinerals #OpenSourceHardware",
+ "tags": [],
+ "categories": [
+  "Science & Technology"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "Project overview and intro",
+   "end_time": 137
+  },
+  {
+   "start_time": 137,
+   "title": "Electrolysis cell mechanics",
+   "end_time": 240
+  },
+  {
+   "start_time": 240,
+   "title": "Chemical solution preparation",
+   "end_time": 398
+  },
+  {
+   "start_time": 398,
+   "title": "Safety and containment",
+   "end_time": 526
+  },
+  {
+   "start_time": 526,
+   "title": "Leaching tank configuration",
+   "end_time": 626
+  },
+  {
+   "start_time": 626,
+   "title": "System initialization",
+   "end_time": 748
+  },
+  {
+   "start_time": 748,
+   "title": "Review of system components",
+   "end_time": 906
+  },
+  {
+   "start_time": 906,
+   "title": "Monitoring and testing",
+   "end_time": 1012
+  },
+  {
+   "start_time": 1012,
+   "title": "Assessing process efficiency",
+   "end_time": 1111
+  },
+  {
+   "start_time": 1111,
+   "title": "Collecting the precipitate",
+   "end_time": 1277
+  },
+  {
+   "start_time": 1277,
+   "title": "Refining and drying",
+   "end_time": 1430
+  },
+  {
+   "start_time": 1430,
+   "title": "Economic and analysis review",
+   "end_time": 1718
+  },
+  {
+   "start_time": 1718,
+   "title": "Scaling and future vision",
+   "end_time": 2006
+  },
+  {
+   "start_time": 2006,
+   "title": "Community and services",
+   "end_time": 2068
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/6iHafzjfsVk/maxresdefault.jpg",
+ "collected_at": "2026-11-30T04:57:55Z",
+ "source": "yt-dlp mweb player client (public)"
+}
