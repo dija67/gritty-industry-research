@@ -18,6 +18,10 @@ own={v['video_id']:v for v in json.load(open(os.path.join(ROOT,'data','own_video
 def comp(vid):
     if vid in vdb:
         v=vdb[vid]; return {'video_id':vid,'title':v['title'],'channel':v['channel_name'],'views':v['performance']['views'],'upload_date':v['performance']['upload_date'],'evidence_quality':'measured_exact','url':v['url']}
+    fs=glob.glob(os.path.join(ROOT,'data','raw','cache','video',f'{vid}_*.json'))
+    if fs:  # exact metadata cached for a video whose channel was excluded from the DB (data/raw/excluded_channels.json)
+        m=json.load(open(fs[0])); ud=m.get('upload_date')
+        return {'video_id':vid,'title':m['title'],'channel':m['channel_name'],'views':m['view_count'],'upload_date':f"{ud[:4]}-{ud[4:6]}-{ud[6:]}" if ud else None,'evidence_quality':'measured_exact','note':'channel excluded from video DB as off-niche; this single video is on-niche','url':m['url']}
     if vid in own:
         v=own[vid]; return {'video_id':vid,'title':v['title'],'channel':'Gritty Industry','views':v['studio_metrics']['views'],'upload_date':v['publish_date'],'evidence_quality':'measured_studio','url':v['url']}
     if vid in agg:

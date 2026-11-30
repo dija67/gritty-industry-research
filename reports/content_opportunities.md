@@ -1,6 +1,6 @@
 # Content Opportunities — Gritty Industry
 
-**Generated:** 2026-11-30T07:19:49Z from `data/content_opportunities.json` (32 opportunities). Scores follow the 100-point rubric in that file; they are analyst judgement constrained by evidence, not view predictions. Tiers: {'highest_priority': 6, 'strong': 18, 'experimental': 8}.
+**Generated:** 2026-11-30T07:20:46Z from `data/content_opportunities.json` (32 opportunities). Scores follow the 100-point rubric in that file; they are analyst judgement constrained by evidence, not view predictions. Tiers: {'highest_priority': 6, 'strong': 18, 'experimental': 8}.
 
 ## Ranked backlog
 
@@ -27,7 +27,7 @@
 | 19 | OPP-021 | 68 | strong | 4 Brand history + China epilogue | Komatsu Spent 50 Years Catching Caterpillar. Then China Arrived. | Earthmovers Media — 461,082 | low |
 | 20 | OPP-029 | 68 | strong | 1 Showdowns | Shantui vs Caterpillar D8T: the World's Best-Selling Bulldozer Isn't a CAT | Massive Machina — 568,236 | low |
 | 21 | OPP-023 | 67 | strong | 6 Dealer lots and auctions | New $1 Million Combines Are Rotting on Dealer Lots. A Chinese One Costs $300,000. | Jack Callahan — 318,179 | medium |
-| 22 | OPP-026 | 67 | strong | 1 Showdowns | China's 4,000-Ton Crane vs Germany's Liebherr LR 13000 — Who Can Lift More? | Free Documentary - Eng — 3,040,559 | low |
+| 22 | OPP-026 | 67 | strong | 1 Showdowns | China's 4,000-Ton Crane vs Germany's Liebherr LR 13000 — Who Can Lift More? | Free Documentary - Eng — 3,040,619 | low |
 | 23 | OPP-014 | 65 | strong | 5 Natural experiments | The World's Biggest Copper Mine Tested Chinese Electric Trucks on a 200 km Haul — Here Is What Happened | BuildWitt — 1,932,850 | medium |
 | 24 | OPP-031 | 65 | strong | 9 The catch | Mechanics Took Apart a Chinese Excavator. Here Is What They Found Inside. | Earthmovers Media — 999,931 | high |
 | 25 | OPP-009 | 64 | experimental | 6 Dealer lots and auctions | Chinese Excavators Are Flooding US Auctions — Here Is What They Actually Sell For | Hank Mercer — 91,768 | medium |
@@ -92,7 +92,7 @@
 - [Mack Maxidyne: The Engine That Killed the Twin Stick](https://www.youtube.com/watch?v=9TPfQWHGajU) — Heavymatic — 317,176 views (measured_exact)
 - [The Entire History of Caterpillar Inc.](https://www.youtube.com/watch?v=46_EC6teOqg) — Heavymatic — 1,447,324 views (measured_exact)
 - [China Copied the Legendary 12-Valve Cummins — Then Made It BETTER](https://www.youtube.com/watch?v=BnIKrcU2yOQ) — Elliot Harrow — 158,794 views (measured_exact)
-- [China Built a Cummins Killer — And It Uses Less Fuel](https://www.youtube.com/watch?v=EnwI4U8WQRk) — Gritty Industry — 9,292 views (measured_studio)
+- [China Built a Cummins Killer — And It Uses Less Fuel](https://www.youtube.com/watch?v=EnwI4U8WQRk) — Gritty Industry — 9,299 views (measured_exact)
 - [The ENTIRE History of Peterbilt](https://www.youtube.com/watch?v=f5Wzvyd7lPk) — Heavymatic — 501,532 views (measured_exact)
 
 **Own-channel evidence:** EnwI4U8WQRk 9,292 views / 6.73% CTR.
@@ -209,7 +209,7 @@
 - [I Bought A Walmart Excavator (Cheaper Than A Lawnmower!)](https://www.youtube.com/watch?v=cMbFhF3q-LM) — HAXMAN — 3,101,628 views (measured_exact)
 - [You Can Buy a $535 Mini Excavator from China...](https://www.youtube.com/watch?v=gW8foxXtMNo) — HappilyEverHanks — 2,392,604 views (measured_exact)
 - [I Bought A MINI Tractor From China And THIS Arrived](https://www.youtube.com/watch?v=e98yVF7nFUQ) — Laura Farms — 1,687,543 views (measured_exact)
-- [Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator](https://www.youtube.com/watch?v=Z_yJ6gCdSPQ) — Mike festiva — 1,447,015 views (approximate_public)
+- [Chinese mini Excavator 1 Year 50 Hour Review Rippa R319 #miniexcavator #review #excavator](https://www.youtube.com/watch?v=Z_yJ6gCdSPQ) — Mike festiva — 1,447,024 views (measured_exact)
 
 **Own-channel evidence:** None; GI has not covered compact imports.
 
@@ -281,9 +281,9 @@
 **Comparable videos:**
 
 - [Inside one of the USAs LARGEST Excavator Factories - SANY, GA](https://www.youtube.com/watch?v=voZlxbFT0mc) — Newman Tractor — 183,869 views (measured_exact)
-- [China Just Built a School Bus Killer - And It's Already in America](https://www.youtube.com/watch?v=cGVCTBYi8RI) — Gritty Industry — 30,490 views (measured_studio)
-- [China Built a Peterbilt Killer — And It Just Landed in America](https://www.youtube.com/watch?v=MEhjNrhgEKo) — Gritty Industry — 7,480 views (measured_studio)
-- [Inside China's Excavator Factory — Building Machines That Challenge Caterpillar](https://www.youtube.com/watch?v=3WgBhrafeFU) — Gritty Industry — 7,592 views (measured_studio)
+- [China Just Built a School Bus Killer - And It's Already in America](https://www.youtube.com/watch?v=cGVCTBYi8RI) — Gritty Industry — 30,527 views (measured_exact)
+- [China Built a Peterbilt Killer — And It Just Landed in America](https://www.youtube.com/watch?v=MEhjNrhgEKo) — Gritty Industry — 7,481 views (measured_exact)
+- [Inside China's Excavator Factory — Building Machines That Challenge Caterpillar](https://www.youtube.com/watch?v=3WgBhrafeFU) — Gritty Industry — 7,601 views (measured_exact)
 
 **Own-channel evidence:** cGVCTBYi8RI 30,490 / 8.4% CTR; MEhjNrhgEKo 7,480 / 8.71% CTR; 3WgBhrafeFU 7,592 (inside-factory, best Oct video).
 
@@ -360,8 +360,8 @@
 - [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,932,850 views (measured_exact)
 - [Inside the PC9000 - Komatsu's Largest Mining Shovel Ever](https://www.youtube.com/watch?v=o_CmpQJCvus) — Earthmovers Media — 461,082 views (measured_exact)
 - [How Draglines Work (Inside One of the World's Largest Machines)](https://www.youtube.com/watch?v=qHRkfSo3Skg) — Earthmovers Media — 636,856 views (measured_exact)
-- [Inside China's Mining Truck Factory — Building 400-Ton Giants to Take On Caterpillar](https://www.youtube.com/watch?v=Xss7aMVLFIU) — Gritty Industry — 1,354 views (measured_studio)
-- [100 Driverless Mining Trucks Have Run for a Year — Here’s What Happened](https://www.youtube.com/watch?v=hLziKN3tpWM) — Gritty Industry — 479 views (measured_studio)
+- [Inside China's Mining Truck Factory — Building 400-Ton Giants to Take On Caterpillar](https://www.youtube.com/watch?v=Xss7aMVLFIU) — Gritty Industry — 1,356 views (measured_exact)
+- [100 Driverless Mining Trucks Have Run for a Year — Here’s What Happened](https://www.youtube.com/watch?v=hLziKN3tpWM) — Gritty Industry — 479 views (measured_exact)
 
 **Own-channel evidence:** Xss7aMVLFIU 1,354 / 4.05% CTR; hLziKN3tpWM 479 / 2.0% CTR — the topic has not yet been packaged with a rival or a number on GI.
 
@@ -398,7 +398,7 @@
 
 - [China's 660HP Road Train Truck Is Coming for Kenworth](https://www.youtube.com/watch?v=Lo1G026i0Wg) — Elliot Harrow — 74,376 views (measured_exact)
 - [The ENTIRE History of Peterbilt](https://www.youtube.com/watch?v=f5Wzvyd7lPk) — Heavymatic — 501,532 views (measured_exact)
-- [China Built a Peterbilt Killer — And It Just Landed in America](https://www.youtube.com/watch?v=MEhjNrhgEKo) — Gritty Industry — 7,480 views (measured_studio)
+- [China Built a Peterbilt Killer — And It Just Landed in America](https://www.youtube.com/watch?v=MEhjNrhgEKo) — Gritty Industry — 7,481 views (measured_exact)
 - [China's INSANE 840HP Super Truck — More Power Than Any Peterbilt](https://www.youtube.com/watch?v=Mw-RYibF0wA) — Elliot Harrow — 68,097 views (measured_exact)
 
 **Own-channel evidence:** MEhjNrhgEKo 8.71% CTR (highest on channel).
@@ -435,7 +435,7 @@
 **Comparable videos:**
 
 - [China's “Diesel Killer” Just Arrived in Texas — And America Can't Stop It](https://www.youtube.com/watch?v=BKr3E9hjUOc) — Elliot Harrow — 102,249 views (measured_exact)
-- [China Built a Peterbilt Killer — And It Just Landed in America](https://www.youtube.com/watch?v=MEhjNrhgEKo) — Gritty Industry — 7,480 views (measured_studio)
+- [China Built a Peterbilt Killer — And It Just Landed in America](https://www.youtube.com/watch?v=MEhjNrhgEKo) — Gritty Industry — 7,481 views (measured_exact)
 - [TOP 5 Chinese Trucks Just Broke the Truck Industry (Ford Should Be Worried)](https://www.youtube.com/watch?v=KMoHe5Ib9TI) — WheelFactor — 249,076 views (measured_exact)
 
 **Own-channel evidence:** MEhjNrhgEKo 8.71% CTR; J-gy681zfJA 6.59%.
@@ -510,7 +510,7 @@
 
 **Comparable videos:**
 
-- [China Just Built a School Bus Killer - And It's Already in America](https://www.youtube.com/watch?v=cGVCTBYi8RI) — Gritty Industry — 30,490 views (measured_studio)
+- [China Just Built a School Bus Killer - And It's Already in America](https://www.youtube.com/watch?v=cGVCTBYi8RI) — Gritty Industry — 30,527 views (measured_exact)
 - [Inside BYD’s Megafactory — The World’s Most Advanced Car Factory](https://www.youtube.com/watch?v=CSgPYcwYD-w) — Tech In Check — 368,775 views (measured_exact)
 
 **Own-channel evidence:** cGVCTBYi8RI 30,490 / 8.4% CTR.
@@ -546,7 +546,7 @@
 
 **Comparable videos:**
 
-- [China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run](https://www.youtube.com/watch?v=0lwaxsGlmJQ) — Gritty Industry — 4,094 views (measured_studio)
+- [China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run](https://www.youtube.com/watch?v=0lwaxsGlmJQ) — Gritty Industry — 4,098 views (measured_exact)
 - [Demoing New LiuGong 848T Wheel Loader!](https://www.youtube.com/watch?v=lJPAVYAKZSs) — SaskDutch Kid — 53,195 views (measured_exact)
 - [Electric vs Diesel large LiuGong 922F excavators go head to head](https://www.youtube.com/watch?v=d8gAofrJBjg) — Content With Media — 3,995 views (approximate_public)
 
@@ -585,7 +585,7 @@
 
 - [Mini EXCAVATOR Showdown! SANY Vs New Holland Vs Bobcat](https://www.youtube.com/watch?v=azD-J7xK-BE) — Newman Tractor — 162,520 views (measured_exact)
 - [We Tested 6 Excavators for 2 Days — Here is the Winner](https://www.youtube.com/watch?v=1tuYJ6zcSzw) — Rockhill farm  — 81,853 views (measured_exact)
-- [China Built a Bobcat Killer - And It's Already on American Job Sites](https://www.youtube.com/watch?v=-9ilQEypkVE) — Gritty Industry — 828 views (measured_studio)
+- [China Built a Bobcat Killer - And It's Already on American Job Sites](https://www.youtube.com/watch?v=-9ilQEypkVE) — Gritty Industry — 828 views (measured_exact)
 
 **Own-channel evidence:** -9ilQEypkVE 828 / 2.67% CTR — subject OK, packaging failed.
 
@@ -659,7 +659,7 @@
 **Comparable videos:**
 
 - [Chinese factories build fire trucks for $400,000 in six weeks.  In the US it's $2 million ](https://www.youtube.com/watch?v=78nZ-JJNmzQ) — Inside China Business — 293,765 views (measured_exact)
-- [America Waits 4 Years for a $1 Million Fire Truck — Here's Who's Behind It ](https://www.youtube.com/watch?v=16inwmDECAI) — Gritty Industry — 124 views (measured_studio)
+- [America Waits 4 Years for a $1 Million Fire Truck — Here's Who's Behind It](https://www.youtube.com/watch?v=16inwmDECAI) — Gritty Industry — 132 views (measured_exact)
 
 **Own-channel evidence:** 16inwmDECAI 124 views / 4.5% CTR / 822 impressions (Nov 14, channel already cold).
 
@@ -696,7 +696,7 @@
 
 - [MONSTER Bulldozer Showdown D-11 vs D-475 Who Wins?](https://www.youtube.com/watch?v=y4qqegwXclc) — Massive Machina — 568,236 views (measured_exact)
 - [Electric vs Diesel large LiuGong 922F excavators go head to head](https://www.youtube.com/watch?v=d8gAofrJBjg) — Content With Media — 3,995 views (approximate_public)
-- [China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run](https://www.youtube.com/watch?v=0lwaxsGlmJQ) — Gritty Industry — 4,094 views (measured_studio)
+- [China’s Electric Excavators Just Landed in America — And They’re 40% Cheaper to Run](https://www.youtube.com/watch?v=0lwaxsGlmJQ) — Gritty Industry — 4,098 views (measured_exact)
 
 **Own-channel evidence:** 0lwaxsGlmJQ 6.55% CTR.
 
@@ -843,8 +843,8 @@
 
 - [🚀Witness ZOOMLION's 4,000-ton giant crane in action!](https://www.youtube.com/watch?v=5F-uXBzIepA) — ZOOMLION Mobile Crane — 1,278,279 views (measured_exact)
 - [Chinese-Manufactured 4,000-Ton Monster Crane: Conquering the Gobi Desert in One Epic Lift!](https://www.youtube.com/watch?v=RWFHGwjzPXw) — Zoomlion Global — 394,301 views (measured_exact)
-- [Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering](https://www.youtube.com/watch?v=fxm9NCe4anc) — Free Documentary - Engineering — 3,040,559 views (approximate_public)
-- [China Just Built a 14,000-Ton Crane — Here's What It Can Actually Lift](https://www.youtube.com/watch?v=268nS51TlTk) — Gritty Industry — 1,420 views (measured_studio)
+- [Inside Liebherr: Creating the Largest Mobile Cranes in the World | FD Engineering](https://www.youtube.com/watch?v=fxm9NCe4anc) — Free Documentary - Engineering — 3,040,619 views (measured_exact)
+- [China Just Built a 14,000-Ton Crane — Here's What It Can Actually Lift](https://www.youtube.com/watch?v=268nS51TlTk) — Gritty Industry — 1,427 views (measured_exact)
 
 **Own-channel evidence:** 268nS51TlTk 1,420 / 2.58% CTR.
 
@@ -990,7 +990,7 @@
 **Comparable videos:**
 
 - [Mack Maxidyne: The Engine That Killed the Twin Stick](https://www.youtube.com/watch?v=9TPfQWHGajU) — Heavymatic — 317,176 views (measured_exact)
-- [China Built a Mack Truck Killer — And American Fleets Are Already Buying It](https://www.youtube.com/watch?v=J-gy681zfJA) — Gritty Industry — 4,168 views (measured_studio)
+- [China Built a Mack Truck Killer — And American Fleets Are Already Buying It](https://www.youtube.com/watch?v=J-gy681zfJA) — Gritty Industry — 4,168 views (measured_exact)
 
 **Own-channel evidence:** J-gy681zfJA 4,168 / 6.59% CTR.
 
@@ -1134,7 +1134,7 @@
 
 - [How Draglines Work (Inside One of the World's Largest Machines)](https://www.youtube.com/watch?v=qHRkfSo3Skg) — Earthmovers Media — 636,856 views (measured_exact)
 - [The 210 Tonne Truck Driving 24/7/365 Across Australia](https://www.youtube.com/watch?v=mTtAl5uINtU) — BuildWitt — 1,932,850 views (measured_exact)
-- [100 Driverless Mining Trucks Have Run for a Year — Here’s What Happened](https://www.youtube.com/watch?v=hLziKN3tpWM) — Gritty Industry — 479 views (measured_studio)
+- [100 Driverless Mining Trucks Have Run for a Year — Here’s What Happened](https://www.youtube.com/watch?v=hLziKN3tpWM) — Gritty Industry — 479 views (measured_exact)
 
 **Own-channel evidence:** hLziKN3tpWM 479 / 2.0% CTR / "0 DRIVERS" thumbnail.
 
