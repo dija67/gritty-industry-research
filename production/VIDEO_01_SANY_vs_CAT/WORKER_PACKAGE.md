@@ -92,7 +92,7 @@ Photoreal YouTube thumbnail, 16:9. Diagonal split composition. Left two-thirds: 
 ```
 Add the price text yourself in Canva; image models misspell numbers.
 
-## 4. Description (paste after the prices are in; fix the chapter times to the final edit)
+## 4. Description — SUPERSEDED: use DESCRIPTION.md (updated for script v2)
 
 ```
 Same 20-ton class, same bucket, same jobsite. The SANY SY215C lists at about {SANY_NEW}. The Cat 320 lists at about {CAT_NEW}. This is every number side by side — power, weight, dig depth, warranty, dealer support, parts, resale — and where the other {GAP} actually goes.
