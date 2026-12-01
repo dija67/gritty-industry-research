@@ -85,5 +85,39 @@
    }
   }
  ],
- "generated_at": "2026-11-30T07:20:21Z"
+ "generated_at": "2026-12-01T21:42:12Z",
+ "uploads": [
+  {
+   "video_id": "V-zN_9wMUNI",
+   "opportunity_id": "OPP-001",
+   "brief": "production/VIDEO_01_SANY_vs_CAT/BRIEF.md",
+   "title": "SANY vs Caterpillar: We Compared the $175,000 Excavator to the $280,000 One",
+   "published": "2026-12-01",
+   "duration_s": 1095,
+   "thumbnail": "TH-07 split, 'SAME JOB.' + $175K / $280K",
+   "chapters_in_description": false,
+   "tags": false,
+   "snapshots": [
+    {
+     "at": "first 1h45m (owner screenshots)",
+     "views": 6,
+     "ctr_pct": 7.1,
+     "avg_view_duration_s": 38,
+     "avd_vs_channel_usual_s": -149,
+     "traffic": {
+      "browse_pct": 66.7,
+      "search_pct": 16.7,
+      "notifications_pct": 16.7
+     },
+     "ranking_by_views_first_1h45": "7 of 10",
+     "retention_graph": "not yet processed"
+    }
+   ],
+   "pending": [
+    "48h retention graph",
+    "7-day impressions/CTR/AVD/subs",
+    "thumbnail variant winner"
+   ]
+  }
+ ]
 }
