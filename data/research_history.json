@@ -85,7 +85,7 @@
    }
   }
  ],
- "generated_at": "2026-12-01T23:11:20Z",
+ "generated_at": "2026-12-02T16:48:13Z",
  "uploads": [
   {
    "video_id": "V-zN_9wMUNI",
@@ -126,6 +126,45 @@
       "other_pct": 7.7
      },
      "ranking_by_views_first_3h38": "6 of 10"
+    },
+    {
+     "at": "11h (owner screenshot)",
+     "views": 64,
+     "traffic_views": {
+      "suggested": 38,
+      "browse": 18,
+      "search": 6,
+      "channel_pages": 1,
+      "notifications": 1
+     }
+    },
+    {
+     "at": "21h (owner screenshots)",
+     "views": 136,
+     "impressions": 3400,
+     "ctr_pct": 2.0,
+     "watch_time_h": 9.5,
+     "avg_view_duration_s_derived": 251,
+     "traffic_pct": {
+      "suggested": 65.0,
+      "browse": 25.6,
+      "search": 5.8,
+      "other_yt": 1.5,
+      "other": 2.2
+     },
+     "impression_pattern": "two batches: ~1.2K by ~6h, ~3.4K by ~16h, flat after",
+     "suggesting_videos": [
+      "Floyd Farms Retirement Auction",
+      "DSL Logging Accident",
+      "10 Biggest Moldboard Plows",
+      "HFY Sci-Fi (off-niche)",
+      "Mack Built a V8 Diesel"
+     ],
+     "search_terms": {
+      "scrappy industries": "16.7% of search views"
+     },
+     "studio_band": "views and watch time 'about the same as usual' (lower-middle of the typical band)",
+     "note": "CTR fell from 11% on the first ~100 impressions to 2.0% at 3.4K as placements widened to suggested; AVD held at ~4:10 (~23% viewed)"
     }
    ],
    "pending": [
