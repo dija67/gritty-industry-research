@@ -12,7 +12,8 @@ The most-loved diesel in American pickups has been built, under licence and then
 
 ## 2. Final packaging
 **Title (main, 80 characters):** The Cummins 5.9 Built America's Pickups. China Has Built 4.2 Million Cummins Engines.
-**Alt A (Test & Compare):** The Factory That Has Built the Most Cummins Engines Is in China. Cummins Owns Half of It.
+**Alt A (Test & Compare, proposed by the worker chat 2026-12-02, adopted):** China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory.
+*(The earlier Alt A, "the factory that has built the most Cummins engines", is withdrawn: that superlative cannot be verified against Cummins' other plants.)*
 **Alt B (only if the eBay long-block builder is verified as DCEC):** China Has Built 4.2 Million Cummins Engines. A New 12-Valve Now Costs $3,000.
 Rules kept: declarative, one American brand, one number, no question mark, no "killer / shocked / insane".
 
@@ -75,7 +76,7 @@ Comment: if a brand-new 12-valve with Cummins tooling and a Chinese build plate 
 | B-series licence | 1986 B Series licence agreement; in 2003 the licensee B-series plant was folded into DCEC | secondary (Cummins release via search; chinatrucks) | https://investor.cummins.com/news/detail/114/dongfeng-cummins-celebrates-its-one-millionth-engine |
 | DCEC founded | 1996, Xiangyang (then Xiangfan), Hubei, 50/50 | verified (Cummins 2007 release and People's Daily agree; one secondary source says 1995, do not use) | [S4][S5] |
 | 1-millionth DCEC engine | 25 May 2007 (an ISLe for a Dongfeng Tianlong truck); line then 4.5–8.9 L | verified (Cummins release) | [S5] |
-| DCEC cumulative | "over 4.2 million engines spanning 2.5L to 16L diesel and natural gas" | single source (People's Daily, May 2026), state as "according to" | [S4] |
+| DCEC cumulative | "over 4.2 million engines spanning 2.5L to 16L diesel and natural gas" | single source (People's Daily, May 2026), state as "according to"; this is Dongfeng Cummins alone, so the China-wide total is higher: say "at least" or "one factory has built" | [S4] |
 | DCEC exports | 58 of every 100 engines shipped abroad (2024 report) | **MUST VERIFY on the Busworld page before use** | [S7] |
 | Cummins China investment | nearly 7 billion yuan (about $1.03B) since 2022; Wuhan R&D centre about 500 staff, "largest technology center outside the United States"; 20%+ of its 2025 workload for overseas projects | verified (People's Daily) | [S4] |
 | Other Cummins JVs in China | Xi'an Cummins (Shacman); Beijing Foton Cummins 2008; JAC Cummins 2018, Hefei | verified (SlashGear) | [S3] |
