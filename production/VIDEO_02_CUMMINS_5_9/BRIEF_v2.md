@@ -11,8 +11,8 @@ The most-loved diesel in American pickups has been built, under licence and then
 **The audience's objection we must answer early:** "That's a knock-off." Answer at minute 1 and again in chapter 4 with the licence history. Never say "copy" or "clone" about DCEC; say "licensed", "joint venture", "Cummins' own partner".
 
 ## 2. Final packaging
-**Title (main, 80 characters):** The Cummins 5.9 Built America's Pickups. China Has Built 4.2 Million Cummins Engines.
-**Alt A (Test & Compare):** China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory.
+**Title (main, 75 characters; owner's choice 2026-12-02):** China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory.
+**Alt A (backup only, 85 characters):** The Cummins 5.9 Built America's Pickups. China Has Built 4.2 Million Cummins Engines.
 *(The original Alt A, "The Factory That Has Built the Most Cummins Engines Is in China", is FALSE: Cummins' Rocky Mount plant in North Carolina passed 5 million in 2023, more than a million ahead of any other Cummins plant.)*
 **Alt B: NOT USABLE.** The eBay listing could not be verified as DCEC-built, and the snippet shows $4,499, not $2,999.
 Rules kept: declarative, one American brand, one number, no question mark, no "killer / shocked / insane".

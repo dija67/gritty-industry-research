@@ -17,8 +17,8 @@ Brief §8 checks plus one added check. Results are applied in `BRIEF_v2.md`.
 | 8 (added) | "The plant that has built the most Cummins engines is in China" (Alt A, cold open, description, closing line) | **FALSE** | Cummins, 22 May 2023: Rocky Mount Engine Plant (Whitakers, NC) is "the first Cummins plant to reach 5 million engines produced, more than a million ahead of any other Cummins engine facility" — https://investor.cummins.com/news/detail/611/correcting-and-replacing-cummins-announces-engine | Alt A rewritten; cold open, description chapter title and closing line rewritten; Rocky Mount added as the chapter 5 "both true at once" fact [S6] |
 
 **Packaging after verification**
-- Main title (unchanged, verified): The Cummins 5.9 Built America's Pickups. China Has Built 4.2 Million Cummins Engines.
-- Alt A (new): China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory.
+- Main title (owner's choice, verified): China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory.
+- Alt A (backup only): The Cummins 5.9 Built America's Pickups. China Has Built 4.2 Million Cummins Engines.
 - Alt B: not usable.
 - Thumbnail: unaffected ("4.2M BUILT IN CHINA" / "4.2 MILLION").
 

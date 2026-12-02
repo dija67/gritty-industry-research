@@ -7,7 +7,7 @@
 
 ## Message 1 (paste)
 ```
-You are writing the script for Gritty Industry Video 02: "The Cummins 5.9 Built America's Pickups. China Has Built 4.2 Million Cummins Engines."
+You are writing the script for Gritty Industry Video 02: "China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory."
 
 Use BRIEF_v2.md as the only source of facts, the outline and the source tags. Follow SCRIPT_STYLE_GUIDE.md exactly. Where BRIEF_v2.md §4 (retention engineering) is stricter than the style guide, BRIEF_v2.md wins. Use PRODUCTION_PLAYBOOK.md §4 for the format.
 
