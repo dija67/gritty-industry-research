@@ -1,0 +1,1023 @@
+{
+ "_schema": "weekly_what_moved v1",
+ "date": "2026-12-02",
+ "queries": 73,
+ "distinct_videos": 1330,
+ "longform_ge_8min": 858,
+ "top_longform": [
+  {
+   "title": "I Bought a Fake Lamborghini from China",
+   "channel": "Grind Hard Plumbing Co",
+   "views_approx": 1972823,
+   "age_days": 4,
+   "duration_s": 3402,
+   "patterns": [
+    "i_bought_from_china"
+   ],
+   "url": "https://www.youtube.com/watch?v=BbVvoMavT_g"
+  },
+  {
+   "title": "China's New TV Technology Could Make Traditional Televisions Obsolete",
+   "channel": "Prime Insights",
+   "views_approx": 1610866,
+   "age_days": 5,
+   "duration_s": 1621,
+   "patterns": [
+    "could_replace_end_of"
+   ],
+   "url": "https://www.youtube.com/watch?v=qTgOK9NrYjg"
+  },
+  {
+   "title": "No Gas, No LPG! China’s Latest Technology Solar Stove | How Does It Work? | Hybrid Electric Stove",
+   "channel": "Tofeeq vlogs",
+   "views_approx": 1380629,
+   "age_days": 5,
+   "duration_s": 1794,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=j6WrIrCDS_E"
+  },
+  {
+   "title": "Why India can NEVER be as RICH as CHINA | Abhi and Niyu",
+   "channel": "Abhi and Niyu",
+   "views_approx": 831615,
+   "age_days": 3,
+   "duration_s": 1482,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=ahnZ724pZQQ"
+  },
+  {
+   "title": "China Processing & Packaging interpack Expo 🇨🇳 भारत के काम की छोटी मशीने चाइना से जो बहुत काम की है",
+   "channel": "Niranjan China",
+   "views_approx": 770730,
+   "age_days": 5,
+   "duration_s": 1592,
+   "patterns": [
+    "bauma_show"
+   ],
+   "url": "https://www.youtube.com/watch?v=b1nBT5y9sbo"
+  },
+  {
+   "title": "How High-Quality PCP Air Rifles Are Made | Inside a Modern Factory",
+   "channel": "Unique vision skills",
+   "views_approx": 757147,
+   "age_days": 5,
+   "duration_s": 2123,
+   "patterns": [
+    "inside_factory"
+   ],
+   "url": "https://www.youtube.com/watch?v=Q65quY1k7hI"
+  },
+  {
+   "title": "Quicksand Is Real and It's Quickly Eating This Excavator!",
+   "channel": "HeavyDSparks",
+   "views_approx": 703850,
+   "age_days": 4,
+   "duration_s": 2084,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=7aJ4ctxQ1NE"
+  },
+  {
+   "title": "Prometheus 2: Engineers Bring Millions Of Alien Spores To Earth, Humanity Faces Extinction!",
+   "channel": "戰爭劇場Chinese Drama",
+   "views_approx": 596564,
+   "age_days": 5,
+   "duration_s": 4542,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=doNd44ysAP4"
+  },
+  {
+   "title": "Where $3,500 Loro Piana-Level Cashmere Coats Sell for $200? Inside Nanyou, \"China's Milan\"",
+   "channel": "믿을신",
+   "views_approx": 592736,
+   "age_days": 1,
+   "duration_s": 1453,
+   "patterns": [
+    "dollar_price"
+   ],
+   "url": "https://www.youtube.com/watch?v=9aTlp8-831M"
+  },
+  {
+   "title": "Is China becoming the next Japan after all?",
+   "channel": "Money & Macro",
+   "views_approx": 552871,
+   "age_days": 5,
+   "duration_s": 1294,
+   "patterns": [
+    "question_title"
+   ],
+   "url": "https://www.youtube.com/watch?v=VMRX0lGeSTQ"
+  },
+  {
+   "title": "MASSIVE Win For India... This Indian Machine is a NIGHTMARE for Germany & Japan",
+   "channel": "Purpose Over Noise | World Affairs Explained",
+   "views_approx": 528030,
+   "age_days": 4,
+   "duration_s": 1473,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=E4beFeejl1c"
+  },
+  {
+   "title": "ALL BUS EATER CHASES PAW Patrol! 😱 Can the Puppies Escape? of Monster Truck Car Chase | Garry's Mod",
+   "channel": "Bubapop TV",
+   "views_approx": 310499,
+   "age_days": 7,
+   "duration_s": 1252,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=bIXQXc2lA2Q"
+  },
+  {
+   "title": "Why Is China Releasing Millions Of Wild Goats In Pakistan's Desert?",
+   "channel": "IZ Compass",
+   "views_approx": 299817,
+   "age_days": 6,
+   "duration_s": 1210,
+   "patterns": [
+    "why_china",
+    "question_title"
+   ],
+   "url": "https://www.youtube.com/watch?v=3060ZrR2Q0w"
+  },
+  {
+   "title": "Inside the Factory How Fresh Pomegranates Are Turned Into Luxury Lipsticks",
+   "channel": "Beyond Global Factory and Process Zoom",
+   "views_approx": 255188,
+   "age_days": 5,
+   "duration_s": 854,
+   "patterns": [
+    "inside_factory"
+   ],
+   "url": "https://www.youtube.com/watch?v=NQJ6hxmoUDw"
+  },
+  {
+   "title": "I Bought a Chinese Excavator to Dig Up an Old Lady's Water Line… And FAILED",
+   "channel": "BradenBuildz",
+   "views_approx": 227990,
+   "age_days": 4,
+   "duration_s": 3878,
+   "patterns": [
+    "i_bought_from_china"
+   ],
+   "url": "https://www.youtube.com/watch?v=h-2sNMfyzgI"
+  },
+  {
+   "title": "Construction of the China-Kyrgyzstan-Uzbekistan railway is underway. Exclusive report",
+   "channel": "Эламан Карымшаков",
+   "views_approx": 227102,
+   "age_days": 7,
+   "duration_s": 3371,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=65QTwiVp7K0"
+  },
+  {
+   "title": "15 Of The BIGGEST and Most POWERFUL Snow Machines — This Is INSANE!",
+   "channel": "X Top World and The Giant Shift",
+   "views_approx": 225018,
+   "age_days": 5,
+   "duration_s": 1537,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=r_CGM1Qy6bw"
+  },
+  {
+   "title": "15 Machines Too Big to Ever Move Again",
+   "channel": "List 25",
+   "views_approx": 210127,
+   "age_days": 2,
+   "duration_s": 1556,
+   "patterns": [
+    "listicle_top_n"
+   ],
+   "url": "https://www.youtube.com/watch?v=jR4PZP5STpY"
+  },
+  {
+   "title": "0.0% Trade Growth, Longer Routes, Higher Costs: Why the Shipping Industry Is at a Crossroad",
+   "channel": "What's Going on With Shipping?",
+   "views_approx": 206306,
+   "age_days": 2,
+   "duration_s": 1514,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=xkwMTfhpHaM"
+  },
+  {
+   "title": "China's Craziest Drones, UAVs & eVTOLs at China Hi-Tech Fair 2026",
+   "channel": "Technology in China",
+   "views_approx": 193051,
+   "age_days": 4,
+   "duration_s": 2223,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=xhdC80wBH_0"
+  },
+  {
+   "title": "China’s new fighter jet doesn’t make any sense.. until you look closely",
+   "channel": "Harvey on China",
+   "views_approx": 186628,
+   "age_days": 4,
+   "duration_s": 1973,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=s2QWHpP3LbQ"
+  },
+  {
+   "title": "Unbelievable China Farming Technology! 😱 | How China Produces Billions of Tons of Food",
+   "channel": "Inomation",
+   "views_approx": 172187,
+   "age_days": 5,
+   "duration_s": 611,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=kZTEKLpH2RQ"
+  },
+  {
+   "title": "Inside the Factory: How Atlas Moth Cocoons Become Luxury Handmade Vietnamese Ao Dai | Full Process",
+   "channel": "Factory Pulse",
+   "views_approx": 149438,
+   "age_days": 3,
+   "duration_s": 942,
+   "patterns": [
+    "inside_factory"
+   ],
+   "url": "https://www.youtube.com/watch?v=YX9FE3kemJ4"
+  },
+  {
+   "title": "Top 5 Factory Manufacturing Processes & Oil Extraction Mass Production Videos",
+   "channel": "Manufacturing With Mari ",
+   "views_approx": 148839,
+   "age_days": 7,
+   "duration_s": 3074,
+   "patterns": [
+    "listicle_top_n",
+    "satisfying_process"
+   ],
+   "url": "https://www.youtube.com/watch?v=RDFMMMWz6rE"
+  },
+  {
+   "title": "T-150 Tractor MOVED!!! #t150 (ENG voice)",
+   "channel": "Simple Bronze Casting",
+   "views_approx": 147004,
+   "age_days": 6,
+   "duration_s": 1613,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=kHcasYfOq2Y"
+  },
+  {
+   "title": "Level 1 to Level 1,000,000,000 Monster Truck in GTA 5",
+   "channel": "Simply Chris",
+   "views_approx": 134833,
+   "age_days": 4,
+   "duration_s": 845,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=I29wZvUMZk8"
+  },
+  {
+   "title": "We Sent Thousands to China for Our Tiny House Build – Was It Worth It?",
+   "channel": "Road To Off Grid",
+   "views_approx": 132330,
+   "age_days": 4,
+   "duration_s": 1961,
+   "patterns": [
+    "question_title",
+    "year_later_review"
+   ],
+   "url": "https://www.youtube.com/watch?v=hn1HXJkTLNQ"
+  },
+  {
+   "title": "Epic Escape Lightning McQueen from GIANT DOUBLE GATLING TANK MONSTER TRUCK in BeamNG.Drive",
+   "channel": "BeamNG Light and BeamNG Epic Games",
+   "views_approx": 128043,
+   "age_days": 1,
+   "duration_s": 1256,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=uHOlwqz8LKg"
+  },
+  {
+   "title": "So China Bought Me? Let's Talk About That...",
+   "channel": "Auto Expert John Cadogan",
+   "views_approx": 127673,
+   "age_days": 3,
+   "duration_s": 2290,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=ZvJni-cCtoI"
+  },
+  {
+   "title": "Amazing Process of Making Ultra-Sharp Meat Cleaver Knives in an Old Factory|Meat Knife Manufacturing",
+   "channel": "Asian Process X",
+   "views_approx": 124148,
+   "age_days": 6,
+   "duration_s": 1960,
+   "patterns": [
+    "satisfying_process"
+   ],
+   "url": "https://www.youtube.com/watch?v=pkVWBe6IF78"
+  }
+ ],
+ "top_competitor_uploads": [
+  {
+   "title": "China's New TV Technology Could Make Traditional Televisions Obsolete",
+   "channel": "Prime Insights",
+   "views_approx": 1610866,
+   "age_days": 5,
+   "url": "https://www.youtube.com/watch?v=qTgOK9NrYjg"
+  },
+  {
+   "title": "The New Chinese Lenses Could End Canon and Nikon Forever",
+   "channel": "The China Reporter",
+   "views_approx": 120149,
+   "age_days": 1,
+   "url": "https://www.youtube.com/watch?v=0drhCbaAmFU"
+  },
+  {
+   "title": "No Ferrari, Rolls-Royce or Lamborghini! China’s Auto Show Is Packed With Their Look-Alikes",
+   "channel": "China Observer",
+   "views_approx": 101130,
+   "age_days": 0,
+   "url": "https://www.youtube.com/watch?v=SsFBctvDFLo"
+  },
+  {
+   "title": "Join XCMG live from Shanghai at bauma CHINA 2026",
+   "channel": "XCMGGroup",
+   "views_approx": 94726,
+   "age_days": 7,
+   "url": "https://www.youtube.com/watch?v=v3bBEmWcwo4"
+  },
+  {
+   "title": "How Chinese Craftsmen Make Hyper-Realistic Human Figures",
+   "channel": "Miracle Process",
+   "views_approx": 88184,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=NOzw_CKnQOk"
+  },
+  {
+   "title": "Join XCMG live from Shanghai at bauma CHINA 2026",
+   "channel": "XCMGGroup",
+   "views_approx": 72441,
+   "age_days": 6,
+   "url": "https://www.youtube.com/watch?v=_njxDoDtTOU"
+  },
+  {
+   "title": "Caterpillar 385C Excavator Loading Soil Onto Mercedes & MAN Trucks - Sotiriadis/Labrianidis",
+   "channel": "Mega Machines Channel",
+   "views_approx": 53232,
+   "age_days": 3,
+   "url": "https://www.youtube.com/watch?v=BmUPN6FuPhg"
+  },
+  {
+   "title": "Join XCMG live from Shanghai at bauma CHINA 2026",
+   "channel": "XCMGGroup",
+   "views_approx": 52654,
+   "age_days": 5,
+   "url": "https://www.youtube.com/watch?v=_IrkrCroBIk"
+  },
+  {
+   "title": "Caterpillar 395 Excavator Loading Mercedes & MAN Trucks In Just TWO Passes! Sotiriadis Mining 4k",
+   "channel": "Mega Machines Channel",
+   "views_approx": 52127,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=_D3JRmwIYRg"
+  },
+  {
+   "title": "These 5 Chinese Cars Make Tesla's Flying Roadster Look BORING!",
+   "channel": "Prime Insights",
+   "views_approx": 39943,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=s7UsOE4MLG8"
+  },
+  {
+   "title": "Incredible Bicycle Manufacturing Process 🚲 | Amazing Cycle Factory Production |",
+   "channel": "Amazing Technology",
+   "views_approx": 36517,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=-8Ti23ZU4VM"
+  },
+  {
+   "title": "Caterpillar 6015B Excavator Loading Mercedes-Benz And MAN Trucks In Just 2 Passes! Sotiriadis Mining",
+   "channel": "Mega Machines Channel",
+   "views_approx": 35133,
+   "age_days": 1,
+   "url": "https://www.youtube.com/watch?v=2TcuZj4ojcM"
+  },
+  {
+   "title": "200M Chinese Students Cry “Never Chinese Again!” Plastic-Filled Uniforms, Toxic Water, Walled Camps",
+   "channel": "China Observer",
+   "views_approx": 32932,
+   "age_days": 1,
+   "url": "https://www.youtube.com/watch?v=FwGvBX7E9SM"
+  },
+  {
+   "title": "Inside China’s Most Insane Mega Projects That Amaze the World | 4K Documentary",
+   "channel": "Unseen Earth ",
+   "views_approx": 31955,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=Rnbft32A9ZE"
+  },
+  {
+   "title": "Caterpillar D9T Bulldozers | Restoring An Old Mining Area",
+   "channel": "Mega Machines Channel",
+   "views_approx": 30588,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=S9el_j2KhpA"
+  },
+  {
+   "title": "How M&M's Are Made in the USA: Inside the 400M/Day Chocolate Factory",
+   "channel": "Nextgen Industry",
+   "views_approx": 19815,
+   "age_days": 5,
+   "url": "https://www.youtube.com/watch?v=cHqPcYhia8I"
+  },
+  {
+   "title": "Legendary Caterpillar 375 Excavator Still Going Strong Loading Mining Trucks",
+   "channel": "Mega Machines Channel",
+   "views_approx": 19270,
+   "age_days": 2,
+   "url": "https://www.youtube.com/watch?v=pxR6gJI6adY"
+  },
+  {
+   "title": "Idiots With Tractors: Stuck in Mud Fails | Extreme Dangerous Heavy Equipment Fails #27",
+   "channel": "Industrial Nexus",
+   "views_approx": 16113,
+   "age_days": 7,
+   "url": "https://www.youtube.com/watch?v=zkwEX9aWCMw"
+  },
+  {
+   "title": "Dunkin' Donuts Mega Factory — How It's Made in the USA (7.9M/Day)",
+   "channel": "Nextgen Industry",
+   "views_approx": 14340,
+   "age_days": 7,
+   "url": "https://www.youtube.com/watch?v=654hS3Dzraw"
+  },
+  {
+   "title": "Inside Europe’s Most Advanced Factory Producing the Ugliest Airbus Planes – Assembly Line",
+   "channel": "FRAME",
+   "views_approx": 13599,
+   "age_days": 1,
+   "url": "https://www.youtube.com/watch?v=2-kd95QpJII"
+  }
+ ],
+ "pattern_medians": [
+  {
+   "pattern_id": "i_bought_from_china",
+   "n_this_week": 4,
+   "median_this_week": 124707,
+   "max_this_week": 1972823,
+   "median_1y_baseline": 85822.0,
+   "n_1y_baseline": 14
+  },
+  {
+   "pattern_id": "already_here_landed",
+   "n_this_week": 2,
+   "median_this_week": 35016,
+   "max_this_week": 69942,
+   "median_1y_baseline": 46000.5,
+   "n_1y_baseline": 8
+  },
+  {
+   "pattern_id": "fails_idiots",
+   "n_this_week": 18,
+   "median_this_week": 5243,
+   "max_this_week": 19514,
+   "median_1y_baseline": 460330,
+   "n_1y_baseline": 33
+  },
+  {
+   "pattern_id": "year_later_review",
+   "n_this_week": 8,
+   "median_this_week": 3289,
+   "max_this_week": 132330,
+   "median_1y_baseline": 16095.5,
+   "n_1y_baseline": 36
+  },
+  {
+   "pattern_id": "cheaper_half_price",
+   "n_this_week": 2,
+   "median_this_week": 3257,
+   "max_this_week": 6406,
+   "median_1y_baseline": 2928,
+   "n_1y_baseline": 11
+  },
+  {
+   "pattern_id": "listicle_top_n",
+   "n_this_week": 31,
+   "median_this_week": 2384,
+   "max_this_week": 210127,
+   "median_1y_baseline": 45614,
+   "n_1y_baseline": 87
+  },
+  {
+   "pattern_id": "america_cant_cant_believe",
+   "n_this_week": 7,
+   "median_this_week": 1841,
+   "max_this_week": 48478,
+   "median_1y_baseline": 12944.0,
+   "n_1y_baseline": 18
+  },
+  {
+   "pattern_id": "bauma_show",
+   "n_this_week": 24,
+   "median_this_week": 1263,
+   "max_this_week": 770730,
+   "median_1y_baseline": 7509.0,
+   "n_1y_baseline": 18
+  },
+  {
+   "pattern_id": "could_replace_end_of",
+   "n_this_week": 6,
+   "median_this_week": 1085,
+   "max_this_week": 1610866,
+   "median_1y_baseline": 8651,
+   "n_1y_baseline": 13
+  },
+  {
+   "pattern_id": "satisfying_process",
+   "n_this_week": 50,
+   "median_this_week": 998,
+   "max_this_week": 148839,
+   "median_1y_baseline": 141069,
+   "n_1y_baseline": 121
+  },
+  {
+   "pattern_id": "named_us_brand",
+   "n_this_week": 64,
+   "median_this_week": 827,
+   "max_this_week": 64696,
+   "median_1y_baseline": 3755,
+   "n_1y_baseline": 193
+  },
+  {
+   "pattern_id": "number_scale",
+   "n_this_week": 65,
+   "median_this_week": 664,
+   "max_this_week": 101511,
+   "median_1y_baseline": 10473.5,
+   "n_1y_baseline": 88
+  },
+  {
+   "pattern_id": "inside_factory",
+   "n_this_week": 76,
+   "median_this_week": 489,
+   "max_this_week": 757147,
+   "median_1y_baseline": 28158.5,
+   "n_1y_baseline": 108
+  },
+  {
+   "pattern_id": "worlds_biggest",
+   "n_this_week": 34,
+   "median_this_week": 451,
+   "max_this_week": 101511,
+   "median_1y_baseline": 33682.5,
+   "n_1y_baseline": 98
+  },
+  {
+   "pattern_id": "china_built_x",
+   "n_this_week": 24,
+   "median_this_week": 451,
+   "max_this_week": 58589,
+   "median_1y_baseline": 21306.0,
+   "n_1y_baseline": 78
+  },
+  {
+   "pattern_id": "question_title",
+   "n_this_week": 51,
+   "median_this_week": 413,
+   "max_this_week": 552871,
+   "median_1y_baseline": 2635.0,
+   "n_1y_baseline": 76
+  },
+  {
+   "pattern_id": "why_china",
+   "n_this_week": 10,
+   "median_this_week": 376,
+   "max_this_week": 299817,
+   "median_1y_baseline": 4468.0,
+   "n_1y_baseline": 18
+  },
+  {
+   "pattern_id": "china_shocks_america",
+   "n_this_week": 21,
+   "median_this_week": 344,
+   "max_this_week": 111939,
+   "median_1y_baseline": 17884.0,
+   "n_1y_baseline": 50
+  },
+  {
+   "pattern_id": "dollar_price",
+   "n_this_week": 70,
+   "median_this_week": 338,
+   "max_this_week": 592736,
+   "median_1y_baseline": 3156.5,
+   "n_1y_baseline": 88
+  },
+  {
+   "pattern_id": "secret_truth_real_reason",
+   "n_this_week": 19,
+   "median_this_week": 292,
+   "max_this_week": 62423,
+   "median_1y_baseline": 7506,
+   "n_1y_baseline": 33
+  },
+  {
+   "pattern_id": "x_killer_rival",
+   "n_this_week": 4,
+   "median_this_week": 114,
+   "max_this_week": 317,
+   "median_1y_baseline": 6483,
+   "n_1y_baseline": 47
+  },
+  {
+   "pattern_id": "how_china_built",
+   "n_this_week": 26,
+   "median_this_week": 58,
+   "max_this_week": 22933,
+   "median_1y_baseline": 7372.5,
+   "n_1y_baseline": 40
+  },
+  {
+   "pattern_id": "china_built_impossible",
+   "n_this_week": 9,
+   "median_this_week": 19,
+   "max_this_week": 7399,
+   "median_1y_baseline": 54732.0,
+   "n_1y_baseline": 32
+  }
+ ],
+ "new_channels_ge_50k": [
+  {
+   "channel": "Grind Hard Plumbing Co",
+   "videos": 1,
+   "max": 1972823,
+   "top": "I Bought a Fake Lamborghini from China",
+   "url": "/@GrindHardPlumbingCo"
+  },
+  {
+   "channel": "Tofeeq vlogs",
+   "videos": 1,
+   "max": 1380629,
+   "top": "No Gas, No LPG! China’s Latest Technology Solar Stove | How Does It Work? | Hybrid Electric Stove",
+   "url": "/@Tofeeqvlogs"
+  },
+  {
+   "channel": "Abhi and Niyu",
+   "videos": 1,
+   "max": 831615,
+   "top": "Why India can NEVER be as RICH as CHINA | Abhi and Niyu",
+   "url": "/@AbhiandNiyu"
+  },
+  {
+   "channel": "Niranjan China",
+   "videos": 1,
+   "max": 770730,
+   "top": "China Processing & Packaging interpack Expo 🇨🇳 भारत के काम की छोटी मशीने चाइना से जो बहुत काम की है",
+   "url": "/@NiranjanChina"
+  },
+  {
+   "channel": "Unique vision skills",
+   "videos": 1,
+   "max": 757147,
+   "top": "How High-Quality PCP Air Rifles Are Made | Inside a Modern Factory",
+   "url": "/@UniquevisonSkills-dn4wp"
+  },
+  {
+   "channel": "HeavyDSparks",
+   "videos": 1,
+   "max": 703850,
+   "top": "Quicksand Is Real and It's Quickly Eating This Excavator!",
+   "url": "/@HeavyDSparks"
+  },
+  {
+   "channel": "戰爭劇場Chinese Drama",
+   "videos": 1,
+   "max": 596564,
+   "top": "Prometheus 2: Engineers Bring Millions Of Alien Spores To Earth, Humanity Faces Extinction!",
+   "url": "/@WARdrama"
+  },
+  {
+   "channel": "믿을신",
+   "videos": 1,
+   "max": 592736,
+   "top": "Where $3,500 Loro Piana-Level Cashmere Coats Sell for $200? Inside Nanyou, \"China's Milan\"",
+   "url": "/@Trustkim-u6v"
+  },
+  {
+   "channel": "Money & Macro",
+   "videos": 1,
+   "max": 552871,
+   "top": "Is China becoming the next Japan after all?",
+   "url": "/@MoneyMacro"
+  },
+  {
+   "channel": "Purpose Over Noise | World Affairs Explained",
+   "videos": 1,
+   "max": 528030,
+   "top": "MASSIVE Win For India... This Indian Machine is a NIGHTMARE for Germany & Japan",
+   "url": "/@PurposeOverNoiseWorldAffairs"
+  },
+  {
+   "channel": "Bubapop TV",
+   "videos": 1,
+   "max": 310499,
+   "top": "ALL BUS EATER CHASES PAW Patrol! 😱 Can the Puppies Escape? of Monster Truck Car Chase | Garry's Mod",
+   "url": "/@BubapopTV"
+  },
+  {
+   "channel": "IZ Compass",
+   "videos": 1,
+   "max": 299817,
+   "top": "Why Is China Releasing Millions Of Wild Goats In Pakistan's Desert?",
+   "url": "/@IZCompass_Official"
+  },
+  {
+   "channel": "Beyond Global Factory and Process Zoom",
+   "videos": 1,
+   "max": 255188,
+   "top": "Inside the Factory How Fresh Pomegranates Are Turned Into Luxury Lipsticks",
+   "url": null
+  },
+  {
+   "channel": "BradenBuildz",
+   "videos": 1,
+   "max": 227990,
+   "top": "I Bought a Chinese Excavator to Dig Up an Old Lady's Water Line… And FAILED",
+   "url": "/@BradenBuildz"
+  },
+  {
+   "channel": "Эламан Карымшаков",
+   "videos": 1,
+   "max": 227102,
+   "top": "Construction of the China-Kyrgyzstan-Uzbekistan railway is underway. Exclusive report",
+   "url": "/@Elaman_Karymshakov"
+  },
+  {
+   "channel": "X Top World and The Giant Shift",
+   "videos": 1,
+   "max": 225018,
+   "top": "15 Of The BIGGEST and Most POWERFUL Snow Machines — This Is INSANE!",
+   "url": null
+  },
+  {
+   "channel": "List 25",
+   "videos": 1,
+   "max": 210127,
+   "top": "15 Machines Too Big to Ever Move Again",
+   "url": "/@list25"
+  },
+  {
+   "channel": "What's Going on With Shipping?",
+   "videos": 1,
+   "max": 206306,
+   "top": "0.0% Trade Growth, Longer Routes, Higher Costs: Why the Shipping Industry Is at a Crossroad",
+   "url": "/@wgowshipping"
+  },
+  {
+   "channel": "Technology in China",
+   "videos": 1,
+   "max": 193051,
+   "top": "China's Craziest Drones, UAVs & eVTOLs at China Hi-Tech Fair 2026",
+   "url": "/@Technology-China"
+  },
+  {
+   "channel": "Harvey on China",
+   "videos": 1,
+   "max": 186628,
+   "top": "China’s new fighter jet doesn’t make any sense.. until you look closely",
+   "url": "/@Harveyonchina"
+  }
+ ],
+ "backlog_cluster_matches": {
+  "1 Showdowns": {
+   "n": 21,
+   "ge_100k": 0,
+   "top": [
+    {
+     "title": "Epic Escape Lightning McQueen vs GIANT PISTON PUNCH MONSTER TRUCK in BeamNG.Drive",
+     "channel": "McGamer First",
+     "views_approx": 41950,
+     "age_days": 2,
+     "url": "https://www.youtube.com/watch?v=iS62LpvFCBI"
+    },
+    {
+     "title": "Jensen Huang Sides with \"Chinese Open Source\"—Facing a Showdown in Congress!",
+     "channel": "環球大戰線",
+     "views_approx": 37463,
+     "age_days": 0,
+     "url": "https://www.youtube.com/watch?v=poyj4VRuyw0"
+    },
+    {
+     "title": "John Deere X9 vs Case AF11 vs Gleaner T81… Is Bigger Really Better?",
+     "channel": "Hidden Roots of Nature - With Erica",
+     "views_approx": 34232,
+     "age_days": 3,
+     "url": "https://www.youtube.com/watch?v=WmYiKMwISKQ"
+    }
+   ]
+  },
+  "2 Made/sold in America": {
+   "n": 92,
+   "ge_100k": 1,
+   "top": [
+    {
+     "title": "We Sent Thousands to China for Our Tiny House Build – Was It Worth It?",
+     "channel": "Road To Off Grid",
+     "views_approx": 132330,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=hn1HXJkTLNQ"
+    },
+    {
+     "title": "AI arms race between USA & China: How Anthropic took over US policy",
+     "channel": "Geopolitical Economy Report",
+     "views_approx": 62939,
+     "age_days": 2,
+     "url": "https://www.youtube.com/watch?v=gSQei967OsI"
+    },
+    {
+     "title": "The REAL Reason the US is Panicking over China | Prof. Zhang Weiwei",
+     "channel": "Neutrality Studies",
+     "views_approx": 61544,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=EzN1mFq4CA0"
+    }
+   ]
+  },
+  "3 Price-gap economics": {
+   "n": 88,
+   "ge_100k": 3,
+   "top": [
+    {
+     "title": "Where $3,500 Loro Piana-Level Cashmere Coats Sell for $200? Inside Nanyou, \"China's Milan\"",
+     "channel": "믿을신",
+     "views_approx": 592736,
+     "age_days": 1,
+     "url": "https://www.youtube.com/watch?v=9aTlp8-831M"
+    },
+    {
+     "title": "0.0% Trade Growth, Longer Routes, Higher Costs: Why the Shipping Industry Is at a Crossroad",
+     "channel": "What's Going on With Shipping?",
+     "views_approx": 206306,
+     "age_days": 2,
+     "url": "https://www.youtube.com/watch?v=xkwMTfhpHaM"
+    },
+    {
+     "title": "China Makes Record Gold Purchase. Huge Leap In Silver.  Prices About To Reset. Tech Bubble Deflates.",
+     "channel": "Clive Thompson",
+     "views_approx": 120770,
+     "age_days": 3,
+     "url": "https://www.youtube.com/watch?v=8kO5dPVS9S0"
+    }
+   ]
+  },
+  "4 Brand history + China epilogue": {
+   "n": 52,
+   "ge_100k": 0,
+   "top": [
+    {
+     "title": "Xi Jinping: China, Trump and Putin | A Life Story by Akram Naeem Bharoka",
+     "channel": "Vlog Central",
+     "views_approx": 68240,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=QuM7rscgtW0"
+    },
+    {
+     "title": "John Deere Is Losing Everything: The $5 Billion Mistake",
+     "channel": "Stalled Giants",
+     "views_approx": 64696,
+     "age_days": 6,
+     "url": "https://www.youtube.com/watch?v=zDYVV_FuodE"
+    },
+    {
+     "title": "Monster Truck Field-Fillers: A Love Story",
+     "channel": "California Monster Trucks ",
+     "views_approx": 56815,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=ZOWB0RGSTOM"
+    }
+   ]
+  },
+  "5 Natural experiments": {
+   "n": 23,
+   "ge_100k": 0,
+   "top": [
+    {
+     "title": "India-Russia Mega Defence Deal: 500 Su-57 Jets, S-500 System & China's Strategic Concerns Rise!",
+     "channel": "TRB NEWS",
+     "views_approx": 78329,
+     "age_days": 3,
+     "url": "https://www.youtube.com/watch?v=xSA-XaeJedM"
+    },
+    {
+     "title": "Africans Built a City Inside China",
+     "channel": "Kemoy Martin",
+     "views_approx": 70039,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=G3hSYLb3zcQ"
+    },
+    {
+     "title": "So many new cars coming to Australia soon! CHINA motor show VLOG",
+     "channel": "The Right Car?",
+     "views_approx": 69942,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=FuOAyJ-_iaY"
+    }
+   ]
+  },
+  "6 Dealer lots and auctions": {
+   "n": 0,
+   "ge_100k": 0,
+   "top": []
+  },
+  "7 Simple machines": {
+   "n": 2,
+   "ge_100k": 1,
+   "top": [
+    {
+     "title": "KANSAS JUST DROPPED A BOMBSHELL: A TRACTOR WITH NO COMPUTER WILL SHAKE THE ENTIRE FARM",
+     "channel": "Dale Hartwell and Hank Dawson",
+     "views_approx": 100078,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=bcXMUxs2fN0"
+    },
+    {
+     "title": "Giant Steel Shaft Transformation | Massive Helical Gear Manufacturing | Heavy-Duty Mechanical Skills",
+     "channel": "Afghan Process",
+     "views_approx": 1671,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=lZ2-qk2n008"
+    }
+   ]
+  },
+  "8 Electric mining transition": {
+   "n": 62,
+   "ge_100k": 2,
+   "top": [
+    {
+     "title": "No Gas, No LPG! China’s Latest Technology Solar Stove | How Does It Work? | Hybrid Electric Stove",
+     "channel": "Tofeeq vlogs",
+     "views_approx": 1380629,
+     "age_days": 5,
+     "url": "https://www.youtube.com/watch?v=j6WrIrCDS_E"
+    },
+    {
+     "title": "BELAZ 75710 – World's Largest 450 Ton Mining Dump Truck in Action!",
+     "channel": "STOPARTS | Heavy Equipment Parts.",
+     "views_approx": 101511,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=zCm6Rwi9FRs"
+    },
+    {
+     "title": "Caterpillar 395 Excavator Loading Mercedes & MAN Trucks In Just TWO Passes! Sotiriadis Mining 4k",
+     "channel": "Mega Machines Channel",
+     "views_approx": 52127,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=_D3JRmwIYRg"
+    }
+   ]
+  },
+  "9 The catch": {
+   "n": 49,
+   "ge_100k": 2,
+   "top": [
+    {
+     "title": "Quicksand Is Real and It's Quickly Eating This Excavator!",
+     "channel": "HeavyDSparks",
+     "views_approx": 703850,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=7aJ4ctxQ1NE"
+    },
+    {
+     "title": "I Bought a Chinese Excavator to Dig Up an Old Lady's Water Line… And FAILED",
+     "channel": "BradenBuildz",
+     "views_approx": 227990,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=h-2sNMfyzgI"
+    },
+    {
+     "title": "How Chinese Craftsmen Make Hyper-Realistic Human Figures",
+     "channel": "Miracle Process",
+     "views_approx": 88184,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=NOzw_CKnQOk"
+    }
+   ]
+  },
+  "10 Show round-ups": {
+   "n": 34,
+   "ge_100k": 2,
+   "top": [
+    {
+     "title": "China Processing & Packaging interpack Expo 🇨🇳 भारत के काम की छोटी मशीने चाइना से जो बहुत काम की है",
+     "channel": "Niranjan China",
+     "views_approx": 770730,
+     "age_days": 5,
+     "url": "https://www.youtube.com/watch?v=b1nBT5y9sbo"
+    },
+    {
+     "title": "No Ferrari, Rolls-Royce or Lamborghini! China’s Auto Show Is Packed With Their Look-Alikes",
+     "channel": "China Observer",
+     "views_approx": 101130,
+     "age_days": 0,
+     "url": "https://www.youtube.com/watch?v=SsFBctvDFLo"
+    },
+    {
+     "title": "Join XCMG live from Shanghai at bauma CHINA 2026",
+     "channel": "XCMGGroup",
+     "views_approx": 94726,
+     "age_days": 7,
+     "url": "https://www.youtube.com/watch?v=v3bBEmWcwo4"
+    }
+   ]
+  }
+ }
+}

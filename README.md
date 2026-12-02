@@ -50,3 +50,6 @@ Transcripts cannot be fetched from cloud containers (YouTube blocks caption requ
 
 ## Status
 Stages 1–13 complete for the first pass (2026-11-29). Known limitations in `research_logs/limitations.md`. Open items: owner's transcript batch, footage permissions, Pexels/Pixabay/DVIDS check, second-pass collection of the remaining 950 selected videos.
+
+## Weekly freshness refresh
+`python3 -I scripts/weekly_refresh.py collect` then `report` (optionally with a date) re-runs the 73 queries with YouTube's *this week* filters and writes `reports/weekly/<date>_what_moved.md` and `data/weekly/<date>_what_moved.json`. Approximate views only; the analyst read is appended by the research session. First run: 2026-12-02.
