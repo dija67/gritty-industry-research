@@ -89,3 +89,16 @@ Keep the bottom-right corner empty. No other words, logos, flags or arrows.
 - [ ] Shrink to 160 px wide: "4.2M" (A) and "4.2" (B) are still readable, and the engine still reads as red.
 - [ ] Variant B: the Ram grille is faint enough that the engine is clearly the subject.
 - [ ] Upload both to YouTube Test & Compare. Log the layout (TH-02) in the thumbnail rotation log; Video 3 must not be TH-02.
+
+---
+
+## Review of the generated options (2026-12-03)
+| Option | File | Verdict |
+|---|---|---|
+| 1 | `thumbnails/option1_black.png` | **No.** The engine is black, so it doesn't read as Cummins red. The brief requires it to: the red is what links the engine to the "4.2M" text. |
+| 2 | `thumbnails/option2_bright_red.png` | Usable, but second choice. Everything, including the fuel lines, is painted one flat red, which reads as a toy or a render. |
+| 3 | `thumbnails/option3_red_steel_lines.png` | **Use this as Variant A.** It has deeper, worn red paint, bare-steel injector lines and a black filter, so it reads most like a real engine photo. The text is exact, the bottom-right corner is clear of text, and "4.2M" holds at 160 px. |
+
+**Known limit (all three, since they are AI renders):** on a real 12-valve the six injector lines run *down* from the injectors in the head to the P7100 pump low on the block. Here they arc up and over the top. At thumbnail size nobody will see it. In the video itself, use real engine footage only.
+
+**Still to make:** Variant B for Test & Compare (same engine, faded first-gen Ram grille behind it, text "4.2" / "MILLION"). Options 2 and 3 are too alike to be a useful test against each other.
