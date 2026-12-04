@@ -85,7 +85,7 @@
    }
   }
  ],
- "generated_at": "2026-12-04T02:31:19Z",
+ "generated_at": "2026-12-04T02:43:37Z",
  "uploads": [
   {
    "video_id": "V-zN_9wMUNI",
@@ -223,6 +223,31 @@
      "views": 302,
      "ctr_pct": 2.5,
      "ctr_curve": "peaked ~17% in hours 2-3 on the first ~100 impressions, then 2-3% as suggested placements widened"
+    },
+    {
+     "at": "10h31m (owner screenshots, 2026-12-04)",
+     "views": 435,
+     "likes": 6,
+     "subscribers_gained": 3,
+     "impressions": 5000,
+     "ctr_pct": 2.4,
+     "avg_view_duration_s": 328,
+     "watch_time_h": 25.6,
+     "traffic_pct": {
+      "browse": 66.2,
+      "suggested": 29.0,
+      "other_yt": 2.1,
+      "search": 1.8
+     },
+     "device_watch_time_pct": {
+      "tv": 68.3,
+      "computer": 16.7,
+      "mobile": 13.0,
+      "tablet": 2.0
+     },
+     "studio_note": "views 315 more than usual; impressions ramped from ~0 at 5h to 5.0K at 10h",
+     "suggesting_videos": "diesel/truck/mechanic channels (7.3 Power Stroke build, truck upgrades, Ditch Witch Deutz, Jeep Wrangler)",
+     "thumbnail_legibility_check": "at 168 px: 'AMERICA'S ENGINE.' and '4.2M' legible; 'BUILT IN CHINA' (the hook) is the smallest element; red '4.2M' sits beside the red engine; no Cummins badge visible; three separate reads"
     }
    ],
    "pending": [

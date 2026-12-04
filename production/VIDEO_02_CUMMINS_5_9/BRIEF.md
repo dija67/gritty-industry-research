@@ -138,3 +138,12 @@ Video 1 is averaging 38 seconds at two hours old. Until the retention graph arri
 
 ## 9. After publishing (what to send back to the research chat)
 At 48 hours: the retention graph screenshot, impressions, Browse CTR, average view duration, which thumbnail variant won. At 7 days: the same plus subscribers gained. These feed `data/research_history.json` and the re-score of the backlog.
+
+## 10. Post-publish packaging test (decided 2026-12-04, 10.5 hours after publish)
+Measured: 5.0K impressions, 2.4% CTR, 5:28 AVD, Browse 66% of views, impressions climbing steeply. Watch time is carrying distribution; click-through is the weak side. Thumbnail check at phone size (168 px): "AMERICA'S ENGINE." and "4.2M" read, "BUILT IN CHINA" (the only word that creates tension) is the smallest element, the red "4.2M" sits against the red engine, and nothing on the engine says Cummins. A scroller sees a red engine and the words "America's engine": no reason to click.
+
+**Do not hard-swap the thumbnail while impressions are ramping.** Add two variants through Test & Compare so the current image keeps serving while YouTube measures:
+- **Variant 2 (one read):** same engine photo, but a press image where the Cummins script or badge is visible; text in one block, two lines, filling the left third: "BUILT IN" (white) / "CHINA" (red with white stroke). Nothing else. The tension is Cummins + China in one glance.
+- **Variant 3 (American object):** the engine on the right, a first-generation (1989–93) Dodge Ram three-quarter front on the left at equal size; text "4.2 MILLION" in white across the top, nothing else. This tests the channel's measured rule that a recognisable American object drives clicks.
+- Title test stays as the two approved titles. If the video was published with the B-side as the only title, add the A-side as a title variant.
+Decision rule: at 72 hours, keep whichever variant YouTube reports with the highest watch-time share; if neither beats the original, the original stays and the lesson goes into the next brief.
