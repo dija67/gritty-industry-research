@@ -1,5 +1,5 @@
 {
- "_schema": "data/research_history.json v1 — one entry per research session; never delete entries",
+ "_schema": "data/research_history.json v1 \u2014 one entry per research session; never delete entries",
  "sessions": [
   {
    "session_id": "2026-11-29-stage1",
@@ -83,6 +83,13 @@
     "opportunities": 32,
     "videos_excluded": 182
    }
+  },
+  {
+   "session_id": "2026-12-04-style-decision",
+   "date": "2026-12-04",
+   "stages_completed": [
+    "Owner asked to copy the style of The China Reporter / Snap Shift / 'States 2050'. Decision recorded in production/STYLE_DECISION_2026-12-04.md: adopt packaging mechanics, listicle and brand-history structures, fact-led declarative titles; reject consumer-tech subjects and shocked/insane/replace-forever vocabulary. 'States 2050' not found in DB or live search."
+   ]
   }
  ],
  "generated_at": "2026-12-04T12:12:33Z",
