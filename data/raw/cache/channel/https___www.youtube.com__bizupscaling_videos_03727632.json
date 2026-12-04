@@ -3,37 +3,44 @@
  "channel_id": "UCf9nkGJTkRJyl7oEJPi3Mmw",
  "channel_url": "https://www.youtube.com/channel/UCf9nkGJTkRJyl7oEJPi3Mmw",
  "handle_url": "https://www.youtube.com/@bizupscaling/videos",
- "subscriber_count": 1490,
+ "subscriber_count": null,
  "description": "Gritty Industry explores the machines, factories, trucks, engines, and technologies reshaping the industrial world.\n\nExpect documentaries on manufacturing, engineering, infrastructure, and the global competition changing how the world builds, moves, and produces.\n\nNew videos regularly.\ud83d\udcd2",
- "video_count_listed": 41,
+ "video_count_listed": 42,
  "listing_cap": 300,
- "collected_at": "2026-12-01T21:37:25Z",
+ "collected_at": "2026-12-04T02:31:19Z",
  "videos": [
+  {
+   "video_id": "-gf-UdLtDJg",
+   "title": "China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory",
+   "view_count": 150,
+   "duration_s": 1095,
+   "url": "https://www.youtube.com/watch?v=-gf-UdLtDJg"
+  },
   {
    "video_id": "V-zN_9wMUNI",
    "title": "SANY vs Caterpillar: We Compared the $175,000 Excavator to the $280,000 One",
-   "view_count": 4,
+   "view_count": 256,
    "duration_s": 1095,
    "url": "https://www.youtube.com/watch?v=V-zN_9wMUNI"
   },
   {
    "video_id": "16inwmDECAI",
    "title": "America Waits 4 Years for a $1 Million Fire Truck \u2014 Here's Who's Behind It ",
-   "view_count": 139,
+   "view_count": 148,
    "duration_s": 1056,
    "url": "https://www.youtube.com/watch?v=16inwmDECAI"
   },
   {
    "video_id": "9m-AXlwPIFE",
    "title": "Inside China's Giant Electric Motor Factory - Building the Machines That Power Industry",
-   "view_count": 918,
+   "view_count": 921,
    "duration_s": 1240,
    "url": "https://www.youtube.com/watch?v=9m-AXlwPIFE"
   },
   {
    "video_id": "Z_miulWocjg",
    "title": "This Video Will Change the Way You See Caterpillar Forever",
-   "view_count": 763,
+   "view_count": 768,
    "duration_s": 1293,
    "url": "https://www.youtube.com/watch?v=Z_miulWocjg"
   },
@@ -68,7 +75,7 @@
   {
    "video_id": "-9ilQEypkVE",
    "title": "China Built a Bobcat Killer - And It's Already on American Job Sites",
-   "view_count": 829,
+   "view_count": 832,
    "duration_s": 1469,
    "url": "https://www.youtube.com/watch?v=-9ilQEypkVE"
   },
@@ -82,21 +89,21 @@
   {
    "video_id": "QEK_6ztwU_s",
    "title": "BYD's 2027 Truck Lineup Is INSANE \u2014 Entire Trucking Industry Is SHOCKED!",
-   "view_count": 811,
+   "view_count": 814,
    "duration_s": 1294,
    "url": "https://www.youtube.com/watch?v=QEK_6ztwU_s"
   },
   {
    "video_id": "QWWUKaZOPrM",
    "title": "John Deere Is Losing Everything: Factory Layoffs & Dealerships on the Brink",
-   "view_count": 680,
+   "view_count": 685,
    "duration_s": 1037,
    "url": "https://www.youtube.com/watch?v=QWWUKaZOPrM"
   },
   {
    "video_id": "ZnQcA4JoH8g",
    "title": "China\u2019s New Construction Robots Will Leave You Speechless",
-   "view_count": 996,
+   "view_count": 1000,
    "duration_s": 1121,
    "url": "https://www.youtube.com/watch?v=ZnQcA4JoH8g"
   },
@@ -159,7 +166,7 @@
   {
    "video_id": "nEOYT-X6Vdg",
    "title": "China Built a Dyson Killer \u2014 And It Costs 80% Less",
-   "view_count": 647,
+   "view_count": 653,
    "duration_s": 1159,
    "url": "https://www.youtube.com/watch?v=nEOYT-X6Vdg"
   },
@@ -173,7 +180,7 @@
   {
    "video_id": "ld_r7RHehlE",
    "title": "China Overtook Whirlpool \u2014 And Most Americans Didn't Notice",
-   "view_count": 638,
+   "view_count": 641,
    "duration_s": 1142,
    "url": "https://www.youtube.com/watch?v=ld_r7RHehlE"
   },
@@ -243,7 +250,7 @@
   {
    "video_id": "pX7oq0xUEmo",
    "title": "China Quietly Built the Subway Cars Running Beneath American Cities",
-   "view_count": 593,
+   "view_count": 594,
    "duration_s": 1462,
    "url": "https://www.youtube.com/watch?v=pX7oq0xUEmo"
   },
@@ -271,14 +278,14 @@
   {
    "video_id": "mkx3UMdgLRk",
    "title": "How China Went From Copying Cars to Out-Selling Everyone in 10 Years",
-   "view_count": 544,
+   "view_count": 546,
    "duration_s": 1552,
    "url": "https://www.youtube.com/watch?v=mkx3UMdgLRk"
   },
   {
    "video_id": "f0KT2yOiESI",
    "title": "China Built the Cranes That Keep America's Biggest Ports Moving",
-   "view_count": 544,
+   "view_count": 546,
    "duration_s": 1187,
    "url": "https://www.youtube.com/watch?v=f0KT2yOiESI"
   },

@@ -85,7 +85,7 @@
    }
   }
  ],
- "generated_at": "2026-12-02T16:48:13Z",
+ "generated_at": "2026-12-04T02:31:19Z",
  "uploads": [
   {
    "video_id": "V-zN_9wMUNI",
@@ -165,12 +165,71 @@
      },
      "studio_band": "views and watch time 'about the same as usual' (lower-middle of the typical band)",
      "note": "CTR fell from 11% on the first ~100 impressions to 2.0% at 3.4K as placements widened to suggested; AVD held at ~4:10 (~23% viewed)"
+    },
+    {
+     "at": "2 days (owner screenshots, 2026-12-03)",
+     "views": 257,
+     "ctr_pct_blended": 2.5,
+     "ctr_daily_dec3_pct": 5.7,
+     "avg_view_duration_s": 299,
+     "note": "daily CTR climbed 0 -> ~2% (day 1) -> 5.7% (day 2) as placements settled; blended 2.5% is dragged by day-1 suggested placements; catalogue videos (Deere Killer 80, CAT Killer 42) revived in the 48h realtime"
     }
    ],
    "pending": [
     "48h retention graph",
     "7-day impressions/CTR/AVD/subs",
     "thumbnail variant winner"
+   ]
+  },
+  {
+   "video_id": "-gf-UdLtDJg",
+   "opportunity_id": "OPP-004",
+   "brief": "production/VIDEO_02_CUMMINS_5_9/BRIEF.md",
+   "title": "China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory",
+   "published": "2026-12-03",
+   "duration_s": 1095,
+   "thumbnail": "TH-02 single red 12-valve engine, 'AMERICA'S ENGINE.' + '4.2M BUILT IN CHINA'",
+   "title_test": "A: The Cummins 5.9 Built America's Pickups... / B: ...Cummins Owns Half the Factory (worker chat)",
+   "snapshots": [
+    {
+     "at": "4h25m",
+     "views": 14,
+     "ctr_pct": 8.0,
+     "avg_view_duration_s": 473,
+     "ranking_first_hours": "5 of 10"
+    },
+    {
+     "at": "~6h",
+     "views": 42,
+     "traffic_views": {
+      "suggested": 24,
+      "browse": 9,
+      "search": 7,
+      "playlists": 1,
+      "notifications": 1
+     }
+    },
+    {
+     "at": "7h40m",
+     "views": 195,
+     "likes": 4,
+     "ctr_pct": 3.1,
+     "avg_view_duration_s": 365,
+     "ranking_first_hours": "1 of 10",
+     "studio_note": "views 212 more than usual at 8h; AVD 2:20 more than usual"
+    },
+    {
+     "at": "8h (Reach tab)",
+     "views": 302,
+     "ctr_pct": 2.5,
+     "ctr_curve": "peaked ~17% in hours 2-3 on the first ~100 impressions, then 2-3% as suggested placements widened"
+    }
+   ],
+   "pending": [
+    "24h impressions",
+    "48h retention graph and per-source CTR",
+    "7-day numbers",
+    "title variant winner"
    ]
   }
  ]
