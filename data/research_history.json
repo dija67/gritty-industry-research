@@ -270,6 +270,14 @@
       "channel_pages": 2
      },
      "note": "single Browse batch hours ~5-12 then flat; blended CTR fell 3.1 -> 2.4 -> 1.8% as the batch widened; batch ended"
+    },
+    {
+     "at": "2026-12-05",
+     "hours_since_publish": "~48",
+     "source": "owner screenshot, channel-wide Realtime card",
+     "channel_views_48h": 1166,
+     "shape": "single Browse batch spike around hours 5-12, then a flat tail higher than the pre-upload baseline",
+     "note": "video-level split not shown; owner reports distribution 'stopped' after the batch, same shape seen on owner's two GTA channels"
     }
    ],
    "pending": [
