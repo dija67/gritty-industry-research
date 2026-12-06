@@ -151,3 +151,17 @@ Keep the bottom-right corner empty. No other words, no logos added, no flags, no
 - [ ] The bottom-right corner is empty.
 - [ ] In Studio: set A live, then Test & Compare A, B and C. At 72 hours, log the winner in `THUMBNAIL_LOG.md`.
 - [ ] Description: "Truck design: SANY SKT165Ei (press image: SANY)".
+
+---
+
+## Review of the generated images (2026-12-06)
+| File | Verdict |
+|---|---|
+| `generated/A1_NO_CAB_side_USE.png` | **Use as A (live).** Side-on like SANY's own photo, so it is the closest to the real truck. Above the low nose the circle shows sky, so it proves "no cab". The worker gives the scale, and the badge reads "SANY SKT165Ei". The text holds at 168 px. |
+| `generated/A2_NO_CAB_front.png` | No. The circle sits around a tall black glossy front that looks like a windshield, so the image argues against its own text ("that IS a cab"). |
+| `generated/B2_COMING_FOR_CAT_USE.png` | **Use as B.** Clean badge, believable loaded yellow truck with a driver in the cab, the best depth. |
+| `generated/B1_COMING_FOR_CAT.png` | Second choice. The odd emblem on the black front looks invented. |
+| `generated/C1_7_ARE_COMING_USE.png` | **Use as C.** The badge is spelt right, the loader has no invented lettering, and "3 ARE FOR SHOW" ends well before the bottom-right corner. |
+| `generated/C2_7_ARE_COMING.png` | No. The badge is garbled ("SKT0BEI") and the loader has made-up lettering. |
+
+**Known limit of every image:** they are AI renders built from a side photo, so the truck's front face is ChatGPT's guess. In the video itself, use SANY's real press photo of the truck.
