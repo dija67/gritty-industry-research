@@ -1,86 +1,153 @@
-# VIDEO 03 — Thumbnail concept (bauma CHINA 2026)
+# VIDEO 03 — Thumbnail concept (bauma CHINA 2026), v2: in the style that is winning now
 
-**Layout:** TH-06, a single machine. It must not repeat Video 1's diagonal split or Video 2's lone engine.
-**Format:** 1280 × 720 (16:9), JPG, under 2 MB.
-**Subject:** SANY's **SKT165Ei**, a cabless, driverless, battery-electric mining truck of the 100-tonne class. It is the cold open of the video and number 3 of the seven.
+**Title:** 7 Chinese Machines Just Shown in Shanghai Are Coming for Caterpillar's Customers
 
-## Both variants are already made: no ChatGPT needed
-The brief says **don't AI-render the truck**, and this audience would notice. So both thumbnails are built from **SANY's real press photo**, with the text set in Anton:
+**Built from:** `production/THUMBNAIL_STYLE_GUIDE.md`, a sweep of new channels with outlier views in the last 60 days. Every variant uses that style:
+- bright and photoreal;
+- 2–4 words in giant type;
+- white text plus one yellow or red emphasis;
+- one pointer device at most.
 
-| File | Use |
-|---|---|
-| `thumbnail/V03_thumb_A_NO_CAB.jpg` | **Variant A: set this as the live thumbnail** |
-| `thumbnail/V03_thumb_B_7_MACHINES.jpg` | **Variant B: Test & Compare** |
-| `thumbnail/*_168px.png` | What each one looks like at phone/TV-tile size. Both pass the check |
-| `thumbnail/SOURCE_sany_press_photo_SKT165Ei.jpg` | The original SANY press photo (PR Newswire, 2699 × 1799). Credit "Image: SANY" in the video and description |
-| `thumbnail/make_thumbnail.py` + `Anton-Regular.ttf` | Rebuilds either file: `python3 make_thumbnail.py SOURCE_sany_press_photo_SKT165Ei.jpg out.jpg A` |
+**Format:** 1280 × 720 (16:9), JPG/PNG, under 2 MB.
 
-**Lessons from Video 2 applied:**
-- One read: two short lines that say one idea.
-- The hook is the biggest text.
-- No coloured text sits on metal of the same colour.
-- The machine's own badge ("SANY SKT165Ei") is real, not added.
+**Reference photo, attach it to every prompt:** `thumbnail/SOURCE_sany_press_photo_SKT165Ei.jpg`. It is SANY's own press photo of the truck. This audience will notice an invented truck, so ChatGPT must copy this one.
+
+**What the real truck looks like (tell ChatGPT to keep all of it):**
+- angular silver-white body panels, and a black dump body at the rear;
+- big black tyres with white hubs;
+- a "SANY SKT165Ei" badge in a dark strip on the side;
+- a smooth, rounded front end with **no cab, no windows, no mirrors**;
+- the same wheel layout as in the photo.
+
+**Test & Compare:** YouTube lets you test up to 3 thumbnails. Use all three. They test three different ideas:
+
+| Variant | The idea | Winning device it borrows |
+|---|---|---|
+| **A (set live)** | "What is that?" A truck with no cab | Twist phrase on one hero, red circle, worker for scale (Farming Machinery US, Shaft Alley, Machine Beasts) |
+| **B** | The stake: it goes after Cat | Two machines on one road, no split line (Elliot Harrow) |
+| **C** | The list: 7 coming, 3 for show | Top and bottom text sandwich (Henry Calloway: 78K views on 1K subscribers) |
+
+Layout for the rotation log: **A = TH-06** (single machine, worker for scale). This is not Video 1's split and not Video 2's lone engine.
 
 ---
 
 ## Variant A — "NO CAB." / "NO DRIVER."
 
 ### Scene
-- **Subject:** the SKT165Ei from SANY's press photo, side view from the left, as shown at the show.
-  - Silver-white body with a black dump body at the back.
-  - Ten big wheels with white hubs.
-  - The "SANY SKT165Ei" badge on the side.
-  - The front (left end) is a smooth silver nose with **no cab and no windows**. That's the whole point.
-- **Position:** the truck fills the **right two-thirds** of the frame. Its left end starts about 30% in from the left edge.
-- **Background:** the real exhibition hall, darkened. The ceiling and the left side fade to near-black (#0C0C10), so the text sits on dark.
-  - A real visitor stands by the back wheels (right side) and gives the scale.
-  - SANY's moon-rock props are cropped out.
-- **Light:** as photographed. Contrast is lifted slightly.
+- **Where:** a bright open-pit mine at midday. Terraced orange-brown pit walls, a dusty haul road, a blue sky with a few white clouds. Strong sun from the upper left, crisp shadows, high saturation.
+- **The truck:** the SKT165Ei from the reference photo, side-on as in the photo with the front (cabless) end on the left, slightly angled toward the camera. It fills the **lower-right two-thirds** of the frame. Its top edge is no higher than 40% down from the top of the frame, so the text has room above.
+- **Scale:** one mine worker in an orange hi-vis vest and white hard hat stands beside the front wheel. He is seen from the side or behind (no face), at true scale. **Use the visitor standing by the back wheels in the reference photo to judge how big a person is next to this truck.**
+- **Pointer:** one thick red circle (#E10600, line about 1.2% of frame height) drawn around the **front top of the truck, where a cab would normally be**. It's the only pointer.
 
 ### All text (nothing else appears)
 | # | Text | Position | Colour | Size | Style |
 |---|---|---|---|---|---|
-| Line 1 | **NO CAB.** | Top-left. Left edge 4% in, top edge 3% down | White **#FFFFFF** | Cap height about 15% of frame height (about 110 px) | Anton (or Bebas Neue / Impact), 5 px black stroke, soft black drop shadow |
-| Line 2 | **NO DRIVER.** | Directly under line 1, same left edge, tight line spacing | Yellow **#FFD100** | Same as line 1 | Same |
+| Line 1 | **NO CAB.** | Top-left. Left edge 4% in, top edge 4% down | White **#FFFFFF** | Cap height about 19% of frame height | Anton / Impact, heavy condensed, ALL CAPS, 6 px black outline + soft black drop shadow |
+| Line 2 | **NO DRIVER.** | Directly under line 1, same left edge, tight spacing | Yellow **#FFD400** | Same as line 1 | Same |
 
-No logos added, no flags, no faces, no arrows, no question mark. **Bottom-right corner empty** (duration stamp).
+Bottom-right corner empty (duration stamp). No logos added, no flags, no faces, no arrows.
 
-## Variant B — "7 MACHINES." / "SHANGHAI, NOV 2026"
-Same image, same crop, same darkening.
+### ChatGPT prompt — Variant A (attach the reference photo)
+```
+Create a photorealistic YouTube thumbnail, 16:9, 1280x720, bright and highly detailed.
 
+Subject: the exact mining truck in the attached reference photo (SANY SKT165Ei). Copy its design precisely: angular silver-white body panels, black dump body at the rear, big black tyres with white hubs, the "SANY SKT165Ei" badge in the dark strip on its side, the same number and layout of wheels as the photo, and a smooth rounded front end with NO cab, NO windows and NO mirrors. Do not add a cab or windows. Do not change its shape.
+
+Setting: a bright open-pit mine at midday: terraced orange-brown pit walls, a dusty haul road, blue sky with a few white clouds, strong sun from the upper left, crisp shadows, high saturation. The truck is side-on, front (cabless) end on the left, slightly angled toward the camera, filling the lower-right two-thirds of the frame; the top of the truck is no higher than 40% down from the top of the image.
+
+Scale: one mine worker in an orange hi-vis vest and white hard hat stands next to the front wheel, seen from the side or from behind (no face visible), at true human scale next to this very large truck.
+
+Pointer: one thick red (#E10600) hand-drawn-style circle around the front top of the truck, where a driver's cab would normally be.
+
+Text, exactly these two lines and nothing else, top-left over the sky:
+1. "NO CAB." in white, ultra-heavy condensed sans-serif capitals (Anton/Impact style), letter height about one-fifth of the image height, thick black outline and soft drop shadow.
+2. Directly below: "NO DRIVER." in yellow (#FFD400), same font and size, same outline.
+Keep the full stops. Keep the bottom-right corner empty. No other words, no logos added, no flags, no arrows.
+```
+
+---
+
+## Variant B — "COMING FOR" / "CAT."
+
+### Scene
+- **Where:** the same bright open-pit haul road, same midday light.
+- **Two trucks on one road, no divider:**
+  - On the **left, slightly behind**, a classic yellow mining haul truck of the Cat 793 kind: a yellow body, **a cab up on the left side of the front deck with a driver visible in it**, big black tyres. **No logo or lettering on it.**
+  - On the **right, in front and larger**, the silver cabless SKT165Ei from the reference photo.
+  - Both sit on the same road surface in the same light, so it reads as one photo, not a split.
+- **Read:** the old way (a cab and a driver) next to the new one (no cab at all).
+- **No pointer** in this variant.
+
+### All text
 | # | Text | Position | Colour | Size | Style |
 |---|---|---|---|---|---|
-| Line 1 | **7 MACHINES.** | Top-left. Left edge 4% in, top edge 3% down | White **#FFFFFF** | Cap height about 15% of frame height | Anton, 5 px black stroke, soft shadow |
-| Line 2 | **SHANGHAI, NOV 2026** | Bottom-left. Left edge 4.5% in, bottom about 8% up | Yellow **#FFD100** | Cap height about 6.5% of frame height | Anton, 4 px black stroke |
+| Line 1 | **COMING FOR** | Top band, left-aligned. Left edge 4% in, top edge 4% down | White **#FFFFFF** | Cap height about 17% of frame height | Anton / Impact, 6 px black outline + drop shadow |
+| Line 2 | **CAT.** | Directly under line 1, same left edge | Yellow **#FFD400** | Cap height about 22% of frame height (the biggest word) | Same |
 
-**One change from the brief:** the brief's "SHANGHAI, LAST WEEK" becomes "SHANGHAI, NOV 2026". The show closed on 27 November, so "last week" would be wrong on the day you publish and every day after.
+Bottom-right corner empty. No Cat logo drawn on the yellow truck; the word "CAT." in the text does the work.
 
-**What the test measures:** A sells the strangeness of the truck; B sells the number and the place. Whichever wins tells us whether this audience clicks on "what is that?" or on "how many?".
+### ChatGPT prompt — Variant B (attach the reference photo)
+```
+Create a photorealistic YouTube thumbnail, 16:9, 1280x720, bright and highly detailed.
+
+Scene: a bright open-pit mine haul road at midday, terraced orange-brown pit walls, blue sky, strong sun from the upper left, high saturation. Two mining trucks stand on the same road in the same light, so it reads as one photograph (no split line, no divider):
+- Left, slightly behind and smaller: a classic yellow off-highway mining haul truck with a driver's cab on the left of the front deck and a driver visible inside, big black tyres. No logos, no brand names, no lettering on it.
+- Right, in front and larger: the exact truck in the attached reference photo (SANY SKT165Ei). Copy its design precisely: angular silver-white body, black dump body at the rear, black tyres with white hubs, the "SANY SKT165Ei" badge on its side, the same wheel layout, and a smooth rounded front end with NO cab, NO windows, NO mirrors. Do not add a cab.
+
+Text, exactly these two lines and nothing else, top-left:
+1. "COMING FOR" in white ultra-heavy condensed sans-serif capitals (Anton/Impact style), letter height about one-sixth of the image height, thick black outline and soft shadow.
+2. Directly below: "CAT." in yellow (#FFD400), same font, slightly bigger (about one-fifth of the image height), same outline.
+Keep the bottom-right corner empty. No other words, no logos, no flags, no arrows.
+```
 
 ---
 
-## Optional: a version with a hi-vis worker for scale (ChatGPT)
-The brief asked for a worker standing at the front wheel. The finished files skip it, because adding a person means AI-editing the photo. If you want to try it, upload `SOURCE_sany_press_photo_SKT165Ei.jpg` to ChatGPT with this prompt:
-```
-Edit the attached photo. Do not change the truck in any way: keep its exact shape, panels, wheels, colours, the "SANY SKT165Ei" badge and the smooth front end with no cab and no windows. Do not add a cab, windows, mirrors or lights.
+## Variant C — "7 ARE COMING" / "3 ARE FOR SHOW"
 
-1. Crop to 16:9 (1280x720) so the truck fills the right two-thirds of the frame, with its front (the left end) about 30% in from the left edge. Remove the grey moon-rock props.
-2. Darken the background: the hall ceiling and the whole left third fade to near-black (#0C0C10). Keep the floor reflection under the truck.
-3. Add one construction worker in an orange hi-vis vest, hard hat and work clothes, standing beside the front wheel (the leftmost wheel), facing the truck, seen from the side or from behind so no face shows. Normal adult height, at the correct scale: the real visitor standing near the back wheels in the photo shows how big a person is next to this truck.
-4. Text, top-left, over the dark area, in heavy condensed sans-serif capitals (Anton/Impact style), 5 px black outline, soft shadow:
-   - "NO CAB." in white, letter height about one-seventh of the image height.
-   - Directly below, "NO DRIVER." in yellow (#FFD100), the same size.
-Keep the bottom-right corner empty. No other words, logos, flags or arrows.
+### Scene
+- **Where:** a bright, sunny outdoor equipment yard on light gravel, blue sky, high saturation, midday sun.
+- **Three machines in one row, on the same ground, no dividers:**
+  - **left:** the silver cabless SKT165Ei from the reference photo;
+  - **centre, back:** a very large red mining excavator (400-tonne class, front shovel), the biggest thing in the frame;
+  - **right:** a white-and-blue battery-electric wheel loader.
+- **No logos or brand names on the excavator or the loader.** The truck keeps its own "SANY SKT165Ei" badge.
+- **Composition:** the machines fill the middle band (from about 22% to 80% of frame height), so the top and bottom text bands sit over sky and gravel.
+
+### All text
+| # | Text | Position | Colour | Size | Style |
+|---|---|---|---|---|---|
+| Top | **7 ARE COMING** | Top band, centred, spanning about 85% of the width | "7" yellow **#FFD400**; "ARE COMING" white **#FFFFFF** | Cap height about 18% of frame height | Anton / Impact, 6 px black outline + drop shadow |
+| Bottom | **3 ARE FOR SHOW** | Bottom-left. Left edge 4% in, bottom edge 5% up; it must end before 75% of the width | White **#FFFFFF** on a solid red box **#E10600** (box padding about 1.5% of frame height) | Cap height about 12% of frame height | Same font, no outline needed on the red box |
+
+Bottom-right corner empty.
+
+### ChatGPT prompt — Variant C (attach the reference photo)
 ```
-If ChatGPT changes the truck at all (a cab, windows, a different nose, a different number of wheels), **don't use it**. Use the finished file instead.
+Create a photorealistic YouTube thumbnail, 16:9, 1280x720, bright and highly detailed.
+
+Scene: a sunny outdoor heavy-equipment yard on light gravel, blue sky, midday sun, high saturation. Three machines stand in one row on the same ground (no dividers), filling the middle band of the image (from about 22% to 80% of the height):
+- Left: the exact truck in the attached reference photo (SANY SKT165Ei). Copy its design precisely: angular silver-white body, black dump body at the rear, black tyres with white hubs, the "SANY SKT165Ei" badge, the same wheel layout, and a smooth rounded front end with NO cab, NO windows, NO mirrors.
+- Centre, slightly behind: a very large red hydraulic mining excavator (front-shovel type, about 400-tonne class), the biggest machine in the frame. No logos or lettering.
+- Right: a white-and-blue battery-electric wheel loader. No logos or lettering.
+
+Text, exactly these two items and nothing else:
+1. Top, centred across about 85% of the width: "7 ARE COMING" in ultra-heavy condensed sans-serif capitals (Anton/Impact style), letter height about one-fifth of the image height, thick black outline and soft shadow. The "7" is yellow (#FFD400); "ARE COMING" is white.
+2. Bottom-left: "3 ARE FOR SHOW" in white capitals of the same font, letter height about one-eighth of the image height, on a solid red (#E10600) rectangle. It must end before three-quarters of the image width.
+Keep the bottom-right corner empty. No other words, no logos added, no flags, no arrows.
+```
 
 ---
 
-## Check before upload (already done for the finished files)
-- [x] The truck is SANY's real photo, not an AI render. Ten wheels, smooth front, no cab, no windows.
-- [x] Text is spelt exactly: "NO CAB." and "NO DRIVER." (with the full stops) / "7 MACHINES." and "SHANGHAI, NOV 2026".
-- [x] At 168 px wide, "NO CAB. NO DRIVER." and "7 MACHINES." are readable, and the truck still reads as a truck.
-- [x] Yellow and white text sit on dark background only; no text touches the silver truck.
-- [x] Bottom-right corner is empty.
-- [ ] In Studio: set A as the thumbnail, then use Test & Compare with A and B. Log the winner in `THUMBNAIL_LOG.md` at 72 hours.
-- [ ] Description and end card: credit "Truck image: SANY".
+## If ChatGPT gets the truck wrong
+1. Reply: `Keep everything else. Redraw the silver truck exactly as in the reference photo: no cab, no windows, the same wheel layout, the same black rear body.`
+2. If it still won't hold the truck, use the finished real-photo files as a fallback: `thumbnail/V03_thumb_A_NO_CAB.jpg` and `thumbnail/V03_thumb_B_7_MACHINES.jpg`. They use SANY's actual photo on a dark background.
+
+## Check every output before upload
+- [ ] The silver truck matches the reference: no cab, no windows, black rear body, white hubs, the same wheel layout. No extra or melted wheels.
+- [ ] B: the yellow truck has a cab and no logo. C: the excavator and loader carry no invented brand names.
+- [ ] Text spelt exactly, full stops kept: "NO CAB." / "NO DRIVER." · "COMING FOR" / "CAT." · "7 ARE COMING" / "3 ARE FOR SHOW".
+- [ ] Only two text colours (white plus yellow or red). A has one red circle and nothing else pointing.
+- [ ] Shrink to 168 px wide on your phone: every word is readable, and the silver truck still reads as a truck.
+- [ ] The bottom-right corner is empty.
+- [ ] In Studio: set A live, then Test & Compare A, B and C. At 72 hours, log the winner in `THUMBNAIL_LOG.md`.
+- [ ] Description: "Truck design: SANY SKT165Ei (press image: SANY)".
