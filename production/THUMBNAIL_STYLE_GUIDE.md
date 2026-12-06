@@ -79,3 +79,28 @@ Wider China-industry winners from the same sweep: Gribnax (1.3M on 3.8K subs, ca
    - one copy-paste ChatGPT prompt with a reference-photo instruction;
    - a check-the-output list (machine accuracy, spelling, 168 px legibility, bottom-right corner empty).
 5. Check the layout rotation in `THUMBNAIL_LOG.md`, and log the variant that wins.
+
+## Which devices actually perform (31 coded outlier thumbnails, 2026-12-06)
+Each thumbnail was coded by hand. The script is in `thumbnail_research/2026-12/feature_scores.py`. The ratio is the video's views ÷ the channel's subscribers.
+
+**Read this as a direction, not proof:** the groups are small (n = 2–21), and newer videos have had less time to collect views.
+
+| Device | n | Median ratio with | without | Median views/day with | without |
+|---|---|---|---|---|---|
+| Twist or verdict phrase | 13 | **41** | 13 | 5,667 | 3,458 |
+| "NO… / CAN'T…" negation | 3 | **41** | 19 | **19,044** | 3,714 |
+| Two machines on one ground | 3 | **66** | 21 | 3,725 | 4,326 |
+| List sandwich (top + bottom) | 2 | 42 | 23 | 7,711 | 4,031 |
+| Small person for scale | 3 | 32 | 19 | 5,048 | 3,878 |
+| Red circle or arrow | 8 | 17 | 24 | 11,559 | 3,703 |
+| US brand named in the text | 4 | **4** | 24 | 881 | 5,048 |
+| Number in the text | 8 | 10 | 24 | 1,856 | 5,599 |
+| Question mark | 5 | **9** | 28 | 3,214 | 4,326 |
+| Politician, presenter or reaction face | 13 | **14** | 38 | 3,703 | 4,835 |
+
+**Within single channels, where the audience is the same:**
+- Hank Mercer: "CAT IN CHINA BIG TROUBLE!" got 80K; "CAN CAT KEEP UP?" got 13.5K, at the same age. The statement beat the question.
+- Henry Calloway: the list sandwich got 78K; the price-tag version got 1.5K. The second video is younger, so age explains part of the gap.
+- Shop Floor Record: the big number on a machine got 48K; "BRUTAL CAT RULES" in black and white got 1.7K. Age explains part of this gap too.
+
+**Rule added:** a short twist or negation phrase is the first choice. Avoid question marks, faces, and a brand name as the main text.

@@ -165,3 +165,15 @@ Keep the bottom-right corner empty. No other words, no logos added, no flags, no
 | `generated/C2_7_ARE_COMING.png` | No. The badge is garbled ("SKT0BEI") and the loader has made-up lettering. |
 
 **Known limit of every image:** they are AI renders built from a side photo, so the truck's front face is ChatGPT's guess. In the video itself, use SANY's real press photo of the truck.
+
+## Ranking against the outlier thumbnails (2026-12-06)
+**Method:** each image was scored on the devices that perform best in `THUMBNAIL_STYLE_GUIDE.md` (the device table), then placed in a mock feed among 10 winning thumbnails to see how it holds up (`generated/feed_test_vs_outliers.jpg`).
+
+| Rank | Image | Winning devices it uses | Weak devices | Closest winning match |
+|---|---|---|---|---|
+| **1 (live)** | A1 "NO CAB. / NO DRIVER." side view | Twist phrase, "NO…" negation, worker for scale, one red circle, bright | none | Farming Machinery US "NO TIRES LEFT" (175K, ×35); Shaft Alley "CAN'T SAIL" with a red circle (114K in 6 days, ×42); Machine Beasts with a worker (47K, ×32) |
+| 2 | B2 "COMING FOR CAT." | Two machines on one road, a stake phrase, bright | Brand named in the text (median ×4) | Elliot Harrow "THE FAKE IS BETTER" pair (170K, ×66); Hank Mercer "CAT IN CHINA" (80K, ×18) |
+| 3 | C1 "7 ARE COMING / 3 ARE FOR SHOW" | List sandwich, bright | Numbers in the text (median ×10); three machines look small at feed size | Henry Calloway "5 LAST FOREVER / 3 BANKRUPT YOU" (78K, ×74) |
+| out | A2, B1, C2 | — | A2: the circle sits on a windshield-like panel. B1: invented emblem. C2: garbled badge and lettering | — |
+
+**Test & Compare:** A1 live, plus B2 and C1. Decide at 72 hours on watch-time share.
