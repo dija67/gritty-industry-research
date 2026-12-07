@@ -1,0 +1,1024 @@
+{
+ "_schema": "weekly_what_moved v1",
+ "date": "2026-12-07",
+ "queries": 73,
+ "distinct_videos": 1330,
+ "longform_ge_8min": 828,
+ "top_longform": [
+  {
+   "title": "Tractor restoration: A young woman brings an abandoned vintage tractor back to life—for just $50!",
+   "channel": "Lý Tiểu Hà",
+   "views_approx": 1342516,
+   "age_days": 4,
+   "duration_s": 3391,
+   "patterns": [
+    "dollar_price"
+   ],
+   "url": "https://www.youtube.com/watch?v=dk45le6porM"
+  },
+  {
+   "title": "It Only Takes Four Submarines to Beat China",
+   "channel": "Maxinomics",
+   "views_approx": 1182249,
+   "age_days": 2,
+   "duration_s": 1235,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=Vi2NovsCHpk"
+  },
+  {
+   "title": "China pulled off something huge",
+   "channel": "Max Fisher",
+   "views_approx": 1135433,
+   "age_days": 3,
+   "duration_s": 2068,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=Z0Ubfm9CkUo"
+  },
+  {
+   "title": "Hyundai TUCSON Production - Mind-Blowing Car Manufacturing in Europe🔥",
+   "channel": "Cars Garage and Automotive garage",
+   "views_approx": 839633,
+   "age_days": 2,
+   "duration_s": 2306,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=c4cUT8WzT3A"
+  },
+  {
+   "title": "Big & Small McQueen Police VS Shark Monster Trucks | BeamNG.drive",
+   "channel": "McQueen Jelly and McQueen Faza ",
+   "views_approx": 745366,
+   "age_days": 4,
+   "duration_s": 501,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=-mbKkTUbxxY"
+  },
+  {
+   "title": "BYD ELECTRIC CAR vs RC MONSTER TRUCK DRAG RACE CHALLENGE 😍",
+   "channel": "Mustafa Hanif",
+   "views_approx": 594069,
+   "age_days": 4,
+   "duration_s": 1291,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=aLngbFK9jEA"
+  },
+  {
+   "title": "Elon Musk Just Built The Machine Experts Said Was Impossible",
+   "channel": "Williamson",
+   "views_approx": 516753,
+   "age_days": 0,
+   "duration_s": 1676,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=-nUu39UCTTM"
+  },
+  {
+   "title": "Chinese Excavator. Site Clearing and Parking #stream #recommendations #excavator #dacha #clearing",
+   "channel": "Галеон -Расчистка участка / Дренаж участка СПБ.",
+   "views_approx": 471790,
+   "age_days": 2,
+   "duration_s": 3222,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=pAAM1n-KtmY"
+  },
+  {
+   "title": "Is China about to wipe out European manufacturing?",
+   "channel": "Sky News",
+   "views_approx": 438858,
+   "age_days": 3,
+   "duration_s": 1420,
+   "patterns": [
+    "question_title"
+   ],
+   "url": "https://www.youtube.com/watch?v=lDBTVfXekUo"
+  },
+  {
+   "title": "Big & Small McQueen G-Wagon VS Shark Monster Trucks | BeamNG.drive",
+   "channel": "McQueen Jelly and McQueen Faza ",
+   "views_approx": 435660,
+   "age_days": 5,
+   "duration_s": 511,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=fS66RtgCG9s"
+  },
+  {
+   "title": "Bridge Above, Tunnel Below! How Did China Build the World's Unique 55 KM Bridge? 😱",
+   "channel": "Daily Learn 3.0",
+   "views_approx": 358014,
+   "age_days": 4,
+   "duration_s": 965,
+   "patterns": [
+    "number_scale"
+   ],
+   "url": "https://www.youtube.com/watch?v=VzCWoY2il5k"
+  },
+  {
+   "title": "[Are Chinese Kei-EVs actually legit?] I inspected the BYD Seagull's undercarriage and test-drove ...",
+   "channel": "大林モータース",
+   "views_approx": 306729,
+   "age_days": 1,
+   "duration_s": 1545,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=aeZFErf-6UA"
+  },
+  {
+   "title": "I Bought My BIGGEST Machine EVER!",
+   "channel": "Calamity Kim and Scrappy Industries",
+   "views_approx": 305661,
+   "age_days": 2,
+   "duration_s": 2021,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=Zpdh5n5qNO8"
+  },
+  {
+   "title": "Why Is Everyone Suddenly Going to China?",
+   "channel": "Lost LeBlanc",
+   "views_approx": 287073,
+   "age_days": 1,
+   "duration_s": 1824,
+   "patterns": [
+    "question_title"
+   ],
+   "url": "https://www.youtube.com/watch?v=gBirt77qrmM"
+  },
+  {
+   "title": "Elon Musk Just Built the MACHINE Everyone Said Was Impossible!",
+   "channel": "Ann Sine",
+   "views_approx": 252174,
+   "age_days": 6,
+   "duration_s": 2334,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=H2vfP8wn8AA"
+  },
+  {
+   "title": "Cheapest $5,000 CHINESE Rock CRUSHER - 2 Years LATER!",
+   "channel": "Kevin Builds (Modern Self Reliance)",
+   "views_approx": 249564,
+   "age_days": 2,
+   "duration_s": 1922,
+   "patterns": [
+    "dollar_price",
+    "year_later_review"
+   ],
+   "url": "https://www.youtube.com/watch?v=vigV9IIkex8"
+  },
+  {
+   "title": "I Tried 3am Street Food in China",
+   "channel": "The Food Ranger",
+   "views_approx": 247512,
+   "age_days": 1,
+   "duration_s": 1753,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=dwbHAdauKpg"
+  },
+  {
+   "title": "Starting a $50 Street Business in China – How Much Did I Make on Day 1?",
+   "channel": "Chinese man named Gangzi living solo",
+   "views_approx": 236124,
+   "age_days": 2,
+   "duration_s": 697,
+   "patterns": [
+    "dollar_price",
+    "question_title"
+   ],
+   "url": "https://www.youtube.com/watch?v=WhF8CTHRp5U"
+  },
+  {
+   "title": "Incredible Manufacturing Process of a Massive Steel Gear | Heavy Duty Machining",
+   "channel": "Hydraulic Hands",
+   "views_approx": 200698,
+   "age_days": 4,
+   "duration_s": 1950,
+   "patterns": [
+    "satisfying_process"
+   ],
+   "url": "https://www.youtube.com/watch?v=Ii7siy01p5M"
+  },
+  {
+   "title": "Inside the Factory: Tons of Tilapia Turned into Luxury Leather Bags | Full Process",
+   "channel": "Process Beast",
+   "views_approx": 183108,
+   "age_days": 5,
+   "duration_s": 907,
+   "patterns": [
+    "inside_factory"
+   ],
+   "url": "https://www.youtube.com/watch?v=VQeuLK7lvGo"
+  },
+  {
+   "title": "Australian Engineers Tore Apart a Chinese EV — What They Found Should Worry Every Driver",
+   "channel": "Australia Orbit",
+   "views_approx": 177960,
+   "age_days": 3,
+   "duration_s": 2916,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=UnegqehESWo"
+  },
+  {
+   "title": "Turning 30 in China 🇨🇳 | A 1,000 km Trip to Surprise My Parents… But I Got a Surprise Too!",
+   "channel": "Ting-Daily life  in China",
+   "views_approx": 170735,
+   "age_days": 1,
+   "duration_s": 2591,
+   "patterns": [
+    "number_scale"
+   ],
+   "url": "https://www.youtube.com/watch?v=NHEqcwAM6qo"
+  },
+  {
+   "title": "Inside the World’s Most Challenging Industry- How Giant Trawlers Pull Thousands of Tons of Fish",
+   "channel": "Go Discover",
+   "views_approx": 170342,
+   "age_days": 7,
+   "duration_s": 3705,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=NPfDFgwxCtA"
+  },
+  {
+   "title": "How lithium batteries are made in Factory | Lithium Battery Manufacturing Complete Process | ",
+   "channel": "Green Modern Making ",
+   "views_approx": 163602,
+   "age_days": 6,
+   "duration_s": 2986,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=98OIx5PDW64"
+  },
+  {
+   "title": "The Moment a Driver Jumps From the Cabin as the Car Overturns || European Trucks VS Chinese Truck...",
+   "channel": "Paulus Jonal Vidio",
+   "views_approx": 162391,
+   "age_days": 3,
+   "duration_s": 4652,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=mje48Y9JCbU"
+  },
+  {
+   "title": "India vs. China: Who will own the next century? | Mapped Out",
+   "channel": "DW News and DW Documentary",
+   "views_approx": 162130,
+   "age_days": 2,
+   "duration_s": 943,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=How7W1ldduY"
+  },
+  {
+   "title": "Elon Musk Just Built The MACHINE They Said Was Impossible",
+   "channel": "Mundo en Alerta",
+   "views_approx": 159046,
+   "age_days": 5,
+   "duration_s": 1666,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=SF5QwkuKvX4"
+  },
+  {
+   "title": "BYD’s Europe Trap: Why China’s EV Takeover Is Stalling",
+   "channel": "DW REV - Mobility & Innovation",
+   "views_approx": 130205,
+   "age_days": 1,
+   "duration_s": 1732,
+   "patterns": [],
+   "url": "https://www.youtube.com/watch?v=8Q4oJD7afpA"
+  },
+  {
+   "title": "The Big Lie About Tesla's Optimus Robots",
+   "channel": "Farzad",
+   "views_approx": 126156,
+   "age_days": 2,
+   "duration_s": 1210,
+   "patterns": [
+    "named_us_brand"
+   ],
+   "url": "https://www.youtube.com/watch?v=fsbjfqxGvS0"
+  },
+  {
+   "title": "I Built a Chinese Gravel Bike to Rival Canyon and Specialized!",
+   "channel": "Trace Velo",
+   "views_approx": 108490,
+   "age_days": 3,
+   "duration_s": 1235,
+   "patterns": [
+    "x_killer_rival"
+   ],
+   "url": "https://www.youtube.com/watch?v=zd_A0tcxxPQ"
+  }
+ ],
+ "top_competitor_uploads": [
+  {
+   "title": "How The Dutch Build Monster Demolition Machines",
+   "channel": "Earthmovers Media",
+   "views_approx": 84147,
+   "age_days": 1,
+   "url": "https://www.youtube.com/watch?v=UxL7GTj43EY"
+  },
+  {
+   "title": "Caterpillar 5090B Front Shovel Excavator Loading Caterpillar 777 Dumpers - Sotiriadis/Labrianidis 4k",
+   "channel": "Mega Machines Channel",
+   "views_approx": 58019,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=n3tGtNJBxA4"
+  },
+  {
+   "title": "Caterpillar 6015B Excavator Loading Mercedes-Benz And MAN Trucks In Just 2 Passes! Sotiriadis Mining",
+   "channel": "Mega Machines Channel",
+   "views_approx": 45119,
+   "age_days": 6,
+   "url": "https://www.youtube.com/watch?v=2TcuZj4ojcM"
+  },
+  {
+   "title": "Foxconn Pours Billions Into Vietnam! China’s Factories Go Dark—37M Livelihoods at Risk",
+   "channel": "China Observer",
+   "views_approx": 40483,
+   "age_days": 1,
+   "url": "https://www.youtube.com/watch?v=feFC4W90qMg"
+  },
+  {
+   "title": "450-Ton Caterpillar 6040 Excavator Loading 250-Ton Capacity Hitachi EH3500 Dumpers",
+   "channel": "Mega Machines Channel",
+   "views_approx": 39593,
+   "age_days": 1,
+   "url": "https://www.youtube.com/watch?v=xvYgglWKdZc"
+  },
+  {
+   "title": "STOP!! You Won't Believe How This Powerful Bulldozer Handles The Job",
+   "channel": "Machines TV",
+   "views_approx": 38816,
+   "age_days": 2,
+   "url": "https://www.youtube.com/watch?v=dnoq8O9H6Hg"
+  },
+  {
+   "title": "China's Cheap Mini PCs Could Shake Up the Entire Laptop Industry!",
+   "channel": "The China Reporter",
+   "views_approx": 36870,
+   "age_days": 1,
+   "url": "https://www.youtube.com/watch?v=PQHfM9R4liI"
+  },
+  {
+   "title": "China's Cities Are 100 Years Ahead — America's Look Stuck in the Past!",
+   "channel": "Prime Insights",
+   "views_approx": 31635,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=ilnNbYvgAxM"
+  },
+  {
+   "title": "How China Assembles an 11-Story Building in Just 28 Hours! Extreme Modular Construction Technology",
+   "channel": "YouCanDo TV",
+   "views_approx": 31062,
+   "age_days": 2,
+   "url": "https://www.youtube.com/watch?v=kr8BtkbEX90"
+  },
+  {
+   "title": "The Biggest Mining Machines Working Deep in Open Pit Mines",
+   "channel": "Beast Machines World",
+   "views_approx": 29873,
+   "age_days": 5,
+   "url": "https://www.youtube.com/watch?v=iD6lJMhiZPo"
+  },
+  {
+   "title": "Most BRUTAL Truck & Heavy Equipment Fails | Dangerous Idiots at Work Compilation #4",
+   "channel": "Industrial Nexus",
+   "views_approx": 29012,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=_2bbDnYWW5I"
+  },
+  {
+   "title": "Massive Mining Operation With Caterpillar And Liebherr Excavators Removing Overburden - Ektor Epe",
+   "channel": "Mega Machines Channel",
+   "views_approx": 24724,
+   "age_days": 5,
+   "url": "https://www.youtube.com/watch?v=fMYJ5WZXyCA"
+  },
+  {
+   "title": "Two Caterpillar 352F Excavators Loading Overburden Onto Mercedes And MAN Trucks - Ascon Ltd",
+   "channel": "Mega Machines Channel",
+   "views_approx": 21456,
+   "age_days": 2,
+   "url": "https://www.youtube.com/watch?v=7R6VI-kqmwc"
+  },
+  {
+   "title": "How Car Wheel Rims Are Made from Raw Steel Sheets Inside the Factory | How It's Made",
+   "channel": "How To Make Things",
+   "views_approx": 19889,
+   "age_days": 2,
+   "url": "https://www.youtube.com/watch?v=kbyHutUZST0"
+  },
+  {
+   "title": "A 10,000-Ton Press Bends Giant Steel Plates Like Paper l Extreme Steel Manufacturing Technology",
+   "channel": "YouCanDo TV",
+   "views_approx": 19090,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=2Iyzg1ilNVA"
+  },
+  {
+   "title": "China's New Humanoid Robot Is Shocking The Entire World!",
+   "channel": "Snap Shift",
+   "views_approx": 15120,
+   "age_days": 4,
+   "url": "https://www.youtube.com/watch?v=Bfqsx2t3fWI"
+  },
+  {
+   "title": "10 Giant Tractors That Bankrupted Their Makers",
+   "channel": "True Machines",
+   "views_approx": 15116,
+   "age_days": 5,
+   "url": "https://www.youtube.com/watch?v=ZOq0B3i-nI0"
+  },
+  {
+   "title": "How China Engages｜The order debate: Is China a 'disruptor?'",
+   "channel": "CGTN",
+   "views_approx": 13103,
+   "age_days": 7,
+   "url": "https://www.youtube.com/watch?v=4PIJyGkOCFk"
+  },
+  {
+   "title": "China Just Built a Jet Engine the West Said Was Impossible!",
+   "channel": "Snap Shift",
+   "views_approx": 9338,
+   "age_days": 5,
+   "url": "https://www.youtube.com/watch?v=XmiwltHtSSU"
+  },
+  {
+   "title": "How China Could Make EV Batteries 90% Cheaper",
+   "channel": "Tech In Check",
+   "views_approx": 8808,
+   "age_days": 6,
+   "url": "https://www.youtube.com/watch?v=lwhEEqWDPL8"
+  }
+ ],
+ "pattern_medians": [
+  {
+   "pattern_id": "fails_idiots",
+   "n_this_week": 12,
+   "median_this_week": 9187,
+   "max_this_week": 29012,
+   "median_1y_baseline": 460330,
+   "n_1y_baseline": 33
+  },
+  {
+   "pattern_id": "cheaper_half_price",
+   "n_this_week": 1,
+   "median_this_week": 8808,
+   "max_this_week": 8808,
+   "median_1y_baseline": 2928,
+   "n_1y_baseline": 11
+  },
+  {
+   "pattern_id": "year_later_review",
+   "n_this_week": 3,
+   "median_this_week": 7324,
+   "max_this_week": 249564,
+   "median_1y_baseline": 16095.5,
+   "n_1y_baseline": 36
+  },
+  {
+   "pattern_id": "china_built_x",
+   "n_this_week": 12,
+   "median_this_week": 2620,
+   "max_this_week": 58708,
+   "median_1y_baseline": 21306.0,
+   "n_1y_baseline": 78
+  },
+  {
+   "pattern_id": "already_here_landed",
+   "n_this_week": 3,
+   "median_this_week": 1785,
+   "max_this_week": 2005,
+   "median_1y_baseline": 46000.5,
+   "n_1y_baseline": 8
+  },
+  {
+   "pattern_id": "bauma_show",
+   "n_this_week": 10,
+   "median_this_week": 1593,
+   "max_this_week": 76866,
+   "median_1y_baseline": 7509.0,
+   "n_1y_baseline": 18
+  },
+  {
+   "pattern_id": "listicle_top_n",
+   "n_this_week": 22,
+   "median_this_week": 1058,
+   "max_this_week": 56443,
+   "median_1y_baseline": 45614,
+   "n_1y_baseline": 87
+  },
+  {
+   "pattern_id": "could_replace_end_of",
+   "n_this_week": 8,
+   "median_this_week": 879,
+   "max_this_week": 22339,
+   "median_1y_baseline": 8651,
+   "n_1y_baseline": 13
+  },
+  {
+   "pattern_id": "satisfying_process",
+   "n_this_week": 37,
+   "median_this_week": 878,
+   "max_this_week": 200698,
+   "median_1y_baseline": 141069,
+   "n_1y_baseline": 121
+  },
+  {
+   "pattern_id": "named_us_brand",
+   "n_this_week": 56,
+   "median_this_week": 687,
+   "max_this_week": 126156,
+   "median_1y_baseline": 3755,
+   "n_1y_baseline": 193
+  },
+  {
+   "pattern_id": "number_scale",
+   "n_this_week": 55,
+   "median_this_week": 595,
+   "max_this_week": 358014,
+   "median_1y_baseline": 10473.5,
+   "n_1y_baseline": 88
+  },
+  {
+   "pattern_id": "dollar_price",
+   "n_this_week": 48,
+   "median_this_week": 506,
+   "max_this_week": 1342516,
+   "median_1y_baseline": 3156.5,
+   "n_1y_baseline": 88
+  },
+  {
+   "pattern_id": "china_shocks_america",
+   "n_this_week": 19,
+   "median_this_week": 380,
+   "max_this_week": 61923,
+   "median_1y_baseline": 17884.0,
+   "n_1y_baseline": 50
+  },
+  {
+   "pattern_id": "question_title",
+   "n_this_week": 52,
+   "median_this_week": 376,
+   "max_this_week": 438858,
+   "median_1y_baseline": 2635.0,
+   "n_1y_baseline": 76
+  },
+  {
+   "pattern_id": "secret_truth_real_reason",
+   "n_this_week": 15,
+   "median_this_week": 365,
+   "max_this_week": 87781,
+   "median_1y_baseline": 7506,
+   "n_1y_baseline": 33
+  },
+  {
+   "pattern_id": "this_machine_that",
+   "n_this_week": 1,
+   "median_this_week": 309,
+   "max_this_week": 309,
+   "median_1y_baseline": null,
+   "n_1y_baseline": null
+  },
+  {
+   "pattern_id": "inside_factory",
+   "n_this_week": 83,
+   "median_this_week": 286,
+   "max_this_week": 183108,
+   "median_1y_baseline": 28158.5,
+   "n_1y_baseline": 108
+  },
+  {
+   "pattern_id": "why_china",
+   "n_this_week": 4,
+   "median_this_week": 262,
+   "max_this_week": 13836,
+   "median_1y_baseline": 4468.0,
+   "n_1y_baseline": 18
+  },
+  {
+   "pattern_id": "x_killer_rival",
+   "n_this_week": 9,
+   "median_this_week": 226,
+   "max_this_week": 108490,
+   "median_1y_baseline": 6483,
+   "n_1y_baseline": 47
+  },
+  {
+   "pattern_id": "worlds_biggest",
+   "n_this_week": 40,
+   "median_this_week": 165,
+   "max_this_week": 71361,
+   "median_1y_baseline": 33682.5,
+   "n_1y_baseline": 98
+  },
+  {
+   "pattern_id": "america_cant_cant_believe",
+   "n_this_week": 5,
+   "median_this_week": 116,
+   "max_this_week": 3773,
+   "median_1y_baseline": 12944.0,
+   "n_1y_baseline": 18
+  },
+  {
+   "pattern_id": "how_china_built",
+   "n_this_week": 22,
+   "median_this_week": 98,
+   "max_this_week": 70907,
+   "median_1y_baseline": 7372.5,
+   "n_1y_baseline": 40
+  },
+  {
+   "pattern_id": "china_built_impossible",
+   "n_this_week": 9,
+   "median_this_week": 91,
+   "max_this_week": 9338,
+   "median_1y_baseline": 54732.0,
+   "n_1y_baseline": 32
+  }
+ ],
+ "new_channels_ge_50k": [
+  {
+   "channel": "Lý Tiểu Hà",
+   "videos": 1,
+   "max": 1342516,
+   "top": "Tractor restoration: A young woman brings an abandoned vintage tractor back to life—for just $50!",
+   "url": "/@HathaoThi-bc1nv"
+  },
+  {
+   "channel": "Maxinomics",
+   "videos": 1,
+   "max": 1182249,
+   "top": "It Only Takes Four Submarines to Beat China",
+   "url": "/@Maxinomics"
+  },
+  {
+   "channel": "Max Fisher",
+   "videos": 1,
+   "max": 1135433,
+   "top": "China pulled off something huge",
+   "url": "/@maxfisher"
+  },
+  {
+   "channel": "Cars Garage and Automotive garage",
+   "videos": 1,
+   "max": 839633,
+   "top": "Hyundai TUCSON Production - Mind-Blowing Car Manufacturing in Europe🔥",
+   "url": null
+  },
+  {
+   "channel": "McQueen Jelly and McQueen Faza ",
+   "videos": 2,
+   "max": 745366,
+   "top": "Big & Small McQueen Police VS Shark Monster Trucks | BeamNG.drive",
+   "url": null
+  },
+  {
+   "channel": "Mustafa Hanif",
+   "videos": 1,
+   "max": 594069,
+   "top": "BYD ELECTRIC CAR vs RC MONSTER TRUCK DRAG RACE CHALLENGE 😍",
+   "url": "/@MustafaHanif"
+  },
+  {
+   "channel": "Williamson",
+   "videos": 1,
+   "max": 516753,
+   "top": "Elon Musk Just Built The Machine Experts Said Was Impossible",
+   "url": "/@Williamson-x5d"
+  },
+  {
+   "channel": "Галеон -Расчистка участка / Дренаж участка СПБ.",
+   "videos": 1,
+   "max": 471790,
+   "top": "Chinese Excavator. Site Clearing and Parking #stream #recommendations #excavator #dacha #clearing",
+   "url": "/@SpbGaleon-Drenazh"
+  },
+  {
+   "channel": "Sky News",
+   "videos": 2,
+   "max": 438858,
+   "top": "Is China about to wipe out European manufacturing?",
+   "url": "/@SkyNews"
+  },
+  {
+   "channel": "Daily Learn 3.0",
+   "videos": 1,
+   "max": 358014,
+   "top": "Bridge Above, Tunnel Below! How Did China Build the World's Unique 55 KM Bridge? 😱",
+   "url": "/@DailyLearn3.0"
+  },
+  {
+   "channel": "大林モータース",
+   "videos": 1,
+   "max": 306729,
+   "top": "[Are Chinese Kei-EVs actually legit?] I inspected the BYD Seagull's undercarriage and test-drove ...",
+   "url": "/@ohbamoto"
+  },
+  {
+   "channel": "Calamity Kim and Scrappy Industries",
+   "videos": 1,
+   "max": 305661,
+   "top": "I Bought My BIGGEST Machine EVER!",
+   "url": null
+  },
+  {
+   "channel": "Lost LeBlanc",
+   "videos": 1,
+   "max": 287073,
+   "top": "Why Is Everyone Suddenly Going to China?",
+   "url": "/@lostleblanc"
+  },
+  {
+   "channel": "Ann Sine",
+   "videos": 1,
+   "max": 252174,
+   "top": "Elon Musk Just Built the MACHINE Everyone Said Was Impossible!",
+   "url": "/@AnnSine-j2w"
+  },
+  {
+   "channel": "Kevin Builds (Modern Self Reliance)",
+   "videos": 1,
+   "max": 249564,
+   "top": "Cheapest $5,000 CHINESE Rock CRUSHER - 2 Years LATER!",
+   "url": "/@ModernSelfReliance"
+  },
+  {
+   "channel": "The Food Ranger",
+   "videos": 1,
+   "max": 247512,
+   "top": "I Tried 3am Street Food in China",
+   "url": "/@thefoodranger"
+  },
+  {
+   "channel": "Chinese man named Gangzi living solo",
+   "videos": 1,
+   "max": 236124,
+   "top": "Starting a $50 Street Business in China – How Much Did I Make on Day 1?",
+   "url": "/@Chineseruralareas"
+  },
+  {
+   "channel": "Hydraulic Hands",
+   "videos": 1,
+   "max": 200698,
+   "top": "Incredible Manufacturing Process of a Massive Steel Gear | Heavy Duty Machining",
+   "url": "/@hydraulichands"
+  },
+  {
+   "channel": "Process Beast",
+   "videos": 1,
+   "max": 183108,
+   "top": "Inside the Factory: Tons of Tilapia Turned into Luxury Leather Bags | Full Process",
+   "url": "/@ProcessBeast.u"
+  },
+  {
+   "channel": "Australia Orbit",
+   "videos": 1,
+   "max": 177960,
+   "top": "Australian Engineers Tore Apart a Chinese EV — What They Found Should Worry Every Driver",
+   "url": "/@australiaorbit"
+  }
+ ],
+ "backlog_cluster_matches": {
+  "1 Showdowns": {
+   "n": 25,
+   "ge_100k": 5,
+   "top": [
+    {
+     "title": "Big & Small McQueen Police VS Shark Monster Trucks | BeamNG.drive",
+     "channel": "McQueen Jelly and McQueen Faza ",
+     "views_approx": 745366,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=-mbKkTUbxxY"
+    },
+    {
+     "title": "BYD ELECTRIC CAR vs RC MONSTER TRUCK DRAG RACE CHALLENGE 😍",
+     "channel": "Mustafa Hanif",
+     "views_approx": 594069,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=aLngbFK9jEA"
+    },
+    {
+     "title": "Big & Small McQueen G-Wagon VS Shark Monster Trucks | BeamNG.drive",
+     "channel": "McQueen Jelly and McQueen Faza ",
+     "views_approx": 435660,
+     "age_days": 5,
+     "url": "https://www.youtube.com/watch?v=fS66RtgCG9s"
+    }
+   ]
+  },
+  "2 Made/sold in America": {
+   "n": 88,
+   "ge_100k": 1,
+   "top": [
+    {
+     "title": "Inside the World’s Most Challenging Industry- How Giant Trawlers Pull Thousands of Tons of Fish",
+     "channel": "Go Discover",
+     "views_approx": 170342,
+     "age_days": 7,
+     "url": "https://www.youtube.com/watch?v=NPfDFgwxCtA"
+    },
+    {
+     "title": "Louis-Vincent Gave on the New State of US-China Relations | Odd Lots",
+     "channel": "Bloomberg Podcasts",
+     "views_approx": 93812,
+     "age_days": 7,
+     "url": "https://www.youtube.com/watch?v=Sb9cgJn331U"
+    },
+    {
+     "title": "Is Chinese Research Ship Spying on US Subs in Luzon Strait as Analysts Cry 'Secret Base' at Subic?",
+     "channel": "Taiwan Talks",
+     "views_approx": 52493,
+     "age_days": 3,
+     "url": "https://www.youtube.com/watch?v=SCz6YFSIS3A"
+    }
+   ]
+  },
+  "3 Price-gap economics": {
+   "n": 75,
+   "ge_100k": 3,
+   "top": [
+    {
+     "title": "Tractor restoration: A young woman brings an abandoned vintage tractor back to life—for just $50!",
+     "channel": "Lý Tiểu Hà",
+     "views_approx": 1342516,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=dk45le6porM"
+    },
+    {
+     "title": "Cheapest $5,000 CHINESE Rock CRUSHER - 2 Years LATER!",
+     "channel": "Kevin Builds (Modern Self Reliance)",
+     "views_approx": 249564,
+     "age_days": 2,
+     "url": "https://www.youtube.com/watch?v=vigV9IIkex8"
+    },
+    {
+     "title": "Starting a $50 Street Business in China – How Much Did I Make on Day 1?",
+     "channel": "Chinese man named Gangzi living solo",
+     "views_approx": 236124,
+     "age_days": 2,
+     "url": "https://www.youtube.com/watch?v=WhF8CTHRp5U"
+    }
+   ]
+  },
+  "4 Brand history + China epilogue": {
+   "n": 50,
+   "ge_100k": 0,
+   "top": [
+    {
+     "title": "Caterpillar 5090B Front Shovel Excavator Loading Caterpillar 777 Dumpers - Sotiriadis/Labrianidis 4k",
+     "channel": "Mega Machines Channel",
+     "views_approx": 58019,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=n3tGtNJBxA4"
+    },
+    {
+     "title": "Caterpillar 6015B Excavator Loading Mercedes-Benz And MAN Trucks In Just 2 Passes! Sotiriadis Mining",
+     "channel": "Mega Machines Channel",
+     "views_approx": 45119,
+     "age_days": 6,
+     "url": "https://www.youtube.com/watch?v=2TcuZj4ojcM"
+    },
+    {
+     "title": "450-Ton Caterpillar 6040 Excavator Loading 250-Ton Capacity Hitachi EH3500 Dumpers",
+     "channel": "Mega Machines Channel",
+     "views_approx": 39593,
+     "age_days": 1,
+     "url": "https://www.youtube.com/watch?v=xvYgglWKdZc"
+    }
+   ]
+  },
+  "5 Natural experiments": {
+   "n": 20,
+   "ge_100k": 1,
+   "top": [
+    {
+     "title": "Australian Engineers Tore Apart a Chinese EV — What They Found Should Worry Every Driver",
+     "channel": "Australia Orbit",
+     "views_approx": 177960,
+     "age_days": 3,
+     "url": "https://www.youtube.com/watch?v=UnegqehESWo"
+    },
+    {
+     "title": "What Happens to Australia's Giant Mining Trucks After Retirement?",
+     "channel": "Decommissioned Australia and Decommissioned America",
+     "views_approx": 90033,
+     "age_days": 5,
+     "url": "https://www.youtube.com/watch?v=CXhhIeJoriw"
+    },
+    {
+     "title": "A 300hp Tractor for £65,000? The Chinese Machinery Changing the Game in Australia",
+     "channel": "P.X. Farms Ltd",
+     "views_approx": 57384,
+     "age_days": 0,
+     "url": "https://www.youtube.com/watch?v=9rDaTvyAAxg"
+    }
+   ]
+  },
+  "6 Dealer lots and auctions": {
+   "n": 2,
+   "ge_100k": 0,
+   "top": [
+    {
+     "title": "I Took Tire Dealers to China! | Inside Shanghai’s Tire Factories & CIT Expo",
+     "channel": "Fernando Herrera",
+     "views_approx": 581,
+     "age_days": 1,
+     "url": "https://www.youtube.com/watch?v=uO21uw-YVyI"
+    },
+    {
+     "title": "What a $5,000 Auction Mini Excavator Actually Costs You",
+     "channel": "Henry Calloway",
+     "views_approx": 293,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=7FWwL0mJJB4"
+    }
+   ]
+  },
+  "7 Simple machines": {
+   "n": 1,
+   "ge_100k": 0,
+   "top": [
+    {
+     "title": "Massive Industrial Wheel Manufacturing & Heavy Duty Metal Cutting | Amazing Mechanical Skills",
+     "channel": "Workshop Life",
+     "views_approx": 2,
+     "age_days": null,
+     "url": "https://www.youtube.com/watch?v=IGPng_ANBE4"
+    }
+   ]
+  },
+  "8 Electric mining transition": {
+   "n": 70,
+   "ge_100k": 2,
+   "top": [
+    {
+     "title": "BYD ELECTRIC CAR vs RC MONSTER TRUCK DRAG RACE CHALLENGE 😍",
+     "channel": "Mustafa Hanif",
+     "views_approx": 594069,
+     "age_days": 4,
+     "url": "https://www.youtube.com/watch?v=aLngbFK9jEA"
+    },
+    {
+     "title": "How lithium batteries are made in Factory | Lithium Battery Manufacturing Complete Process | ",
+     "channel": "Green Modern Making ",
+     "views_approx": 163602,
+     "age_days": 6,
+     "url": "https://www.youtube.com/watch?v=98OIx5PDW64"
+    },
+    {
+     "title": "What Happens to Australia's Giant Mining Trucks After Retirement?",
+     "channel": "Decommissioned Australia and Decommissioned America",
+     "views_approx": 90033,
+     "age_days": 5,
+     "url": "https://www.youtube.com/watch?v=CXhhIeJoriw"
+    }
+   ]
+  },
+  "9 The catch": {
+   "n": 49,
+   "ge_100k": 0,
+   "top": [
+    {
+     "title": "Inside a Rural Chinese Supermarket 🇨🇳 | Real Prices of Food & Everyday Essentials",
+     "channel": "Shyla's Chinese life",
+     "views_approx": 89907,
+     "age_days": 5,
+     "url": "https://www.youtube.com/watch?v=DfstFnQJTAI"
+    },
+    {
+     "title": "I Travelled to CHINA to Discover the TRUTH About EV Battery Repairs… Europe Needs to WAKE UP!",
+     "channel": "OGS & Mechanics",
+     "views_approx": 87781,
+     "age_days": 2,
+     "url": "https://www.youtube.com/watch?v=T0-fXIIeSBo"
+    },
+    {
+     "title": "The China Most People Have Never Seen | REAL CHINA 4K",
+     "channel": "Luo in Chongqing",
+     "views_approx": 68051,
+     "age_days": 5,
+     "url": "https://www.youtube.com/watch?v=_D7yRqpoEOo"
+    }
+   ]
+  },
+  "10 Show round-ups": {
+   "n": 17,
+   "ge_100k": 0,
+   "top": [
+    {
+     "title": "INSIDE China's Aquarium Expo! Amazing Fish Tank Technology & Gadgets!",
+     "channel": "Technology in China",
+     "views_approx": 76866,
+     "age_days": 6,
+     "url": "https://www.youtube.com/watch?v=scrQtkpD4YY"
+    },
+    {
+     "title": "I explored Bauma CHINA 2026 | One of the World's Biggest Construction Machinery Expos",
+     "channel": "China Expo And Sourcing with Abed",
+     "views_approx": 71361,
+     "age_days": 7,
+     "url": "https://www.youtube.com/watch?v=ct2ZUIK4-CQ"
+    },
+    {
+     "title": "Was China behind cyberattacks on FBI, CIA? | CUOMO Full Show",
+     "channel": "NewsNation",
+     "views_approx": 43481,
+     "age_days": 1,
+     "url": "https://www.youtube.com/watch?v=QkcSBLCQEgw"
+    }
+   ]
+  }
+ }
+}

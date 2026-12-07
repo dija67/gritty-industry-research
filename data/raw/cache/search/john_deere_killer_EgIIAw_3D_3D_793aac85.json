@@ -2,6 +2,43 @@
  "query": "john deere killer",
  "sp": "EgIIAw%3D%3D",
  "url": "https://www.youtube.com/results?search_query=john%20deere%20killer&sp=EgIIAw%3D%3D&hl=en&gl=US",
- "collected_at": "2026-12-02T18:55:25Z",
- "results": []
+ "collected_at": "2026-12-07T15:37:59Z",
+ "results": [
+  {
+   "video_id": "MFTmfUbZuSM",
+   "title": "How Does A Cattle Oiler Work? | JD 4020 Wiring Repair",
+   "channel_name": "that73farmer",
+   "channel_id": "UCeOGvRG7oIDywNF0iAEmSKw",
+   "channel_handle_url": "/@that73farmer",
+   "view_count_text": "682 views",
+   "view_count_approx": 682,
+   "published_text": "2d ago",
+   "duration_text": "29:21",
+   "description_snippet": "Have you ever wondered how a cattle oiler works? Or even seen or heard what it is? In today's video, I discuss what a cattle oiler\u00a0..."
+  },
+  {
+   "video_id": "9PSwWHfinvk",
+   "title": "8 People Murdered in Their Sleep \u2014 and the Killer Covered Every Mirror in the House",
+   "channel_name": "Vanishra",
+   "channel_id": "UCdQVUkLiKMszcBnMOphcNkQ",
+   "channel_handle_url": "/@Vanishra",
+   "view_count_text": "No views",
+   "view_count_approx": null,
+   "published_text": "13h ago",
+   "duration_text": "9:38",
+   "description_snippet": "Seven in the morning, June 10, 1912. A neighbour knocks on a door in Villisca, Iowa. No answer. The door is locked. Inside, eight\u00a0..."
+  },
+  {
+   "video_id": "AlV2QZ59MgY",
+   "title": "And Then He Stayed: The Villisca Axe Murders of 1912",
+   "channel_name": "Gaslamp Files",
+   "channel_id": "UCWorGKZ1jm4tVAo4tws06zQ",
+   "channel_handle_url": "/@gaslampfiles",
+   "view_count_text": "4 views",
+   "view_count_approx": 4,
+   "published_text": "3d ago",
+   "duration_text": "8:03",
+   "description_snippet": "Some time after midnight in June 1912, in the small railway town of Villisca, Iowa, someone lifted the glass chimney off an oil lamp\u00a0..."
+  }
+ ]
 }

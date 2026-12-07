@@ -2,6 +2,31 @@
  "query": "caterpillar killer",
  "sp": "EgIIAw%3D%3D",
  "url": "https://www.youtube.com/results?search_query=caterpillar%20killer&sp=EgIIAw%3D%3D&hl=en&gl=US",
- "collected_at": "2026-12-02T18:55:21Z",
- "results": []
+ "collected_at": "2026-12-07T15:37:55Z",
+ "results": [
+  {
+   "video_id": "snjZrfHSIAg",
+   "title": "Kills everything in 5 seconds (Caterpillars, aphids, mealybugs, ants, flies, and all garden pests)",
+   "channel_name": "GrowRoot Gardening",
+   "channel_id": "UCwfLHCg-iPMhDoa9pbxOVDA",
+   "channel_handle_url": "/@GrowRootGardening",
+   "view_count_text": "174 views",
+   "view_count_approx": 174,
+   "published_text": "18h ago",
+   "duration_text": "17:18",
+   "description_snippet": "This homemade garlic spray kills aphids, mealybugs, whitefly and other soft-bodied garden pests on contact, and it costs almost\u00a0..."
+  },
+  {
+   "video_id": "xcmZt04Dpuc",
+   "title": "KILLS Everything IN 5 SECONDS ? (Caterpillars, Aphids, Ants, Flies, Mealybugs, and ALL PESTS)",
+   "channel_name": "Savage Harvest & Heal",
+   "channel_id": "UCTA3e-tCqc7jQ8pct8TkLAw",
+   "channel_handle_url": "/@SavageHarvestHeal",
+   "view_count_text": "35 views",
+   "view_count_approx": 35,
+   "published_text": "4d ago",
+   "duration_text": "12:13",
+   "description_snippet": "Are garden pests destroying your plants, eating your leaves, and damaging your harvest? From caterpillars and aphids to ants,\u00a0..."
+  }
+ ]
 }

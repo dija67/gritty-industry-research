@@ -314,5 +314,21 @@
    ],
    "notes": "Published title differs from brief main title; keeps rules (declarative, Caterpillar named, number). Suppression test: owner sends impressions and CTR at h2,4,6,8,12,24."
   }
+ ],
+ "weekly_refreshes": [
+  {
+   "date": "2026-12-07",
+   "run_by": "research session (scheduled task failed: no repo in fresh session)",
+   "distinct_videos": 1330,
+   "long_form": 828,
+   "new_channels_ge_50k": 70,
+   "top_findings": [
+    "Price-gap demand live: Kevin Builds $5,000 rock crusher 2-years-later ~250K; video 4 (OPP-032) timing confirmed",
+    "I-bought still wins on camera only (Calamity Kim ~306K); OPP-030 stays experimental",
+    "Teardown-with-verdict structure faceless at ~178K (Australia Orbit, EV); machine teardown round-up noted as candidate"
+   ],
+   "backlog_changes": "none",
+   "report": "reports/weekly/2026-12-07_what_moved.md"
+  }
  ]
 }
