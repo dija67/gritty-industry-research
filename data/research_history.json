@@ -99,6 +99,14 @@
     "Logged video 3 upload cqwqryqsjbI",
     "Wrote production/VIDEO_04_COST_STACK/BRIEF.md (OPP-032, cost stack SANY SY215C vs Cat 320) with sourced facts table; prices remain MUST VERIFY"
    ]
+  },
+  {
+   "session_id": "2026-12-07-click-gate",
+   "date": "2026-12-07",
+   "stages_completed": [
+    "Measured the click gate on 40 own uploads: every >=30K upload had CTR >=6%; retention alone medians 531 views; corr CTR~log views 0.58, pct viewed~log views -0.07",
+    "Corrected the thumbnail rule (American machine + Chinese machine + China cue + verdict); recorded in production/PACKAGING_RULE_UPDATE_2026-12-07.md; video 4 brief thumbnail section rewritten; video 3 thumbnail decision B2 live"
+   ]
   }
  ],
  "generated_at": "2026-12-04T12:12:33Z",
@@ -310,9 +318,30 @@
      "at": "2026-12-07T15:20Z",
      "source": "public channel listing",
      "views": 24
+    },
+    {
+     "at": "2026-12-07T17:00 local (owner screenshot)",
+     "hours_since_publish": 16,
+     "views": 246,
+     "impressions": 2300,
+     "ctr_pct": 3.4,
+     "avd": "3:33",
+     "avg_pct_viewed": 18,
+     "watch_time_h": 7.1,
+     "subs": 0,
+     "likes": 1,
+     "comments": 0,
+     "sources": {
+      "browse": 166,
+      "suggested": 77,
+      "other": 3
+     },
+     "rank_first_16h": "2 of 10",
+     "note": "single Browse batch ~h7-h14 then flat; smallest first batch of the three new uploads; worst retention; CTR above videos 1-2 but below the 6% gate"
     }
    ],
-   "notes": "Published title differs from brief main title; keeps rules (declarative, Caterpillar named, number). Suppression test: owner sends impressions and CTR at h2,4,6,8,12,24."
+   "notes": "Published title differs from brief main title; keeps rules (declarative, Caterpillar named, number). Suppression test: owner sends impressions and CTR at h2,4,6,8,12,24.",
+   "packaging_decision_2026-12-07": "set worker Variant B2 (COMING FOR CAT., two machines) live; keep A1 and C1 in Test & Compare"
   }
  ],
  "weekly_refreshes": [

@@ -17,11 +17,11 @@ A 20-ton SANY and a 20-ton Cat are built from the same kinds of parts, in roughl
 **Alt B (use if the two prices cannot be re-confirmed with dealer quotes, see §3):** What You Are Paying For in a Caterpillar That a SANY Doesn't Charge You For.
 Rules kept: declarative, one American brand, numbers up front, no question mark, no "killer / shocked / insane / obsolete". The two prices are the ones video 1 published; if the dealer quotes come back different, change all three places (title, thumbnail, description) together.
 
-**Thumbnail direction (the worker delivers the full concept in THUMBNAIL.md per the owner's rule; ideate from the December style guide, `production/THUMBNAIL_STYLE_GUIDE.md`):**
-- Variant A, "huge number" (Shop Floor Record / Farming Machinery US pattern): one yellow Cat 320 three-quarter front, photoreal press image, a hi-vis worker at the track for scale, dark jobsite. Text bottom band: "$105,000" in yellow, under it "MORE" in white. Nothing else.
-- Variant B, "labelled cutaway" (Age of Rails pattern, 244K on 443 subs): a side-on 20-ton excavator cutaway on a blueprint background with four short labels in white, "PUMPS", "ENGINE", "STEEL", "DEALER", and one big top line "$105,000". Only if the labels pass the 168 px check; if they do not, drop to two labels.
-- Variant C, "two tags": red SANY and yellow Cat side by side, same baseline, a price tag on each ("$175K" white on red, "$280K" black on yellow). This repeats video 1's split, so it runs third and only in Test & Compare.
-- Mobile check at 168 px for every variant. No flags, no faces, no "VS", no question mark, no red text on red metal.
+**Thumbnail direction (rule corrected 2026-12-07, see `production/PACKAGING_RULE_UPDATE_2026-12-07.md`: every thumbnail shows the American brand's machine, the Chinese machine, a China cue and a 2–4 word verdict; the worker delivers the full concept in THUMBNAIL.md):**
+- **Variant A, live first, "two tags":** red SANY SY215C left, yellow Cat 320 right, same baseline, same scale, one jobsite; a small Chinese-flag cue on the SANY side (badge or flag on the cab), no US flag needed because the yellow Cat is the US cue. Price tag on each ("$175K" white on red, "$280K" black on yellow). Verdict across the top: "$105K MORE" white, "FOR WHAT" yellow, no question mark. Layout rotates from video 1's split: machines face each other across a diagonal gap, not a hard centre line.
+- Variant B, "huge number": yellow Cat 320 three-quarter front with a hi-vis worker, the SANY as a red inset bottom-left with a flag cue; "$105,000" yellow, "MORE" white.
+- Variant C, "labelled cutaway" (Age of Rails pattern): side-on excavator cutaway on a blueprint, four labels "PUMPS / ENGINE / STEEL / DEALER", "$105,000" top; only if it passes the 168 px check. Runs third in Test & Compare.
+- Mobile check at 168 px for every variant. No faces, no "VS", no "killer / shocked / insane", no red text on red metal.
 
 **Description (first 600 characters carry the search weight; chapters and sources mandatory):**
 ```
