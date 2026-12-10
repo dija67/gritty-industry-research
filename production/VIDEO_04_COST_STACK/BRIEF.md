@@ -1,6 +1,6 @@
 # VIDEO 04 BRIEF — Where the other $105,000 goes: the cost stack of a SANY SY215C against a Cat 320
 
-**Opportunity:** OPP-032 (score 80/100, highest-priority tier; rescored on 2026-12-07 with the 20-ton prices from video 1 in place of the unsupported $75K/$140K figures). **Format:** cost-stack explainer (structure 4 of the rotation; videos 1–3 were a showdown, a brand history and a show round-up). **Target length:** 15–17 min, about 2,400 words. **Written:** 2026-12-07. **Publish window:** 14–18 December. Nothing in it expires; the May 2026 price rise and the June 2026 steel tariff are the freshest hooks.
+**Opportunity:** OPP-032 (score 80/100, highest-priority tier; rescored on 2026-12-07 with the 20-ton prices from video 1 in place of the unsupported $75K/$140K figures). **Format:** cost-stack explainer (structure 4 of the rotation; videos 1–3 were a showdown, a brand history and a show round-up). **Target length:** 15–17 min, about 2,400 words. **Written:** 2026-12-07. **Publish window:** 14–18 December. Nothing in it expires; the May 2026 price rise and the April 2026 full-value steel tariff (and June 2026's China-only 25%) are the freshest hooks.
 
 ## 0. Why this is next
 - It is the direct sequel to the channel's two best subjects: the 157K video (2jTOpL00puc, 370 comments, the audience asked where the price gap comes from) and video 1 (V-zN_9wMUNI, SANY vs Cat 320), which chains into it through end screens and suggested traffic.
@@ -35,7 +35,7 @@ What we cover
 • Labour and robots: SANY's lighthouse plants [S6]
 • Margin: SANY 27.7% gross, 32.7% on excavators; Cat Construction Industries 18.7% segment profit [S7][S8]
 • The dealer network: 41 Cat dealer companies, SANY's 72 dealers and 191 locations [S9][S10]
-• The tariff: 25% since 2018 plus 25% on steel derivatives since June 2026 [S11][S12]
+• The tariff: 25% since 2018, plus the Section 232 steel tariff (on steel content from Aug 2025, 25% of the full value since April 2026) [S11][S12]
 • Warranty: 5 years / 5,000 hours against 12 months [S13][S14]
 • May 2026: SANY +5%, LiuGong +5%, XCMG +3–5% [S15]
 • What you actually pay over five years
@@ -64,7 +64,7 @@ Sources
 [S9] Cat dealers in the US (same 10-K, "Dealers and Distributors")
 [S10] SANY America CEO interview, Mar 2026 — https://www.constructionbriefing.com/news/sany-america-ceo-were-here-to-stay/8116537.article
 [S11] Section 301 List 1 (HTS 8429) — [worker: copy the USTR link used in video 3, S21]
-[S12] Section 232 steel derivatives from 8 June 2026 — [worker: copy the link used in video 3, S22]
+[S12] Section 232 on HTS 8429: steel content from 18 Aug 2025 — https://www.govinfo.gov/content/pkg/FR-2025-08-19/pdf/2025-15819.pdf · full customs value from 6 Apr 2026 — https://www.govinfo.gov/content/pkg/FR-2026-04-09/pdf/2026-06960.pdf · China kept at 25% when partners got 15% (8 Jun 2026) — https://www.govinfo.gov/content/pkg/FR-2026-06-04/pdf/2026-11314.pdf
 [S13] SANY warranty — https://sanyamerica.com/warranty
 [S14] Cat limited warranty SELF5760-01 — https://www.purchasing.nv.gov/siteassets/content/statewide-contracts/documents/Caterpillar_Pricing_Info.pdf
 [S15] May 2026 price rises — https://www.caixinglobal.com/2026-05-12/chinas-machinery-giants-hike-excavator-prices-to-offset-rising-costs-102443317.html
@@ -93,7 +93,7 @@ Cost shares and labour figures are estimates from industry reports and company s
 | 13 | Cat margin | Construction Industries segment profit 18.7% of sales in 2025 (24.2% in 2024); this is segment profit after SG&A, not gross margin, so say "not the same yardstick" on screen | VERIFIED | S8 |
 | 14 | Dealers | 41 Cat dealer companies in the US (10-K); SANY 72 dealers / 191 locations in North America (CEO, Mar 2026); not comparable counts (companies vs locations) | VERIFIED, with the caveat on screen | S9, S10 |
 | 15 | Listing depth | Cat 320 about 1,382 listings vs SANY SY215C about 149 on MachineryTrader (late Nov) | VERIFIED then; re-screenshot on edit day | S17 |
-| 16 | Tariff | 25% Section 301 since 6 July 2018 on HTS 8429; 25% Section 232 steel-derivative tariff on the full value since 8 June 2026; total about 50%; a further up-to-20% is proposed, comments due 5 Jan 2027 | VERIFIED in video 3 (S21–S23); copy those links | S11, S12 |
+| 16 | Tariff | 25% Section 301 since 6 July 2018 on HTS 8429; Section 232 steel tariff: on steel content from 18 Aug 2025, 25% of the full customs value from 6 Apr 2026; the 8 Jun 2026 proclamation kept China at 25% while EU/Japan/Korea got 15% (corrected by the worker 2026-12-10 against the Federal Register); total about 50%; a further up-to-20% is proposed, comments due 5 Jan 2027 | VERIFIED in video 3 (S21–S23); copy those links | S11, S12 |
 | 17 | Tariff arithmetic | At a $175K US price the tariff is already inside the price; the video must say the tariff is paid by the importer on the declared value, which is lower than the US list price, and give a range, not one number | RULE | — |
 | 18 | Warranty | SANY 5 years / 5,000 hours, parts and labour, transferable; Cat limited warranty 12 months | VERIFIED | S13, S14 |
 | 19 | May 2026 rises | SANY +5% on all excavators from 15 May; LiuGong +5% from 20 May; XCMG +3–5% from 1 June; Cat and Komatsu raised prices in Q1 2026 (Trivium) | VERIFIED (Caixin; check the Cat/Komatsu line against one more source or say "earlier in 2026") | S15 |
