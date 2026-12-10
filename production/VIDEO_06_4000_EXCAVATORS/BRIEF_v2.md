@@ -112,6 +112,7 @@ These are US Census imports from China under HS 842952, which covers all 360° e
 |---|---|---|
 | Base duty | 0% (HTS 8429.52.10) | S20 |
 | Section 301 | +25% since July 2018 (List 1). A 2018–19 exclusion for new track-mounted excavators has expired | S20, S21 |
+| 2025 emergency (IEEPA) tariffs (added by the worker 2026-12-10 at script review) | On everything from China: +20% by March 2025, **+145% from 10 Apr 2025**, cut to +30% by the May 2025 truce. Struck down by the Supreme Court on 20 Feb 2026; collection ended 24 Feb 2026. **Not part of today's total.** The June 2025 drop came weeks after the April–May spike: say "timing, not proof" | S27 |
 | Section 232 (steel) | On the steel content from **18 Aug 2025**. **25% of the full value from 6 Apr 2026.** The 8 Jun 2026 relief gave EU, Japanese and Korean machines 15% all-in, and **left China at 25%** | S22 |
 | Total | **50%**: a $6,000 machine pays $3,000 at the border. The 2026 forced-labour tariff (12.5%) does not apply to excavators | S20, S22 |
 | Proposed | Up to 20% more (USTR, 25 Nov 2026), comments due 5 Jan 2027. Say "proposed" | S23 |
@@ -187,6 +188,7 @@ Sources
 [S24] Financed US mini-excavator sales — https://equipmentwatch.com/?p=186054
 [S25] Bobcat E10e offer — https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e10e
 [S26] UK anti-dumping notice — https://www.gov.uk/government/publications/trade-remedies-notice-definitive-anti-dumping-duty-on-certain-excavators-originating-from-china/trade-remedies-notice-202510-definitive-anti-dumping-duty-on-certain-excavators-originating-from-china
+[S27] 2025 emergency (IEEPA) tariffs on China and the Supreme Court ruling — https://www.rnz.co.nz/news/business/573234/timeline-trump-s-trade-war-with-china-in-2025 · https://taxnews.ey.com/news/2026-0486-us-supreme-court-rules-ieepa-does-not-authorize-presidents-to-impose-tariffs
 
 Would you put a $4,000 excavator to work on your land, or is it a toy?
 ```

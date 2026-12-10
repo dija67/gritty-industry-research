@@ -31,7 +31,7 @@ Full sources are in `BRIEF_v2.md` §6.
 - **Video 3:** a pinned correction is enough if it is already published.
 
 ## Things the research could not establish
-- **Why US imports from China fell from June 2025.** The timing matches the tariffs only loosely; the Section 232 steel tariff came in August, after the fall began. Say "as the tariffs piled up", and give no cause.
+- **Why US imports from China fell from June 2025.** The cause is not documented. **Correction at script review (2026-12-10):** the brief's tariff stack left out the 2025 emergency (IEEPA) tariffs on China: +20% by March, +145% from 10 April, +30% after the May truce. They were struck down on 20 Feb 2026, so they are not in today's 50%, but the June 2025 drop came weeks after the April–May spike. The script now says so, as "timing, not proof" [S27].
 - **Why China reports 62,972 excavators exported to the US in 2025 against 14,461 in US records.**
 - **EPA engines.** Whether any of these machines' engines hold EPA certificates; the "EPA certified" claims are the sellers' own. No EPA case against a cheap new Chinese micro seller was found.
 - **Unit sales by seller.** No figure from AGT. Rippa's "18% market share" is unaudited.
