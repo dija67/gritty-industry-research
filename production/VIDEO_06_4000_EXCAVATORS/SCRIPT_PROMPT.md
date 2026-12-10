@@ -8,11 +8,11 @@
    - keep `SCRIPT_STYLE_GUIDE.md`, `PRODUCTION_PLAYBOOK.md` and your retention JSON.
 3. Start a **new chat** and paste message 1.
 
-**Title note:** the brief recommends "Nobody Saw China's $4,000 Excavators Coming. Then 29,000 Arrived in One Year". US data contradicts "Now They're Selling Like Crazy" for 2026 (see `VERIFICATION.md`). If you want your original title back, tell me, and I'll rewrite the brief and prompt so the script delivers it honestly ("selling" worldwide, not in the US).
+**Title:** locked as "Nobody Saw China's $4,000 Excavators Coming - Now They're Selling Like Crazy". The script delivers "selling" with the worldwide 2026 numbers and says early that US imports from China have fallen.
 
 ## Message 1 (paste)
 ```
-You are writing the script for Gritty Industry Video 06: "Nobody Saw China's $4,000 Excavators Coming. Then 29,000 Arrived in One Year".
+You are writing the script for Gritty Industry Video 06: "Nobody Saw China's $4,000 Excavators Coming - Now They're Selling Like Crazy". The title is locked by the owner.
 
 Use BRIEF_v2.md as the only source of facts, the outline and the source tags. Follow SCRIPT_STYLE_GUIDE.md. Use PRODUCTION_PLAYBOOK.md §4 for the format.
 
@@ -28,16 +28,18 @@ This story has a shape: a line chart that climbs seven-fold, then falls off a cl
 (1) How can anyone build an excavator for that?
 (2) Why does Amazon file it under toys?
 (3) What happened to the line in 2025?
-(4) Where did the machines go instead?
+(4) If America stopped buying, who is buying them now?
 
 Hard requirements:
 1. Output a two-column Markdown table per section: | Narration | On screen |. Seven sections, following BRIEF_v2.md §5. Keep the On-screen column.
 2. Write 2,450–2,650 words of narration at a pace of 150–155 wpm. Give the word count per section and the total at the end.
 3. Keep sentences under 20 words. One number per sentence, and explain what it means. Name Cat or Kubota at least once every five minutes.
-4. The first lines are exactly: "This Chinese excavator sells online for about four thousand dollars. A Cat dealer starts its three-oh-one-point-five at about thirty-seven thousand." Then: "In twenty nineteen, about four thousand excavators came to America from China. In twenty twenty-four, more than twenty-nine thousand did." Then, in your own words: in 2025 that line fell off a cliff, and by the end the viewer will know why, and where the machines went.
-5. Prove the title by minute 3 with the customs line chart: units by year and the average value per unit, from $66,000 down to about $5,000.
+4. The first lines are exactly: "This Chinese excavator sells online for about four thousand dollars. A Cat dealer starts its three-oh-one-point-five at about thirty-seven thousand." Then: "In twenty nineteen, about four thousand excavators came to America from China. In twenty twenty-four, more than twenty-nine thousand did." Then, in your own words, before 0:45: this year the factories are exporting more (Jining's exports up thirty-nine percent on last year), but the line for America fell off a cliff in 2025. By the end the viewer will know why, and where the machines are going.
+5. Prove both halves of the title early:
+   - "Now they're selling": by 0:45, with the worldwide 2026 numbers (requirement 4). Chapter 6 pays it off in full.
+   - "Nobody saw them coming": by minute 3, with the customs line chart: units by year and the average value per unit, from $66,000 down to about $5,000.
 6. The customs data covers ALL excavators from China, with no size split. Say "excavators from China". Use the falling average value to show most were micro machines. Never call them "29,000 mini excavators" as if the data said so.
-7. Never say the machines are "selling like crazy", "flooding", "taking over" or "selling now" in the US. The data shows a peak in 2024 and a sharp fall from mid-2025. Worldwide growth (Jining +39%, exports passing China's home sales) is the counterpoint, in chapter 6.
+7. "Selling" in 2026 means worldwide: Jining +39%, Rippa 25,800 in six months with 80% overseas, and China's exports passing its home sales. Never say they are "selling now", "flooding" or "taking over" in the US. US data shows a peak in 2024 and a sharp fall from mid-2025. Say that plainly; it is the video's best surprise. Do not say "crazy" in the narration; the title carries it.
 8. The catch (chapter 4) comes BEFORE the wall (chapter 5):
    - auction resale (QH12, H12, VA13);
    - the EPA certificate rule and the fact that it is enforced;

@@ -33,18 +33,22 @@
 - From mid-2025, as US tariffs piled up, the flow from China fell by about 80–90%.
 - The factories didn't slow down. They sent the machines elsewhere.
 
-**The title promise:** "nobody saw them coming" (true, by the numbers). "Now they're selling like crazy" is **not** what US data shows for 2026, and the video must not say it. See §2.
+**The title promise (title locked by the owner, 2026-12-10):**
+- **"Nobody saw them coming":** the US customs wave, 3,914 → 29,353, with no public word from the incumbents.
+- **"Now they're selling like crazy":** delivered with 2026 numbers, which are **worldwide**:
+  - Jining's small-machinery exports are up 39% (Q1–Q3 2026);
+  - Rippa sold 25,800 micro excavators in H1 2026, more than 80% overseas;
+  - China now exports more excavators than it sells at home (131,675 against 123,424, Jan–Nov 2026).
+- **The honest turn, and the video's best surprise:** the factories are exporting faster than a year ago, but fewer and fewer of those machines go to America. The script must say where the 2026 sales are **within the first 45 seconds**, so no viewer feels baited.
+- The narration delivers the claim with numbers and does not say "crazy" (style guide rule 13). The title is packaging; the script never repeats it word for word.
 
 ## 2. Packaging
-**Owner's title (as given):** "Nobody Saw China's $4,000 Excavators Coming - Now They're Selling Like Crazy" (76 characters). **Do not use it as written:**
-1. **"Now they're selling" is contradicted by the data.** US imports from China fell from 29,353 units (2024) to 14,461 (2025) and 3,071 (Jan–Aug 2026). No machine on Amazon carried a "bought in past month" badge on 10 Dec 2026, and auction prices have halved.
-2. **"Crazy" is a banned hype word** (style guide rule 13 and the packaging rules).
+**Title (main, locked by the owner 2026-12-10, 76 characters):** Nobody Saw China's $4,000 Excavators Coming - Now They're Selling Like Crazy
+- "Selling" is delivered by the worldwide 2026 numbers in §1. In the US, imports from China peaked in 2024 and have fallen since; the script says so plainly.
 
-**Title (main, recommended, 76 characters):** Nobody Saw China's $4,000 Excavators Coming. Then 29,000 Arrived in One Year
-- It keeps the owner's hook and puts a verified number in place of the claim.
-- Declarative, no question mark.
-
-**Alt A (YouTube title test, 76 characters):** China Sent America 29,000 Excavators in One Year. They Averaged About $5,000
+**Optional Test & Compare challengers (only if the owner wants a test):**
+- Alt A: Nobody Saw China's $4,000 Excavators Coming. Then 29,000 Arrived in One Year
+- Alt B: China Sent America 29,000 Excavators in One Year. They Averaged About $5,000
 
 **Thumbnail:** see `THUMBNAIL.md`.
 
@@ -115,7 +119,7 @@ These are US Census imports from China under HS 842952, which covers all 360° e
 | Europe | The UK's anti-dumping duty on Chinese excavators covers 11–80 tonnes only; the micros pay none of it | S26 |
 
 **Do not use:**
-- "selling like crazy" or "selling now" for the US;
+- "crazy" in the narration, and any claim that they are "selling now" **in the US** (2026 growth is worldwide; US imports from China fell);
 - Rippa's "18% of the US and European market" (an unaudited company claim);
 - "260 machines a day" (the figures conflict);
 - the "$535 excavator" as a real price (a teaser);
@@ -128,7 +132,9 @@ These are US Census imports from China under HS 842952, which covers all 360° e
 
 ## 4. Retention engineering (the topic leads; the owner's retention JSON is a reference only)
 1. **0–5 s:** a 1-tonne Chinese machine beside a Cat mini, two price tags. Line one names both and the price.
-2. **Prove the title by minute 3:** the customs line chart, 3,914 → 29,353.
+2. **Prove both halves of the title early:**
+   - by 0:45, one line that the 2026 boom is worldwide (Jining +39%, exports past China's home sales) and that America is getting fewer, not more;
+   - by minute 3, the customs line chart, 3,914 → 29,353.
 3. **Natural loops:**
    - How does anyone build an excavator for less than freight plus a used car?
    - Why does Amazon call it a toy?
@@ -142,17 +148,17 @@ These are US Census imports from China under HS 842952, which covers all 360° e
 ## 5. Outline (about 2,550 words)
 | Time | Chapter | Beats | Closing question |
 |---|---|---|---|
-| 0:00–0:45 | A seventh of the price | Line one ($4,000 machine vs Cat 301.5 $37,540). 3,914 → 29,353. "Then, in 2025, the line fell off a cliff." The promise | How did 29,000 of these get here? |
+| 0:00–0:45 | A seventh of the price | Line one ($4,000 machine vs Cat 301.5 $37,540). 3,914 → 29,353. This year the factories are exporting more: Jining's exports up 39% on last year. "But the line for America fell off a cliff." The promise | How did 29,000 of these get here? |
 | 0:45–3:30 | Nobody saw them coming | The customs chart year by year, with the average falling from $66K to $5K. Peak month, Aug 2024. 26.5% of units, 2.7% of value. Electrek's 2021 Alibaba machine. Frengen's 4M views. Amazon files them under toys | How can anyone build an excavator for that? |
 | 3:30–7:00 | Jining | 500+ firms, ~100% local parts, Taifeng valves. Factory ¥8,800; export $2,000–2,800; freight over $2,000. A Briggs & Stratton engine. Rippa's toy-excavator start. Against Kubota $31,045 and Cat $37,540: what the price leaves out (dealer, support, certification) | So what do buyers actually get? |
 | 7:00–10:00 | The catch | Auction collapse (QH12, H12, VA13). The EPA certificate rule, and that it is enforced (not these sellers). The ISO 1–6 t gap and OSHA 1991. Owner reports, labelled. The fair side: who it suits | Then the line on the chart did something nobody predicted either… |
 | 10:00–13:30 | The wall | Monthly imports: 2,100 → 300–450. 301 at 25%, 232 from Aug 2025, full value from Apr 2026, China left at 25% in June. $6,000 → $3,000 duty. Proposed +20%. 2026: 3,071 units averaging $33K. The China–US number gap (optional). No public word from Cat, Kubota or Deere; incumbents raised prices and offered rebates | So did the factories stop? |
-| 13:30–15:30 | Where they went instead | China's exports pass its home sales. Jining up 39%. Rippa: 80% overseas. UK duty skips micros. Amazon still lists $3,800–5,000 machines | So who should buy one? |
+| 13:30–15:30 | Selling everywhere else | The title's payoff in full. China's exports pass its home sales (131,675 vs 123,424). Jining up 39%. Rippa: 25,800 in six months, 80% overseas. Frengen's factory deal in Northern Europe. UK duty skips micros. Amazon still lists $3,800–5,000 machines in the US | So who should buy one? |
 | 15:30–16:45 | Verdict | Three buyers: a landowner (cheap hours; check the EPA label; expect a third back at resale); a contractor (rollover protection, uptime, dealer: Cat/Kubota/a Chinese major); a dealer (the threat moved abroad and may return if tariffs fall). Honest uncertainty: whether the wave comes back. Comment question. Next video. Closing line | — |
 
 ## 6. Description (draft; chapter times from the final audio)
 ```
-In 2019 America imported about 3,900 excavators from China, averaging $66,000 each. In 2024 it imported more than 29,000, averaging about $5,000 [S1]. Most were micro machines sold online for a sixth to a seventh of a Kubota or a Cat [S3][S5][S6], many built in one Chinese city [S7][S8]. Then resale prices halved [S15], the tariffs reached 50% [S20][S22], and the flow from China fell by more than 80% [S1]. The factories didn't slow down. They sent the machines somewhere else [S13].
+In 2019 America imported about 3,900 excavators from China, averaging $66,000 each. In 2024 it imported more than 29,000, averaging about $5,000 [S1]. Most were micro machines sold online for a sixth to a seventh of a Kubota or a Cat [S3][S5][S6], many built in one Chinese city [S7][S8]. Then resale prices halved [S15], the tariffs reached 50% [S20][S22], and the flow from China fell by more than 80% [S1]. The factories didn't slow down. In 2026 they are exporting more, mostly to the rest of the world: Jining's exports are up 39% [S7], and China now exports more excavators than it sells at home [S13].
 
 Sources
 [S1] US imports of HS 842952 from China, US Census via UN Comtrade — https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=842&partnerCode=156&cmdCode=842952&flowCode=M

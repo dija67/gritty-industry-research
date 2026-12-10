@@ -16,10 +16,10 @@ Full sources are in `BRIEF_v2.md` §6.
 |---|---|---|
 | "China's $4,000 Excavators" | **True for the smallest machines** | On Amazon (10 Dec 2026): $3,809.99 delivered (0.6 t) and $3,999 + $50 (1,410 lb). A typical 1-tonne costs $4,999–5,061. |
 | "Nobody Saw … Coming" | **Supported** | US imports from China went from 3,914 (2019) to 29,353 (2024), and the average value fell from $66,298 to $5,029. We found no public statement from Cat, Kubota, Bobcat or Deere, and no major business-press coverage. |
-| "Now They're Selling Like Crazy" | **Not supported for the US in 2026** | US imports from China: 29,353 (2024) → 14,461 (2025) → 3,071 (Jan–Aug 2026). Monthly imports fell from about 2,100 to 300–450 from June 2025. No machine on Amazon showed a "bought in past month" badge. New-condition machines resell at auction for about a third of retail. Worldwide, though, exports are growing: Jining +39%, and China's exports now exceed its home sales. |
-| "Crazy" | **Banned word** | Style guide rule 13 and the packaging rules. |
+| "Now They're Selling Like Crazy" | **True worldwide; not true for the US in 2026** | US imports from China: 29,353 (2024) → 14,461 (2025) → 3,071 (Jan–Aug 2026). Monthly imports fell from about 2,100 to 300–450 from June 2025. No machine on Amazon showed a "bought in past month" badge. New-condition machines resell at auction for about a third of retail. Worldwide, though, exports are growing: Jining +39%, and China's exports now exceed its home sales. |
+| "Crazy" | **Kept in the title only** | The owner locked the title. The narration doesn't say it (style guide rule 13). |
 
-**Recommended title:** "Nobody Saw China's $4,000 Excavators Coming. Then 29,000 Arrived in One Year" (76 characters). It keeps the hook, and every word is verified.
+**Title (locked by the owner, 2026-12-10):** "Nobody Saw China's $4,000 Excavators Coming - Now They're Selling Like Crazy". The script keeps it honest by saying in the first 45 seconds that the 2026 boom is worldwide and that US imports from China have fallen (`BRIEF_v2.md` §1).
 
 ## Errors found in other files (fixed or flagged)
 - **Section 232 timing.** Video 3's script and Video 4's brief said the steel tariff hit "the full value from June 2026". Primary documents show:
