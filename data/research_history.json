@@ -117,6 +117,15 @@
     "Cold-peer check: 1 of 9 cold peers has any recent upload \u226510K; new-channel breakouts measured in worker sweep (survivorship bias stated)",
     "Decision recorded in production/CHANNEL_DECISION_2026-12-11.md: stop uploading to Gritty Industry, start a second channel, OPP-012 first; 'States 2050' found (123K subs, 771K max)"
    ]
+  },
+  {
+   "session_id": "2026-12-11-video5-brief",
+   "date": "2026-12-11",
+   "stages_completed": [
+    "Owner decided to continue on Gritty Industry (second channel declined)",
+    "Reverse-engineered Caterpillar-subject winners (Heavymatic 1.45M history; Massive Machina 105K and Beast Machines 86K Cat-vs-rival on <6K subs; Construction Legends 102K rivalry-history; own 157K)",
+    "Wrote production/VIDEO_05_CAT_LOST_THE_CROWN/BRIEF.md (OPP-012) with 20-row sourced facts table; video 4 cost-stack brief remains queued after it"
+   ]
   }
  ],
  "generated_at": "2026-12-04T12:12:33Z",
