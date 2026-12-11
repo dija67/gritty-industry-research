@@ -1,0 +1,48 @@
+{
+ "channel_name": "Owned Planet",
+ "channel_id": "UCMnn6GBJTpH75fPgRRVdAWg",
+ "channel_url": "https://www.youtube.com/channel/UCMnn6GBJTpH75fPgRRVdAWg",
+ "handle_url": "https://www.youtube.com//@OwnedPlanet/videos",
+ "subscriber_count": null,
+ "description": "The world depends on places, companies, and industries most people never think about.\n\n\nOwned Planet explores who controls the resources, factories, ships, technologies, and supply chains that keep modern life running. From the materials behind your food to the machines that make advanced chips, we uncover how these hidden powers built their influence\u2014and why the world depends on them.\n\n\nClear, well-researched documentaries on global trade, industry, resources, and the systems shaping our world.\n\nNew deep dive every week. Subscribe and see who owns your world.\n",
+ "video_count_listed": 5,
+ "listing_cap": 300,
+ "collected_at": "2026-12-11T10:29:47Z",
+ "videos": [
+  {
+   "video_id": "ephy4CCM1bg",
+   "title": "Why Does Every Ship Stop in Singapore to Refuel?",
+   "view_count": 1900,
+   "duration_s": 543,
+   "url": "https://www.youtube.com/watch?v=ephy4CCM1bg"
+  },
+  {
+   "video_id": "P7emAgOLT1A",
+   "title": "How Dubai Dominates Global Aviation",
+   "view_count": 604,
+   "duration_s": 537,
+   "url": "https://www.youtube.com/watch?v=P7emAgOLT1A"
+  },
+  {
+   "video_id": "50mY1szlKng",
+   "title": "Why China Controls (Almost) Every Battery on Earth?",
+   "view_count": 484,
+   "duration_s": 512,
+   "url": "https://www.youtube.com/watch?v=50mY1szlKng"
+  },
+  {
+   "video_id": "G_xZXqTWHio",
+   "title": "The $400 Million Machine China Desperately Wants \u2014 But Can't Get",
+   "view_count": 156,
+   "duration_s": 532,
+   "url": "https://www.youtube.com/watch?v=G_xZXqTWHio"
+  },
+  {
+   "video_id": "g9p1FDkE9qs",
+   "title": "Why It\u2019s Impossible to Make Shipping Containers Outside China",
+   "view_count": 87000,
+   "duration_s": 500,
+   "url": "https://www.youtube.com/watch?v=g9p1FDkE9qs"
+  }
+ ]
+}

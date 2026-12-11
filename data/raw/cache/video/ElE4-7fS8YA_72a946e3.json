@@ -1,0 +1,79 @@
+{
+ "video_id": "ElE4-7fS8YA",
+ "url": "https://www.youtube.com/watch?v=ElE4-7fS8YA",
+ "title": "China Just Made a 3D Printer With 9 Heads",
+ "channel_name": "Molten Nation",
+ "channel_id": "UCHVu6VVegL0py7vygHVvN_Q",
+ "channel_url": "https://www.youtube.com/channel/UCHVu6VVegL0py7vygHVvN_Q",
+ "channel_subscribers_at_collection": 2300,
+ "view_count": 1456,
+ "like_count": 4,
+ "comment_count": 1,
+ "upload_date": "20261210",
+ "duration_s": 963,
+ "description": "A nine-head printer still wastes some plastic, just far less. Which color printer fits what you make, and what it really costs in year one:\n\ud83d\udcd8 *Before You Buy guide:* https://moltennation.gumroad.com/l/beforeyoubuy\n\ud83c\udd93 *Free sample:* https://moltennation.gumroad.com/l/beforeyoubuy-free\n\nA single-nozzle 3D printer made an 88-gram figure and dumped about 710 grams of plastic in the bin. Now Bambu Lab sells a nine-head toolchanger, the H3C, for $2,499, while Prusa's five-head XL costs $3,899. This video explains why colour printing wastes so much plastic, the race to nine heads (Prusa XL, Snapmaker U1, Bambu H2C, Prusa INDX), how the price per head fell from about $780 to $278, how much waste is left, the patents behind it all, two honest limits, and why the real product is the rack, and who decides what goes in it.\n\nChapters:\n0:00 A printer with nine heads\n1:37 One nozzle, one bin\n3:11 The race to nine heads\n5:10 Nine heads\n6:22 One drill, nine bits\n8:18 Did the bin go away?\n9:45 The third player\n11:08 Two honest limits\n12:03 The rack is the product\n13:50 The fight over the slot\n14:38 Which one to buy\n\nPrices are US list prices in early December 2026. Price per head is the machine price divided by its number of heads. The Micro Center and Tom's Hardware print tests were run on older Bambu printers; nobody has re-run the same 52.5-hour figure on the H3C. Waste-per-swap figures are CNC Kitchen's measurements. Shipment and market-share figures are third-party estimates (Wikipedia, 36Kr, TechNode). Bambu Lab is appealing the Stratasys verdict. CraftTools had not been tested by reviewers at the time of recording. Screenshots of news articles, reviews, store pages and patents are shown for commentary and reporting, with their sources listed below.\n\nSources: https://drive.google.com/file/d/1CpiJZtnuNg89Gx8UD-o8iZ7SXY7CDGip/view?usp=sharing\n\nFootage & photo credits:\nStock video: Pexels (53 clips, Pexels License), Pixabay (5 clips, Pixabay Content License).\nProduct photos (shown transformed, for commentary): asia.store.bambulab.com, bambulab.com, forum.bambulab.com, wiki.bambulab.com, www.etsy.com, www.fabbaloo.com, www.prusa3d.com, www.reddit.com, www.swingdesign.com, www.tinkersignal.com, www.voxelmatters.com, www.xda-developers.com\nMusic: YouTube Audio Library.",
+ "tags": [],
+ "categories": [
+  "People & Blogs"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "A printer with nine heads",
+   "end_time": 97
+  },
+  {
+   "start_time": 97,
+   "title": "One nozzle, one bin",
+   "end_time": 191
+  },
+  {
+   "start_time": 191,
+   "title": "The race to nine heads",
+   "end_time": 310
+  },
+  {
+   "start_time": 310,
+   "title": "Nine heads",
+   "end_time": 382
+  },
+  {
+   "start_time": 382,
+   "title": "One drill, nine bits",
+   "end_time": 498
+  },
+  {
+   "start_time": 498,
+   "title": "Did the bin go away?",
+   "end_time": 585
+  },
+  {
+   "start_time": 585,
+   "title": "The third player",
+   "end_time": 668
+  },
+  {
+   "start_time": 668,
+   "title": "Two honest limits",
+   "end_time": 723
+  },
+  {
+   "start_time": 723,
+   "title": "The rack is the product",
+   "end_time": 830
+  },
+  {
+   "start_time": 830,
+   "title": "The fight over the slot",
+   "end_time": 878
+  },
+  {
+   "start_time": 878,
+   "title": "Which one to buy",
+   "end_time": 963
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi/ElE4-7fS8YA/maxresdefault.jpg",
+ "collected_at": "2026-12-11T10:35:10Z",
+ "source": "yt-dlp mweb player client (public)"
+}

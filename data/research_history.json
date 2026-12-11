@@ -107,6 +107,35 @@
     "Measured the click gate on 40 own uploads: every >=30K upload had CTR >=6%; retention alone medians 531 views; corr CTR~log views 0.58, pct viewed~log views -0.07",
     "Corrected the thumbnail rule (American machine + Chinese machine + China cue + verdict); recorded in production/PACKAGING_RULE_UPDATE_2026-12-07.md; video 4 brief thumbnail section rewritten; video 3 thumbnail decision B2 live"
    ]
+  },
+  {
+   "session_id": "2026-12-11-channel-decision",
+   "date": "2026-12-11",
+   "stages_completed": [
+    "Logged uploads 4 and 5 (no brief) and current views for 1-3",
+    "First-batch impressions trend 5.0K\u21922.3K\u21921.3K\u21920.8K; subscriber watch time 0.6%; random suggested placements",
+    "Cold-peer check: 1 of 9 cold peers has any recent upload \u226510K; new-channel breakouts measured in worker sweep (survivorship bias stated)",
+    "Decision recorded in production/CHANNEL_DECISION_2026-12-11.md: stop uploading to Gritty Industry, start a second channel, OPP-012 first; 'States 2050' found (123K subs, 771K max)"
+   ]
+  },
+  {
+   "session_id": "2026-12-11-video5-brief",
+   "date": "2026-12-11",
+   "stages_completed": [
+    "Owner decided to continue on Gritty Industry (second channel declined)",
+    "Reverse-engineered Caterpillar-subject winners (Heavymatic 1.45M history; Massive Machina 105K and Beast Machines 86K Cat-vs-rival on <6K subs; Construction Legends 102K rivalry-history; own 157K)",
+    "Wrote production/VIDEO_05_CAT_LOST_THE_CROWN/BRIEF.md (OPP-012) with 20-row sourced facts table; video 4 cost-stack brief remains queued after it"
+   ]
+  },
+  {
+   "session_id": "2026-12-11-current-winners-sweep",
+   "date": "2026-12-11",
+   "stages_completed": [
+    "Owner asked for a reverse-engineering of what is winning this month/last month in the niche, not only Caterpillar-subject winners",
+    "Sweep: 226 searches (113 queries x this-month filters), 2,230 distinct videos, 1,719 long-form <=35 days in lane; channel pass on 66 channels; metadata on 25 comparables; thumbnail contact sheet of 50",
+    "Findings: brand decision stories (why X quit) 76-107K this month vs plain brand history 4.2K on the same channel; 'why America can't build X' 88-365K incl. 2.5K-sub and 84-sub channels; 'why everyone is suddenly buying a Chinese X' 78-225K on 2.3K subs; daily fear-template channels collapsing (Pruitt median 978 on 18 uploads, Highway Iron median 26)",
+    "Wrote production/CURRENT_WINNERS_2026-12-11.md; re-angled VIDEO_05 brief to the four-exits decision story with sourced rows 21-24 and Victoria TX resolved; queued video 6 (cost stack retitled 'Why America can't build a $175,000 excavator') and video 7 / re-package of upload 5 ('Why everyone is suddenly buying a Chinese mini excavator')"
+   ]
   }
  ],
  "generated_at": "2026-12-04T12:12:33Z",
@@ -197,6 +226,10 @@
      "ctr_daily_dec3_pct": 5.7,
      "avg_view_duration_s": 299,
      "note": "daily CTR climbed 0 -> ~2% (day 1) -> 5.7% (day 2) as placements settled; blended 2.5% is dragged by day-1 suggested placements; catalogue videos (Deere Killer 80, CAT Killer 42) revived in the 48h realtime"
+    },
+    {
+     "at": "2026-12-11",
+     "views": 618
     }
    ],
    "pending": [
@@ -295,6 +328,10 @@
      "channel_views_48h": 1166,
      "shape": "single Browse batch spike around hours 5-12, then a flat tail higher than the pre-upload baseline",
      "note": "video-level split not shown; owner reports distribution 'stopped' after the batch, same shape seen on owner's two GTA channels"
+    },
+    {
+     "at": "2026-12-11",
+     "views": 693
     }
    ],
    "pending": [
@@ -338,10 +375,71 @@
      },
      "rank_first_16h": "2 of 10",
      "note": "single Browse batch ~h7-h14 then flat; smallest first batch of the three new uploads; worst retention; CTR above videos 1-2 but below the 6% gate"
+    },
+    {
+     "at": "2026-12-11",
+     "views": 528
     }
    ],
    "notes": "Published title differs from brief main title; keeps rules (declarative, Caterpillar named, number). Suppression test: owner sends impressions and CTR at h2,4,6,8,12,24.",
    "packaging_decision_2026-12-07": "set worker Variant B2 (COMING FOR CAT., two machines) live; keep A1 and C1 in Test & Compare"
+  },
+  {
+   "video_id": "QzcA-X42v1Q",
+   "video_number": 4,
+   "opportunity_id": "none (no brief)",
+   "published_title": "What China Understands About Trucks That America Doesn't",
+   "published_at": "2026-12-09",
+   "snapshots": [
+    {
+     "at": "2026-12-10T08:05 local",
+     "hours_since_publish": 14,
+     "views": 74,
+     "impressions": 1300,
+     "ctr_pct": 2.7,
+     "avd": "5:01",
+     "avg_pct_viewed": 30,
+     "watch_time_h": 4.7,
+     "subs": 0,
+     "sources": {
+      "suggested": 46,
+      "browse": 27,
+      "playlist": 1
+     },
+     "subscriber_watch_time_pct": 0.6,
+     "content_suggesting": "trucker lifestyle, artillery, flight sim (off-niche)",
+     "likes_vs_dislikes": "50%"
+    }
+   ],
+   "notes": "produced outside the brief process"
+  },
+  {
+   "video_id": "5AUkxbGAM2s",
+   "video_number": 5,
+   "opportunity_id": "OPP-003/OPP-030 subject, no brief",
+   "published_title": "Nobody Saw China's $4,000 Excavators Coming - Now They're Selling Like Crazy",
+   "published_at": "2026-12-10",
+   "snapshots": [
+    {
+     "at": "2026-12-11T02:48 local",
+     "hours_since_publish": 8.6,
+     "views": 46,
+     "impressions": 803,
+     "ctr_pct": 3.1,
+     "avd": "6:19",
+     "avg_pct_viewed": 39,
+     "watch_time_h": 4.1,
+     "subs": 0,
+     "sources": {
+      "suggested": 28,
+      "browse": 17,
+      "other": 1
+     },
+     "content_suggesting": "spider expert, pool, balcony solar, style fixes (random)",
+     "thumbnail": "flag + red mini excavator + yellow rival with price tags, '$4,000?' (follows corrected rule)"
+    }
+   ],
+   "notes": "produced outside the brief process"
   }
  ],
  "weekly_refreshes": [

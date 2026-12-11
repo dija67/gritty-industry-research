@@ -1,0 +1,41 @@
+{
+ "channel_name": "Fable Tech",
+ "channel_id": "UCUc3kFgEL2Joc_d7t68QbOw",
+ "channel_url": "https://www.youtube.com/channel/UCUc3kFgEL2Joc_d7t68QbOw",
+ "handle_url": "https://www.youtube.com//@Fable_Tech/videos",
+ "subscriber_count": null,
+ "description": "",
+ "video_count_listed": 4,
+ "listing_cap": 300,
+ "collected_at": "2026-12-11T10:31:52Z",
+ "videos": [
+  {
+   "video_id": "ZqEGCJjTaHY",
+   "title": "The Truth About Neuralink: Elon Musk's Last Resort",
+   "view_count": 8800,
+   "duration_s": 993,
+   "url": "https://www.youtube.com/watch?v=ZqEGCJjTaHY"
+  },
+  {
+   "video_id": "DWhmcVWk0Zw",
+   "title": "Why the World's Biggest Tech Companies Fear Elon Musk's New Factory",
+   "view_count": 101000,
+   "duration_s": 1038,
+   "url": "https://www.youtube.com/watch?v=DWhmcVWk0Zw"
+  },
+  {
+   "video_id": "9Mc26TEcLZs",
+   "title": "Why the World Cant Live Without Taiwan",
+   "view_count": 726,
+   "duration_s": 1123,
+   "url": "https://www.youtube.com/watch?v=9Mc26TEcLZs"
+  },
+  {
+   "video_id": "bln2RbnjxmQ",
+   "title": "Anthropic Is Worth 1.7 Trillion Is It a Bubble",
+   "view_count": 460,
+   "duration_s": 1179,
+   "url": "https://www.youtube.com/watch?v=bln2RbnjxmQ"
+  }
+ ]
+}
