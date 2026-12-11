@@ -1,4 +1,6 @@
-# VIDEO 05 BRIEF — SANY outsold Caterpillar in excavators in 2020. Caterpillar just had its biggest quarter ever.
+# VIDEO 05 BRIEF — Caterpillar let China take excavators. Here is where the money went.
+
+**Re-angled 2026-12-11** after the current-winners sweep (`production/CURRENT_WINNERS_2026-12-11.md`): the live format this month is the brand *decision* story ("Why Caterpillar Quit Farming" 77.6K, "Why Ford Quit Trucking" 95.4K, "Why Caterpillar Refuses To Sell Trucks" 106.8K, "John Deere Is Losing Everything" 75.9K on 6K subs), while a plain brand history did 4.2K on the same channel in the same month. The facts below are unchanged; the spine is now four exits and one bet.
 
 **Opportunity:** OPP-012 (brand history with a China epilogue; score 71 at research time, raised to the next slot on 2026-12-11 because it combines the three structures that have measured 100K+ on small faceless channels in this niche, see §0). **Format:** rivalry history with a twist (structure 5 of the rotation; videos 1–5 were a showdown, an engine history, a show round-up, and two unbriefed uploads). **Target length:** 17–19 min, about 2,800 words. **Written:** 2026-12-11. **Publish window:** 18–22 December. The Q3 2026 record quarter is the freshness hook and holds until Cat's Q4 results in late January.
 
@@ -21,27 +23,29 @@ Three structures recur: **brand history** (1.45M), **Cat versus a named rival** 
 The owner's own 157K video proves the subject on this channel. Its thumbnail (red SANY vs yellow Cat, flag, "END OF CAT?") is the channel's highest-CTR composition. This brief uses the same four elements in a new layout, per `production/PACKAGING_RULE_UPDATE_2026-12-07.md`.
 
 ## 1. The one claim this video makes
-In 2020 a company founded in 1989 sold more excavators than Caterpillar for the first time. Six years later Chinese makers sell three excavators in ten worldwide, Caterpillar's share in China keeps shrinking, and Caterpillar just posted $20.7 billion in a single quarter with a $78 billion backlog. Both facts are true at once, and the reason is that Caterpillar stopped fighting China for excavators and went where China cannot follow yet: mining, power and the machines that run with nobody in them.
+Caterpillar has walked away from four markets in 25 years: farm tractors (Challenger sold to AGCO, 2002), truck engines (announced 2008, effective with EPA 2010), trucks (February 2016) and, without ever announcing it, excavator volume (SANY took the crown in 2020). Each time the trade press called it retreat. The money went to mining (Bucyrus, 2011), power (data-centre turbines and engines) and machines that run with nobody in them (820+ autonomous trucks), and Caterpillar just posted $20.7 billion in a quarter with a $78.1 billion backlog. The older framing follows: in 2020 a company founded in 1989 sold more excavators than Caterpillar for the first time. Six years later Chinese makers sell three excavators in ten worldwide, Caterpillar's share in China keeps shrinking, and Caterpillar just posted $20.7 billion in a single quarter with a $78 billion backlog. Both facts are true at once, and the reason is that Caterpillar stopped fighting China for excavators and went where China cannot follow yet: mining, power and the machines that run with nobody in them.
 
 ## 2. Final packaging
-**Title (main, 96 characters):** SANY Outsold Caterpillar in Excavators in 2020. Caterpillar Just Had Its Biggest Quarter Ever.
-**Alt A (Test & Compare):** How Caterpillar Lost Excavators to China and Still Posted a $20.7 Billion Quarter
-**Alt B:** China Sells 3 in 10 of the World's Excavators. Here Is How Caterpillar Is Still Number One.
+**Title (main, 76 characters):** Caterpillar Let China Take Excavators. It Just Posted a $78 Billion Backlog.
+**Alt A (Test & Compare):** Why Caterpillar Stopped Fighting China for Excavators
+**Alt B:** Caterpillar Quit Farming, Quit Trucks and Lost Excavators to China. Here Is Why It Won Anyway.
+(Earlier candidates, kept for reference: "SANY Outsold Caterpillar in Excavators in 2020. Caterpillar Just Had Its Biggest Quarter Ever."; "China Sells 3 in 10 of the World's Excavators. Here Is How Caterpillar Is Still Number One.")
 Rules kept: declarative, Caterpillar named, one number, no question mark, none of the banned words.
 
 **Thumbnail (rule: American machine + Chinese machine + China cue + verdict; the worker delivers the full concept and ChatGPT prompts in THUMBNAIL.md):**
-- **Variant A, live first, "over-under":** top half a yellow Cat 395 or D11 three-quarter front, photoreal press image; bottom half a red SANY SY500H, same angle, same scale, a small Chinese flag on the SANY's cab or a red-flag strip on the bottom edge. A single verdict across the middle seam: "CAT LOST?" white with a black stroke, the question mark in red. Nothing else. This is the 157K composition's four elements in a new layout (that one was left-right with a diagonal).
+- **Variant A, live first, "over-under":** top half a yellow Cat 395 or D11 three-quarter front, photoreal press image; bottom half a red SANY SY500H, same angle, same scale, a small Chinese flag on the SANY's cab or a red-flag strip on the bottom edge. A single verdict across the middle seam, written as a judgement, not a label (sweep §4): "CAT GAVE UP?" white with a black stroke, the question mark in red. Nothing else. Backup verdict: "IT WALKED AWAY". This is the 157K composition's four elements in a new layout (that one was left-right with a diagonal).
 - **Variant B, "scoreboard":** the two machines left-right as in the 157K thumbnail but no diagonal; a two-line scoreboard in the top band: "2020: SANY" red, "2026: CAT $78B" yellow. Flag cue on the SANY side.
 - **Variant C, "huge number":** yellow Cat 395 alone filling the frame, hi-vis worker for scale, the SANY as a red inset bottom-left with a flag; "$78 BILLION" yellow, "BACKLOG" white.
 - 168 px check on all three. No faces, no "VS", no "killer".
 
 **Description (first 600 characters carry the search weight; chapters and sources mandatory; tags entered in Studio):**
 ```
-In 2020 SANY sold 98,705 excavators and Caterpillar sold 75,772. It was the first time a Chinese company had topped the world excavator table [S1]. Six years later Chinese makers sell about 30% of the world's excavators, up from 6% a decade ago [S2], and Caterpillar's share in China keeps shrinking [S3]. Caterpillar has just reported the biggest quarter in its history: $20.7 billion in sales and a $78.1 billion backlog [S4]. This is the hundred-year story of how Caterpillar got here, how it went to China, where it lost, and where it won.
+Caterpillar sold its farm tractors in 2002 [S18], quit truck engines in 2008 [S19] and quit trucks in 2016 [S20]. In 2020 SANY sold 98,705 excavators and Caterpillar sold 75,772, the first time a Chinese company had topped the world excavator table [S1]. Six years later Chinese makers sell about 30% of the world's excavators, up from 6% a decade ago [S2], and Caterpillar's share in China keeps shrinking [S3]. Caterpillar has just reported the biggest quarter in its history: $20.7 billion in sales and a $78.1 billion backlog [S4]. This is the hundred-year story of how Caterpillar got here, how it went to China, where it lost, and where it won.
 
 What we cover
 • 1925: Holt and Best merge; 1931: the Diesel Sixty [S5][S6]
 • 1982–84: Caterpillar loses almost $1 billion and nearly dies [S7]
+• Four exits: farm tractors 2002, truck engines 2008, trucks 2016, excavator volume 2020 [S18][S19][S20][S1]
 • The 1970s pipelayer sale and the 1994 Xuzhou plant, a joint venture with XCMG [S8][S9]
 • 2011–13: the $8.8 billion Bucyrus deal and the $580 million China write-off [S10][S11]
 • 2020: SANY takes the excavator crown [S1]; SANY's Georgia plant since 2011 [S12]
@@ -54,7 +58,7 @@ Chapters
 1:30 How Caterpillar became Caterpillar (1925–1954)
 4:30 The year Caterpillar nearly died (1982–1984)
 6:30 Caterpillar goes to China (1975–1994)
-9:00 The crossover (2011–2020)
+8:30 Four exits: tractors, truck engines, trucks, excavators (2002–2020)
 12:00 Where Caterpillar lost
 13:30 Where Caterpillar won (Q3 2026)
 16:00 The scoreboard, and what it means for you
@@ -77,6 +81,10 @@ Sources
 [S15] SANY H1 2026: revenue ~$7.89bn (+19.5%), overseas 61%, excavators $3.14bn (+21.8%) — https://www.prnewswire.com/il/news-releases/sany-heavy-industry-h1-2026-revenue-rises-1949-yoy-to-usd--7-89-billion-with-overseas-revenue-accounting-for-61-33-302872057.html
 [S16] D9 introduced 1954, first production unit April 1955 — https://www.caterpillar.com/en/company/history/1950.html
 [S17] China excavator sales Jan–Oct 2026: 234,499 units (+22%) (CCMA via Yellow Table coverage) — same as S3
+[S18] Challenger tractor business sold to AGCO, completed March 2002; DeKalb assembly; Cat stays a component supplier — https://www.fwi.co.uk/news/agco-wraps-up-challenger-deal · https://www.fleetowner.com/news/fleet_caterpillar_sell_mt
+[S19] June 2008: Caterpillar will not supply EPA 2010 on-highway truck engines; on-highway under 10% of engine income; Navistar truck alliance — https://dieselnet.com/news/2008/06cat.php · https://www.sec.gov/Archives/edgar/data/0000018230/000001823008000264/ex99-1.htm · https://www.ccjdigital.com/business/article/14910650/cats-out-of-the-bag
+[S20] 26 Feb 2016: Caterpillar ends its vocational truck line (CT660/CT680/CT681), about 70 jobs, planned Victoria, Texas build dropped — https://www.enr.com/articles/38942-caterpillar-ends-production-of-vocational-truck-line · https://khl.com/news/Caterpillar-ends-on-highway-vocational-truck-production/1115751.article
+[S21] Victoria, Texas hydraulic excavator plant: grand opening August 2012, $200m, models moved from Aurora, Illinois and Akashi, Japan, seven models at full capacity — https://prnewswire.com/news-releases/caterpillar-celebrates-grand-opening-of-new-hydraulic-excavator-facility-in-victoria-texas-167193785.html · https://www.khl.com/news/caterpillars-texas-excavator-factory-opens/78412.article
 
 Figures are as reported on the dates shown. Unit rankings are Off-Highway Research estimates as quoted by the companies and the trade press.
 ```
@@ -102,15 +110,19 @@ Figures are as reported on the dates shown. Unit rankings are Off-Highway Resear
 | 15 | Autonomy | 820+ autonomous Cat trucks, 11bn tonnes, no reported injuries (Jan 2026) | VERIFIED company statement | S14 |
 | 16 | SANY 2026 | H1 revenue ~$7.89bn (+19.5%); overseas 61%; excavators $3.14bn (+21.8%) | VERIFIED company release | S15 |
 | 17 | China market 2026 | 234,499 excavators Jan–Oct (+22%) | VERIFIED as quoted; "almost half exported" is secondary, use "a large share exported" | S17 |
-| 18 | Cat 320 built in Victoria, Texas | not confirmed by search | **MUST VERIFY** or cut the line | — |
+| 18 | Cat excavators built in Victoria, Texas | plant opened August 2012, $200m, models moved from Aurora and Akashi; which models (320 or not) is not confirmed | VERIFIED plant; say "Caterpillar builds excavators in Victoria, Texas", do not name the 320 | S21 |
 | 19 | SANY founded 1989 | from research DB (SANY history) | VERIFIED earlier (video 1 sources S19–S20) | video 1 |
 | 20 | Cat 10-K names SANY, XCMG, LiuGong as competitors | FY2020 wording confirmed; FY2025 wording not checked | say "Caterpillar's own annual report lists them", cite the 10-K | 10-K |
+| 21 | Exit 1: farm tractors | Challenger business sold to AGCO, deal announced Dec 2001, completed March 2002; Cat remained a component supplier; a former Cat executive cited the soft construction market | VERIFIED | S18 |
+| 22 | Exit 2: truck engines | June 2008: no EPA 2010 on-highway engines; on-highway had never been more than about 10% of engine income (trade press); Cummins left as the only independent heavy engine maker | VERIFIED; say "under a tenth", cite the 8-K | S19 |
+| 23 | Exit 3: trucks | CT660 launched 2011 (built by Navistar); 26 Feb 2016 Cat ends the vocational truck line, about 70 jobs, after a cost plan that cut 5,000 jobs | VERIFIED | S20 |
+| 24 | Exit 4: excavator volume | never announced; the 2020 unit crossover (row 1) and Chinese OEMs' 30% (row 2) are the evidence; Cat's own release stresses backlog, power and autonomy (row 4) | INFERENCE, say "Caterpillar never announced this one" on screen | S1, S2, S4 |
 
 ## 4. Retention rules
 1. Cold open puts both facts on screen in the first 20 seconds, then: "Both are true. The next seventeen minutes explain how."
 2. Every chapter ends with a scoreboard card (SANY column red, Cat column yellow) that gains one row. The scoreboard is the running device; it fills by the end.
 3. Caterpillar is never the villain or the victim. Each loss chapter is followed by what Cat did about it.
-4. Re-hook at 6:30: "Then Caterpillar did something no American machinery company had done: it went to China to build."
+4. Re-hook at 6:30: "Then Caterpillar did something no American machinery company had done: it went to China to build." Re-hook at 8:30: "Over the next twenty years Caterpillar walked away from four markets. It announced three of them."
 5. Re-hook at 13:30: "Here is the part the 'Caterpillar is finished' videos leave out."
 6. Every number has a source stamp in the corner. ESTIMATE stamp on unit rankings.
 7. Under 19 minutes. Chapter 3 (1982–84) is the one to shorten.
@@ -121,8 +133,8 @@ Figures are as reported on the dates shown. Unit rankings are Off-Highway Resear
 | 0:00–1:30 | Two facts | 98,705 vs 75,772 (2020). $20.7bn and $78.1bn (Q3 2026). "Both are true." The promise: how a company founded in 1989 outsold one founded in 1925, and why that did not end Caterpillar. | Two number cards punch in; the empty scoreboard appears |
 | 1:30–4:30 | Becoming Caterpillar | Holt and Best, 1925 (row 5). Diesel Sixty 1931 (row 6). D9 1954 (row 7). The machine that built the Interstates and the dams. Scoreboard row: "1925: Cat founded / 1989: SANY founded". | Archive stills (Cat history pages, credited), D9 footage |
 | 4:30–6:30 | The year it nearly died | 1982–84, just under $1bn lost, seven-month strike (row 8). Why it matters: Cat has been written off before. Scoreboard row. | Newspaper cards, 1980s plant footage |
-| 6:30–9:00 | Caterpillar goes to China | Re-hook. Pipelayers in the 1970s (row 9). Xuzhou 1994, a joint venture with XCMG, the company now third in the world (row 10). Six plants today. "Caterpillar taught China to build excavators, then bought out its partner." Scoreboard row. | Map, Xuzhou plant footage (Cat), XCMG logo card |
-| 9:00–12:00 | The crossover | Bucyrus 2011 (row 11): Cat bets on mining. Siwei 2013 (row 12): the China deal that went wrong. SANY in Georgia 2011 (row 13). 2020: SANY 98,705 vs Cat 75,772 (row 1). Scoreboard row: "2020: SANY #1 in excavators". | Timeline, SANY Peachtree City footage, number cards |
+| 6:30–8:30 | Caterpillar goes to China | Re-hook. Pipelayers in the 1970s (row 9). Xuzhou 1994, a joint venture with XCMG, the company now third in the world (row 10). Six plants today. "Caterpillar taught China to build excavators, then bought out its partner." Scoreboard row. | Map, Xuzhou plant footage (Cat), XCMG logo card |
+| 8:30–12:00 | Four exits | Exit 1, 2002: Challenger to AGCO (row 21). Exit 2, 2008: no EPA 2010 truck engines, Cummins left alone (row 22). Exit 3, 2016: the CT660 line ends (row 23). Bucyrus 2011 between them (row 11): the money goes to mining. Siwei 2013 (row 12). SANY in Georgia 2011 (row 13). Exit 4, the one never announced: 2020, SANY 98,705 vs Cat 75,772 (rows 1, 24). Scoreboard row per exit. | Four exit cards on one timeline, Challenger/CT660/Cat truck-engine stills, SANY Peachtree City footage, number cards |
 | 12:00–13:30 | Where Caterpillar lost | China share shrinking, no number (row 3). Chinese makers 30% of world excavators (row 2). China's market 234,499 units in ten months of 2026 (row 17). SANY H1 2026, 61% overseas (row 16). Scoreboard row. | Share cards, SANY export footage |
 | 13:30–16:00 | Where Caterpillar won | Re-hook. Q3 2026 (row 4): record quarter, record backlog, power generation +30% for data centres, construction +18%. 820 driverless trucks and 11 billion tonnes (row 15). Yellow Table 2026: Cat #1 at $37.5bn, more than XCMG and SANY combined by the table's own figures (row 14). "Caterpillar did not win excavators back. It changed the game it was playing." Scoreboard row. | Earnings cards, data-centre genset footage (Cat), autonomous truck footage (Cat), Yellow Table card |
 | 16:00–17:30 | The scoreboard, and you | Full scoreboard. Three buyers: a 20-ton excavator buyer in America (the Chinese dealer network is here, video 1), a mine (Cat's autonomy lead), a utility (Cat's power backlog). One honest-uncertainty sentence: unit rankings are estimates. Comment question: "Which one would you bet on for the next ten years?" End screen 20 s: video 1 and the 157K video. | Scoreboard, verdict card, end screen |
@@ -144,7 +156,8 @@ Figures are as reported on the dates shown. Unit rankings are Off-Highway Resear
 - Scoreboard card: same position every time, bottom-right, 0.6 s hold.
 
 ## 8. Verification checklist before locking the script
-- [ ] Row 18 (Victoria, Texas) confirmed or cut.
+- [x] Row 18 (Victoria, Texas) confirmed: plant yes, model list no. Do not name the 320 as Victoria-built.
+- [ ] Rows 21–23: the script quotes the exits with the year and the source card; row 24 is said as an inference.
 - [ ] Row 14: find SANY's Yellow Table figure or keep "sixth" only.
 - [ ] Row 20: confirm the FY2025 10-K still names SANY and XCMG (search the filing for "Sany").
 - [ ] Every [S] tag resolves to a live URL; chapters and tags entered in Studio before publishing.

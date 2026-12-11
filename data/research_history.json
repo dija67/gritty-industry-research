@@ -126,6 +126,16 @@
     "Reverse-engineered Caterpillar-subject winners (Heavymatic 1.45M history; Massive Machina 105K and Beast Machines 86K Cat-vs-rival on <6K subs; Construction Legends 102K rivalry-history; own 157K)",
     "Wrote production/VIDEO_05_CAT_LOST_THE_CROWN/BRIEF.md (OPP-012) with 20-row sourced facts table; video 4 cost-stack brief remains queued after it"
    ]
+  },
+  {
+   "session_id": "2026-12-11-current-winners-sweep",
+   "date": "2026-12-11",
+   "stages_completed": [
+    "Owner asked for a reverse-engineering of what is winning this month/last month in the niche, not only Caterpillar-subject winners",
+    "Sweep: 226 searches (113 queries x this-month filters), 2,230 distinct videos, 1,719 long-form <=35 days in lane; channel pass on 66 channels; metadata on 25 comparables; thumbnail contact sheet of 50",
+    "Findings: brand decision stories (why X quit) 76-107K this month vs plain brand history 4.2K on the same channel; 'why America can't build X' 88-365K incl. 2.5K-sub and 84-sub channels; 'why everyone is suddenly buying a Chinese X' 78-225K on 2.3K subs; daily fear-template channels collapsing (Pruitt median 978 on 18 uploads, Highway Iron median 26)",
+    "Wrote production/CURRENT_WINNERS_2026-12-11.md; re-angled VIDEO_05 brief to the four-exits decision story with sourced rows 21-24 and Victoria TX resolved; queued video 6 (cost stack retitled 'Why America can't build a $175,000 excavator') and video 7 / re-package of upload 5 ('Why everyone is suddenly buying a Chinese mini excavator')"
+   ]
   }
  ],
  "generated_at": "2026-12-04T12:12:33Z",

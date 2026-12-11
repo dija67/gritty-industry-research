@@ -1,0 +1,59 @@
+{
+ "video_id": "bzCgxFw4T3E",
+ "url": "https://www.youtube.com/watch?v=bzCgxFw4T3E",
+ "title": "Why Everyone Is Suddenly Buying a Chinese 3D Printer",
+ "channel_name": "Molten Nation",
+ "channel_id": "UCHVu6VVegL0py7vygHVvN_Q",
+ "channel_url": "https://www.youtube.com/channel/UCHVu6VVegL0py7vygHVvN_Q",
+ "channel_subscribers_at_collection": 2300,
+ "view_count": 77756,
+ "like_count": 468,
+ "comment_count": 75,
+ "upload_date": "20261122",
+ "duration_s": 999,
+ "description": "Five years ago desktop 3D printers were a hobbyist's project. Now one Shenzhen company, Bambu Lab, outsells its biggest rival nearly four to one \u2014 by that rival's own regulatory filing. This video covers what changed in 2022, why it wasn't the technology or the price, how a team from DJI ran the drone playbook a second time, and the fight that followed: the 2025 firmware lock, the 2026 cease-and-desist over an OrcaSlicer fork, and the Software Freedom Conservancy's argument that Bambu Studio \u2014 a fork of PrusaSlicer \u2014 owes its users the rights of its copyleft licence.\n\nChapters:\n0:00 The printer nobody takes seriously\n2:00 The Printer Was A Project\n4:38 Fourteen Spools Per Machine\n7:11 The Movement That Gave It Away\n9:30 The Drone Playbook\n11:40 The Bill Arrives\n14:08 The Case For Closed\n\nMarket share figures are from Creality's Hong Kong listing documents as reported in the press. The copyleft dispute is unresolved; Bambu Lab says its changes were security measures.",
+ "tags": [],
+ "categories": [
+  "People & Blogs"
+ ],
+ "chapters": [
+  {
+   "start_time": 0,
+   "title": "The printer nobody takes seriously",
+   "end_time": 120
+  },
+  {
+   "start_time": 120,
+   "title": "The Printer Was A Project",
+   "end_time": 278
+  },
+  {
+   "start_time": 278,
+   "title": "Fourteen Spools Per Machine",
+   "end_time": 431
+  },
+  {
+   "start_time": 431,
+   "title": "The Movement That Gave It Away",
+   "end_time": 570
+  },
+  {
+   "start_time": 570,
+   "title": "The Drone Playbook",
+   "end_time": 700
+  },
+  {
+   "start_time": 700,
+   "title": "The Bill Arrives",
+   "end_time": 848
+  },
+  {
+   "start_time": 848,
+   "title": "The Case For Closed",
+   "end_time": 999
+  }
+ ],
+ "thumbnail_url": "https://i.ytimg.com/vi_webp/bzCgxFw4T3E/maxresdefault.webp",
+ "collected_at": "2026-12-11T10:34:31Z",
+ "source": "yt-dlp mweb player client (public)"
+}
