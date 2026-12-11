@@ -8,11 +8,11 @@
    - keep `SCRIPT_STYLE_GUIDE.md`, `PRODUCTION_PLAYBOOK.md` and your retention JSON.
 3. Start a **new chat** and paste message 1.
 
-**Title:** message 1 uses the worker's recommended title. If you choose "Caterpillar Let China Take Excavators. It Just Posted a $78 Billion Backlog." instead, change the first line of message 1. The script then has to say early that Caterpillar never announced this one.
+**Title:** locked as "Why Caterpillar Stopped Fighting China for Excavators". The script answers the "why" from Caterpillar's record and says once that Cat never announced it.
 
 ## Message 1 (paste)
 ```
-You are writing the script for the next Gritty Industry video: "Caterpillar Lost the Excavator Crown to China. Then It Posted a $78 Billion Backlog."
+You are writing the script for the next Gritty Industry video: "Why Caterpillar Stopped Fighting China for Excavators". The title is locked by the owner. The video answers its "why" from Caterpillar's record (BRIEF_v2.md §1).
 
 Use BRIEF_v2.md as the only source of facts, the outline and the source tags. Follow SCRIPT_STYLE_GUIDE.md. Use PRODUCTION_PLAYBOOK.md §4 for the format.
 
@@ -25,7 +25,7 @@ The retention JSON is a strategic reference for retention psychology, pacing, em
 - Where the JSON conflicts with SCRIPT_STYLE_GUIDE.md §2–3, the style guide wins: name the companies in sentence one, no withholding, no hype phrases, comparison not threat.
 
 This story has a shape: two facts that look impossible together, and a hundred years that explain them. A scoreboard (SANY red, Cat yellow) gains one row per chapter. Use these loops, which the story already contains:
-(1) How can both facts be true?
+(1) How can both facts be true, and why did Caterpillar stop fighting for volume?
 (2) What did Caterpillar walk away from, and where did the money go?
 (3) Where was the crown actually won?
 (4) Is Caterpillar's new lead safe?
@@ -37,9 +37,13 @@ Hard requirements:
 4. The first lines state both facts within 20 seconds:
    - in twenty twenty, by Off-Highway Research's count, SANY sold about ninety-nine thousand excavators and Caterpillar about seventy-six thousand;
    - in the third quarter of twenty twenty-six, Caterpillar posted twenty point seven billion dollars in sales and a record seventy-eight billion dollar backlog.
-   Then: "Both are true. The next eighteen minutes explain how."
+   Then: "Both are true. The next eighteen minutes explain how." By 1:00, say once, in your own words: Caterpillar never announced that it stopped fighting China for excavators, but its money tells the story.
 5. The crown (chapter 6) must say plainly that more than 80% of SANY's 2020 sales were inside China, in a record home market, and that it was a ranking by units. Present it as the explanation for why the fight moved abroad, not as a gotcha. Never say SANY is "still number one".
-6. Never say Caterpillar "let", "gave", "surrendered" or "chose to give up" excavators. Cat never announced it. Say "the one thing Caterpillar never announced", and show that Cat still builds excavators in Victoria, Texas, and that its construction sales in North America grew 23% in Q3 2026.
+6. Deliver the title as an argument, not a quote. "Stopped fighting" means the fight for volume, mostly inside China's boom, not the excavator business.
+   - The evidence is the pattern: three exits, then the big money going to mining (Bucyrus), power and autonomy, while SANY won on units at home.
+   - Never say Caterpillar "said", "decided", "let", "gave", "surrendered" or "chose to give up" excavators.
+   - Show that Cat still builds excavators in Victoria, Texas, and that its construction sales in North America grew 23% in Q3 2026.
+   - The chapter 7 payoff line, in your own words: it stopped fighting for the most excavators and fought for the most valuable work instead.
 7. "Highest sales quarter ever" is CEO Joe Creed's phrase on the earnings call. Attribute it. The backlog "nearly doubled". Do not give a precise dollar change.
 8. Chapter 8, "The next fight", is required and must be fair:
    - China runs more driverless mine trucks than any other country (about 2,090 vs Australia's 1,024, July 2025);

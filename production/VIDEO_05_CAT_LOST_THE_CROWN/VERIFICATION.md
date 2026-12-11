@@ -49,7 +49,12 @@ caterpillar.com blocked automated access. Cat's own history pages were read thro
 - China's Jan–Nov 2026 excavator sales: 255,099 total; exports 131,675; home 123,424.
 
 ## Title
-"Let China Take Excavators" claims a choice no source records. Cat's construction segment grew 18% in Q3 2026 (North America +23%). **The worker recommends** "Caterpillar Lost the Excavator Crown to China. Then It Posted a $78 Billion Backlog." The research session owns the final call.
+"Let China Take Excavators" claims a choice no source records. Cat's construction segment grew 18% in Q3 2026 (North America +23%).
+
+**Locked by the owner (2026-12-11):** "Why Caterpillar Stopped Fighting China for Excavators". "Stopped fighting" is an interpretation, and no Cat statement says it. The script therefore:
+- presents it as the argument from Cat's record (three exits; its money went to mining, power and autonomy);
+- says once that Caterpillar never announced it;
+- says "stopped fighting" means the fight for volume, not the business, since Cat still builds excavators in Texas.
 
 ## Could not establish
 - A world excavator ranking for 2022–2025.

@@ -44,6 +44,11 @@ Meanwhile Caterpillar put its money into mining, power and autonomy. In Q3 2026 
 
 **Both facts are true.** The last chapter is honest about the next fight: China already runs more driverless mine trucks than any other country.
 
+**How the script delivers the locked title ("Why Caterpillar Stopped Fighting China for Excavators"):**
+- **The "why" is the pattern in Caterpillar's record**, told as the video's argument, not as a quote. Three times Cat walked away from a business and put the money where it earns more. Its biggest bets since 2011 went to mining (Bucyrus, $8.8bn), power (+30%) and autonomy, not to matching Chinese makers on volume.
+- **Say once, early (by 1:00), that Caterpillar has never said this in so many words:** "Caterpillar never announced it. Its money tells the story."
+- **"Stopped fighting" means the fight for volume, not the business.** Say plainly that Cat still builds excavators in Victoria, Texas, and that its construction sales in North America grew 23% in Q3 2026. What it did not do was chase China's record 2020 boom on units.
+
 ## 2. Packaging
 **The research session's title:** "Caterpillar Let China Take Excavators. It Just Posted a $78 Billion Backlog." (76 characters).
 - **The worker recommends against "Let China take":**
@@ -52,7 +57,12 @@ Meanwhile Caterpillar put its money into mining, power and autonomy. In Q3 2026 
   - SANY's lead was in units, mostly inside China.
 - The research session decides titles (`DECISION_PROTOCOL.md`). If the owner prefers it, it can stay, and the script will say plainly that Cat never announced this one.
 
-**Title (worker's recommendation, 84 characters):** Caterpillar Lost the Excavator Crown to China. Then It Posted a $78 Billion Backlog.
+**Title (main, locked by the owner 2026-12-11, 53 characters):** Why Caterpillar Stopped Fighting China for Excavators
+- A "why" title in the decision-story form that is winning this month (`CURRENT_WINNERS_2026-12-11.md` §8).
+- "Stopped fighting" is an interpretation. The script presents it as the argument the record supports, and says Cat never announced it (§1).
+
+**Optional Test & Compare challengers (the worker's earlier recommendation):**
+- Caterpillar Lost the Excavator Crown to China. Then It Posted a $78 Billion Backlog.
 
 **Alternatives:**
 - **Alt A (Test & Compare):** Caterpillar Quit Tractors, Trucks and Truck Engines. It Just Posted a $78 Billion Backlog. (90 characters; the decision-story form)
@@ -122,7 +132,7 @@ Meanwhile Caterpillar put its money into mining, power and autonomy. In Q3 2026 
 | Power | Chinese exports of large gensets (>2 MVA): 4,547 in Jan–Sep 2026, against 3,339 in all of 2025. Dongfang Electric won about 2.1 GW of gas turbines for a Canadian data-centre developer. GE Vernova, Siemens and Mitsubishi still dominate turbines | S27 |
 
 **Do not use:**
-- "Caterpillar let China take…" or "Caterpillar gave up excavators" as a fact. Cat never announced it; say "the one exit Caterpillar never announced" only as a question or framing.
+- "Caterpillar let China take…", "gave up excavators" or "Caterpillar said it would stop…" as a fact. Cat never announced it. The title's "stopped fighting" is delivered as the argument from the record (§1), with "Caterpillar never announced it" said once.
 - "SANY is still number one" (only 2020–21 are confirmed).
 - "Caterpillar's share in China keeps shrinking" (one weak blog, no figure).
 - "On-highway was under 10% of engine income" (no published figure).
@@ -215,6 +225,6 @@ Unit rankings are Off-Highway Research estimates as quoted by the companies and 
 8. **Never** show one brand's machine while naming another. No politicians. No AI renders of real models.
 
 ## 8. Before locking the script
-- [ ] The title choice: the research session's "Let China Take" or the worker's "Lost the Excavator Crown".
+- [x] Title locked by the owner: "Why Caterpillar Stopped Fighting China for Excavators".
 - [ ] Every [S] tag resolves to a live URL.
 - [ ] The thumbnail passes the 168 px check.
