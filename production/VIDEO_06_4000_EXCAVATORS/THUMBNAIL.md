@@ -123,3 +123,88 @@ Keep the bottom-right corner empty. No other text, no watermarks.
   - C: both prices read.
 - **Bottom-right** is empty.
 - Then log the winner in `THUMBNAIL_LOG.md`.
+
+---
+
+# v2 — replacement set (2026-12-11, after launch)
+
+## Why variant A failed (first hour: 182 impressions, 3.8% CTR)
+1. **It made the wrong machine the hero.** The Cat filled more than half the frame and the Chinese machine sat small at the right edge. At 168 px it reads as a Cat dealer ad. The video is about the Chinese machine.
+2. **Two price tags.** That breaks our own rule 6 ("one pointer, never two"). In the sweep, price tags were also the weakest device (Henry Calloway: 1.5K views with a price tag, 78K with the list sandwich).
+3. **"NOT A TOY." can't be decoded.** It answers a question the viewer hasn't heard yet. It also doesn't connect to the title, which is about China, $4,000 and selling.
+4. **"$4,999" contradicts "$4,000" in the title.**
+5. **The China cue was too small.** The flag decal disappears at 168 px.
+
+Caveats on the data: 182 impressions is a small sample, so the true CTR could be anywhere from about 1.5% to 8%. Two-thirds of the views came from suggested next to unrelated videos (balcony solar, a small EV). Still, swapping the thumbnail in the first day costs nothing.
+
+## Rules for v2
+- **The Chinese machine is the hero:** at least 45% of the frame, foreground, sharp. The Cat is the reference, in the background, but still recognisable at 168 px.
+- **A big China cue:** red stencil or crate markings at least 10% of the frame height. No tiny decals.
+- **Text uses the title's own number ($4,000) or a twist, and never a different price.**
+- **One pointer device at most.** No price tags in A2 or B2.
+
+## Variant A2 — "$4,000 / IN A BOX" (live first): the crate
+**Idea:** the biggest demand pool in the niche is "I bought an excavator from China and THIS arrived" (5.6M, 3.0M). An excavator that arrives in a wooden box is the surprise. "$4,000" ties it to the title.
+
+**Scene:**
+- **Setting:** a suburban American driveway, bright midday sun, blue sky.
+- **Centre-left (≈50% of the frame):** a large wooden shipping crate with its front panel pried off and leaning against it. Inside, a brand-new orange-and-black 1-tonne micro excavator, front three-quarter view, sharp, boom folded.
+- **Crate markings (the China cue):** a big red stencilled Chinese flag and red Chinese characters on the crate side (about 12% of the frame height). Plus "1 TON EXCAVATOR" in black stencil.
+- **Background right:** a yellow Cat mini excavator on a trailer hitched to a pickup at the kerb. Smaller, but in focus and recognisable.
+- Packing straw and loose crate boards on the driveway.
+
+**Text:**
+| Element | Words | Position | Colour | Size |
+|---|---|---|---|---|
+| Line 1 | $4,000 | top-left | yellow `#FFD400`, black outline | 24% |
+| Line 2 | IN A BOX | directly under it | white on a red `#E10600` box | 17% |
+
+**ChatGPT prompt:**
+```
+Create a photorealistic YouTube thumbnail, 16:9 landscape. Use the attached photos as exact references for a small Chinese 1-ton micro excavator (orange and black, open canopy, small gas engine) and a yellow Caterpillar mini excavator.
+Scene: a suburban American driveway in bright midday sun, blue sky. Centre-left, filling about half the frame: a large wooden shipping crate with its front panel pried off and leaning against it; inside, the brand-new orange micro excavator, front three-quarter view, boom folded, sharp and detailed. On the crate's side, a large red stencilled Chinese flag and red stencilled Chinese characters, plus "1 TON EXCAVATOR" in black stencil. Packing straw and loose boards on the driveway. In the right background, a yellow Caterpillar mini excavator on a trailer hitched to a pickup truck at the kerb, smaller but in focus. Hyper-detailed, saturated, crisp.
+Text in a heavy condensed sans-serif like Anton, ALL CAPS, exactly: top-left, huge "$4,000" in yellow (#FFD400) with a thick black outline; directly under it "IN A BOX" in white on a solid red (#E10600) box.
+Keep the bottom-right corner empty. No other text, no watermarks, no extra logos.
+```
+
+## Variant B2 — "SAME HOLE." / "1/7 THE PRICE": the pair, flipped
+**Idea:** the device from our best video (Video 1, "SAME JOB." + prices, 157K views), with the Chinese machine as the hero this time.
+
+**Scene:**
+- **Setting:** one fresh trench across a rural field, bright late-afternoon sun, blue sky.
+- **Foreground left (≈50% of the frame):** the orange Chinese micro excavator, front three-quarter view, bucket in the trench and full of dirt. A red Chinese flag painted large on the side of its boom (about 10% of the frame height).
+- **Background right, same trench:** a yellow Cat mini excavator digging the far end, side-on. Smaller because it's further away, but recognisable.
+- No price tags, no people.
+
+**Text:**
+| Element | Words | Position | Colour | Size |
+|---|---|---|---|---|
+| Line 1 | SAME HOLE. | top band | white, black outline | 22% |
+| Line 2 | 1/7 THE PRICE | under it | white on a red `#E10600` box | 16% |
+
+**ChatGPT prompt:**
+```
+Create a photorealistic YouTube thumbnail, 16:9 landscape. Use the attached photos as exact references for a small orange Chinese 1-ton micro excavator and a yellow Caterpillar mini excavator.
+Scene: one fresh trench running across a green rural field, bright late-afternoon sun from the left, blue sky. In the left foreground, filling about half the frame: the orange micro excavator, front three-quarter view, its bucket in the trench and full of dirt, with a large red Chinese flag painted on the side of its boom. In the right background, at the far end of the same trench: a yellow Caterpillar mini excavator digging, side view, smaller because it is further away but clearly recognisable. Hyper-detailed, saturated, crisp. No people, no price tags.
+Text in a heavy condensed sans-serif like Anton, ALL CAPS, exactly: across the top, huge "SAME HOLE." in white with a thick black outline; under it "1/7 THE PRICE" in white on a solid red (#E10600) box.
+Keep the bottom-right corner empty. No other text, no watermarks.
+```
+
+## Variant C2 — "29,000" / "IN ONE YEAR": the wave (revised B)
+Use variant B above, with two changes:
+- the **front crate is open and its machine is large** (about 35% of the frame), with a big red flag stencil on that crate;
+- the Cat moves to the right background.
+
+The text stays the same.
+
+## How to run it
+1. Replace the live thumbnail with **A2** now.
+2. Start **Test & Compare** with A2, B2 and C2. Test & Compare picks the winner by watch time share, so leave it running until YouTube declares one (usually 1–2 weeks at this channel's impressions).
+3. Log the winner in `THUMBNAIL_LOG.md`.
+
+## Check every output (v2)
+- The Chinese machine is the biggest object in the frame. The Cat is recognisable but smaller.
+- The flag or Chinese characters read at 168 px.
+- Exact text: "$4,000", "IN A BOX", "SAME HOLE.", "1/7 THE PRICE".
+- No "CAT" lettering on the Chinese machine. No invented brand name on it in readable text.
+- The bottom-right corner is empty.
