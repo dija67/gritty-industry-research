@@ -208,3 +208,32 @@ The text stays the same.
 - Exact text: "$4,000", "IN A BOX", "SAME HOLE.", "1/7 THE PRICE".
 - No "CAT" lettering on the Chinese machine. No invented brand name on it in readable text.
 - The bottom-right corner is empty.
+
+---
+
+# v3 — new text (2026-12-11, the owner rejected the v2 text)
+
+## What was wrong with the v2 text
+- **"$4,000 / IN A BOX":** it repeats the title's number and adds no tension. "In a box" sounds like a meme, not a reason to click.
+- **"SAME HOLE.":** it reads awkwardly and can be taken as an innuendo.
+- **"1/7 THE PRICE":** a fraction is unreadable at 168 px.
+- **"29,000 / IN ONE YEAR":** a number with no subject. The viewer doesn't know what the 29,000 are.
+
+**The rule for the text:** the title already says China, $4,000 and selling. The thumbnail must add what the title lacks, which is **the stakes for the viewer**: is it any good, and is it a threat? Use 2–4 short words, at least one of them emotional, readable at 168 px. No numbers.
+
+## The three texts (same scenes as v2; only the text and one detail change)
+| Variant | Scene | Line 1 | Line 2 | Why it should work |
+|---|---|---|---|---|
+| **A3 (live first)** | A2 crate on the driveway | **TOO CHEAP** (yellow `#FFD400`, black outline, 22%) | **TO IGNORE** (white on a red `#E10600` box, 17%) | A verdict with tension. It explains "selling like crazy" and sets up the catch. It's true: the price is real. |
+| **B3** | B2 trench. Change: the Chinese machine's bucket is lifting a **whole tree stump with roots** out of the ground; the Cat is in the background | **IT ACTUALLY** (white, black outline, 18%) | **DIGS.** (yellow `#FFD400`, black outline, 26%) | The twist answers the viewer's doubt ("a $4,000 excavator must be a toy"). The stump makes it believable at a glance. |
+| **C3** | B2 trench, Cat larger (≈35%) and the Chinese machine in front | **CAT CAN'T** (white, black outline, 20%) | **GO THIS LOW** (white on a red `#E10600` box, 17%) | The negation form, which was the best performer in the sweep, plus the US-vs-China tension. It's true: Cat's smallest machine is about $27,000 or more. Brand names in text were mixed in the sweep, so this is the challenger. |
+
+**ChatGPT:** use the v2 prompt for each scene and replace only its "Text in a heavy condensed sans-serif…" sentence with:
+- **A3:** `Text in a heavy condensed sans-serif like Anton, ALL CAPS, exactly: top-left, huge "TOO CHEAP" in yellow (#FFD400) with a thick black outline; directly under it "TO IGNORE" in white on a solid red (#E10600) box.`
+- **B3:** first add to the scene: `The small excavator's bucket is lifting a whole tree stump with its roots out of the ground, dirt falling.` Then the text: `Text in a heavy condensed sans-serif like Anton, ALL CAPS, exactly: across the top, "IT ACTUALLY" in white with a thick black outline, and under it, larger, "DIGS." in yellow (#FFD400) with a thick black outline.`
+- **C3:** `Text in a heavy condensed sans-serif like Anton, ALL CAPS, exactly: top-left "CAT CAN'T" in white with a thick black outline; directly under it "GO THIS LOW" in white on a solid red (#E10600) box.`
+
+## Spare lines, if none of these lands
+TOO GOOD TO BE TRUE? · WHAT'S THE CATCH? · CHEAPER THAN A USED TRUCK · NO DEALER NEEDED? · BUILT FOR $1,240
+
+(Question marks are allowed on thumbnails, but they performed worse in the sweep. "BUILT FOR $1,240" is the factory listing price [S9].)
