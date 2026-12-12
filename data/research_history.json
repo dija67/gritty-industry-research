@@ -1,461 +1,632 @@
 {
- "_schema": "data/research_history.json v1 \u2014 one entry per research session; never delete entries",
- "sessions": [
-  {
-   "session_id": "2026-11-29-stage1",
-   "date": "2026-11-29",
-   "stages_completed": [
-    "STAGE 1-13 first pass complete (2026-11-29)"
-   ],
-   "stages_pending": [
-    "transcript-based structure analysis when owner supplies transcripts",
-    "day-45 and day-90 refresh"
-   ],
-   "inputs_received": [
-    "Content_2026-07-20_2026-11-27_Gritty_Industry.zip"
-   ],
-   "capabilities_confirmed": [
-    "youtube_search",
-    "channel_listing",
-    "video_metadata_mweb",
-    "thumbnails",
-    "csv",
-    "json_validation",
-    "headless_browser_channel_pages"
-   ],
-   "capabilities_unavailable": [
-    "transcripts",
-    "watch_page_browser_playback",
-    "youtube_data_api"
-   ],
-   "notes": "First pass complete. Video DB is weighted to high-view videos (selection prioritised search-surfaced high-view videos and channel tops), so DB-level pattern medians are survivorship-biased; use search-sweep medians for structure comparisons and the DB for comparables/outliers.",
-   "collections": {
-    "search_pages": 218,
-    "search_videos": 2098,
-    "search_channels": 1279,
-    "channel_listings": 79,
-    "competitor_db_channels": 78,
-    "video_db_exact": 500,
-    "video_selection_total": 1450,
-    "reverse_engineered": 90,
-    "reverse_engineered_in_depth": 57,
-    "opportunities": 32
-   }
-  },
-  {
-   "session_id": "2026-11-30-second-pass",
-   "date": "2026-11-30",
-   "stages_completed": [
-    "Second-pass metadata collection: all 1,450 selected videos measured exactly (0 errors); outliers, title/thumbnail patterns, reverse-engineering skeleton (120), opportunities and reports rebuilt; validation passed",
-    "Owner-approved exclusion of 33 out-of-niche channels (182 videos: children's/toy, non-English, broadcast catalogues, general-interest/personal vlogs) via data/raw/excluded_channels.json; Spanish-language finds parked in data/raw/spanish_channel_leads.json for the Spanish channel; competitor DB 78 -> 67, video DB 1,450 -> 1,268, flagged outliers 827 -> 710; opportunity scores and comparables unchanged"
-   ],
-   "stages_pending": [
-    "transcript-based structure analysis when owner supplies transcripts",
-    "re-score backlog with real CTR/impressions after video 1 upload test",
-    "day-45 and day-90 refresh"
-   ],
-   "inputs_received": [],
-   "capabilities_confirmed": [
-    "youtube_search",
-    "channel_listing",
-    "video_metadata_mweb",
-    "thumbnails",
-    "csv",
-    "json_validation",
-    "headless_browser_channel_pages"
-   ],
-   "capabilities_unavailable": [
-    "transcripts",
-    "watch_page_browser_playback",
-    "youtube_data_api"
-   ],
-   "notes": "Opportunity totals unchanged (6/18/8 tiers, OPP-001 still 88): component scores are analyst-assigned from evidence and the new comparables confirmed rather than contradicted them; every comparable that sits in the video DB is now measured_exact (own videos stay measured_studio; 6 comparables outside the DB stay approximate_public). Outlier DB grew 500 -> 1,450 (827 flagged; <100K tier 31 -> 582 because the second pass covered the long tail). New strong signals: Heavymatic 'Cummins vs. Detroit Diesel' 313K (x4.4 median, supports OPP-004 and showdown cluster); Military Factory Japan undersea tunnel 5.1M (x214 median); EbikeSchool 'container of Chinese electric construction equipment' 3.27M and Our Life In Trees 'cheapest mini excavator' 757K (support OPP-003/030, but both are on-camera creators). Contamination: 9 'Blaze and the Monster Machines' cartoon videos, WELT/Free Documentary catalogue videos and ~3 Spanish/Chinese-language videos entered via search and inflate the 1M+ tier; they are not valid comparables.",
-   "collections": {
-    "search_pages": 218,
-    "search_videos": 2098,
-    "search_channels": 1279,
-    "channel_listings": 79,
-    "competitor_db_channels": 67,
-    "video_db_exact": 1268,
-    "video_selection_total": 1450,
-    "reverse_engineered": 120,
-    "reverse_engineered_in_depth": 55,
-    "opportunities": 32,
-    "videos_excluded": 182
-   }
-  },
-  {
-   "session_id": "2026-12-04-style-decision",
-   "date": "2026-12-04",
-   "stages_completed": [
-    "Owner asked to copy the style of The China Reporter / Snap Shift / 'States 2050'. Decision recorded in production/STYLE_DECISION_2026-12-04.md: adopt packaging mechanics, listicle and brand-history structures, fact-led declarative titles; reject consumer-tech subjects and shocked/insane/replace-forever vocabulary. 'States 2050' not found in DB or live search."
-   ]
-  },
-  {
-   "session_id": "2026-12-07-video4-brief",
-   "date": "2026-12-07",
-   "stages_completed": [
-    "Merged worker-chat branch ccr-36cd4d32-ifxjzw (video 1-3 scripts, descriptions, thumbnails, December thumbnail style guide)",
-    "Logged video 3 upload cqwqryqsjbI",
-    "Wrote production/VIDEO_04_COST_STACK/BRIEF.md (OPP-032, cost stack SANY SY215C vs Cat 320) with sourced facts table; prices remain MUST VERIFY"
-   ]
-  },
-  {
-   "session_id": "2026-12-07-click-gate",
-   "date": "2026-12-07",
-   "stages_completed": [
-    "Measured the click gate on 40 own uploads: every >=30K upload had CTR >=6%; retention alone medians 531 views; corr CTR~log views 0.58, pct viewed~log views -0.07",
-    "Corrected the thumbnail rule (American machine + Chinese machine + China cue + verdict); recorded in production/PACKAGING_RULE_UPDATE_2026-12-07.md; video 4 brief thumbnail section rewritten; video 3 thumbnail decision B2 live"
-   ]
-  },
-  {
-   "session_id": "2026-12-11-channel-decision",
-   "date": "2026-12-11",
-   "stages_completed": [
-    "Logged uploads 4 and 5 (no brief) and current views for 1-3",
-    "First-batch impressions trend 5.0K\u21922.3K\u21921.3K\u21920.8K; subscriber watch time 0.6%; random suggested placements",
-    "Cold-peer check: 1 of 9 cold peers has any recent upload \u226510K; new-channel breakouts measured in worker sweep (survivorship bias stated)",
-    "Decision recorded in production/CHANNEL_DECISION_2026-12-11.md: stop uploading to Gritty Industry, start a second channel, OPP-012 first; 'States 2050' found (123K subs, 771K max)"
-   ]
-  },
-  {
-   "session_id": "2026-12-11-video5-brief",
-   "date": "2026-12-11",
-   "stages_completed": [
-    "Owner decided to continue on Gritty Industry (second channel declined)",
-    "Reverse-engineered Caterpillar-subject winners (Heavymatic 1.45M history; Massive Machina 105K and Beast Machines 86K Cat-vs-rival on <6K subs; Construction Legends 102K rivalry-history; own 157K)",
-    "Wrote production/VIDEO_05_CAT_LOST_THE_CROWN/BRIEF.md (OPP-012) with 20-row sourced facts table; video 4 cost-stack brief remains queued after it"
-   ]
-  },
-  {
-   "session_id": "2026-12-11-current-winners-sweep",
-   "date": "2026-12-11",
-   "stages_completed": [
-    "Owner asked for a reverse-engineering of what is winning this month/last month in the niche, not only Caterpillar-subject winners",
-    "Sweep: 226 searches (113 queries x this-month filters), 2,230 distinct videos, 1,719 long-form <=35 days in lane; channel pass on 66 channels; metadata on 25 comparables; thumbnail contact sheet of 50",
-    "Findings: brand decision stories (why X quit) 76-107K this month vs plain brand history 4.2K on the same channel; 'why America can't build X' 88-365K incl. 2.5K-sub and 84-sub channels; 'why everyone is suddenly buying a Chinese X' 78-225K on 2.3K subs; daily fear-template channels collapsing (Pruitt median 978 on 18 uploads, Highway Iron median 26)",
-    "Wrote production/CURRENT_WINNERS_2026-12-11.md; re-angled VIDEO_05 brief to the four-exits decision story with sourced rows 21-24 and Victoria TX resolved; queued video 6 (cost stack retitled 'Why America can't build a $175,000 excavator') and video 7 / re-package of upload 5 ('Why everyone is suddenly buying a Chinese mini excavator')"
-   ]
-  }
- ],
- "generated_at": "2026-12-04T12:12:33Z",
- "uploads": [
-  {
-   "video_id": "V-zN_9wMUNI",
-   "opportunity_id": "OPP-001",
-   "brief": "production/VIDEO_01_SANY_vs_CAT/BRIEF.md",
-   "title": "SANY vs Caterpillar: We Compared the $175,000 Excavator to the $280,000 One",
-   "published": "2026-12-01",
-   "duration_s": 1095,
-   "thumbnail": "TH-07 split, 'SAME JOB.' + $175K / $280K",
-   "chapters_in_description": false,
-   "tags": false,
-   "snapshots": [
+  "_schema": "data/research_history.json v1 — one entry per research session; never delete entries",
+  "sessions": [
     {
-     "at": "first 1h45m (owner screenshots)",
-     "views": 6,
-     "ctr_pct": 7.1,
-     "avg_view_duration_s": 38,
-     "avd_vs_channel_usual_s": -149,
-     "traffic": {
-      "browse_pct": 66.7,
-      "search_pct": 16.7,
-      "notifications_pct": 16.7
-     },
-     "ranking_by_views_first_1h45": "7 of 10",
-     "retention_graph": "not yet processed"
+      "session_id": "2026-11-29-stage1",
+      "date": "2026-11-29",
+      "stages_completed": [
+        "STAGE 1-13 first pass complete (2026-11-29)"
+      ],
+      "stages_pending": [
+        "transcript-based structure analysis when owner supplies transcripts",
+        "day-45 and day-90 refresh"
+      ],
+      "inputs_received": [
+        "Content_2026-07-20_2026-11-27_Gritty_Industry.zip"
+      ],
+      "capabilities_confirmed": [
+        "youtube_search",
+        "channel_listing",
+        "video_metadata_mweb",
+        "thumbnails",
+        "csv",
+        "json_validation",
+        "headless_browser_channel_pages"
+      ],
+      "capabilities_unavailable": [
+        "transcripts",
+        "watch_page_browser_playback",
+        "youtube_data_api"
+      ],
+      "notes": "First pass complete. Video DB is weighted to high-view videos (selection prioritised search-surfaced high-view videos and channel tops), so DB-level pattern medians are survivorship-biased; use search-sweep medians for structure comparisons and the DB for comparables/outliers.",
+      "collections": {
+        "search_pages": 218,
+        "search_videos": 2098,
+        "search_channels": 1279,
+        "channel_listings": 79,
+        "competitor_db_channels": 78,
+        "video_db_exact": 500,
+        "video_selection_total": 1450,
+        "reverse_engineered": 90,
+        "reverse_engineered_in_depth": 57,
+        "opportunities": 32
+      }
     },
     {
-     "at": "first 3h38m (owner screenshots)",
-     "views": 13,
-     "ctr_pct": 11.1,
-     "avg_view_duration_s": 294,
-     "avd_note": "Studio: 'about the same as usual'; rose from 0:38 at 1h45 (early short views were likely checks, not audience)",
-     "traffic": {
-      "browse_pct": 61.5,
-      "search_pct": 15.4,
-      "channel_pages_pct": 7.7,
-      "suggested_pct": 7.7,
-      "other_pct": 7.7
-     },
-     "ranking_by_views_first_3h38": "6 of 10"
+      "session_id": "2026-11-30-second-pass",
+      "date": "2026-11-30",
+      "stages_completed": [
+        "Second-pass metadata collection: all 1,450 selected videos measured exactly (0 errors); outliers, title/thumbnail patterns, reverse-engineering skeleton (120), opportunities and reports rebuilt; validation passed",
+        "Owner-approved exclusion of 33 out-of-niche channels (182 videos: children's/toy, non-English, broadcast catalogues, general-interest/personal vlogs) via data/raw/excluded_channels.json; Spanish-language finds parked in data/raw/spanish_channel_leads.json for the Spanish channel; competitor DB 78 -> 67, video DB 1,450 -> 1,268, flagged outliers 827 -> 710; opportunity scores and comparables unchanged"
+      ],
+      "stages_pending": [
+        "transcript-based structure analysis when owner supplies transcripts",
+        "re-score backlog with real CTR/impressions after video 1 upload test",
+        "day-45 and day-90 refresh"
+      ],
+      "inputs_received": [],
+      "capabilities_confirmed": [
+        "youtube_search",
+        "channel_listing",
+        "video_metadata_mweb",
+        "thumbnails",
+        "csv",
+        "json_validation",
+        "headless_browser_channel_pages"
+      ],
+      "capabilities_unavailable": [
+        "transcripts",
+        "watch_page_browser_playback",
+        "youtube_data_api"
+      ],
+      "notes": "Opportunity totals unchanged (6/18/8 tiers, OPP-001 still 88): component scores are analyst-assigned from evidence and the new comparables confirmed rather than contradicted them; every comparable that sits in the video DB is now measured_exact (own videos stay measured_studio; 6 comparables outside the DB stay approximate_public). Outlier DB grew 500 -> 1,450 (827 flagged; <100K tier 31 -> 582 because the second pass covered the long tail). New strong signals: Heavymatic 'Cummins vs. Detroit Diesel' 313K (x4.4 median, supports OPP-004 and showdown cluster); Military Factory Japan undersea tunnel 5.1M (x214 median); EbikeSchool 'container of Chinese electric construction equipment' 3.27M and Our Life In Trees 'cheapest mini excavator' 757K (support OPP-003/030, but both are on-camera creators). Contamination: 9 'Blaze and the Monster Machines' cartoon videos, WELT/Free Documentary catalogue videos and ~3 Spanish/Chinese-language videos entered via search and inflate the 1M+ tier; they are not valid comparables.",
+      "collections": {
+        "search_pages": 218,
+        "search_videos": 2098,
+        "search_channels": 1279,
+        "channel_listings": 79,
+        "competitor_db_channels": 67,
+        "video_db_exact": 1268,
+        "video_selection_total": 1450,
+        "reverse_engineered": 120,
+        "reverse_engineered_in_depth": 55,
+        "opportunities": 32,
+        "videos_excluded": 182
+      }
     },
     {
-     "at": "11h (owner screenshot)",
-     "views": 64,
-     "traffic_views": {
-      "suggested": 38,
-      "browse": 18,
-      "search": 6,
-      "channel_pages": 1,
-      "notifications": 1
-     }
+      "session_id": "2026-12-04-style-decision",
+      "date": "2026-12-04",
+      "stages_completed": [
+        "Owner asked to copy the style of The China Reporter / Snap Shift / 'States 2050'. Decision recorded in production/STYLE_DECISION_2026-12-04.md: adopt packaging mechanics, listicle and brand-history structures, fact-led declarative titles; reject consumer-tech subjects and shocked/insane/replace-forever vocabulary. 'States 2050' not found in DB or live search."
+      ]
     },
     {
-     "at": "21h (owner screenshots)",
-     "views": 136,
-     "impressions": 3400,
-     "ctr_pct": 2.0,
-     "watch_time_h": 9.5,
-     "avg_view_duration_s_derived": 251,
-     "traffic_pct": {
-      "suggested": 65.0,
-      "browse": 25.6,
-      "search": 5.8,
-      "other_yt": 1.5,
-      "other": 2.2
-     },
-     "impression_pattern": "two batches: ~1.2K by ~6h, ~3.4K by ~16h, flat after",
-     "suggesting_videos": [
-      "Floyd Farms Retirement Auction",
-      "DSL Logging Accident",
-      "10 Biggest Moldboard Plows",
-      "HFY Sci-Fi (off-niche)",
-      "Mack Built a V8 Diesel"
-     ],
-     "search_terms": {
-      "scrappy industries": "16.7% of search views"
-     },
-     "studio_band": "views and watch time 'about the same as usual' (lower-middle of the typical band)",
-     "note": "CTR fell from 11% on the first ~100 impressions to 2.0% at 3.4K as placements widened to suggested; AVD held at ~4:10 (~23% viewed)"
+      "session_id": "2026-12-07-video4-brief",
+      "date": "2026-12-07",
+      "stages_completed": [
+        "Merged worker-chat branch ccr-36cd4d32-ifxjzw (video 1-3 scripts, descriptions, thumbnails, December thumbnail style guide)",
+        "Logged video 3 upload cqwqryqsjbI",
+        "Wrote production/VIDEO_04_COST_STACK/BRIEF.md (OPP-032, cost stack SANY SY215C vs Cat 320) with sourced facts table; prices remain MUST VERIFY"
+      ]
     },
     {
-     "at": "2 days (owner screenshots, 2026-12-03)",
-     "views": 257,
-     "ctr_pct_blended": 2.5,
-     "ctr_daily_dec3_pct": 5.7,
-     "avg_view_duration_s": 299,
-     "note": "daily CTR climbed 0 -> ~2% (day 1) -> 5.7% (day 2) as placements settled; blended 2.5% is dragged by day-1 suggested placements; catalogue videos (Deere Killer 80, CAT Killer 42) revived in the 48h realtime"
+      "session_id": "2026-12-07-click-gate",
+      "date": "2026-12-07",
+      "stages_completed": [
+        "Measured the click gate on 40 own uploads: every >=30K upload had CTR >=6%; retention alone medians 531 views; corr CTR~log views 0.58, pct viewed~log views -0.07",
+        "Corrected the thumbnail rule (American machine + Chinese machine + China cue + verdict); recorded in production/PACKAGING_RULE_UPDATE_2026-12-07.md; video 4 brief thumbnail section rewritten; video 3 thumbnail decision B2 live"
+      ]
     },
     {
-     "at": "2026-12-11",
-     "views": 618
+      "session_id": "2026-12-11-channel-decision",
+      "date": "2026-12-11",
+      "stages_completed": [
+        "Logged uploads 4 and 5 (no brief) and current views for 1-3",
+        "First-batch impressions trend 5.0K→2.3K→1.3K→0.8K; subscriber watch time 0.6%; random suggested placements",
+        "Cold-peer check: 1 of 9 cold peers has any recent upload ≥10K; new-channel breakouts measured in worker sweep (survivorship bias stated)",
+        "Decision recorded in production/CHANNEL_DECISION_2026-12-11.md: stop uploading to Gritty Industry, start a second channel, OPP-012 first; 'States 2050' found (123K subs, 771K max)"
+      ]
+    },
+    {
+      "session_id": "2026-12-11-video5-brief",
+      "date": "2026-12-11",
+      "stages_completed": [
+        "Owner decided to continue on Gritty Industry (second channel declined)",
+        "Reverse-engineered Caterpillar-subject winners (Heavymatic 1.45M history; Massive Machina 105K and Beast Machines 86K Cat-vs-rival on <6K subs; Construction Legends 102K rivalry-history; own 157K)",
+        "Wrote production/VIDEO_05_CAT_LOST_THE_CROWN/BRIEF.md (OPP-012) with 20-row sourced facts table; video 4 cost-stack brief remains queued after it"
+      ]
+    },
+    {
+      "session_id": "2026-12-11-current-winners-sweep",
+      "date": "2026-12-11",
+      "stages_completed": [
+        "Owner asked for a reverse-engineering of what is winning this month/last month in the niche, not only Caterpillar-subject winners",
+        "Sweep: 226 searches (113 queries x this-month filters), 2,230 distinct videos, 1,719 long-form <=35 days in lane; channel pass on 66 channels; metadata on 25 comparables; thumbnail contact sheet of 50",
+        "Findings: brand decision stories (why X quit) 76-107K this month vs plain brand history 4.2K on the same channel; 'why America can't build X' 88-365K incl. 2.5K-sub and 84-sub channels; 'why everyone is suddenly buying a Chinese X' 78-225K on 2.3K subs; daily fear-template channels collapsing (Pruitt median 978 on 18 uploads, Highway Iron median 26)",
+        "Wrote production/CURRENT_WINNERS_2026-12-11.md; re-angled VIDEO_05 brief to the four-exits decision story with sourced rows 21-24 and Victoria TX resolved; queued video 6 (cost stack retitled 'Why America can't build a $175,000 excavator') and video 7 / re-package of upload 5 ('Why everyone is suddenly buying a Chinese mini excavator')"
+      ]
+    },
+    {
+      "session_id": "2026-12-12-video7-brief",
+      "date": "2026-12-12",
+      "stages_completed": [
+        "Owner supplied 23 Studio screenshots; six December uploads logged (CTR 1.7-3.7% on 0.9K-13K impressions); STATE_OF_CHANNEL_2026-12-12.md written",
+        "Decision: next upload is VIDEO_07 'Why Everyone Is Suddenly Buying a $10,000 Chinese Mini Excavator', 10 minutes, buyer-side, three thumbnail variants incl. one clean no-text image (Oct A/B winner); brief written with 13-row facts table (Kubota price and tariff rate MUST VERIFY)"
+      ]
+    },
+    {
+      "session_id": "2026-12-12-video7-verification",
+      "date": "2026-12-12",
+      "stages_completed": [
+        "VIDEO_07: every brief source checked (S1-S10, new S11 EPA, S12 Kubota U17-5 dealer listing $35,900); Equipment World and MachineryTrader refuse automated reads, figures confirmed from search excerpts of the same URLs and primary releases",
+        "Corrections: AHM AX-15 $9,339 is a Nov 2024 launch price; XE17U $11,900 is a Hefei (China) exporter listing, no US dealer price exists; tariff percentage NOT CONFIRMED (lookup services disagree), script says 'tariffs' only",
+        "Delivered THUMBNAIL.md (A clean no-text, B $10,000 tag + WORTH IT?, C SAME DIG. $10K/$36K; one ChatGPT prompt each with reference-photo instruction), DESCRIPTION.md (chapters, S1-S12, tags, 4,360-char paste block), VERIFICATION.md"
+      ]
     }
-   ],
-   "pending": [
-    "48h retention graph",
-    "7-day impressions/CTR/AVD/subs",
-    "thumbnail variant winner"
-   ]
-  },
-  {
-   "video_id": "-gf-UdLtDJg",
-   "opportunity_id": "OPP-004",
-   "brief": "production/VIDEO_02_CUMMINS_5_9/BRIEF.md",
-   "title": "China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory",
-   "published": "2026-12-03",
-   "duration_s": 1095,
-   "thumbnail": "TH-02 single red 12-valve engine, 'AMERICA'S ENGINE.' + '4.2M BUILT IN CHINA'",
-   "title_test": "A: The Cummins 5.9 Built America's Pickups... / B: ...Cummins Owns Half the Factory (worker chat)",
-   "snapshots": [
+  ],
+  "generated_at": "2026-12-04T12:12:33Z",
+  "uploads": [
     {
-     "at": "4h25m",
-     "views": 14,
-     "ctr_pct": 8.0,
-     "avg_view_duration_s": 473,
-     "ranking_first_hours": "5 of 10"
+      "video_id": "V-zN_9wMUNI",
+      "opportunity_id": "OPP-001",
+      "brief": "production/VIDEO_01_SANY_vs_CAT/BRIEF.md",
+      "title": "SANY vs Caterpillar: We Compared the $175,000 Excavator to the $280,000 One",
+      "published": "2026-12-01",
+      "duration_s": 1095,
+      "thumbnail": "TH-07 split, 'SAME JOB.' + $175K / $280K",
+      "chapters_in_description": false,
+      "tags": false,
+      "snapshots": [
+        {
+          "at": "first 1h45m (owner screenshots)",
+          "views": 6,
+          "ctr_pct": 7.1,
+          "avg_view_duration_s": 38,
+          "avd_vs_channel_usual_s": -149,
+          "traffic": {
+            "browse_pct": 66.7,
+            "search_pct": 16.7,
+            "notifications_pct": 16.7
+          },
+          "ranking_by_views_first_1h45": "7 of 10",
+          "retention_graph": "not yet processed"
+        },
+        {
+          "at": "first 3h38m (owner screenshots)",
+          "views": 13,
+          "ctr_pct": 11.1,
+          "avg_view_duration_s": 294,
+          "avd_note": "Studio: 'about the same as usual'; rose from 0:38 at 1h45 (early short views were likely checks, not audience)",
+          "traffic": {
+            "browse_pct": 61.5,
+            "search_pct": 15.4,
+            "channel_pages_pct": 7.7,
+            "suggested_pct": 7.7,
+            "other_pct": 7.7
+          },
+          "ranking_by_views_first_3h38": "6 of 10"
+        },
+        {
+          "at": "11h (owner screenshot)",
+          "views": 64,
+          "traffic_views": {
+            "suggested": 38,
+            "browse": 18,
+            "search": 6,
+            "channel_pages": 1,
+            "notifications": 1
+          }
+        },
+        {
+          "at": "21h (owner screenshots)",
+          "views": 136,
+          "impressions": 3400,
+          "ctr_pct": 2.0,
+          "watch_time_h": 9.5,
+          "avg_view_duration_s_derived": 251,
+          "traffic_pct": {
+            "suggested": 65.0,
+            "browse": 25.6,
+            "search": 5.8,
+            "other_yt": 1.5,
+            "other": 2.2
+          },
+          "impression_pattern": "two batches: ~1.2K by ~6h, ~3.4K by ~16h, flat after",
+          "suggesting_videos": [
+            "Floyd Farms Retirement Auction",
+            "DSL Logging Accident",
+            "10 Biggest Moldboard Plows",
+            "HFY Sci-Fi (off-niche)",
+            "Mack Built a V8 Diesel"
+          ],
+          "search_terms": {
+            "scrappy industries": "16.7% of search views"
+          },
+          "studio_band": "views and watch time 'about the same as usual' (lower-middle of the typical band)",
+          "note": "CTR fell from 11% on the first ~100 impressions to 2.0% at 3.4K as placements widened to suggested; AVD held at ~4:10 (~23% viewed)"
+        },
+        {
+          "at": "2 days (owner screenshots, 2026-12-03)",
+          "views": 257,
+          "ctr_pct_blended": 2.5,
+          "ctr_daily_dec3_pct": 5.7,
+          "avg_view_duration_s": 299,
+          "note": "daily CTR climbed 0 -> ~2% (day 1) -> 5.7% (day 2) as placements settled; blended 2.5% is dragged by day-1 suggested placements; catalogue videos (Deere Killer 80, CAT Killer 42) revived in the 48h realtime"
+        },
+        {
+          "at": "2026-12-11",
+          "views": 618
+        }
+      ],
+      "pending": [
+        "48h retention graph",
+        "7-day impressions/CTR/AVD/subs",
+        "thumbnail variant winner"
+      ]
     },
     {
-     "at": "~6h",
-     "views": 42,
-     "traffic_views": {
-      "suggested": 24,
-      "browse": 9,
-      "search": 7,
-      "playlists": 1,
-      "notifications": 1
-     }
+      "video_id": "-gf-UdLtDJg",
+      "opportunity_id": "OPP-004",
+      "brief": "production/VIDEO_02_CUMMINS_5_9/BRIEF.md",
+      "title": "China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory",
+      "published": "2026-12-03",
+      "duration_s": 1095,
+      "thumbnail": "TH-02 single red 12-valve engine, 'AMERICA'S ENGINE.' + '4.2M BUILT IN CHINA'",
+      "title_test": "A: The Cummins 5.9 Built America's Pickups... / B: ...Cummins Owns Half the Factory (worker chat)",
+      "snapshots": [
+        {
+          "at": "4h25m",
+          "views": 14,
+          "ctr_pct": 8.0,
+          "avg_view_duration_s": 473,
+          "ranking_first_hours": "5 of 10"
+        },
+        {
+          "at": "~6h",
+          "views": 42,
+          "traffic_views": {
+            "suggested": 24,
+            "browse": 9,
+            "search": 7,
+            "playlists": 1,
+            "notifications": 1
+          }
+        },
+        {
+          "at": "7h40m",
+          "views": 195,
+          "likes": 4,
+          "ctr_pct": 3.1,
+          "avg_view_duration_s": 365,
+          "ranking_first_hours": "1 of 10",
+          "studio_note": "views 212 more than usual at 8h; AVD 2:20 more than usual"
+        },
+        {
+          "at": "8h (Reach tab)",
+          "views": 302,
+          "ctr_pct": 2.5,
+          "ctr_curve": "peaked ~17% in hours 2-3 on the first ~100 impressions, then 2-3% as suggested placements widened"
+        },
+        {
+          "at": "10h31m (owner screenshots, 2026-12-04)",
+          "views": 435,
+          "likes": 6,
+          "subscribers_gained": 3,
+          "impressions": 5000,
+          "ctr_pct": 2.4,
+          "avg_view_duration_s": 328,
+          "watch_time_h": 25.6,
+          "traffic_pct": {
+            "browse": 66.2,
+            "suggested": 29.0,
+            "other_yt": 2.1,
+            "search": 1.8
+          },
+          "device_watch_time_pct": {
+            "tv": 68.3,
+            "computer": 16.7,
+            "mobile": 13.0,
+            "tablet": 2.0
+          },
+          "studio_note": "views 315 more than usual; impressions ramped from ~0 at 5h to 5.0K at 10h",
+          "suggesting_videos": "diesel/truck/mechanic channels (7.3 Power Stroke build, truck upgrades, Ditch Witch Deutz, Jeep Wrangler)",
+          "thumbnail_legibility_check": "at 168 px: 'AMERICA'S ENGINE.' and '4.2M' legible; 'BUILT IN CHINA' (the hook) is the smallest element; red '4.2M' sits beside the red engine; no Cummins badge visible; three separate reads"
+        },
+        {
+          "at": "20h11m (owner screenshots)",
+          "views": 499,
+          "likes": 6,
+          "ctr_pct": 1.8,
+          "avg_view_duration_s": 301,
+          "watch_time_h": 28.6,
+          "traffic_views": {
+            "browse": 319,
+            "suggested": 167,
+            "search": 8,
+            "channel_pages": 2
+          },
+          "note": "single Browse batch hours ~5-12 then flat; blended CTR fell 3.1 -> 2.4 -> 1.8% as the batch widened; batch ended"
+        },
+        {
+          "at": "2026-12-05",
+          "hours_since_publish": "~48",
+          "source": "owner screenshot, channel-wide Realtime card",
+          "channel_views_48h": 1166,
+          "shape": "single Browse batch spike around hours 5-12, then a flat tail higher than the pre-upload baseline",
+          "note": "video-level split not shown; owner reports distribution 'stopped' after the batch, same shape seen on owner's two GTA channels"
+        },
+        {
+          "at": "2026-12-11",
+          "views": 693
+        }
+      ],
+      "pending": [
+        "24h impressions",
+        "48h retention graph and per-source CTR",
+        "7-day numbers",
+        "title variant winner"
+      ],
+      "snapshot_2026-12-12": {
+        "age_days": 9,
+        "views": 699,
+        "impressions": 13000,
+        "ctr_pct": 1.7,
+        "avd": "4:38",
+        "pct_viewed": 25,
+        "likes": 7,
+        "subs_gained": 4,
+        "unique_viewers": 352,
+        "traffic": {
+          "browse_pct": 64.0,
+          "suggested_pct": 29.6,
+          "search_pct": 3.0
+        },
+        "audience": {
+          "male_pct": 100,
+          "age_55_64_pct": 47.4,
+          "age_65plus_pct": 52.6,
+          "us_pct": 50.9,
+          "canada_pct": 7.6,
+          "tv_pct": 60.3
+        },
+        "subscriber_watch_pct": 3.2,
+        "notifications_sent": 20,
+        "notification_views": 1,
+        "note": "largest impression batch since October; BUILT IN CHINA thumbnail still live; replacement concept V2/V3 (delivered 2026-12-04) not applied"
+      }
     },
     {
-     "at": "7h40m",
-     "views": 195,
-     "likes": 4,
-     "ctr_pct": 3.1,
-     "avg_view_duration_s": 365,
-     "ranking_first_hours": "1 of 10",
-     "studio_note": "views 212 more than usual at 8h; AVD 2:20 more than usual"
+      "video_id": "cqwqryqsjbI",
+      "video_number": 3,
+      "opportunity_id": "OPP-017",
+      "brief": "production/VIDEO_03_BAUMA_CHINA_2026/BRIEF_v2.md",
+      "published_title": "7 Chinese Machines Just Shown in Shanghai Are Coming for Caterpillar's Customers",
+      "title_test": "340,000 People Saw China's New Machines in Shanghai. 7 Matter to Caterpillar",
+      "thumbnails": "A1 NO CAB. (live) / B2 COMING FOR CAT / C1 7 ARE COMING (Test & Compare)",
+      "published_at": "2026-12-06 or 07 (owner to confirm)",
+      "snapshots": [
+        {
+          "at": "2026-12-07T15:20Z",
+          "source": "public channel listing",
+          "views": 24
+        },
+        {
+          "at": "2026-12-07T17:00 local (owner screenshot)",
+          "hours_since_publish": 16,
+          "views": 246,
+          "impressions": 2300,
+          "ctr_pct": 3.4,
+          "avd": "3:33",
+          "avg_pct_viewed": 18,
+          "watch_time_h": 7.1,
+          "subs": 0,
+          "likes": 1,
+          "comments": 0,
+          "sources": {
+            "browse": 166,
+            "suggested": 77,
+            "other": 3
+          },
+          "rank_first_16h": "2 of 10",
+          "note": "single Browse batch ~h7-h14 then flat; smallest first batch of the three new uploads; worst retention; CTR above videos 1-2 but below the 6% gate"
+        },
+        {
+          "at": "2026-12-11",
+          "views": 528
+        }
+      ],
+      "notes": "Published title differs from brief main title; keeps rules (declarative, Caterpillar named, number). Suppression test: owner sends impressions and CTR at h2,4,6,8,12,24.",
+      "packaging_decision_2026-12-07": "set worker Variant B2 (COMING FOR CAT., two machines) live; keep A1 and C1 in Test & Compare",
+      "snapshot_2026-12-12": {
+        "age_days": 5,
+        "views": 543,
+        "impressions": 3700,
+        "ctr_pct": 3.7,
+        "avd": "3:07",
+        "pct_viewed": 16,
+        "likes": 1,
+        "subs_gained": 0,
+        "unique_viewers": 162,
+        "traffic": {
+          "browse_pct": 81.3,
+          "suggested_pct": 13.0
+        },
+        "audience": {
+          "us_pct": 3.5,
+          "india_pct": 2.4
+        },
+        "subscriber_watch_pct": 13.0,
+        "notifications_sent": 18,
+        "notification_views": 0,
+        "search_terms": [
+          "bauma 2026 china"
+        ],
+        "note": "COMING FOR CAT. thumbnail live; distributed largely outside US"
+      }
     },
     {
-     "at": "8h (Reach tab)",
-     "views": 302,
-     "ctr_pct": 2.5,
-     "ctr_curve": "peaked ~17% in hours 2-3 on the first ~100 impressions, then 2-3% as suggested placements widened"
+      "video_id": "QzcA-X42v1Q",
+      "video_number": 4,
+      "opportunity_id": "none (no brief)",
+      "published_title": "What China Understands About Trucks That America Doesn't",
+      "published_at": "2026-12-09",
+      "snapshots": [
+        {
+          "at": "2026-12-10T08:05 local",
+          "hours_since_publish": 14,
+          "views": 74,
+          "impressions": 1300,
+          "ctr_pct": 2.7,
+          "avd": "5:01",
+          "avg_pct_viewed": 30,
+          "watch_time_h": 4.7,
+          "subs": 0,
+          "sources": {
+            "suggested": 46,
+            "browse": 27,
+            "playlist": 1
+          },
+          "subscriber_watch_time_pct": 0.6,
+          "content_suggesting": "trucker lifestyle, artillery, flight sim (off-niche)",
+          "likes_vs_dislikes": "50%"
+        }
+      ],
+      "notes": "produced outside the brief process",
+      "snapshot_2026-12-12": {
+        "age_days": 2.6,
+        "views": 393,
+        "impressions": 3600,
+        "ctr_pct": 3.2,
+        "avd": "4:37",
+        "pct_viewed": 27,
+        "likes": 5,
+        "like_ratio_pct": 71.4,
+        "subs_gained": 0,
+        "unique_viewers": 86,
+        "traffic": {
+          "browse_pct": 74.8,
+          "suggested_pct": 19.6
+        },
+        "intro_30s_pct": 70.7,
+        "subscriber_watch_pct": 0.7,
+        "rpm_usd": 5.99,
+        "note": "WHY IS THIS HERE? thumbnail"
+      }
     },
     {
-     "at": "10h31m (owner screenshots, 2026-12-04)",
-     "views": 435,
-     "likes": 6,
-     "subscribers_gained": 3,
-     "impressions": 5000,
-     "ctr_pct": 2.4,
-     "avg_view_duration_s": 328,
-     "watch_time_h": 25.6,
-     "traffic_pct": {
-      "browse": 66.2,
-      "suggested": 29.0,
-      "other_yt": 2.1,
-      "search": 1.8
-     },
-     "device_watch_time_pct": {
-      "tv": 68.3,
-      "computer": 16.7,
-      "mobile": 13.0,
-      "tablet": 2.0
-     },
-     "studio_note": "views 315 more than usual; impressions ramped from ~0 at 5h to 5.0K at 10h",
-     "suggesting_videos": "diesel/truck/mechanic channels (7.3 Power Stroke build, truck upgrades, Ditch Witch Deutz, Jeep Wrangler)",
-     "thumbnail_legibility_check": "at 168 px: 'AMERICA'S ENGINE.' and '4.2M' legible; 'BUILT IN CHINA' (the hook) is the smallest element; red '4.2M' sits beside the red engine; no Cummins badge visible; three separate reads"
+      "video_id": "5AUkxbGAM2s",
+      "video_number": 5,
+      "opportunity_id": "OPP-003/OPP-030 subject, no brief",
+      "published_title": "Nobody Saw China's $4,000 Excavators Coming - Now They're Selling Like Crazy",
+      "published_at": "2026-12-10",
+      "snapshots": [
+        {
+          "at": "2026-12-11T02:48 local",
+          "hours_since_publish": 8.6,
+          "views": 46,
+          "impressions": 803,
+          "ctr_pct": 3.1,
+          "avd": "6:19",
+          "avg_pct_viewed": 39,
+          "watch_time_h": 4.1,
+          "subs": 0,
+          "sources": {
+            "suggested": 28,
+            "browse": 17,
+            "other": 1
+          },
+          "content_suggesting": "spider expert, pool, balcony solar, style fixes (random)",
+          "thumbnail": "flag + red mini excavator + yellow rival with price tags, '$4,000?' (follows corrected rule)"
+        }
+      ],
+      "notes": "produced outside the brief process",
+      "snapshot_2026-12-12": {
+        "age_days": 1.6,
+        "views": 153,
+        "impressions": 1700,
+        "ctr_pct": 3.7,
+        "avd": "4:51",
+        "pct_viewed": 29,
+        "likes": 0,
+        "subs_gained": 0,
+        "unique_viewers": 32,
+        "traffic": {
+          "browse_pct": 57.5,
+          "suggested_pct": 38.6
+        },
+        "intro_30s_pct": 84.4,
+        "subscriber_watch_pct": 10.1,
+        "note": "$4,000? thumbnail; suggested placements random (spider expert, pool, balcony solar)"
+      }
     },
     {
-     "at": "20h11m (owner screenshots)",
-     "views": 499,
-     "likes": 6,
-     "ctr_pct": 1.8,
-     "avg_view_duration_s": 301,
-     "watch_time_h": 28.6,
-     "traffic_views": {
-      "browse": 319,
-      "suggested": 167,
-      "search": 8,
-      "channel_pages": 2
-     },
-     "note": "single Browse batch hours ~5-12 then flat; blended CTR fell 3.1 -> 2.4 -> 1.8% as the batch widened; batch ended"
-    },
-    {
-     "at": "2026-12-05",
-     "hours_since_publish": "~48",
-     "source": "owner screenshot, channel-wide Realtime card",
-     "channel_views_48h": 1166,
-     "shape": "single Browse batch spike around hours 5-12, then a flat tail higher than the pre-upload baseline",
-     "note": "video-level split not shown; owner reports distribution 'stopped' after the batch, same shape seen on owner's two GTA channels"
-    },
-    {
-     "at": "2026-12-11",
-     "views": 693
+      "video_id": null,
+      "title": "Why Caterpillar Stopped Fighting China for Excavators",
+      "published": "2026-12-11T13:00 (Studio time)",
+      "brief": "production/VIDEO_05_CAT_LOST_THE_CROWN/BRIEF.md (Alt A title used)",
+      "thumbnail": "CAT BACKED OFF? yellow Cat left, three red SANY right",
+      "duration": "17:53",
+      "snapshot_2026-12-12": {
+        "age_hours": 19.6,
+        "views": 93,
+        "impressions": 943,
+        "ctr_pct": 2.6,
+        "avd": "4:45",
+        "pct_viewed": 26,
+        "likes": 0,
+        "subs_gained": 0,
+        "traffic": {
+          "browse_pct": 71.0,
+          "suggested_pct": 26.9
+        },
+        "subscriber_watch_pct": 8.1,
+        "note": "suggested placements random (LA mayor, dumpster diving, TrueNAS)"
+      }
     }
-   ],
-   "pending": [
-    "24h impressions",
-    "48h retention graph and per-source CTR",
-    "7-day numbers",
-    "title variant winner"
-   ]
-  },
-  {
-   "video_id": "cqwqryqsjbI",
-   "video_number": 3,
-   "opportunity_id": "OPP-017",
-   "brief": "production/VIDEO_03_BAUMA_CHINA_2026/BRIEF_v2.md",
-   "published_title": "7 Chinese Machines Just Shown in Shanghai Are Coming for Caterpillar's Customers",
-   "title_test": "340,000 People Saw China's New Machines in Shanghai. 7 Matter to Caterpillar",
-   "thumbnails": "A1 NO CAB. (live) / B2 COMING FOR CAT / C1 7 ARE COMING (Test & Compare)",
-   "published_at": "2026-12-06 or 07 (owner to confirm)",
-   "snapshots": [
+  ],
+  "weekly_refreshes": [
     {
-     "at": "2026-12-07T15:20Z",
-     "source": "public channel listing",
-     "views": 24
-    },
-    {
-     "at": "2026-12-07T17:00 local (owner screenshot)",
-     "hours_since_publish": 16,
-     "views": 246,
-     "impressions": 2300,
-     "ctr_pct": 3.4,
-     "avd": "3:33",
-     "avg_pct_viewed": 18,
-     "watch_time_h": 7.1,
-     "subs": 0,
-     "likes": 1,
-     "comments": 0,
-     "sources": {
-      "browse": 166,
-      "suggested": 77,
-      "other": 3
-     },
-     "rank_first_16h": "2 of 10",
-     "note": "single Browse batch ~h7-h14 then flat; smallest first batch of the three new uploads; worst retention; CTR above videos 1-2 but below the 6% gate"
-    },
-    {
-     "at": "2026-12-11",
-     "views": 528
+      "date": "2026-12-07",
+      "run_by": "research session (scheduled task failed: no repo in fresh session)",
+      "distinct_videos": 1330,
+      "long_form": 828,
+      "new_channels_ge_50k": 70,
+      "top_findings": [
+        "Price-gap demand live: Kevin Builds $5,000 rock crusher 2-years-later ~250K; video 4 (OPP-032) timing confirmed",
+        "I-bought still wins on camera only (Calamity Kim ~306K); OPP-030 stays experimental",
+        "Teardown-with-verdict structure faceless at ~178K (Australia Orbit, EV); machine teardown round-up noted as candidate"
+      ],
+      "backlog_changes": "none",
+      "report": "reports/weekly/2026-12-07_what_moved.md"
     }
-   ],
-   "notes": "Published title differs from brief main title; keeps rules (declarative, Caterpillar named, number). Suppression test: owner sends impressions and CTR at h2,4,6,8,12,24.",
-   "packaging_decision_2026-12-07": "set worker Variant B2 (COMING FOR CAT., two machines) live; keep A1 and C1 in Test & Compare"
-  },
-  {
-   "video_id": "QzcA-X42v1Q",
-   "video_number": 4,
-   "opportunity_id": "none (no brief)",
-   "published_title": "What China Understands About Trucks That America Doesn't",
-   "published_at": "2026-12-09",
-   "snapshots": [
+  ],
+  "channel_snapshots": [
     {
-     "at": "2026-12-10T08:05 local",
-     "hours_since_publish": 14,
-     "views": 74,
-     "impressions": 1300,
-     "ctr_pct": 2.7,
-     "avd": "5:01",
-     "avg_pct_viewed": 30,
-     "watch_time_h": 4.7,
-     "subs": 0,
-     "sources": {
-      "suggested": 46,
-      "browse": 27,
-      "playlist": 1
-     },
-     "subscriber_watch_time_pct": 0.6,
-     "content_suggesting": "trucker lifestyle, artillery, flight sim (off-niche)",
-     "likes_vs_dislikes": "50%"
+      "date": "2026-12-12",
+      "subscribers": 1500,
+      "videos": 46,
+      "views_48h": 804,
+      "last28": {
+        "top_content": {
+          "JD killer": 1700,
+          "Cat killer": 882,
+          "Cummins 4.2M": 699
+        },
+        "traffic": {
+          "browse_pct": 57,
+          "search_pct": 22,
+          "suggested_pct": 12
+        },
+        "monthly_audience": 2600,
+        "new_viewers_pct": 84,
+        "casual_pct": 15,
+        "regular_pct": 0,
+        "top_demo": "Male 55-64"
+      },
+      "revenue": {
+        "dec_to_date": 9.33,
+        "nov": 16.47,
+        "oct": 63.81
+      },
+      "ab_test_oct": {
+        "video": "Xss7aMVL (mining truck factory)",
+        "ran": "2026-10-18 to 2026-10-29",
+        "A_plain_factory_no_text": 55.7,
+        "B_CATS_RIVAL_400_TONS_text": 44.3,
+        "metric": "watch time share",
+        "result": "They all performed well; no-text photoreal variant ahead"
+      }
     }
-   ],
-   "notes": "produced outside the brief process"
-  },
-  {
-   "video_id": "5AUkxbGAM2s",
-   "video_number": 5,
-   "opportunity_id": "OPP-003/OPP-030 subject, no brief",
-   "published_title": "Nobody Saw China's $4,000 Excavators Coming - Now They're Selling Like Crazy",
-   "published_at": "2026-12-10",
-   "snapshots": [
-    {
-     "at": "2026-12-11T02:48 local",
-     "hours_since_publish": 8.6,
-     "views": 46,
-     "impressions": 803,
-     "ctr_pct": 3.1,
-     "avd": "6:19",
-     "avg_pct_viewed": 39,
-     "watch_time_h": 4.1,
-     "subs": 0,
-     "sources": {
-      "suggested": 28,
-      "browse": 17,
-      "other": 1
-     },
-     "content_suggesting": "spider expert, pool, balcony solar, style fixes (random)",
-     "thumbnail": "flag + red mini excavator + yellow rival with price tags, '$4,000?' (follows corrected rule)"
-    }
-   ],
-   "notes": "produced outside the brief process"
-  }
- ],
- "weekly_refreshes": [
-  {
-   "date": "2026-12-07",
-   "run_by": "research session (scheduled task failed: no repo in fresh session)",
-   "distinct_videos": 1330,
-   "long_form": 828,
-   "new_channels_ge_50k": 70,
-   "top_findings": [
-    "Price-gap demand live: Kevin Builds $5,000 rock crusher 2-years-later ~250K; video 4 (OPP-032) timing confirmed",
-    "I-bought still wins on camera only (Calamity Kim ~306K); OPP-030 stays experimental",
-    "Teardown-with-verdict structure faceless at ~178K (Australia Orbit, EV); machine teardown round-up noted as candidate"
-   ],
-   "backlog_changes": "none",
-   "report": "reports/weekly/2026-12-07_what_moved.md"
-  }
- ]
+  ]
 }
