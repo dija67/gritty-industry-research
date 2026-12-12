@@ -1,6 +1,6 @@
 # VIDEO 07 BRIEF — Why everyone is suddenly buying a $10,000 Chinese mini excavator
 
-**Decision:** next upload. Chosen 2026-12-12 under `STATE_OF_CHANNEL_2026-12-12.md` §4: the channel is being tested like a new channel, so this is the first upload built for a cold start: **10 minutes**, buyer-side framing, three thumbnail variants with one clean no-text image. **Format:** "Why everyone is suddenly buying a Chinese [machine]" (the format that took Molten Nation from a 1K median to 225K/85K/78K in three weeks on 2.3K subs) applied to the one machine class in our lane where the buyer's side is already proven. **Target length:** 9:30–10:30, about 1,500 words. **Written:** 2026-12-12.
+**Decision:** next upload. Chosen 2026-12-12 under `STATE_OF_CHANNEL_2026-12-12.md` §4: the channel is being tested like a new channel, so this is the first upload built for a cold start: buyer-side framing, three thumbnail variants with one clean no-text image. **Length: 20–21 minutes, owner's decision of 2026-12-12** (the channel's four strongest uploads ran 19–22 minutes: 157K at 21 m, 42K at 19 m, 41K at 22 m, 30K at 21 m [measured]). **Format:** "Why everyone is suddenly buying a Chinese [machine]" (the format that took Molten Nation from a 1K median to 225K/85K/78K in three weeks on 2.3K subs) applied to the one machine class in our lane where the buyer's side is already proven. **Target length:** 20:00–21:00, about 3,000 words. **Written:** 2026-12-12, length revised the same day.
 
 ## 0. Why this subject, measured [`data/video_database.json`, sweep of 2026-12-11]
 | Views | Channel (subs) | Video | Length | Note |
@@ -17,7 +17,7 @@
 | 61,834 | Henry Calloway (535) | 5 Mini Excavators That Last Forever (And the 3 That'll Bankrupt You) | 20 m | 11 Nov 2026, faceless |
 | 225,331 | Molten Nation (2.3K) | Why Everyone Is Suddenly Buying a Chinese UV Printer | 16 m | the title form, 28 Nov 2026 |
 
-The strongest signal for a cold channel is JEFFSCAVATOR: 322K and 230K on 7- and 10-minute videos from a 10.8K-sub channel, buyer-side, one price in the title. Our own upload 5 (10 Dec, "Nobody Saw China's $4,000 Excavators Coming", fear framing, 16 min) is at 3.7% CTR on 1.7K impressions. This video is the same subject told from the buyer's side at 10 minutes; it is the cleanest test of framing we can run. Upload 5 stays as it is.
+The strongest signal for a cold channel is JEFFSCAVATOR: 322K and 230K on 7- and 10-minute videos from a 10.8K-sub channel, buyer-side, one price in the title. Our own upload 5 (10 Dec, "Nobody Saw China's $4,000 Excavators Coming", fear framing, 16 min) is at 3.7% CTR on 1.7K impressions. This video is the same subject told from the buyer's side at 21 minutes; it is the cleanest test of framing we can run. Upload 5 stays as it is.
 
 ## 1. The one claim
 Americans bought about 32,500 new financed mini excavators in the year to May 2026, 7.7% fewer than the year before, while used-machine sales rose 13%: buyers are trading down because new machines got expensive [S1]. Into that gap, Chinese makers are selling 1-to-3-ton machines at $10,000 to $28,000 through US dealers, with Yanmar or Kubota engines in the better ones, and they are no longer only on Alibaba: Rippa, Bull, AHM and XCMG are opening US dealer networks [S2][S3][S4][S5]. The video explains what $10,000 actually buys, what the price stack is, who fixes it, and the three things that break.
@@ -40,12 +40,13 @@ Americans bought about 32,500 new financed mini excavators in the year to May 20
 
 Chapters
 0:00 32,500 machines, and the ones that didn't sell
-1:10 What $10,000 buys (and what $28,000 buys)
-3:00 The price stack: factory, freight, tariff, engine, dealer
-5:00 Who sells it in America now
-6:30 What breaks, from people who ran them
-8:20 Three rules before you buy
-9:30 The verdict
+1:30 What $10,000 buys, and what $28,000 buys
+5:00 The price stack: factory, freight, tariff, engine, dealer
+8:30 Who sells it in America now
+11:30 What breaks, from people who ran them
+15:30 The resale question
+17:30 Three rules before you buy
+19:30 The verdict
 
 Sources
 [S1] Equipment World, Top-Selling Mini Excavators 2025–2026 (new financed sales 32,500, −7.7%; used +13.1%; Caterpillar 23.3%, Kubota 22.4%, Bobcat 17.1%) — https://www.equipmentworld.com/market-pulse/article/15832680/topselling-mini-excavators-20252026-market-data
@@ -80,23 +81,24 @@ Prices are as listed on the dates shown and exclude freight and dealer prep unle
 | 12 | What breaks | hoses, electrics, pins and bushings, hydraulic fittings: from owner reviews | quote the reviewers by name with their machine and hours | S10 |
 | 13 | Molten Nation / JEFFSCAVATOR performance | §0 | measured | DB |
 
-## 4. Retention rules (10-minute version)
-1. Cold open in 15 s: "32,500" on screen, then "7.7% fewer", then the $10,000 machine. No channel intro.
-2. One chapter per 90–120 s. Each ends with the next question spoken ("So who sells it, and who fixes it?").
+## 4. Retention rules (21-minute version)
+1. Cold open in 20 s: "32,500" on screen, then "7.7% fewer", then the $10,000 machine. No channel intro.
+2. One chapter per 2.5–4 min. Each ends with the next question spoken ("So who sells it, and who fixes it?"). Re-hooks at 5:00 ("Here is where the $10,000 actually goes") and 11:30 ("Now the part the dealers do not put in the brochure").
 3. Every price has its source stamp and a date. Vendor claims carry a "vendor claim" stamp.
 4. No politics, no flags, no "killer". The viewer is a buyer, not a spectator.
-5. End with the three rules and the verdict inside 10:30. End screen 15 s: upload 5 and the SANY vs Cat video.
+5. End with the three rules and the verdict inside 21:00. End screen 20 s: upload 5 and the SANY vs Cat video.
 
 ## 5. Outline
 | Time | Section | Beats | Visual |
 |---|---|---|---|
-| 0:00–1:10 | The number | 32,500 new financed machines, down 7.7%; used up 13% (row 1). Buyers trading down. Then the $10,000 machine on a US lot. | Number cards; machine reveal |
-| 1:10–3:00 | What $10,000 buys | 1–1.5 t class; what the AX-15 under $10K is (row 4); the XE17U at $11,900 (row 5); the R32 Pro at $22–28K (row 3); what you give up: dig depth, hydraulics, cab, resale. | Spec cards, the three machines |
-| 3:00–5:00 | The price stack | Factory price, ocean freight, tariff (row 8, only if verified), EPA engine (row 9, "owners report"), dealer prep and margin. Where the $10,000 goes. | Stacked bar builds |
-| 5:00–6:30 | Who sells it now | Rippa, Bull, AHM, XCMG at ConExpo (row 6); dealer map; parts claims with the vendor stamp (row 11). | Map, logos |
-| 6:30–8:20 | What breaks | Owner reviews by name (row 12): 4 months later, Rippa R10-6, the "3 that bankrupt you". Honest list. | Review cards with attribution |
-| 8:20–9:30 | Three rules | EPA/CARB label; a dealer within driving distance with parts on the shelf; buy the engine brand, not the paint. | Three cards |
-| 9:30–10:15 | Verdict | Who it is for and who it is not. One honest uncertainty. Comment question. | Verdict card, end screen |
+| 0:00–1:30 | The number | 32,500 new financed machines, down 7.7%; used up 13% (row 1). Buyers trading down. Then the $10,000 machine on a US lot. The promise: what it buys, where the money goes, who fixes it, what breaks. | Number cards; machine reveal |
+| 1:30–5:00 | What $10,000 buys | 1–1.5 t class explained for a first-time buyer: dig depth, bucket, hydraulics, cab or canopy. The AX-15 under $10K (row 4); the XE17U at $11,900 (row 5); the R32 Pro at $22–28K (row 3); what the Kubota/Bobcat/Cat buyer gets for the difference (row 2 brands, row 7 only if verified). | Spec cards, the three machines, side-by-side spec table |
+| 5:00–8:30 | The price stack | Re-hook. Factory price, ocean freight, tariff (row 8, only if verified), EPA engine (row 9, "owners report"), dealer prep and margin. Where the $10,000 goes, line by line, and why the $28,000 machine costs what it does. | Stacked bar builds, line by line |
+| 8:30–11:30 | Who sells it now | Rippa, Bull, AHM, XCMG at ConExpo 2026 (row 6); the dealer map; parts claims with the vendor stamp (row 11); what a dealer visit looks like versus a container on a flatbed. | Map, logos, ConExpo footage |
+| 11:30–15:30 | What breaks | Re-hook. Owner reviews by name and hours (row 12): It's icy Customs at 4 months, KJ Off-Road's R10-6, Henry Calloway's "3 that bankrupt you", Frengen's arrivals. Hoses, electrics, pins and bushings, fittings. What a fix costs and who does it. | Review cards with attribution, parts close-ups |
+| 15:30–17:30 | The resale question | Used sales up 13% (row 1): what a three-year-old Chinese mini sells for against a three-year-old Kubota; auction evidence quoted by name (C&C Equipment, Craigin Around). State the uncertainty. | Auction cards |
+| 17:30–19:30 | Three rules | EPA/CARB label; a dealer within driving distance with parts on the shelf; buy the engine brand, not the paint. | Three cards |
+| 19:30–20:45 | Verdict | Who it is for and who it is not. One honest uncertainty. Comment question. End screen 20 s. | Verdict card, end screen |
 
 ## 6. Shot list
 Machine press images (Rippa, XCMG, AHM, Bull, Kubota U17 for comparison), ConExpo footage (XCMG NA), suburban lot b-roll, number and price cards, stacked-bar animation, review cards.
@@ -105,8 +107,8 @@ Machine press images (Rippa, XCMG, AHM, Bull, Kubota U17 for comparison), ConExp
 - [ ] Row 7 Kubota U17 price from a dealer listing, or drop the number.
 - [ ] Row 8 tariff rate from the HTS, or say "tariffs" without a percentage.
 - [ ] Every price stamped with source and date; vendor claims stamped.
-- [ ] Length 9:30–10:30 on the final cut.
+- [ ] Length 20:00–21:00 on the final cut.
 - [ ] Three thumbnail variants with Variant A clean and text-free; 168 px check.
 
 ## 8. After publishing
-Impressions and CTR at 2, 4, 8, 12, 24 h. Swap to the best variant at 24 h if the live one is under 4%. At 48 h: retention graph and percentage viewed (the 10-minute length should put this near 45% at our 4:40 AVD). This upload exists to measure two things: whether buyer-side framing beats fear framing on the same subject (upload 5), and whether 10 minutes changes the "typical performance" comparison.
+Impressions and CTR at 2, 4, 8, 12, 24 h. Swap to the best variant at 24 h if the live one is under 4%. At 48 h: retention graph, AVD and percentage viewed against the channel's 4:40 / 25–29% baseline. This upload exists to measure one thing: whether buyer-side framing with a clean thumbnail beats fear framing on the same subject (upload 5) on a cold batch.
