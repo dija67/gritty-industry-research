@@ -339,7 +339,35 @@
     "48h retention graph and per-source CTR",
     "7-day numbers",
     "title variant winner"
-   ]
+   ],
+   "snapshot_2026-12-12": {
+    "age_days": 9,
+    "views": 699,
+    "impressions": 13000,
+    "ctr_pct": 1.7,
+    "avd": "4:38",
+    "pct_viewed": 25,
+    "likes": 7,
+    "subs_gained": 4,
+    "unique_viewers": 352,
+    "traffic": {
+     "browse_pct": 64.0,
+     "suggested_pct": 29.6,
+     "search_pct": 3.0
+    },
+    "audience": {
+     "male_pct": 100,
+     "age_55_64_pct": 47.4,
+     "age_65plus_pct": 52.6,
+     "us_pct": 50.9,
+     "canada_pct": 7.6,
+     "tv_pct": 60.3
+    },
+    "subscriber_watch_pct": 3.2,
+    "notifications_sent": 20,
+    "notification_views": 1,
+    "note": "largest impression batch since October; BUILT IN CHINA thumbnail still live; replacement concept V2/V3 (delivered 2026-12-04) not applied"
+   }
   },
   {
    "video_id": "cqwqryqsjbI",
@@ -382,7 +410,33 @@
     }
    ],
    "notes": "Published title differs from brief main title; keeps rules (declarative, Caterpillar named, number). Suppression test: owner sends impressions and CTR at h2,4,6,8,12,24.",
-   "packaging_decision_2026-12-07": "set worker Variant B2 (COMING FOR CAT., two machines) live; keep A1 and C1 in Test & Compare"
+   "packaging_decision_2026-12-07": "set worker Variant B2 (COMING FOR CAT., two machines) live; keep A1 and C1 in Test & Compare",
+   "snapshot_2026-12-12": {
+    "age_days": 5,
+    "views": 543,
+    "impressions": 3700,
+    "ctr_pct": 3.7,
+    "avd": "3:07",
+    "pct_viewed": 16,
+    "likes": 1,
+    "subs_gained": 0,
+    "unique_viewers": 162,
+    "traffic": {
+     "browse_pct": 81.3,
+     "suggested_pct": 13.0
+    },
+    "audience": {
+     "us_pct": 3.5,
+     "india_pct": 2.4
+    },
+    "subscriber_watch_pct": 13.0,
+    "notifications_sent": 18,
+    "notification_views": 0,
+    "search_terms": [
+     "bauma 2026 china"
+    ],
+    "note": "COMING FOR CAT. thumbnail live; distributed largely outside US"
+   }
   },
   {
    "video_id": "QzcA-X42v1Q",
@@ -411,7 +465,27 @@
      "likes_vs_dislikes": "50%"
     }
    ],
-   "notes": "produced outside the brief process"
+   "notes": "produced outside the brief process",
+   "snapshot_2026-12-12": {
+    "age_days": 2.6,
+    "views": 393,
+    "impressions": 3600,
+    "ctr_pct": 3.2,
+    "avd": "4:37",
+    "pct_viewed": 27,
+    "likes": 5,
+    "like_ratio_pct": 71.4,
+    "subs_gained": 0,
+    "unique_viewers": 86,
+    "traffic": {
+     "browse_pct": 74.8,
+     "suggested_pct": 19.6
+    },
+    "intro_30s_pct": 70.7,
+    "subscriber_watch_pct": 0.7,
+    "rpm_usd": 5.99,
+    "note": "WHY IS THIS HERE? thumbnail"
+   }
   },
   {
    "video_id": "5AUkxbGAM2s",
@@ -439,7 +513,49 @@
      "thumbnail": "flag + red mini excavator + yellow rival with price tags, '$4,000?' (follows corrected rule)"
     }
    ],
-   "notes": "produced outside the brief process"
+   "notes": "produced outside the brief process",
+   "snapshot_2026-12-12": {
+    "age_days": 1.6,
+    "views": 153,
+    "impressions": 1700,
+    "ctr_pct": 3.7,
+    "avd": "4:51",
+    "pct_viewed": 29,
+    "likes": 0,
+    "subs_gained": 0,
+    "unique_viewers": 32,
+    "traffic": {
+     "browse_pct": 57.5,
+     "suggested_pct": 38.6
+    },
+    "intro_30s_pct": 84.4,
+    "subscriber_watch_pct": 10.1,
+    "note": "$4,000? thumbnail; suggested placements random (spider expert, pool, balcony solar)"
+   }
+  },
+  {
+   "video_id": null,
+   "title": "Why Caterpillar Stopped Fighting China for Excavators",
+   "published": "2026-12-11T13:00 (Studio time)",
+   "brief": "production/VIDEO_05_CAT_LOST_THE_CROWN/BRIEF.md (Alt A title used)",
+   "thumbnail": "CAT BACKED OFF? yellow Cat left, three red SANY right",
+   "duration": "17:53",
+   "snapshot_2026-12-12": {
+    "age_hours": 19.6,
+    "views": 93,
+    "impressions": 943,
+    "ctr_pct": 2.6,
+    "avd": "4:45",
+    "pct_viewed": 26,
+    "likes": 0,
+    "subs_gained": 0,
+    "traffic": {
+     "browse_pct": 71.0,
+     "suggested_pct": 26.9
+    },
+    "subscriber_watch_pct": 8.1,
+    "note": "suggested placements random (LA mayor, dumpster diving, TrueNAS)"
+   }
   }
  ],
  "weekly_refreshes": [
@@ -456,6 +572,44 @@
    ],
    "backlog_changes": "none",
    "report": "reports/weekly/2026-12-07_what_moved.md"
+  }
+ ],
+ "channel_snapshots": [
+  {
+   "date": "2026-12-12",
+   "subscribers": 1500,
+   "videos": 46,
+   "views_48h": 804,
+   "last28": {
+    "top_content": {
+     "JD killer": 1700,
+     "Cat killer": 882,
+     "Cummins 4.2M": 699
+    },
+    "traffic": {
+     "browse_pct": 57,
+     "search_pct": 22,
+     "suggested_pct": 12
+    },
+    "monthly_audience": 2600,
+    "new_viewers_pct": 84,
+    "casual_pct": 15,
+    "regular_pct": 0,
+    "top_demo": "Male 55-64"
+   },
+   "revenue": {
+    "dec_to_date": 9.33,
+    "nov": 16.47,
+    "oct": 63.81
+   },
+   "ab_test_oct": {
+    "video": "Xss7aMVL (mining truck factory)",
+    "ran": "2026-10-18 to 2026-10-29",
+    "A_plain_factory_no_text": 55.7,
+    "B_CATS_RIVAL_400_TONS_text": 44.3,
+    "metric": "watch time share",
+    "result": "They all performed well; no-text photoreal variant ahead"
+   }
   }
  ]
 }
