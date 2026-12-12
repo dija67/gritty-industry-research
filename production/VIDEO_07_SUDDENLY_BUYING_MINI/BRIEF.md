@@ -73,8 +73,8 @@ Prices are as listed on the dates shown and exclude freight and dealer prep unle
 | 4 | AHM AX-15 | starts under $10,000 | VERIFIED (trade press) | S3 |
 | 5 | XCMG XE17U listing | $11,900 (listing, excludes delivery) | VERIFIED as a listing | S6 |
 | 6 | Bull Equipment, XCMG XE27U Pro / XE45U Pro | US entry; ConExpo 2026 launches | VERIFIED | S4, S5 |
-| 7 | Kubota U17 US price | about $36,000 appears only in low-authority titles | **MUST VERIFY** with a dealer listing before it goes on a thumbnail or in the script; otherwise say "three to four times the price" with no number | — |
-| 8 | Section 301 tariff on Chinese excavators | 25% on top of base duty; one tariff site shows 35% for a Chinese-built Takeuchi | **MUST VERIFY** against the HTS before stating a number; script says "tariffs add roughly a quarter" only if confirmed | S8 |
+| 7 | Kubota U17 US price | $35,900: 2026 Kubota U17-5R1 with dozer blade, Scholtens Equipment (Burlington, WA) listing, Dec 2026; Equipbook estimate $28,000 | VERIFIED from one dealer listing (2026-12-12); "$36K" allowed on Variant C; say "one dealer listing" | S12 |
+| 8 | Section 301 tariff on Chinese excavators | lookup services disagree (35%/50% on tariffs.wove.com; 12.5% country layer + "25%" on ustariffrates.com); HTS not read | **NOT CONFIRMED (2026-12-12)**: script says "tariffs" with no percentage | S8, VERIFICATION.md |
 | 9 | Engine | Yanmar or Kubota diesels in the better machines; forum estimate "adds at least $3K"; a replacement Kubota D722 "at least $5,000" | forum, LOW AUTHORITY: say "owners report" and no exact dollar | S7, forum |
 | 10 | EPA/CARB | engine must carry the EPA label; CARB for California | VERIFIED principle; do not name which brands pass | S7 |
 | 11 | Rippa parts | 8 overseas warehouses, 99.5% availability | VENDOR CLAIM; say "Rippa says" | S9 |
@@ -104,6 +104,7 @@ Prices are as listed on the dates shown and exclude freight and dealer prep unle
 Machine press images (Rippa, XCMG, AHM, Bull, Kubota U17 for comparison), ConExpo footage (XCMG NA), suburban lot b-roll, number and price cards, stacked-bar animation, review cards.
 
 ## 7. Verification checklist
+Done 2026-12-12 in `VERIFICATION.md`: rows 7 and 8 resolved as above; S3 is a Nov 2024 launch price ($9,339); S6 is a Chinese exporter's listing, not a US dealer; EPA rule re-sourced to the EPA (S11).
 - [ ] Row 7 Kubota U17 price from a dealer listing, or drop the number.
 - [ ] Row 8 tariff rate from the HTS, or say "tariffs" without a percentage.
 - [ ] Every price stamped with source and date; vendor claims stamped.
