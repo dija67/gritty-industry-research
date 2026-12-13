@@ -50,3 +50,19 @@ Every market number in the brief holds: 32,500 new financed mini excavators in t
 
 ## Access note
 Equipment World (five URLs) and MachineryTrader returned HTTP 403 to automated reads. The figures above were confirmed from search-engine excerpts of those exact URLs and, where available, from the primary releases (XCMG via PR Newswire; AHM via PR Newswire; Bull's own site; Fusable's own "Quick Data" page). No access controls were bypassed.
+
+---
+
+## Worker additions, 2026-12-12 (script review)
+The writer's script used its own source tags (S11–S16, see `EDIT_SCRIPT_v1.md` footer for the final S1–S19 list). Checked again before voicing:
+
+| Item | Verdict | Source |
+|---|---|---|
+| Row 8, tariffs | **Now verified.** HTS 8429.52.10 General "Free"; Section 301 List 1 (Annex A) +25% since 6 Jul 2018, still "+25%" under 9903.88.01; Section 232 metals: Proclamation 11021 applies to the **full customs value** from 6 Apr 2026, and 8429 sits in the 25% derivative tier; Proclamation 11032 (8 Jun 2026) keeps 25% as the default to 31 Dec 2027, with 15% only for listed partners (China is not named). Total ≈ 50%. The writer's "roughly a quarter" was wrong and is fixed. The 12.5% Section 301 forced-labour layer (9903.05.31, from 24 Jul 2026) appears not to apply: its exemption 9903.05.90 covers Section 232 steel derivatives (CBP CSMS 69326983). A customs broker should confirm; the script does not mention it. IEEPA (struck down 20 Feb 2026) and Section 122 (expired 24 Jul 2026) no longer apply. A further Section 301 action (FR 2026-24549) is **proposed only**: 20% general, up to 40% considered, comments close 5 Jan 2027. | S12, S13, S19 |
+| Row 7, Kubota U17 | **$35,072 is Kubota USA's MSRP** ("MSRP as low as", read directly), not a dealer listing. Dealer listings: Scholtens (Burlington, WA) $35,900; Kitsap Tractor (Silverdale, WA) $38,200 including coupler, thumb and bucket (search excerpt). No listing showed a date. | S11 |
+| 40 CFR 1068.101(a)(1); CARB | Verified on eCFR and CARB's executive-order pages. | S15, S16 |
+| Rippa pickup at Louisa, VA and Houston, TX; Bull in Hutto, TX with Kubota and Parker | Verified (Equipment World; Bull's own site). Bull's warranty conflicts (24 months in trade press, 36 on its product pages), so the script names no Bull warranty. | S2, S4 |
+| Chapter 5 owner findings | The three YouTube reviews **could not be watched** (YouTube refuses automated access) and no written summary of their findings exists. Chapter 5 is rebuilt from **written** owner reports instead: Guy in Boots blog (Rippa R10, 100 h, three breakdowns); Supercar Blondie on Einar Mikkelsen (travel motors leaking at 15 h and 35 h); TractorByNet threads (AGT QK16R loose motor bolts; badly crimped hoses; Vicsec VC13 hose chafing); Slickdeals; Forestry Forum. Forums are low authority; TractorByNet text came from search excerpts. Pins and bushings dropped: only one thread mentioned them. | S10 |
+| Resale | Purple Wave: 2022 Agrotk H12, 433 h, $2,365, 20 Nov 2025 (search excerpt). C&C Equipment's own description: "We paid about $1,800 each". Green & Sons (OH): 2023 Kubota U17, 205 h, $24,900 (search excerpt). | S17, S18 |
+| Factory and freight | Reused from upload 5's verified brief: export price $2,000–2,800 for a 1-tonne machine (QQ News); freight per unit "could exceed $2,000" (Shandong Huanxiong, Amazon). | S8, S14 |
+| Dealer margin | **Not found** for compact excavators (only dated farm and outdoor-power dealer studies). The slot is cut. | — |
