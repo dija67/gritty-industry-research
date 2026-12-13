@@ -1,6 +1,8 @@
-# VIDEO 04 BRIEF — Where the other $105,000 goes: the cost stack of a SANY SY215C against a Cat 320
+# VIDEO 04 BRIEF (v2, 2026-12-13) — Why America Can't Build a $175,000 Excavator: the cost stack of a SANY SY215C against a Cat 320
 
-**Opportunity:** OPP-032 (score 80/100, highest-priority tier; rescored on 2026-12-07 with the 20-ton prices from video 1 in place of the unsupported $75K/$140K figures). **Format:** cost-stack explainer (structure 4 of the rotation; videos 1–3 were a showdown, a brand history and a show round-up). **Target length:** 15–17 min, about 2,400 words. **Written:** 2026-12-07. **Publish window:** 14–18 December. Nothing in it expires; the May 2026 price rise and the April 2026 full-value steel tariff (and June 2026's China-only 25%) are the freshest hooks.
+**Revision 2026-12-13 (research session):** retitled into the "Why America can't build X" form that is winning this month (`CURRENT_WINNERS_2026-12-11.md` scoreboard B: CaspianReport 146K in a day, Sound as a Dollar 260K on 2.5K subs, Bricks Market 115K on 3.2K, Owned Planet 88K on 84 subs); **length 16:00, owner's decision of 2026-12-13**; thumbnails rebuilt from photographs, not renders (video 7's rendered tile sat at 2.7% next to real-footage neighbours); tariff rows updated to the December 2026 position; price rule tightened. Everything else in the 7 Dec brief stands. This is the next upload after video 7.
+
+**Opportunity:** OPP-032 (score 80/100, highest-priority tier; rescored on 2026-12-07 with the 20-ton prices from video 1 in place of the unsupported $75K/$140K figures). **Format:** cost-stack explainer (structure 4 of the rotation; videos 1–3 were a showdown, a brand history and a show round-up). **Target length:** 16:00 (15:30–16:30), about 2,400 words at 150 wpm. **Written:** 2026-12-07, revised 2026-12-13. **Publish window:** 15–18 December. Nothing in it expires; the May 2026 price rise and the June 2026 steel tariff are the freshest hooks.
 
 ## 0. Why this is next
 - It is the direct sequel to the channel's two best subjects: the 157K video (2jTOpL00puc, 370 comments, the audience asked where the price gap comes from) and video 1 (V-zN_9wMUNI, SANY vs Cat 320), which chains into it through end screens and suggested traffic.
@@ -12,20 +14,20 @@
 A 20-ton SANY and a 20-ton Cat are built from the same kinds of parts, in roughly the same proportions. The $105,000 between them is not in the steel. It is in five places: where the parts are bought, who builds it and with how many robots, what the maker keeps as margin, what the dealer network costs to run, and what the US government adds at the port. The video puts a number or a range on each, labels every one as an estimate or a measured figure, and ends with what the buyer actually pays over five years.
 
 ## 2. Final packaging
-**Title (main, 93 characters):** A SANY Costs $175,000. A Cat 320 Costs $280,000. Here Is Where the Other $105,000 Goes.
-**Alt A (Test & Compare):** Same Steel, Same Pumps, Same Size Engine. Why the Caterpillar Costs $105,000 More.
-**Alt B (use if the two prices cannot be re-confirmed with dealer quotes, see §3):** What You Are Paying For in a Caterpillar That a SANY Doesn't Charge You For.
-Rules kept: declarative, one American brand, numbers up front, no question mark, no "killer / shocked / insane / obsolete". The two prices are the ones video 1 published; if the dealer quotes come back different, change all three places (title, thumbnail, description) together.
+**Title (main, 52 characters):** Why America Can't Build a $175,000 Excavator
+**Alt A (Test & Compare):** Why a Caterpillar Costs $105,000 More Than a SANY That Does the Same Job
+**Alt B (use if neither price can be re-confirmed, see §3 row 1):** Why America Can't Build a Cheap Excavator Anymore
+Rules kept: why-form, one American brand or none, one number, no question mark, no "killer / shocked / insane / obsolete". The title is a question the video answers in five places; it is not a claim that nobody in America builds excavators (the Cat 320 is built in Victoria, Texas, and the script says so in chapter 6). The $175,000 is the SANY number only, so the title survives even if the Cat figure moves. If the Cat figure changes, change Alt A, the description and thumbnail B together.
 
-**Thumbnail direction (rule corrected 2026-12-07, see `production/PACKAGING_RULE_UPDATE_2026-12-07.md`: every thumbnail shows the American brand's machine, the Chinese machine, a China cue and a 2–4 word verdict; the worker delivers the full concept in THUMBNAIL.md):**
-- **Variant A, live first, "two tags":** red SANY SY215C left, yellow Cat 320 right, same baseline, same scale, one jobsite; a small Chinese-flag cue on the SANY side (badge or flag on the cab), no US flag needed because the yellow Cat is the US cue. Price tag on each ("$175K" white on red, "$280K" black on yellow). Verdict across the top: "$105K MORE" white, "FOR WHAT" yellow, no question mark. Layout rotates from video 1's split: machines face each other across a diagonal gap, not a hard centre line.
-- Variant B, "huge number": yellow Cat 320 three-quarter front with a hi-vis worker, the SANY as a red inset bottom-left with a flag cue; "$105,000" yellow, "MORE" white.
-- Variant C, "labelled cutaway" (Age of Rails pattern): side-on excavator cutaway on a blueprint, four labels "PUMPS / ENGINE / STEEL / DEALER", "$105,000" top; only if it passes the 168 px check. Runs third in Test & Compare.
-- Mobile check at 168 px for every variant. No faces, no "VS", no "killer / shocked / insane", no red text on red metal.
+**Thumbnails: three ideas, all from photographs. No rendered machines.** Video 7's rendered tile (a ChatGPT man on a ChatGPT driveway) ran at 2.7% while being placed next to on-camera channels. Our October A/B winner was a photograph. The source photos are the manufacturers' own press images (Cat's and SANY America's media pages, released for editorial use; keep the source URL in `thumbnail/SOURCES.md`) or a clean frame from the channel's own video 1 b-roll. ChatGPT may be used only to extend backgrounds, relight, or add the text; it may not draw either machine. The worker delivers the full concept, every text element with position, hex, size and font, and one prompt per variant in THUMBNAIL.md, with the reference-photo instruction stating that the machine must be the attached photograph itself.
+- **Variant A, live first, negation on one hero:** a photograph of a yellow Cat 320 on a jobsite, three-quarter front, filling the right two-thirds; one hi-vis worker beside the track for scale if the photo has one. Top band: "CAN'T BUILD IT" white, then "FOR $175K" yellow (#FFD400), Anton/Impact, 6 px black stroke. Nothing else. (Device: the "NO… / CAN'T…" negation, median ratio 41 and the highest views-per-day of any device in the 31-thumbnail coding.)
+- **Variant B, pair on one ground:** the SANY SY215C photograph left, the Cat 320 photograph right, composited onto one jobsite with one ground line and no split line (the "two machines on one ground" device, median ratio 66). "$175K" white over the SANY, "$280K" yellow over the Cat **only if row 1 is verified by lock**; otherwise "SAME JOB." across the top and no numbers. No flags, no "VS".
+- **Variant C, the huge number:** the Cat 320 photograph alone, "$105,000" in yellow at about 22% of frame height across the top, "MORE" in white under it; the SANY as a small photographic inset bottom-left. Only if row 1 is verified; otherwise C is dropped and the test runs with A and B.
+- 168 px check on every variant; bottom-right empty; no faces looking at camera; no red text on red metal.
 
 **Description (first 600 characters carry the search weight; chapters and sources mandatory):**
 ```
-Same 20-ton class. Same kinds of parts in about the same proportions: hydraulics, engine, steel, undercarriage, electronics. One lists at about $175,000, the other at about $280,000. This video takes the $105,000 apart line by line: where the pumps and valves come from, who builds the machine and with how many robots, what each company keeps, what a dealer network costs to run, and what the US tariff adds at the port. Every figure is labelled as a measured number or an estimate, with the source.
+A 20-ton SANY lists at about $175,000 in America. The Cat 320 built in Victoria, Texas, lists at roughly $100,000 more. Same class, same kinds of parts in about the same proportions: hydraulics, engine, steel, undercarriage, electronics. This video takes the gap apart line by line: where the pumps and valves come from, who builds the machine and with how many robots, what each company keeps, what a dealer network costs to run, and what the US tariff adds at the port. Every figure is labelled as a measured number or an estimate, with the source.
 
 What we cover
 • What a 20-ton excavator is made of, by share of cost [S1]
@@ -35,22 +37,22 @@ What we cover
 • Labour and robots: SANY's lighthouse plants [S6]
 • Margin: SANY 27.7% gross, 32.7% on excavators; Cat Construction Industries 18.7% segment profit [S7][S8]
 • The dealer network: 41 Cat dealer companies, SANY's 72 dealers and 191 locations [S9][S10]
-• The tariff: 25% since 2018, plus the Section 232 steel tariff (on steel content from Aug 2025, 25% of the full value since April 2026) [S11][S12]
+• The tariff: Section 301 since 2018 plus Section 232 on steel content, rates as of December 2026 [S11][S12]
 • Warranty: 5 years / 5,000 hours against 12 months [S13][S14]
 • May 2026: SANY +5%, LiuGong +5%, XCMG +3–5% [S15]
 • What you actually pay over five years
 
 Chapters
-0:00 The $105,000 nobody explains
+0:00 Two prices, one job
 1:00 What a 20-ton excavator is made of
-3:30 Steel, the part everyone blames
-5:30 Hydraulics and the pump problem
-8:00 Engines and electronics
-9:30 Who builds it, and with how many robots
-11:30 Margin: what each company keeps
-13:00 The dealer network you are paying for
-14:30 The tariff at the port
-15:30 Five years of ownership, and the verdict
+3:15 Steel, the part everyone blames
+5:00 Hydraulics and the pump problem
+7:15 Engines and electronics
+8:45 Who builds it, and with how many robots
+10:45 Margin: what each company keeps
+12:00 The dealer network you are paying for
+13:30 The tariff at the port
+14:45 Five years of ownership, and the verdict
 
 Sources
 [S1] 20-ton excavator cost split (industry estimate) — https://faxiangongchang.com/en/reports/china-construction-machinery-2026
@@ -63,8 +65,8 @@ Sources
 [S8] Caterpillar FY2025 10-K — https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm
 [S9] Cat dealers in the US (same 10-K, "Dealers and Distributors")
 [S10] SANY America CEO interview, Mar 2026 — https://www.constructionbriefing.com/news/sany-america-ceo-were-here-to-stay/8116537.article
-[S11] Section 301 List 1 (HTS 8429) — [worker: copy the USTR link used in video 3, S21]
-[S12] Section 232 on HTS 8429: steel content from 18 Aug 2025 — https://www.govinfo.gov/content/pkg/FR-2025-08-19/pdf/2025-15819.pdf · full customs value from 6 Apr 2026 — https://www.govinfo.gov/content/pkg/FR-2026-04-09/pdf/2026-06960.pdf · China kept at 25% when partners got 15% (8 Jun 2026) — https://www.govinfo.gov/content/pkg/FR-2026-06-04/pdf/2026-11314.pdf
+[S11] USTR Section 301 List 1 (HTS 8429) — https://ustr.gov/sites/default/files/2018-0018%20notice%206-15-2018_.pdf
+[S12] Federal Register, Section 232 (Proclamation 11032, 1 June 2026; 15% tier for trade-deal countries only, 8 June 2026 to 31 Dec 2027) — https://public-inspection.federalregister.gov/2026-11314.pdf · proposed further Section 301 action, comments due 5 Jan 2027 — https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24549.pdf
 [S13] SANY warranty — https://sanyamerica.com/warranty
 [S14] Cat limited warranty SELF5760-01 — https://www.purchasing.nv.gov/siteassets/content/statewide-contracts/documents/Caterpillar_Pricing_Info.pdf
 [S15] May 2026 price rises — https://www.caixinglobal.com/2026-05-12/chinas-machinery-giants-hike-excavator-prices-to-offset-rising-costs-102443317.html
@@ -73,12 +75,12 @@ Sources
 
 Cost shares and labour figures are estimates from industry reports and company statements, not audited bills of materials. Prices are dealer figures on the date shown and vary by region and spec.
 ```
-**Tags:** excavator cost, SANY vs Caterpillar, Cat 320 price, SANY SY215C price, why Caterpillar is expensive, Chinese excavator, excavator tariff, heavy equipment prices 2026, SANY America, construction equipment cost.
+**Tags:** why America can't build, excavator cost, SANY vs Caterpillar, Cat 320 price, SANY SY215C price, why Caterpillar is expensive, Chinese excavator, excavator tariff, heavy equipment prices 2026, SANY America, construction equipment cost, American manufacturing.
 
 ## 3. Facts table (status: VERIFIED = primary or two independent sources; ESTIMATE = labelled industry estimate, say "estimate" on screen; MUST VERIFY = owner/worker before lock)
 | # | Fact | Figure | Status | Source |
 |---|---|---|---|---|
-| 1 | New prices | SANY SY215C about $175,000; Cat 320 about $280,000 (as published in video 1) | **MUST VERIFY**: two dealer quotes or dated listings each, screenshot with date; the worker's 30 Nov search found neither confirmed and many low listings that were export or broker units | video 1 WORKER_PACKAGE §0; S16 |
+| 1 | New prices | SANY SY215C about $175,000; Cat 320 about $280,000 (as published in video 1) | **MUST VERIFY**, re-checked 2026-12-13: Equipbook's MSRP estimate for a 2025 SY215C is $175,000 (estimate, not a quote); every new 2026 SY215C dealer listing found says "call for price" (one Wisconsin dealer leases at $2,630/month). Cat publishes no MSRP; one third-party guide gives $200,000–$230,000 base and $250,000–$280,000 with Grade 3D. **Rule:** the title carries only the SANY number, stated as "about $175,000"; the Cat figure is spoken as "roughly $100,000 more, $200,000 to $280,000 depending on spec" unless the owner obtains a dated dealer quote, in which case the quoted figure replaces the range everywhere | video 1 WORKER_PACKAGE §0; S16; Equipbook |
 | 2 | Cost split of a 20-ton excavator | hydraulics 30–35%; engine and powertrain 15–20%; structural steel welded assembly 15–20%; drivetrain and undercarriage 10–12%; electronic controls 5–8% | ESTIMATE (one industry report; no OEM publishes a BOM) | S1 |
 | 3 | Steel price gap | China HRC $510/t FOB vs US $1,389/t EXW (mid-Oct 2026); not like for like (FOB vs ex-works) | VERIFIED as quoted; say "roughly two and a half times" | S2 |
 | 4 | Steel in the machine | A 20-ton excavator weighs about 22 t; at 15–20% of cost the structural steel in a $175K machine is roughly $26–35K. Even at US steel prices the raw-steel difference is a five-figure number, not $105K | ESTIMATE (derived; show the arithmetic on screen) | S1, S4 |
@@ -93,8 +95,8 @@ Cost shares and labour figures are estimates from industry reports and company s
 | 13 | Cat margin | Construction Industries segment profit 18.7% of sales in 2025 (24.2% in 2024); this is segment profit after SG&A, not gross margin, so say "not the same yardstick" on screen | VERIFIED | S8 |
 | 14 | Dealers | 41 Cat dealer companies in the US (10-K); SANY 72 dealers / 191 locations in North America (CEO, Mar 2026); not comparable counts (companies vs locations) | VERIFIED, with the caveat on screen | S9, S10 |
 | 15 | Listing depth | Cat 320 about 1,382 listings vs SANY SY215C about 149 on MachineryTrader (late Nov) | VERIFIED then; re-screenshot on edit day | S17 |
-| 16 | Tariff | 25% Section 301 since 6 July 2018 on HTS 8429; Section 232 steel tariff: on steel content from 18 Aug 2025, 25% of the full customs value from 6 Apr 2026; the 8 Jun 2026 proclamation kept China at 25% while EU/Japan/Korea got 15% (corrected by the worker 2026-12-10 against the Federal Register); total about 50%; a further up-to-20% is proposed, comments due 5 Jan 2027 | VERIFIED in video 3 (S21–S23); copy those links | S11, S12 |
-| 17 | Tariff arithmetic | At a $175K US price the tariff is already inside the price; the video must say the tariff is paid by the importer on the declared value, which is lower than the US list price, and give a range, not one number | RULE | — |
+| 16 | Tariff | Section 301: 25% since 6 July 2018 on HTS 8429 (China). Section 232 on steel/aluminium content: Proclamation 11032 (1 June 2026) cut the rate to 15% for construction equipment including excavators from 8 June 2026 to 31 Dec 2027, **but only for qualifying trade-deal countries; China is not one**, so Chinese-origin machines stay at the higher 232 rate. Tariff lookup services show 35–50% all-in for China-origin 8429.52 and disagree with each other (video 7 VERIFICATION.md row 8). A further Section 301 action is proposed, comments due 5 Jan 2027 | VERIFIED as to the instruments; **the all-in percentage is NOT confirmed**: the script shows the stack as a dated range ("somewhere between a third and a half of the declared value as of December 2026") and names the two instruments, never a single figure | S11, S12 |
+| 17 | Tariff arithmetic | At a $175K US price the tariff is already inside the price; the video must say the tariff is paid by the importer on the declared value, which is lower than the US list price, and give a range, not one number. **Added 2026-12-13:** SANY America assembles SY215C units in Peachtree City, Georgia from imported kits (Equipment World and local press, 2018–2020; one machine per eight-hour shift; 100th SY215C in June 2020), so for a Georgia-assembled unit the duty falls on the parts, not a finished machine. No source says which units sold in 2026 are Georgia-assembled; say "some are assembled in Georgia" and no more | RULE | — |
 | 18 | Warranty | SANY 5 years / 5,000 hours, parts and labour, transferable; Cat limited warranty 12 months | VERIFIED | S13, S14 |
 | 19 | May 2026 rises | SANY +5% on all excavators from 15 May; LiuGong +5% from 20 May; XCMG +3–5% from 1 June; Cat and Komatsu raised prices in Q1 2026 (Trivium) | VERIFIED (Caixin; check the Cat/Komatsu line against one more source or say "earlier in 2026") | S15 |
 | 20 | SANY absorbed parts tariffs | SANY America CEO: "we didn't raise our price" (Mar 2026) | VERIFIED quote | S10 |
@@ -106,23 +108,24 @@ Cost shares and labour figures are estimates from industry reports and company s
 2. One cost block per chapter, each ending with a running total card ("accounted for so far: $X of $105,000"). The running total is the retention device; people stay to see it reach the top.
 3. Every estimate is stamped ESTIMATE on the card and spoken as "roughly". Every measured figure carries its source stamp. This is the channel's difference from the shouting channels.
 4. The Caterpillar is never the villain. Each chapter says what the extra money buys (Cat Grade 2D standard, 41 dealer companies, 1,382 used units on the market) before it says what it costs.
-5. Re-hook at 9:30: "Now the part no spec sheet shows: who builds it."
-6. Re-hook at 14:30: "And then the US government adds its share."
-7. Under 17 minutes. Chapter 4 (engines and electronics) is the one to cut.
+5. Re-hook at 8:45: "Now the part no spec sheet shows: who builds it."
+6. Re-hook at 13:30: "And then the US government adds its share."
+7. 16:00 on the final cut, 15:30–16:30 acceptable. Chapter 4 (engines and electronics) is the one to trim if long.
+8. The title's question is answered on screen as a running sentence that grows one clause per chapter: "America can't build a $175,000 excavator because of steel… and pumps… and robots… and margin… and dealers." The last card shows the full sentence.
 
 ## 5. Outline (two columns)
 | Time | Section | Narration beats | Visual |
 |---|---|---|---|
-| 0:00–1:00 | Cold open | Both prices. "Same class, same job, same kinds of parts." The claim: the gap lives in five places. Promise of a running total. | Two machines side by side (video 1 assets), price cards, the five-place list appears one by one |
-| 1:00–3:30 | What it is made of | The cost split (row 2), as a stacked bar, labelled ESTIMATE. Why hydraulics is the biggest block. "If the proportions are the same, the gap is in the price of each block, not the recipe." | Stacked bar builds; cutaway stills; ESTIMATE stamp |
-| 3:30–5:30 | Steel | China vs US HRC (row 3); the arithmetic (row 4): steel explains a five-figure number at most. Running total card. | Price cards with source stamps, mill footage (stock), arithmetic on screen |
-| 5:30–8:00 | Hydraulics | Pumps and valves still largely imported into China (row 5); Hengli's cylinder share; "Japanese-designed pump families" (row 6 wording). What Cat does differently (in-house hydraulics; say only what the brochure supports). Running total. | Pump/cylinder footage (Hengli, Kawasaki corporate), share cards |
-| 8:00–9:30 | Engines and electronics | QSB4.5 vs C4.4 (rows 7–8): "an engine from an American company in the Chinese machine." Electronics 5–8%: Cat Grade 2D standard, SANY retrofit. Running total. | Engine stills, spec card, Grade system footage |
-| 9:30–11:30 | Who builds it | Re-hook. Lighthouse plants (row 11), "SANY says"; no labour-cost ratio (row 10). Cat's US plants (Victoria, Texas builds the 320; state only what Cat publishes). Running total. | SANY plant footage (manufacturer), robot counts card, Cat Victoria footage |
-| 11:30–13:00 | Margin | Rows 12–13 with the "not the same yardstick" card. What the May 2026 rises say about Chinese margins (row 19). Running total. | Margin cards, Caixin headline card |
-| 13:00–14:30 | The dealer network | Rows 14–15 with the caveat. What 41 dealer companies and 1,382 used units buy you. SANY's CEO line (row 20). Running total. | Dealer map (count cards), listing screenshots, quote card |
-| 14:30–15:30 | The tariff | Re-hook. 25 + 25 (row 16), the importer-pays rule (row 17), the proposed extra. Running total reaches the top. | Tariff stack card, timeline |
-| 15:30–17:00 | Five years and the verdict | Warranty (row 18); five-year cost with the ranges; three buyers (owner-operator, 20-machine fleet, rental yard). Comment question: "which block would you pay for?" End screen: video 1 and the 157K video. | Five-year table, verdict card, end screen 20 s |
+| 0:00–1:00 | Cold open | The SANY price, then the Cat price as a range. "Same class, same job, same kinds of parts. So why can't America build the cheap one?" The claim: the answer lives in five places. Promise of a running total. | Two machines side by side (video 1 assets), price cards, the five-place list appears one by one |
+| 1:00–3:15 | What it is made of | The cost split (row 2), as a stacked bar, labelled ESTIMATE. Why hydraulics is the biggest block. "If the proportions are the same, the gap is in the price of each block, not the recipe." | Stacked bar builds; cutaway stills; ESTIMATE stamp |
+| 3:15–5:00 | Steel | China vs US HRC (row 3); the arithmetic (row 4): steel explains a five-figure number at most. Running total card. | Price cards with source stamps, mill footage (stock), arithmetic on screen |
+| 5:00–7:15 | Hydraulics | Pumps and valves still largely imported into China (row 5); Hengli's cylinder share; "Japanese-designed pump families" (row 6 wording). What Cat does differently (in-house hydraulics; say only what the brochure supports). Running total. | Pump/cylinder footage (Hengli, Kawasaki corporate), share cards |
+| 7:15–8:45 | Engines and electronics | QSB4.5 vs C4.4 (rows 7–8): "an engine from an American company in the Chinese machine." Electronics 5–8%: Cat Grade 2D standard, SANY retrofit. Running total. | Engine stills, spec card, Grade system footage |
+| 8:45–10:45 | Who builds it | Re-hook. Lighthouse plants (row 11), "SANY says"; no labour-cost ratio (row 10). Cat's US plants (Victoria, Texas builds the 320; state only what Cat publishes). SANY's Georgia kit assembly (row 17) in one line. Running total. | SANY plant footage (manufacturer), robot counts card, Cat Victoria footage |
+| 10:45–12:00 | Margin | Rows 12–13 with the "not the same yardstick" card. What the May 2026 rises say about Chinese margins (row 19). Running total. | Margin cards, Caixin headline card |
+| 12:00–13:30 | The dealer network | Rows 14–15 with the caveat. What 41 dealer companies and 1,382 used units buy you. SANY's CEO line (row 20). Running total. | Dealer map (count cards), listing screenshots, quote card |
+| 13:30–14:45 | The tariff | Re-hook. The two instruments and the dated range (row 16), the importer-pays rule and Georgia assembly (row 17), the proposed extra. The point of the chapter: the Chinese machine is $100,000 cheaper *after* the tariff. Running total reaches the top. | Tariff stack card, timeline |
+| 14:45–16:00 | Five years and the verdict | Warranty (row 18); five-year cost with the ranges; three buyers (owner-operator, 20-machine fleet, rental yard). Comment question: "which block would you pay for?" End screen: video 1 and the 157K video. | Five-year table, verdict card, end screen 20 s |
 
 ## 6. Shot list and assets
 1. Video 1's two-machine composites and spec card (reuse).
@@ -143,11 +146,12 @@ Cost shares and labour figures are estimates from industry reports and company s
 - No politician faces, no flags, no "shocked" footage.
 
 ## 8. Verification checklist before locking the script
-- [ ] Row 1: two dealer quotes or dated listings per machine; if not obtained by lock, switch to Alt B title and the "$100,000 class gap" wording, and drop "$105,000" from the thumbnail.
-- [ ] Row 16: copy video 3's S21–S23 links.
+- [ ] Row 1: one dated dealer quote per machine if the owner can get them; if not, the title keeps "$175,000" (SANY, Equipbook estimate plus video 1), the Cat figure is a spoken range, thumbnail B drops its numbers and thumbnail C is dropped.
+- [ ] Row 16: no single tariff percentage anywhere on screen or in the description; the range is dated "December 2026".
+- [ ] Thumbnails: every machine on every tile is a photograph; `thumbnail/SOURCES.md` lists where each photo came from.
 - [ ] Row 19: one more source for the Cat/Komatsu Q1 2026 rises, or soften.
 - [ ] Row 22: owner's comment screenshots.
 - [ ] Every [S] tag resolves to a live URL; chapters and tags entered in Studio before publishing.
 
 ## 9. After publishing
-At hours 2, 4, 6, 8, 12, 24 send impressions and CTR (the suppression test agreed on 5 Dec). At 48 hours: retention graph, impressions, Browse CTR, AVD, thumbnail variant winner. At 7 days: the same plus subscribers.
+At hours 4, 12 and 24 send impressions and CTR, and note the exact impressions and CTR at the moment of any thumbnail swap so the second tile can be measured on its own (the lesson of video 7). Swap only at 24 h and only if under 4%. At 48 hours: retention graph, impressions, Browse CTR, AVD, thumbnail variant winner. At 7 days: the same plus subscribers.

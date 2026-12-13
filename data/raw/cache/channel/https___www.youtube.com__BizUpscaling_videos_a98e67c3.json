@@ -3,72 +3,86 @@
  "channel_id": "UCf9nkGJTkRJyl7oEJPi3Mmw",
  "channel_url": "https://www.youtube.com/channel/UCf9nkGJTkRJyl7oEJPi3Mmw",
  "handle_url": "https://www.youtube.com/@BizUpscaling/videos",
- "subscriber_count": 1490,
+ "subscriber_count": null,
  "description": "Gritty Industry explores the machines, factories, trucks, engines, and technologies reshaping the industrial world.\n\nExpect documentaries on manufacturing, engineering, infrastructure, and the global competition changing how the world builds, moves, and produces.\n\nNew videos regularly.\ud83d\udcd2",
- "video_count_listed": 45,
+ "video_count_listed": 47,
  "listing_cap": 300,
- "collected_at": "2026-12-11T07:53:15Z",
+ "collected_at": "2026-12-13T08:57:17Z",
  "videos": [
+  {
+   "video_id": "NjMo9KIypZU",
+   "title": "Why Everyone Is Suddenly Buying a $10,000 Chinese Mini Excavator",
+   "view_count": 31,
+   "duration_s": 1174,
+   "url": "https://www.youtube.com/watch?v=NjMo9KIypZU"
+  },
+  {
+   "video_id": "j72guUXNK60",
+   "title": "Why Caterpillar Stopped Fighting China for Excavators",
+   "view_count": 225,
+   "duration_s": 1073,
+   "url": "https://www.youtube.com/watch?v=j72guUXNK60"
+  },
   {
    "video_id": "5AUkxbGAM2s",
    "title": "Nobody Saw China's $4,000 Excavators Coming - Now They're Selling Like Crazy",
-   "view_count": 42,
+   "view_count": 227,
    "duration_s": 972,
    "url": "https://www.youtube.com/watch?v=5AUkxbGAM2s"
   },
   {
    "video_id": "QzcA-X42v1Q",
    "title": "What China Understands About Trucks That America Doesn't",
-   "view_count": 154,
+   "view_count": 452,
    "duration_s": 997,
    "url": "https://www.youtube.com/watch?v=QzcA-X42v1Q"
   },
   {
    "video_id": "cqwqryqsjbI",
    "title": "7 Chinese Machines Just Shown in Shanghai Are Coming for Caterpillar's Customers",
-   "view_count": 528,
+   "view_count": 534,
    "duration_s": 1126,
    "url": "https://www.youtube.com/watch?v=cqwqryqsjbI"
   },
   {
    "video_id": "-gf-UdLtDJg",
    "title": "China Has Built 4.2 Million Cummins Engines. Cummins Owns Half the Factory",
-   "view_count": 693,
+   "view_count": 698,
    "duration_s": 1095,
    "url": "https://www.youtube.com/watch?v=-gf-UdLtDJg"
   },
   {
    "video_id": "V-zN_9wMUNI",
    "title": "SANY vs Caterpillar: We Compared the $175,000 Excavator to the $280,000 One",
-   "view_count": 618,
+   "view_count": 626,
    "duration_s": 1095,
    "url": "https://www.youtube.com/watch?v=V-zN_9wMUNI"
   },
   {
    "video_id": "16inwmDECAI",
    "title": "America Waits 4 Years for a $1 Million Fire Truck \u2014 Here's Who's Behind It ",
-   "view_count": 174,
+   "view_count": 177,
    "duration_s": 1056,
    "url": "https://www.youtube.com/watch?v=16inwmDECAI"
   },
   {
    "video_id": "9m-AXlwPIFE",
    "title": "Inside China's Giant Electric Motor Factory - Building the Machines That Power Industry",
-   "view_count": 932,
+   "view_count": 931,
    "duration_s": 1240,
    "url": "https://www.youtube.com/watch?v=9m-AXlwPIFE"
   },
   {
    "video_id": "Z_miulWocjg",
    "title": "This Video Will Change the Way You See Caterpillar Forever",
-   "view_count": 778,
+   "view_count": 781,
    "duration_s": 1293,
    "url": "https://www.youtube.com/watch?v=Z_miulWocjg"
   },
   {
    "video_id": "930-eUHTeOI",
    "title": "China Built a Trailer Killer \u2014 And America Just Hit It With $101,000 in Duties",
-   "view_count": 326,
+   "view_count": 327,
    "duration_s": 1139,
    "url": "https://www.youtube.com/watch?v=930-eUHTeOI"
   },
@@ -96,7 +110,7 @@
   {
    "video_id": "-9ilQEypkVE",
    "title": "China Built a Bobcat Killer - And It's Already on American Job Sites",
-   "view_count": 834,
+   "view_count": 836,
    "duration_s": 1469,
    "url": "https://www.youtube.com/watch?v=-9ilQEypkVE"
   },
@@ -110,14 +124,14 @@
   {
    "video_id": "QEK_6ztwU_s",
    "title": "BYD's 2027 Truck Lineup Is INSANE \u2014 Entire Trucking Industry Is SHOCKED!",
-   "view_count": 825,
+   "view_count": 827,
    "duration_s": 1294,
    "url": "https://www.youtube.com/watch?v=QEK_6ztwU_s"
   },
   {
    "video_id": "QWWUKaZOPrM",
    "title": "John Deere Is Losing Everything: Factory Layoffs & Dealerships on the Brink",
-   "view_count": 699,
+   "view_count": 700,
    "duration_s": 1037,
    "url": "https://www.youtube.com/watch?v=QWWUKaZOPrM"
   },
@@ -145,7 +159,7 @@
   {
    "video_id": "hLziKN3tpWM",
    "title": "100 Driverless Mining Trucks Have Run for a Year \u2014 Here\u2019s What Happened",
-   "view_count": 482,
+   "view_count": 485,
    "duration_s": 1338,
    "url": "https://www.youtube.com/watch?v=hLziKN3tpWM"
   },
@@ -187,7 +201,7 @@
   {
    "video_id": "nEOYT-X6Vdg",
    "title": "China Built a Dyson Killer \u2014 And It Costs 80% Less",
-   "view_count": 666,
+   "view_count": 667,
    "duration_s": 1159,
    "url": "https://www.youtube.com/watch?v=nEOYT-X6Vdg"
   },
@@ -264,7 +278,7 @@
   {
    "video_id": "hNELwzw2wAg",
    "title": "China Just Took Over the Machines That Build Everything ",
-   "view_count": 570,
+   "view_count": 572,
    "duration_s": 1177,
    "url": "https://www.youtube.com/watch?v=hNELwzw2wAg"
   },
