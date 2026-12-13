@@ -15,7 +15,7 @@ This audience knows what a Rippa and a Kubota look like. Save the manufacturer's
 
 Why the Rippa R18 and not the XCMG XE17U: Rippa is the brand in two of the three owner reviews we quote (S10), it has US dealers (Spokane, Georgia, Texas: see VERIFICATION.md), and Equipment World lists its R18 Pro at 4,008 lb with a Kubota D902, which is exactly the class the title means. If you cannot get a clean Rippa photo, use the XE17U from XCMG's product page and change the prompt's colour words to match the photo.
 
-**What to tell ChatGPT to keep from the Rippa photo:** the exact body colour from the photo (Rippa's red; copy the shade, do not guess it), the black rubber tracks, the dozer blade at the front, the canopy with four posts (or the cab, if the photo shows one), the boom and arm proportions, the badge on the counterweight, the yellow-and-black warning decals where the photo has them. No invented logos, no invented lights, no extra hydraulic lines.
+**What to tell ChatGPT to keep from the Rippa photo:** the exact body colour from the photo (copy the shade from Rippa's own product photo, do not guess it; Equipment World's ConExpo 2026 photo of a Rippa shows a blue-and-black machine, so do not assume red), the black rubber tracks, the dozer blade at the front, the canopy with four posts (or the cab, if the photo shows one), the boom and arm proportions, the badge on the counterweight, the yellow-and-black warning decals where the photo has them. No invented logos, no invented lights, no extra hydraulic lines.
 
 **What to tell ChatGPT to keep from the Kubota photo:** Kubota orange with the dark grey counterweight, the KUBOTA badge on the boom, the canopy, the black tracks, the dozer blade.
 
@@ -107,7 +107,7 @@ The Kubota price is now allowed on the tile: a 2026 Kubota U17-5R1 was listed at
 
 ### Scene
 - **Where:** one dealer lot, flat gravel or concrete, overcast-bright even light so neither machine is in shadow, a low horizon and plain sky. Both machines stand on the **same ground line**, same distance from the camera, so they read as the same size.
-- **Left machine:** the Rippa R18 from the reference photo, three-quarter front, boom lowered, bucket on the ground, filling the left 45% of the frame.
+- **Left machine:** the Rippa R18 from the reference photo (its real colour), three-quarter front, boom lowered, bucket on the ground, filling the left 45% of the frame.
 - **Right machine:** the Kubota U17-5 from the reference photo, same three-quarter angle mirrored, boom lowered, bucket on the ground, filling the right 45% of the frame.
 - **No split line, no "VS", no flags, no people, no arrows.** The two machines share one photograph.
 
@@ -153,3 +153,7 @@ Nothing else written anywhere.
 2. Record impressions and CTR at 2, 4, 8, 12 and 24 hours (`BRIEF.md` §8). If the live variant is under 4% at 24 h, swap to the best of the other two.
 3. Log the winner and its layout in `production/THUMBNAIL_LOG.md`.
 4. Keep the generated files here as `thumbnail/V07_thumb_A_CLEAN.jpg`, `V07_thumb_B_WORTH_IT.jpg`, `V07_thumb_C_SAME_DIG.jpg`, each with a `_168px.png` check copy.
+
+
+## Correction, 2026-12-13
+The first version of this file called the Rippa "red" from memory. That was not checked. Equipment World's Rippa coverage shows a blue-and-black machine. Always copy the colour from Rippa's own product photo attached to the prompt. The owner's generated A and B tiles show a blue "R18 PRO" with a triangle badge; whether that badge is Rippa's is for the owner to confirm against the product photo before any further use.
