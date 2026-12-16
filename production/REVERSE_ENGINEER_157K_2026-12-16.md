@@ -12,7 +12,7 @@ Date: 2026-12-16. Written for the owner. Every number below is either from the c
 4. The Skool post's thesis ("great topic + average video = excellent result") is confirmed on our own data: the same average packaging got 1,396,381 impressions on this topic and 801 to 7,701 on the six generic China topics before it.
 5. The December uploads are stagnant because their topics are explanations ("Why Caterpillar stopped fighting", "Why America can't build a $175K excavator"), not a checkable reversal the viewer can argue about, and none of them rode a live wave. The one that got a real batch (Cummins, 13K impressions) lost it on a 1.7% CTR.
 6. Topic sets the size of the impression batch. Packaging decides whether the batch is kept. Both have to pass; topic comes first.
-7. **The topic I recommend: "Caterpillar built its own Chinese rival."** Caterpillar's first excavator plant in China (1995) was a joint venture with XCMG. Caterpillar bought XCMG out in 2010. XCMG is now the third-largest construction equipment maker in the world, has passed John Deere, and brought ten excavators to Las Vegas in March 2026 to sell to Cat's customers. Nobody on YouTube has made this video.
+7. **The topic I recommend: "Caterpillar built its own Chinese rival."** Caterpillar's first excavator plant in China (1995) was a joint venture with XCMG. Caterpillar bought XCMG out in 2010. XCMG is now the third-largest construction equipment maker in the world (KHL Yellow Table 2026, 2025 sales), has passed John Deere, and brought ten excavators to Las Vegas in March 2026 to sell to Cat's customers. Nobody on YouTube has made this video.
 8. It re-uses every ingredient of the 157K video (Cat, a named Chinese challenger now physically in America, dollar comparison, dated checkable facts, live Cat-vs-China cluster) and adds the form that is pulling 137K this week ("the brand names lie" origin reversal).
 9. Caterpillar is not the villain in it: every Western maker did the same (Komatsu formed its Shantui joint venture the same year, 1995). Cat also owns a Chinese brand outright (SEM, since 2008) and builds its mini excavators in Wujiang, China, with about 30% exported, including to North America.
 10. Runner-up is the John Deere plant-closure story (verified facts, live cluster), but we already tried Deere twice in October and both died (674 and 911 views), so it is second, not first.
@@ -141,12 +141,12 @@ Caterpillar's first excavator factory in China was a joint venture with XCMG, fo
 | 1 | Caterpillar Xuzhou Ltd (CXL) was formed in 1995 as a joint venture between Caterpillar and XCMG; it was Caterpillar's first hydraulic excavator plant in China | Verified | KHL "Caterpillar to fully acquire Chinese joint venture"; PR Newswire 28 Jun 2010 "Caterpillar to Increase Excavator Production in China" |
 | 2 | On 28 Jun 2010 Caterpillar agreed to buy XCMG's 15.87% stake; terms not disclosed; CXL became wholly owned | Verified | Same two sources |
 | 3 | The buyout was part of a plan to raise Cat's China excavator capacity 400% by 2014 | Verified | PR Newswire 28 Jun 2010 |
-| 4 | XCMG sold for US$91.9M, ending a 16-year partnership | **MUST VERIFY** (single forum source) | classicmachinery.net forum; not in primary sources |
+| 4 | XCMG listed its 15.87% stake at RMB 682.6 million (about $100M at 2010 rates), 2.88 times book value, in June 2010 | Verified 2026-12-16 (Chinese press, two outlets); the forum's $91.9M figure is superseded | China News Service 3 Jun 2010; Sina Finance 30 Jun 2010 |
 | 5 | Komatsu formed its own Chinese JV with Shantui in Jining in 1995; Shantui exited in 2021 | Verified | Komatsu history page; Komatsu newsroom 29 Oct 2021 |
-| 6 | Yellow Table 2025 (2024 sales): Caterpillar 1st, Komatsu 2nd, XCMG 3rd (overtook John Deere), SANY 6th; Cat's revenue more than $11B ahead of Komatsu | Verified | KHL International Construction Yellow Table 2025 |
+| 6 | KHL Yellow Table 2026 (2025 sales): Caterpillar 1st, Komatsu 2nd, XCMG 3rd at $14.2B (overtook John Deere, 4th at $13.2B); in the 2025 edition (2024 sales) Deere was 3rd and XCMG 4th; SANY 6th in the 2025 edition | Verified (correction 2026-12-16: edition year fixed) | Equipment World and Construction Briefing reports of the KHL Yellow Table 2026; KHL Yellow Table 2025 |
 | 7 | XCMG showed ten excavator models for North America at CONEXPO-CON/AGG, Las Vegas, 3–7 Mar 2026; 35 North America models in total; XE27U Pro and XE45U Pro took dealer orders on day one | Verified | XCMG release via PR Newswire 10 Mar 2026; Equipment World |
 | 8 | 73 XCMG dealerships in the US (Aug 2025) | Third-party scrape, use as "about 70" or omit | ScrapeHero |
-| 9 | XCMG planned a US plant for 21–47 t excavators | **MUST VERIFY** current status | World Highways (older) |
+| 9 | XCMG planned a US plant for 21–47 t excavators (older report); as of Dec 2026 no US excavator plant found, machines are imported; sales HQ Las Vegas NV, XCMG America in Lawrenceville GA (2024) | Verified 2026-12-16 (XCMG's own materials) | XCMG North America introduction; xcmg-usa.com blog |
 | 10 | Caterpillar's Wujiang (Suzhou, Jiangsu) plant makes micro and mini hydraulic excavators; announced 2010; 20,000 units by 2017; about 30% exported, including to North America | Verified | Caterpillar China facilities page; PR Newswire 2010; China Daily 2 Sep 2017 |
 | 11 | The China-made Cat 307E2 was sold in the US; the 305 and 308 were built in Athens, Georgia | Verified (dated article) | Equipment World "China-made Caterpillar 307E2 compact excavator debuts in U.S." |
 | 12 | Not every Cat mini sold in the US is Chinese-built (Athens GA and Akashi, Japan also build) | Verified in outline, model-by-plant map **MUST VERIFY** | Cat "Built in Quality: Manufactured in Athens, GA" (2.0M views) and "Manufactured in Wujiang, China" (24.7K) corporate videos; Cat Japan page |
@@ -191,11 +191,11 @@ Thumbnail direction (photograph-only rule, `PACKAGING_RULE_UPDATE_2026-12-07.md`
 
 ### What I still have to verify before writing the brief
 
-1. The $91.9M figure (row 4): find a primary or press source, or drop it.
+1. Done 2026-12-16: the listing price was RMB 682.6M (row 4); the $91.9M figure is dropped.
 2. Model-by-plant map for Cat minis sold in the US today (row 12): Cat spec sheets or a dealer serial-plate check.
-3. XCMG's US plant status (row 9).
+3. Done 2026-12-16: no US plant, machines imported (row 9).
 4. Two dated dealer quotes for XE35U and 303.5 CR (row 14), as we did for the Rippa and Kubota in video 7.
-5. Yellow Table 2025 revenue figures for XCMG and Deere (to say by how much XCMG passed Deere).
+5. Done 2026-12-16: Yellow Table 2026 (2025 sales) XCMG $14.2B vs Deere $13.2B.
 6. Cat Xuzhou's current products (medium excavators for China; whether any are exported to North America: assume no until shown).
 
 ---
@@ -205,3 +205,10 @@ Thumbnail direction (photograph-only rule, `PACKAGING_RULE_UPDATE_2026-12-07.md`
 Under `DECISION_PROTOCOL.md` I am recommending, not deciding alone, because the owner asked for "a new topic that you feel is very strong" with its backing claim. The recommendation is topic 6 above, title 1, 16 minutes. On a "go" I write `production/VIDEO_08_CAT_BUILT_XCMG/BRIEF.md` with the six verifications in §6 done first, then THUMBNAIL.md, DESCRIPTION.md and VERIFICATION.md in the video 7 format.
 
 Post-publish rule (unchanged): record impressions and CTR at 10 h, 24 h and 48 h in `research_history.json`; do not swap the thumbnail before 24 h; judge the topic on the impression batch and the packaging on CTR, separately.
+
+
+---
+
+## 8. Addendum 2026-12-16 (after the owner's go)
+
+Brief written: `production/VIDEO_08_CAT_BUILT_XCMG/BRIEF.md`. Verifications closed the same day: the 2010 listing price (RMB 682.6M, about $100M, 2.88 times book; Chinese press), the Yellow Table edition (2026 edition, 2025 sales: XCMG $14.2B 3rd, Deere $13.2B 4th), XCMG's US footprint (Las Vegas sales HQ, Lawrenceville GA, no US plant, machines imported), the Athens GA model list (303.5–308 class, 2014–2016 trade press), China market-share estimates (domestic about 30% in 2010 to about 72% in 2025, labelled estimate). Still open at lock: dated re-quotes of the XE35U and 303.5 CR prices, and a direct read of the KHL Yellow Table 2026 page.
